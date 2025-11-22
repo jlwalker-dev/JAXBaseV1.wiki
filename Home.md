@@ -16,7 +16,7 @@ These pages will be under construction 2025.11.22 - 2025.12.07 and are little mo
 ### Quick links
 - [[Installation]]
 - [[Quick Start]]
-- [[Key Differences from VFP]]
+- [[Key Differences from Legacy XBase]]
 - [[READ EVENTS & Global Hotkeys]]
 - [[Advanced Topics]]
 - [[Building from Source]]
