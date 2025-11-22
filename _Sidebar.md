@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Installation]]
 * [[Quick Start]]
-* [[Key Differences from VFP]]
+* [[Key Differences from Legacy XBase]]
 * [[READ EVENTS & Global Hotkeys]]
 * [[Advanced Topics]]
   * [[Custom VfpTextBox]]
