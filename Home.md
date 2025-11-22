@@ -1,7 +1,7 @@
-# VFP-to-C# Emulator
+# Just Another XBase
 
 **Bringing XBase into the 21st Century**
-Under construction 2025.11.22 - 2025.12.07
+These pages will be under construction 2025.11.22 - 2025.12.07 and are little more that filler.
 
 ![Main screen](https://github.com/jwalker-dev/JAXBaseV1/raw/main/docs/screenshot-main.png)
 
