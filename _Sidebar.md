@@ -1,4 +1,4 @@
-* **Home**
+* [[Home]]
 * [[Installation]]
 * [[Quick Start]]
 * [[Key Differences from VFP]]
