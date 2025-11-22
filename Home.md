@@ -7,6 +7,7 @@ These pages will be under construction 2025.11.22 - 2025.12.07 and are little mo
 
 ### Current status – November 2025
 - Version 0.5 in nearing completion  
+- Most classes work, but are still in development
 - Implementing READ EVENTS and ON KEY LABEL earlier than planned
 - True global keyboard hook
 - Unlimited READ EVENTS
