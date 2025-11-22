@@ -9,3 +9,4 @@
   * [[Modifier Detection]]
 * [[Building from Source]]
 * [[Roadmap]]
+* [[FAQ]]
