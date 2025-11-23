@@ -23,7 +23,7 @@
     * [[APPEND Commands]]
       * [[APPEND]]
       * [[APPEND BLANK]]
-      * [[APPEND FROM ARRAY]]
       * [[APPEND FROM]]
+      * [[APPEND FROM ARRAY]]
       * [[APPEND FROM JSON]]
     * [[ASSERT]]
