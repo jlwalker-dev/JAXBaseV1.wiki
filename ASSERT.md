@@ -55,8 +55,8 @@ If SET ASSERTS has been set to ON NODIALOG, the ASSERT message will be sent to t
 If there is nothing after TO VAR or TO FILE, an error will be generated.<br>
 
 TO FILE appends the information from the ASSERT to the specified file in the format of<br>
-	ASSERT: <cMessage><br>
-	RESPONSE: <nResponse><br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;ASSERT: <cMessage><br>
+&nbsp;&nbsp;&nbsp;&nbsp;RESPONSE: <nResponse><br><br>
 
 ### See Also
 [[SET ALTERNATE]] Command<br>
