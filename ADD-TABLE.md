@@ -1,0 +1,38 @@
+ADD TABLE TableName [AS SQLTableName] [TO cDBName] [OVERWRITE] [NODATA]
+
+
+### Remarks
+Specifies the name of the DBF table to copy to an open SQL Database.  <br>
+
+### Parameters
+**TableName**<br>
+Name of DBF table to copy.<br>
+
+**AS SQLTableName**<br>
+If included, allows the renaming of the DBF table, else the table's filename stem will be used.<br>
+
+**TO cDBName**<br>
+Specifies the database connection to use, otherwise the current database connection is used.<br>
+
+**OVERWRITE**<br>
+If included, allows the overwriting of a SQL table if it exists.<br>
+
+**NODATA**<br>
+If included, only the table structure is copied to the SQL database.<br>
+
+### Example
+* Demonstrate<br>
+CLEAR ALL<br>
+CLOSE ALL<br>
+SET CONSOLE ON<br>
+ACTIVATE CONSOLE<br>
+CLEAR
+
+* Assumes a SQL Connection exists to a backend database
+OPEN DATABASE TEST USING FILETOSTR("SQLConnect.dsn")
+
+CREATE TABLE TEST1 (PKey C(18), Name C(30), Balance N(10,2))
+
+* Send the structure to the SQL Server
+ADD TABLE (TEST1) OVERWRITE NODATA
+
