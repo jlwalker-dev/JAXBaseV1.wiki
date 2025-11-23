@@ -15,7 +15,7 @@
     * [[?]]
     * [[??]]
     * [[& (macro substitution)]]
-    * [[&& | *]]
+    * [[&& *]]
     * [[:: Scope Operator]]
     * [[ACTIVATE]]
     * [[ADD]]
