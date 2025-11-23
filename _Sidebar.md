@@ -14,9 +14,6 @@
   * [[JAXBase Class Reference]]
   * [[JAXBase Concepts]]
   * [[Appendix]]
-
-
-
 * [[Technical Documentation]]
   * [[A note from Jon]]
   * [[Suggested Hardware]]
