@@ -11,3 +11,34 @@ A: Yes – GNU General Public License version 2 (GPL-2.0).  However, be warned t
 
 **Q: Will you ever support REPORTS/LABELS?**  
 A: The short answer is yes.  The more nuanced answer is yes, but rendering will occur through an external application like LibreOffice.  There are no plans to ever put a report/label rendering engine into JAXBase.
+
+Q: Why did you get rid of all those legacy commands?  My application needs to be rewritten!
+A: Most of the commands removed lent themselves to poor user experiences.  I am sorry if you have been using a program developed in the last century, but much has changed since then.  If you do not think JAXBase is right for you, then please feel free to continue using what you have.  However, if being able to move to a powerful open source xBase system that works on both Linux and Windows, then is asking you to update your application to large of a price?
+
+**Q: Why don't you support structural indexes and database containers?
+A: I would say, "see the last question", but it is a bit more complicated than that.  The database container and structural index in Visual FoxPro, for instance, are incredibly powerful and have features that most SQL backends do not directly support.  Further, the local database container was a band-aid to the larger problem of blown indexes and corrupted tables.  Finally, DBF tables have a limit of 2-gigabytes and JAXBase is being designed to consider 2GB of data as a "good start".
+Since JAXBase supports both SQL Server and MySQL, and in the future will support PostgreSQL and other database back ends, it was decided to keep local DBF tables for applications that do not use large data sets.
+
+**Q: How am I supposed to convert my VFP project into JAXBase?
+A: No promises, but JAXBase is being designed to be able to read a VFP project and convert it and various components using a set of conversion tools, all written in JAXBase.  Unfortunately, those tools will not be fully developed until after Version 1.0 is released.
+
+**Q: Can I use JAXBase for production?
+A: First, understand that JAXBase versions prior to Version 2.0 are written in C# using .NET and have little to no modern security features, putting it on par with many of the legacy systems.  Version 2.0 will be written in C++ or Rust and will be designed from the ground up to address modern security concerns.  If you want to create an application, feel free, but be aware of the security concerns inherent to many XBase systems.  For small applications or systems not directly facing the web, JAXBase Version 1.0 may prove to be a valuable tool.
+
+Q: Why were reports and labels made into classes?
+A: Great question!  The report system was originally developed under MS-DOS and support for Windows was done by creating wrapper applications or other… well… "kludges" is the word I am hesitating to use.  Why should JAXBase build upon an MS-DOS-based reporting system and not take advantage of open-source solutions?  Eliminating the in-language report preview rendering engine eliminates needless overhead and makes it easier to offer a cross-platform solution.  Finally, interfacing with a cross-platform open-source office suite allows the creation of WYSIWYG reports that can be saved in different file formats.
+ 
+**Q: I notice there is a Barcode class.  What is that about?
+A: Barcodes are used extensively in industry and commerce and the lack of direct support in the xBase language is a stark reminder of its age and lack of advanced thinking by those who brought it into the new century.  JAXBase will support reading and writing barcode images via the user's choice of various open-source or commercial solutions.
+
+**Q: What happened to the ON ERROR command?
+A: Again, sloppy programming leads to sloppy results.  It is time to learn about the TRY/CATCH command to capture errors or use the AError array and Error method if dealing with a class.  Ad-hock error handling is so last century.
+
+Q: Why did you get rid of the SYS() Functions?
+A: The short answer is "I don't want to fight Microsoft".  Granted, there is a good chance that nobody at Microsoft will ever speak the word "JAXBase", let alone care about what is happening in the XBase world.  However, going out of the way to make sure that JAXBase does not give the nice Microsoft Lawyers a valid reason to start writing letters was considered prudent.  Besides, in this writer's opinion, the SYS() function seems more like a kludge and less like a solution.
+
+Q: Will JAXBase work on tablets or phones?
+A: JAXBase is being designed to run on Linux and Windows desktops up to and including Version 1.  While it is possible that tablets and phones, which are predominantly Android or IOS devices, will be supported in Version 2.0, that is too far down the road to give any kind of an answer.
+
+** Q: How advanced of a C# programmer are you?
+A: I suspect I am at or slightly beyond the level of a second year C# developer for syntax and C# concepts, but I have been in the industry for over 40 years and have a decent idea how to look things up and get things working.  Anyone with several of years of C# development will start any question about what I did with "Why did you", to which my answer is "I'm a VFP developer".  If I were a developer with 40+ years of experience in any other language, I probably would have never thought about writing JAXBase.
