@@ -25,7 +25,7 @@ A: No promises, but JAXBase is being designed to be able to read a VFP project a
 **Q: Can I use JAXBase for production?
 A: First, understand that JAXBase versions prior to Version 2.0 are written in C# using .NET and have little to no modern security features, putting it on par with many of the legacy systems.  Version 2.0 will be written in C++ or Rust and will be designed from the ground up to address modern security concerns.  If you want to create an application, feel free, but be aware of the security concerns inherent to many XBase systems.  For small applications or systems not directly facing the web, JAXBase Version 1.0 may prove to be a valuable tool.
 
-Q: Why were reports and labels made into classes?
+**Q: Why were reports and labels made into classes?
 A: Great question!  The report system was originally developed under MS-DOS and support for Windows was done by creating wrapper applications or other… well… "kludges" is the word I am hesitating to use.  Why should JAXBase build upon an MS-DOS-based reporting system and not take advantage of open-source solutions?  Eliminating the in-language report preview rendering engine eliminates needless overhead and makes it easier to offer a cross-platform solution.  Finally, interfacing with a cross-platform open-source office suite allows the creation of WYSIWYG reports that can be saved in different file formats.
  
 **Q: I notice there is a Barcode class.  What is that about?
@@ -34,10 +34,10 @@ A: Barcodes are used extensively in industry and commerce and the lack of direct
 **Q: What happened to the ON ERROR command?
 A: Again, sloppy programming leads to sloppy results.  It is time to learn about the TRY/CATCH command to capture errors or use the AError array and Error method if dealing with a class.  Ad-hock error handling is so last century.
 
-Q: Why did you get rid of the SYS() Functions?
+**Q: Why did you get rid of the SYS() Functions?
 A: The short answer is "I don't want to fight Microsoft".  Granted, there is a good chance that nobody at Microsoft will ever speak the word "JAXBase", let alone care about what is happening in the XBase world.  However, going out of the way to make sure that JAXBase does not give the nice Microsoft Lawyers a valid reason to start writing letters was considered prudent.  Besides, in this writer's opinion, the SYS() function seems more like a kludge and less like a solution.
 
-Q: Will JAXBase work on tablets or phones?
+**Q: Will JAXBase work on tablets or phones?
 A: JAXBase is being designed to run on Linux and Windows desktops up to and including Version 1.  While it is possible that tablets and phones, which are predominantly Android or IOS devices, will be supported in Version 2.0, that is too far down the road to give any kind of an answer.
 
 ** Q: How advanced of a C# programmer are you?
