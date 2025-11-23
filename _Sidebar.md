@@ -17,8 +17,6 @@
 * [[Technical Documentation]]
   * [[A note from Jon]]
   * [[Suggested Hardware]]
-    * [[PC Windows]]
-    * [[Raspberry Pi 5]]
   * [[Design Decisions]]
   * [[.NET/Cross-platform issues]]
   * [[Programming Comments]]
