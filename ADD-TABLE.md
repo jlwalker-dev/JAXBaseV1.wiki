@@ -21,12 +21,12 @@ If included, allows the overwriting of a SQL table if it exists.<br>
 If included, only the table structure is copied to the SQL database.<br>
 
 ### Example
-* Demonstrate<br>
-CLEAR ALL<br>
-CLOSE ALL<br>
-SET CONSOLE ON<br>
-ACTIVATE CONSOLE<br>
-CLEAR
+>`* Demonstrate ADD TABLE`<br>
+`CLEAR ALL`<br>
+`CLOSE ALL`<br>
+`SET CONSOLE ON`<br>
+`ACTIVATE CONSOLE`<br>
+`CLEAR`
 
 * Assumes a SQL Connection exists to a backend database
 OPEN DATABASE TEST USING FILETOSTR("SQLConnect.dsn")
