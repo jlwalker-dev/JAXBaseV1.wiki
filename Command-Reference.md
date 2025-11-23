@@ -209,7 +209,7 @@
 &nbsp;&nbsp;&nbsp;[[SET FIXED]]<br>
 &nbsp;&nbsp;&nbsp;[[SET FULLPATH]]<br>
 &nbsp;&nbsp;&nbsp;[[SET FWEEK]]<br>
-&nbsp;&nbsp;&nbsp;SET HEADINGS]]<br>
+&nbsp;&nbsp;&nbsp;[[SET HEADINGS]]<br>
 &nbsp;&nbsp;&nbsp;[[SET HELP]]<br>
 &nbsp;&nbsp;&nbsp;[[SET HOURS]]<br>
 &nbsp;&nbsp;&nbsp;[[SET ID]]<br>
