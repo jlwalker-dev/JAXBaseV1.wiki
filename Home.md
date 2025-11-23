@@ -21,5 +21,8 @@ These pages will be under construction 2025.11.22 - 2025.12.07 and are little mo
 - [[Building from Source]]
 - [[Roadmap]]
 - [[FAQ]]
+- [[Updates]]
+- [[Language Reference]]
+- [[Technical Documentation]]
 
 Questions? Open an issue or come chat in Discussions.
