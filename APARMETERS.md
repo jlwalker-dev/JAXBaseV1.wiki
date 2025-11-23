@@ -12,7 +12,7 @@ APAR<br>
 APARAMETER<br><br>
 
 ### Parameters
-ArrayName<br>
+**ArrayName**<br>
 Name of the array variable to place parameters passed from the calling program.<br><br>
 
 ### Example
