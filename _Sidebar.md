@@ -20,7 +20,7 @@
       * [[ADD TABLE]]
     * [[ALTER TABLE]]
     * [[APARMETERS]]
-    * [[APPEND]]
+    * [[APPEND Commands]]
       * [[APPEND]]
       * [[APPEND BLANK]]
       * [[APPEND FROM ARRAY]]
