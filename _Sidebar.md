@@ -13,4 +13,4 @@
   * [[JAXBase Environment Objects and Arrays]]
   * [[JAXBase Class Reference]]
   * [[JAXBase Concepts]]
-  * [[Appendixes]]
+  * [[Appendix]]
