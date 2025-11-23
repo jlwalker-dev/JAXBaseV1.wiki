@@ -1,0 +1,23 @@
+# November 22, 2025
+I started the wiki today, and I'll be spending a lot of time over the holiday season transferring my language Programming Guide over.  I'm going to try to keep the two synced up, but if push comes to shove, the wiki will likely win as it's just a lot easier.
+
+## November 21, 2025
+The classes have been upgraded to return **_int_** values where ever practical (0 for success, -1 for error).  I'm still debugging the code, but I'm down to one known bug that I'm going to wait on until after Thanksgiving.  The test form is working well, but when I hit a button, it seems to execute twice.  I expect the problem involves my changes to base class and user code execution.  I had other plans, but it makes more sense to use DODEFAULT if you want to have base class events to do execute rather than have them "also execute".
+
+Additionally, I'm finally working on altering/adding code to the class system that will allow inheritance.  Up until this point I've been concentrating on base classes and have not put any thought into inheritance, but it's time, and I'm having a hard time believing that it's less complicated than I expected.
+
+## November 7, 2025
+I needed a few more Grok sessions to help me figure out some finer points to subclassing in C#.  It's a bit more complex than VFP and I got frustrated the first couple of times I tried it.  Grok pointed out my confusion and it's making a lot more sense.
+
+## November 6, 2025
+I definitely should have done this sooner!  I've created XBase_Class parent class.  Then I subclassed XBase_Class_Visual and XBase_Class_TCPClient which are the basis for form and web controls.  That leaves a few miscellaneous classes that will likely just subclass from the parent.  I can't believe how much code I got rid of and how many classes I've gotten to the point of being ready to test.  In less than a week, I lowered the line count and have the visual and web classes within a stone's throw of unit testing.
+
+## November 1. 2025
+I've been making the classes as stand-alone code that fit an interface.  I knew I'd have to start figuring out sub-classing in C# at some point, but wasn't really ready until I had FORM, COMMANDBUTTON, LABEL, and TEXTBOX working.  I decided to try out Grok and in about an hour I felt like I had a grip on things.
+
+### September 30, 2025
+Spent a few days debugging the table logic after making a few changes and created some additional PRGs for testing.  Most of the issues were in the league of "DOH!" and easily correctable.  The index logic has yet to show any signs of failing, and I'm going to have to say I'm pretty proud of that.  That was a intense month.  
+
+I was thinking hard, coding hard, and playing hard (Go ahead and watch Outland with Sean Connery, you'll enjoy it).
+
+**More history in the coming days**
