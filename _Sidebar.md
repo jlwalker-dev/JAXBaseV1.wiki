@@ -14,7 +14,7 @@
     * [[&& *]]
     * [[:: Scope Operator]]
     * [[ACTIVATE]]
-    * [[ADD]]
+    * [[ADD Commands]]
       * [[ADD CLASS]]
       * [[ADD OBJECT]]
       * [[ADD TABLE]]
