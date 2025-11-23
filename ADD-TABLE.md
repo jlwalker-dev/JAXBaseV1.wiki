@@ -26,13 +26,13 @@ If included, only the table structure is copied to the SQL database.<br>
 `CLOSE ALL`<br>
 `SET CONSOLE ON`<br>
 `ACTIVATE CONSOLE`<br>
-`CLEAR`
+`CLEAR`<br>
 
-* Assumes a SQL Connection exists to a backend database
-OPEN DATABASE TEST USING FILETOSTR("SQLConnect.dsn")
+`* Assumes a SQL Connection exists to a backend database`<br>
+`OPEN DATABASE TEST USING FILETOSTR("SQLConnect.dsn")`<br>
 
-CREATE TABLE TEST1 (PKey C(18), Name C(30), Balance N(10,2))
+`CREATE TABLE TEST1 (PKey C(18), Name C(30), Balance N(10,2))`<br>
 
-* Send the structure to the SQL Server
-ADD TABLE (TEST1) OVERWRITE NODATA
+`* Send the structure to the SQL Server`<br>
+`ADD TABLE (TEST1) OVERWRITE NODATA`<br>
 
