@@ -12,7 +12,7 @@ A: Yes – GNU General Public License version 2 (GPL-2.0).  However, be warned t
 **Q: Will you ever support REPORTS/LABELS?**  
 A: The short answer is yes.  The more nuanced answer is yes, but rendering will occur through an external application like LibreOffice.  There are no plans to ever put a report/label rendering engine into JAXBase.
 
-Q: Why did you get rid of all those legacy commands?  My application needs to be rewritten!**
+**Q: Why did you get rid of all those legacy commands?  My application needs to be rewritten!**
 A: Most of the commands removed lent themselves to poor user experiences.  I am sorry if you have been using a program developed in the last century, but much has changed since then.  If you do not think JAXBase is right for you, then please feel free to continue using what you have.  However, if being able to move to a powerful open source xBase system that works on both Linux and Windows, then is asking you to update your application to large of a price?
 
 **Q: Why don't you support structural indexes and database containers?**
