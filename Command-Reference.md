@@ -112,16 +112,16 @@
 [[LPROCEDURE]]<br>
 [[MD]]<br>
 [[MODIFY Commands]]<br>
-%nbsp;%nbsp;%nbsp;[[MODIFY CLASS]]<br>
-%nbsp;%nbsp;%nbsp;[[MODIFY COMMAND]]<br>
-%nbsp;%nbsp;%nbsp;[[MODIFY FILE]]<br>
-%nbsp;%nbsp;%nbsp;[[MODIFY FORM]]<br>
-%nbsp;%nbsp;%nbsp;[[MODIFY LABEL]]<br>
-%nbsp;%nbsp;%nbsp;[[MODIFY MENU]]<br>
-%nbsp;%nbsp;%nbsp;[[MODIFY PROJECT]]<br>
-%nbsp;%nbsp;%nbsp;[[MODIFY REPORT]]<br>
-%nbsp;%nbsp;%nbsp;[[MODIFY QUERY]]<br>
-%nbsp;%nbsp;%nbsp;[[MODIFY STRUCTURE]]<br>
+&nbsp;&nbsp;&nbsp;[[MODIFY CLASS]]<br>
+&nbsp;&nbsp;&nbsp;[[MODIFY COMMAND]]<br>
+&nbsp;&nbsp;&nbsp;[[MODIFY FILE]]<br>
+&nbsp;&nbsp;&nbsp;[[MODIFY FORM]]<br>
+&nbsp;&nbsp;&nbsp;[[MODIFY LABEL]]<br>
+&nbsp;&nbsp;&nbsp;[[MODIFY MENU]]<br>
+&nbsp;&nbsp;&nbsp;[[MODIFY PROJECT]]<br>
+&nbsp;&nbsp;&nbsp;[[MODIFY REPORT]]<br>
+&nbsp;&nbsp;&nbsp;[[MODIFY QUERY]]<br>
+&nbsp;&nbsp;&nbsp;[[MODIFY STRUCTURE]]<br>
 [[MOUSE]]<br>
 [[NODEFAULT]]<br>
 [[ON Commands]]<br>
@@ -264,9 +264,9 @@
 [[THROW]]<br>
 [[TRY/CATCH/FINALLY/ENTRY]]<br>
 [[UNLOCK]]<br>
-[[UDATE Commands]]<br>
-[[]]<br>
-[[]]<br>
+[[UPDATE Commands]]<br>
+&nbsp;&nbsp;&nbsp;[[UPDATE]]<br>
+&nbsp;&nbsp;&nbsp;[[UPDATE FROM]]<br>
 [[USE]]<br>
 [[WAIT]]<br>
 [[WITH/ENDWITH]]<br>
