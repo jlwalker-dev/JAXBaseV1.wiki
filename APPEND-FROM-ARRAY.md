@@ -1,5 +1,5 @@
-APPEND FROM ARRAY ArrayName [FOR lExpression] 
-[FIELDS FieldList | FIELDS LIKE Skeleton | FIELDS EXCEPT]<br>
+APPEND FROM ARRAY ArrayName [FOR lExpression] <br>
+[FIELDS FieldList | FIELDS LIKE Skeleton | FIELDS EXCEPT]<br><br>
 
 ### Remarks
 Append elements from an array into a table.<br><br>
@@ -18,7 +18,7 @@ Specifies the fields to populate from the array.<br>
 Specifies a field skeleton where matching fields are populated from the array.<br>
 
 **FIELDS EXCEPT**<br>
-Specifies fields to skip when populating from an array<br>
+Specifies fields to skip when populating from an array<br><br>
 
 ### Example
 >`* Demonstrate APPEND FROM ARRAY`<br>
