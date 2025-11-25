@@ -16,5 +16,5 @@ Clears the active CONSOLE window.<br>
 
 
 ### See Also
-[[ACTIVATE CONSOLE]] Command
+[[ACTIVATE CONSOLE]] Command<br>
 [[SET CONSOLE]] Command
