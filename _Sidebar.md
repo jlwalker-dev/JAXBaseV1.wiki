@@ -14,7 +14,7 @@
   * Command Reference 
     * [[?-B]] [[C]] [[D]] [[E]] [[F]] [[G]] [[H]] [[I]] 
     * [[[K]] [[L]] [[M]] [[N]] [[O]] [[P]] [[Q]] [[R]]
-    * [[S]] [[SET]] [[T]] [[U]] [[W]] [[Z]]
+    * [[S]] [[SET A-L]] [[SET M-Y]] [[T]] [[U]] [[W]] [[Z]]
   * [[Function Reference]]
   * [[JAXBase Envrionment Variables]]
   * [[JAXBase Environment Objects and Arrays]]
