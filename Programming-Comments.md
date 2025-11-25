@@ -1,0 +1,1 @@
+Technical documentation will not be as robust as some may expect due to the decision to put a lot of the technical information into the source code. On-line technical documentation will therefore tend to be more of a 30,000-foot view rather than detailed explanations.
