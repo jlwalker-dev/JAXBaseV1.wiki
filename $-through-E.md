@@ -1,4 +1,4 @@
-Functions $ through E<br>
+### Function Reference $ through E<br>
 [[$]]<br>
 [[%]]<br>
 [[ABS()]]<br>
