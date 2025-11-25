@@ -7,7 +7,7 @@ Slated for Version 1<br>
 ### Remarks
 Copy fields from records that fit the scope and logical expressions to an array.<br>
 
-<br>Parameters
+### Parameters
 **ArrayName**<br>
 Name of array to create.<br>
 
