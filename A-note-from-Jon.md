@@ -10,7 +10,11 @@ I'm not going to make any excuses or apologies.  I'm old school when it comes to
 <br> 
 You'll find that I eschew clever code whenever possible, and I comment the hell out of it when I can't.<br><br>
 
-I firmly believe in well commented code and try to make sure it's well commented before unit testing is over.  You'll also find that I prefer long variable names, when the variable means something other than a simple counter, and that I sometimes drop into VFP naming nomenclature.<br>
+I firmly believe in well commented code and try to make sure it's well commented before unit testing is over.  You'll also find that I prefer long variable names, when the variable means something other than a simple counter.  Additionally, I sometimes drop into VFP naming nomenclature.<br>
+<br>
+I've already been asked if it's ok to sell solutions using JAXBase and the answer is "YES!".  JAXBase is open-source and has some protections regarding the development system, but anything that you create with it is open game.  The unmodified runtime EXE is 100% distributable, along with the documentation.  However, if you modify it, then all copyright notices must remain intact.
+<br><br>
+However, be mindful that this is being published as a demonstration and educational tool.  Version 2.0 will be intended as a professional development system.<br>
 <br>
 Finally, I love discussing ideas, so if you've got them, send them my way.<br>
 <br>
