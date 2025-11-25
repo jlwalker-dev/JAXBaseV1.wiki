@@ -22,4 +22,4 @@ Releases all program variables, arrays, and objects, and classes.  It also close
 
 
 ### Notes
-CLEAR ALL removes all variables, classes, and forms from memory along with any cached programs. It will not close tables or data sessions.<br>
+CLEAR ALL will not close tables or data sessions.<br>
