@@ -25,7 +25,6 @@
 [[CONTINUE]]<br>
 [[COPY Commands]]<br>
 &nbsp;&nbsp;&nbsp;[[COPY FILE]]<br>
-&nbsp;&nbsp;&nbsp;[[COPY INDEXES]]<br>
 &nbsp;&nbsp;&nbsp;[[COPY STRUCTURE]]<br>
 &nbsp;&nbsp;&nbsp;[[COPY TO]]<br>
 &nbsp;&nbsp;&nbsp;[[COPY TO ARRAY]]<br>
