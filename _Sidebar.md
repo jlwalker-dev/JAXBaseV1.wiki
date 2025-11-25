@@ -11,7 +11,7 @@
   * [[Windows Updates]]
   * [[Linux Updates]]
 * [[Language Reference]]
-  * [[Command Reference]]
+  * [[Command Reference ? - B]]
   * [[Function Reference]]
   * [[JAXBase Envrionment Variables]]
   * [[JAXBase Environment Objects and Arrays]]
