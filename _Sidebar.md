@@ -13,8 +13,8 @@
 * [[Language Reference]]
   * Command Reference 
   * [[?-B]] [[C]] [[D]] [[E]] [[F]] [[G]] [[H]] [[I]] 
-  * [[J]] [[K]] [[L]] [[M]] [[N]] [[O]] [[P]] [[Q]] [[R]]
-  * [[S]] [[T]] [[U]] [[V]] [[W]] [[X]] [[Y]] [[Z]]
+  * [[[K]] [[L]] [[M]] [[N]] [[O]] [[P]] [[Q]] [[R]]
+  * [[S]] [[T]] [[U]] [[W]] [[Z]]
   * [[Function Reference]]
   * [[JAXBase Envrionment Variables]]
   * [[JAXBase Environment Objects and Arrays]]
