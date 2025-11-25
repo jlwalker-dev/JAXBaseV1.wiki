@@ -1,4 +1,5 @@
-COPY TO ARRAY ArrayName [FIELDS cFieldList | FIELDS LIKE cSkeleton | FIELDS EXCEPT cSkeleton] [Scope] [FOR lExpression1] [WHILE lExpression2]<br>
+COPY TO ARRAY ArrayName [FIELDS cFieldList | FIELDS LIKE cSkeleton | FIELDS EXCEPT cSkeleton] <br>
+&nbsp;&nbsp;&nbsp;[Scope] [FOR lExpression1] [WHILE lExpression2]<br>
 
 
 ### Status
