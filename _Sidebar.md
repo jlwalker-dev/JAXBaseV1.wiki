@@ -17,7 +17,7 @@
     * [[K]] [[L]] [[M]] [[N]] 
     * [[O]] [[P]] [[Q]] [[R]] [[S]]
     * [[SET A - L]] 
-    * [[SET M through Y]] 
+    * [[SET M through T]] 
     * [[T]] [[U]] [[W]] [[Z]]
   * [[Function Reference]]
   * [[JAXBase Envrionment Variables]]
