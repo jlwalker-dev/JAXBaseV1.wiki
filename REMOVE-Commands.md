@@ -1,0 +1,3 @@
+[[REMOVE CLASS]]<br>
+[[REMOVE INDEX]]<br>
+[[REMOVE TABLE]]<br>
