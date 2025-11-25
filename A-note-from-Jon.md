@@ -1,0 +1,17 @@
+Welcome!  I'm very pleased you've taken the time to browse the JAXBase wiki.<br>
+<br>
+This page is for anyone interested in looking at the code in greater detail, as I've got a few things that need to be said in warning.<br> 
+<br>
+I've been developing software solutions for over 40 years, primarily one version or another of the Fox XBase language, starting with FoxBase+ back in the mid 80's.  While I've also professionally developed in QB4, VB6, C#, 6502 Assembler, and DBase III, about 90% of my work has been with Fox.<br>
+<br>
+I'm not going to make any excuses or apologies.  I'm old school when it comes to development, and I firmly agree with the adage:<br>
+
+**_Debugging code takes twice as much intelligence as writing code, so if you write clever code then by definition you can't debug it._**<br>
+<br> 
+You'll find that I eschew clever code whenever possible, and I comment the hell out of it when I can't.<br><br>
+
+I firmly believe in well commented code and try to make sure it's well commented before unit testing is over.  You'll also find that I prefer long variable names, when the variable means something other than a simple counter, and that I sometimes drop into VFP naming nomenclature.<br>
+<br>
+Finally, I love discussing ideas, so if you've got them, send them my way.<br>
+<br>
+Jon Lee Walker
