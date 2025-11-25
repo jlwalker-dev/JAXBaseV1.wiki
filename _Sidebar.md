@@ -16,7 +16,7 @@
     * [[F]] [[G]] [[H]] [[I]] 
     * [[K]] [[L]] [[M]] [[N]] 
     * [[O]] [[P]] [[Q]] [[R]] [[S]]
-    * [[SET A - L]] 
+    * [[SET A through L]] 
     * [[SET M through T]] 
     * [[T]] [[U]] [[W]] [[Z]]
   * [[Function Reference]]
