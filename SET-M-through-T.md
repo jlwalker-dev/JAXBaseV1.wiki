@@ -1,4 +1,3 @@
-[[SET Commands]]<br>
 &nbsp;&nbsp;&nbsp;[[SET MACKEY]]<br>
 &nbsp;&nbsp;&nbsp;[[SET MEMOWIDTH]]<br>
 &nbsp;&nbsp;&nbsp;[[SET MESSAGE]]<br>
