@@ -53,7 +53,7 @@
 &nbsp;&nbsp;&nbsp;[[COPY INDEXES]]<br>
 &nbsp;&nbsp;&nbsp;[[COPY STRUCTURE]]<br>
 &nbsp;&nbsp;&nbsp;[[COPY TO]]<br>
-&nbsp;&nbsp;&nbsp;[[COPY TO ARRAY]]<BR>
+&nbsp;&nbsp;&nbsp;[[COPY TO ARRAY]]<br>
 [[COUNT]]<br>
 [[CREATE Commands]]<br>
 &nbsp;&nbsp;&nbsp;[[CREATE CURSOR/TABLE]]<br>
