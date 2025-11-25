@@ -1,0 +1,10 @@
+[[MODIFY CLASS]]<br>
+[[MODIFY COMMAND]]<br>
+[[MODIFY FILE]]<br>
+[[MODIFY FORM]]<br>
+[[MODIFY LABEL]]<br>
+[[MODIFY MENU]]<br>
+[[MODIFY PROJECT]]<br>
+[[MODIFY REPORT]]<br>
+[[MODIFY QUERY]]<br>
+[[MODIFY STRUCTURE]]<br>
