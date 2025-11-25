@@ -33,6 +33,7 @@
 &nbsp;&nbsp;&nbsp;[[CLEAR]]<br>
 &nbsp;&nbsp;&nbsp;[[CLEAR ALL]]<br>
 &nbsp;&nbsp;&nbsp;[[CLEAR CLASS]]<br>
+&nbsp;&nbsp;&nbsp;[[CLEAR CLASSLIB]]<br>
 &nbsp;&nbsp;&nbsp;[[CLEAR CONSOLE]]<br>
 &nbsp;&nbsp;&nbsp;[[CLEAR EVENTS]]<br>
 &nbsp;&nbsp;&nbsp;[[CLEAR ERRORS]]<br>
