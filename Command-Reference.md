@@ -36,7 +36,7 @@
 &nbsp;&nbsp;&nbsp;[[CLEAR EVENTS]]<br>
 &nbsp;&nbsp;&nbsp;[[CLEAR ERRORS]]<br>
 &nbsp;&nbsp;&nbsp;[[CLEAR MACROS]]<br>
-&nbsp;&nbsp;&nbsp;[[CLEAR MEMOR]]<br>
+&nbsp;&nbsp;&nbsp;[[CLEAR MEMORY]]<br>
 &nbsp;&nbsp;&nbsp;[[CLEAR PROGRAM]]<br>
 &nbsp;&nbsp;&nbsp;[[CLEAR TYPEAHEAD]]<br>
 [[CLOSE Commands]]<br>
