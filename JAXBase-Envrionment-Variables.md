@@ -1,3 +1,3 @@
-[[_JAXFolder]]<br>  
+[[_JAXFolder]]<br>
 [[_JAXHome]]<br>
 [[_JAXTemp]]<br>
