@@ -84,3 +84,18 @@ Specifies the Code Page of the source file.<br>
 ### Note
 If an error occurs trying to write the file, an error is generated.<br>
 
+If the destination file exists, it will be overwritten.<br>
+
+Writing to a worksheet writes the data to the default sheet name.<br>
+
+A CSV file will have the JAXBase field names in the first row with character data delimited with quotes.<br>
+
+MEMO, GENERAL, or BLOB fields will not be written, but any valid expression that evaluates to less than 255 characters will be written.  Expressions 255 characters or greater will generate an error.<br>
+
+### See Also
+[[APPEND FROM]] Command<br>
+[[COPY FILE]] Command<br>
+[[EXPORT]] Command<br>
+[[IMPORT]] Command<br>
+[[JAXBase Concepts: Scope Clauses]]<br>
+
