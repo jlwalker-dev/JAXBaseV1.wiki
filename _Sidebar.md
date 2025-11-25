@@ -20,7 +20,7 @@
     * [[SET M through T]] 
     * [[T]] [[U]] [[W]] [[Z]]
   * [[Function Reference]]
-    * [[$ through E]]
+    * [[$ through L]]
     * [[F through L]]
     * [[M through Y]]
   * [[JAXBase Envrionment Variables]]
