@@ -6,7 +6,7 @@ The COUNT command counts the number of matching records within the scope and ret
 
 ### Parameters
 **Scope**<br>
-Specifies a range of records to be scanned and only the records within the range are included. The valid scope clauses are: ALL, NEXT nRecords, RECORD nRecordNumber, REST, and TOP nRecords.  The Scope allows you to limit the number of records processed.<br>
+Specifies a range of records to be scanned, and only the records within the range are included. The valid scope clauses are: ALL, NEXT nRecords, RECORD nRecordNumber, REST, and TOP nRecords.  The Scope allows you to limit the number of records processed.<br>
 
 **FOR lExpression1**
 A logical expression that must be evaluated to True (.T.) for the current record to be processed by the block of code.  If the FOR command is not present, it is assumed to be True (.T.).<br>
