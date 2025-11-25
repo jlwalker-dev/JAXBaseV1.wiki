@@ -1,0 +1,9 @@
+[[CLEAR]]<br>
+[[CLEAR CLASS]]<br>
+[[CLEAR CONSOLE]]<br>
+[[CLEAR EVENTS]]<br>
+[[CLEAR ERRORS]]<br>
+[[CLEAR MACROS]]<br>
+[[CLEAR MEMORY]]<br>
+[[CLEAR PROGRAM]]<br>
+[[CLEAR TYPEAHEAD]]<br>
