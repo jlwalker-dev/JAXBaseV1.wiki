@@ -38,4 +38,4 @@ If displaying to a printer or file and NOCONSOLE is not included, the informatio
 
 ### See Also
 [[DISPLAY Commands]]<br>
-[[LIST]] Commands<br>
+[[LIST Commands]]<br>
