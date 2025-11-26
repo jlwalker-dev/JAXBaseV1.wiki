@@ -1,4 +1,4 @@
-[[LIST]]<br>
+[[LIST Commands]]<br>
 [[LOCATE]]<br>
 [[LOCAL]]<br>
 [[LOOP]]<br>
