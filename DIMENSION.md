@@ -51,7 +51,7 @@ An array that is not set AS cType can hold any data type in each array element.<
 Arrays passed as parameters via DO / WITH are passed by reference unless they are part of an expression or you are sending one element of the array, in which case that parameter is sent by value.<br><br>
 
 ### See Also
-[[APARAMETERS]] Command<br>
+[[APARMETERS]] Command<br>
 [[LOCAL]] Command<br>
 [[LPARAMETERS]] Command<br>
 [[PRIVATE]] Command<br>
