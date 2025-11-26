@@ -1,14 +1,14 @@
-DOEVENTS
+DOEVENTS<br>
 
-Abbreviation
-DOEV
+### Abbreviation
+DOEV<br><br>
 
-Remarks
-Causes the GUI to refresh.
+### Remarks
+Causes the GUI to refresh.<br><br>
 
-Note
-When changes to a visual object occur in rapid succession, adding DOEVENTS to the code forces the visual object to be updated.
+### Note
+When changes to a visual object occur in rapid succession, adding DOEVENTS to the code forces the visual object to be updated.<br><br>
 
-See Also
-CREATE FORM Command
-CREATEOBJECT() Function
+### See Also
+[[CREATE FORM]] Command<br>
+[[REATEOBJECT()]] Function<br>
