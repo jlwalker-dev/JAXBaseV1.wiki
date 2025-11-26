@@ -1,65 +1,44 @@
-DO CASE
-   CASE lExpression1 
-   [Commands]
-   [CASE lExpression2 
-   [Commands]]
-   ...
-   [CASE lExpressionN 
-   [Commands]]
-   [OTHERWISE 
-   [Commands]]
-ENDCASE
+DO
+    Commands
+    [EXIT]
+    [LOOP]
+UNTIL lExpression
+
 
 Remarks
-Executes the first set of commands whose conditional expression evaluates to true (.T.).
-
+Executes a block of code at least once and continues to execute the block of code until the lExpression resolves as True (.T.)
 Parameters
-CASE lExpression1 Commands...
-When the first true (.T.) CASE expression is encountered, the set of commands following it is executed. Execution of the set of commands continues until the next CASE or ENDCASE is reached. 
+lExpression
+Specifies a logical expression whose value determines whether the commands between DO and UNTIL are executed.  While lExpression evaluates to true (.T.), the set of commands are executed. 
 
-Execution then resumes with the first command following ENDCASE. If a CASE expression is false (.F.), the set of commands following it up to the next CASE clause is ignored. Only one set of commands is executed. These are the first commands whose CASE expression evaluates to true (.T.). 
+Commands
+Specifies the set of commands to be executed as long as lExpression evaluates to true (.T.). 
 
-Any succeeding true (.T.) CASE expressions are ignored. 
+LOOP
+Sends program control directly to UNTIL. LOOP can be placed anywhere between DO and UNTIL. 
 
-OTHERWISE Commands
-If all of the CASE expressions evaluate to false (.F.), OTHERWISE determines if an additional set of commands is executed.
+EXIT
+Transfers program control from within the DO loop to the first command following UNTIL.  EXIT can be placed anywhere between DO and UNTIL. 
 
-If you include OTHERWISE, the commands following OTHERWISE are executed and execution skips to the first command following ENDCASE.
-
-If you omit OTHERWISE, execution skips to the first command following ENDCASE.
-
-Note
-DO CASE is used to execute a set of JAXBase commands based on the value of a logical expression. When DO CASE is executed, each logical expressions is evaluated and the first one that evaluates to true (.T.) will have its command block executed.
-
-Comments can be placed after DO CASE and ENDCASE on the same line. The comments are ignored during program compilation and execution.
-
- 
 Example
+In the following example, the program reads in a text file and prints out each line until a period is found.  A DO/UNTIL is most useful when you need to perform a process at least once, or where you may need to duplicate code outside of a while loop to finish processing left over information.
+
 CLEAR ALL
 CLOSE ALL
 
-STORE CMONTH(DATE( )) TO month  && The month today
-   
-DO CASE  && Begins loop
-   
-   CASE INLIST(month,'January','February','March')
-      STORE 'First Quarter Earnings' TO rpt_title
-   
-   CASE INLIST(month,'April','May','June')
-      STORE 'Second Quarter Earnings' TO rpt_title
-   
-   CASE INLIST(month,'July','August','September')
-      STORE 'Third Quarter Earnings' TO rpt_title
-   
-   OTHERWISE
-      STORE 'Fourth Quarter Earnings' TO rpt_title
-ENDCASE  && Ends loop
+I=1
+A=FILETOSTR(“test.txt”)
+DO
+    B=MLINE(A,I)
+    ? B
+UNTIL “.” $ B
 
-WAIT WINDOW rpt_title NOWAIT
+ 
+Note
+The code between DO and UNTIL will be executed once and then the UNTIL is evaluated to determine if control is passed back to the DO command.
 
 See Also
-IF/ENDIF Command
+DO WHILE/ENDDO Command
 FOR/ENDFOR Command
 FOREACH/ENDFOR Command
-DO/UNTIL Command
-DO WHILE/ENDDO Command
+SCAN/ENDSCAN Command
