@@ -8,7 +8,7 @@ The mouse command is used to move the mouse cursor around in order to create aut
 **TO xPos, yPos**<br>
 Moves the mouse cursor to the absolute x,y position.<br>
 
-*MOVE xPixels, yPixels**<br>
+**MOVE xPixels, yPixels**<br>
 Moves the mouse cursor the number of pixels along the x and y axis.<br>
 
 **CLICK LEFT | MIDDLE | RIGHT**<br>
