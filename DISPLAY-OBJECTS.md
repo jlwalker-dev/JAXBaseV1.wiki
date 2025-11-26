@@ -2,10 +2,10 @@ DISPLAY OBJECTS [LIKE cObjectSkeleton] [TO PRINTER [PROMPT] | TO FILE FileName [
 
 
 ### Status
-Slated for Version 1.0<br>
+Slated for Version 1.0<br><br>
 
 ### Remarks
-Displays all active user defined objects in memory to a device.<br>
+Displays all active user defined objects in memory to a device.<br><br>
 
 ### Parameters
 **LIKE cSkeleton**<br>
