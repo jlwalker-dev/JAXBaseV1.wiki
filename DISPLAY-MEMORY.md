@@ -41,4 +41,4 @@ If the output device is a console, then the information display is paused after 
 [[CREATEOBJECT()]] Function<br>
 [[DIMENSION]] Command<br>
 [[DISPLAY Commands]]<br>
-[[LIST]] Commands<br>
+[[LIST Commands]]<br>
