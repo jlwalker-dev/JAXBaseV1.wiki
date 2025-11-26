@@ -1,0 +1,9 @@
+[[ENDCASE]]<br>
+[[ENDDEFINE / ENDDEF]]<br>
+[[ENDDO]]<br>
+[[ENDFOR]]<br>
+[[ENDFUNCTION / ENDFUNC]]<br>
+[[ENDPROCEDURE / ENDPROC]]<br>
+[[ENDSCAN]]<br>
+[[ENDTRANSACTION / ENDTRAN]]<br>
+[[ENDTRY]]<br>
