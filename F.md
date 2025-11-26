@@ -1,3 +1,3 @@
-[[FOR/ENFOR]]<br>
-[[FOREEACH/ENDFOR]]<br>
+[[FOR/ENDFOR]]<br>
+[[FOREACH/ENDFOR]]<br>
 [[FUNCTION]]<br>
