@@ -40,3 +40,4 @@ If an error occurs while trying to list the directory information, a JAXBase err
 ### See Also
 [[ADIR()]] Function<br>
 [[DISPLAY Commands]]<br>
+[[LIST Commands]]<br>
