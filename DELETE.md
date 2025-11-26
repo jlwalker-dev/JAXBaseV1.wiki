@@ -41,7 +41,6 @@ Numeric work area literal or character literal for alias name of table to use.<b
 ### See Also
 [[COUNT]] Command<br>
 [[CREATE TABLE]] Command<br>
-[[DELETE]] Command<br>
 [[DELETED()]] Function<br>
 [[INSERT]] Command<br>
 [[JAXBase Concepts: Scope Clauses]]<br>
