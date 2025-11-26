@@ -12,6 +12,6 @@ DEAC<br>
 
 
 ### See Also
-DEBUGOUT Command<br>
-SET STEP Command<br>
+[[DEBUGOUT]] Command<br>
+[[SET STEP]] Command<br>
 
