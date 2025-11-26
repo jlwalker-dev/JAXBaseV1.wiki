@@ -6,6 +6,7 @@
 [[DELETE Commands]]<br>
 &nbsp;&nbsp;&nbsp;[[DELETE]]<br>
 &nbsp;&nbsp;&nbsp;[[DELETE FILE]]<br>
+[[DIMENSION]]<br>
 [[DISPLAY Commands]]<br>
 &nbsp;&nbsp;&nbsp;[[DISPLAY DATABASE]]<br>
 &nbsp;&nbsp;&nbsp;[[DISPLAY FILES]]<br>
