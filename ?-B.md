@@ -9,7 +9,7 @@
 &nbsp;&nbsp;&nbsp;[[ADD OBJECT]]<br>
 &nbsp;&nbsp;&nbsp;[[ADD TABLE]]<br>
 [[ALTER TABLE]]<br>
-[[APARMETERS]]<br>
+[[APARAMETERS]]<br>
 [[APPEND Commands]]<br>
 &nbsp;&nbsp;&nbsp;[[APPEND]]<br>
 &nbsp;&nbsp;&nbsp;[[APPEND BLANK]]<br>
