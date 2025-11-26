@@ -37,5 +37,5 @@ If displaying to console, then the display pauses after a screen, andl and you m
 If displaying to a printer or file and NOCONSOLE is not included, the information will also go to the active console (if one exists), but the display will not pause.<br><br>
 
 ### See Also
-[[DISPLAY]] Commands<br>
+[[DISPLAY Commands]]<br>
 [[LIST]] Commands<br>
