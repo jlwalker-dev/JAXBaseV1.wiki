@@ -1,6 +1,6 @@
 GATHER FROM ARRAY cArray | MEMVAR | NAME cObject | JSON cExpression<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[FIELDS FieldList | FIELDS LIKE Skeleton | FIELDS EXCEPT Skeleton]<br>
-&nbsp;&nbsp;&nbsp;[MEMO][BLANK]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[MEMO][BLANK]<br>
 
 
 ### Status
