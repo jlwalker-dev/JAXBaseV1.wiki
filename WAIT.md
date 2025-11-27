@@ -14,25 +14,25 @@ Character expression of message to display.<br>
 **AT row,col**<br>
 The row and column to place the message.  <br>
 
-**TO cVar**
+**TO cVar**<br>
 Character literal of variable name to return the integer value of the key press.  See INKEY() for values.<br>
 
 **TIMEOUT nSeconds**<br>
 nSeconds is a numeric expression indicating how many seconds to wait before clearing the message.<br>
 
 **CLEAR**<br>
-Removes the window from the display area.<br><br>
+Removes the window from the display area.<br>
 
 **NOWAIT**<br>
 Display the message and continue execution. The message is displayed until WAIT CLEAR or CLEAR command is issued.<br><br>
 
 ### Example
-* Demonstrate
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
-
-WAIT WINDOW "Press a key" to lnKey
-? lnKey
+>`* Demonstrate WAIT
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+>
+>`WAIT WINDOW "Press a key" to lnKey`<br>
+>`? lnKey`<br>
