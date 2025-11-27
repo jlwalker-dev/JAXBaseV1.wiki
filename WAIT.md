@@ -1,31 +1,32 @@
-WAIT [cExpression] [AT row,col] [TO cVar] [TIMEOUT nSeconds] [CLEAR] [NOWAIT]
+WAIT [cExpression] [AT row,col] [TO cVar] [TIMEOUT nSeconds] [CLEAR] [NOWAIT]<br>
 
 
-Status
-Full functionality slated for Version 1.0
-Remarks
-Displays a message window in the upper right corner of the monitor.
+### Status
+Full functionality slated for Version 1.0<br><br>
 
-Parameters
-cExpression
-Character expression of message to display.
+### Remarks
+Displays a message window in the upper right corner of the monitor.<br><br>
 
-AT row,col
-The row and column to place the message.  
+### Parameters
+**cExpression**<br>
+Character expression of message to display.<br>
 
-TO cVar
-Character literal of variable name to return the integer value of the key press.  See INKEY() for values.
+**AT row,col**<br>
+The row and column to place the message.  <br>
 
-TIMEOUT nSeconds
-nSeconds is a numeric expression indicating how many seconds to wait before clearing the message.
+**TO cVar**
+Character literal of variable name to return the integer value of the key press.  See INKEY() for values.<br>
 
-CLEAR
-Removes the window from the display area.
+**TIMEOUT nSeconds**<br>
+nSeconds is a numeric expression indicating how many seconds to wait before clearing the message.<br>
 
-NOWAIT
-Display the message and continue execution. The message is displayed until WAIT CLEAR is or CLEAR command is issued.
+**CLEAR**<br>
+Removes the window from the display area.<br><br>
 
-Example
+**NOWAIT**<br>
+Display the message and continue execution. The message is displayed until WAIT CLEAR or CLEAR command is issued.<br><br>
+
+### Example
 * Demonstrate
 CLEAR ALL
 CLOSE ALL
