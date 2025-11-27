@@ -86,7 +86,7 @@ The ARRAY type will accept any array.  If a field type value or object is sent, 
 
 
 ### Note
-The PARAMETERS statement creates the local variables from the list based on the information sent by the calling routine.  If a value, array or object is sent, the associated parameter variable becomes a copy of that value, array or object.  <br>
+The PARAMETERS statement creates the private variables from the list based on the information sent by the calling routine.  If a value, array or object is sent, the associated parameter variable becomes a copy of that value, array or object.  <br>
 
 Passing by Reference may not be available before Version 1.0<br>
 
