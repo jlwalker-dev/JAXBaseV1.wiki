@@ -1,85 +1,87 @@
-TEXT [to cVar [ADDITIVE][TEXTMERGE][NOSHOW][PRETEXT eExpression]]
-	Merge Text
-ENDTEXT
+TEXT [to cVar [ADDITIVE][TEXTMERGE][NOSHOW][PRETEXT eExpression]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Merge Text<br>
+ENDTEXT<br>
 
 
-Status
-Slated for Version 1.0
-Remarks
+### Status
+Slated for Version 1.0<br><br><br>
 
 
-Parameters
-Merge Text
-Text lines that are used to create the resulting text merge.
+### Remarks
+Used to create custom text blocks for mail merging or commands to send to a SQL engine.<br><br>
 
-TO cVar
-Character literal of variable name to store the resulting merged text.
+### Parameters
+**Merge Text**<br>
+Text lines that are used to create the resulting text merge.<br>
 
-ADDITIVE
-If ADDITIVE is included, the resulting merged text is added to the contents of cVar, otherwise it is overwritten.
+**TO cVar**<br>
+Character literal of variable name to store the resulting merged text.<br>
 
-TEXTMERGE
-The TEXTMERGE parameter causes the evaluation of merge fields in the merge text.
+**ADDITIVE**<br>
+If ADDITIVE is included, the resulting merged text is added to the contents of cVar, otherwise it is overwritten.<br>
 
-NOSHOW
-By default, when the TEXT command is executed, the results are sent to the current output device (typically the console).  The NOSHOW parameter prevents that from happening.
+**TEXTMERGE**<br>
+The TEXTMERGE parameter causes the evaluation of merge fields in the merge text.<br>
 
-PRETEXT eExpression
-If eExpression is a character expression, insert it before each line of the results.
+**NOSHOW**<br>
+By default, when the TEXT command is executed, the results are sent to the current output device (typically the console).  The NOSHOW parameter prevents that from happening.<br>
 
-If eExpression is a numerical expression, use the following table to understand its purpose.
+**PRETEXT eExpression**<br>
+If eExpression is a character expression, insert it before each line of the results.<br>
 
-Value   (Additive) | Description
+If eExpression is a numerical expression, use the following table to understand its purpose.<br>
+
+<b>Value (Additive) | <b>Description
 -- | --
-1 | Eliminate spaces before each line
-2 | Eliminate tabs before each line
-4 | Eliminate carriage returns
-8 | Eliminate line feeds
+<b>1 | Eliminate spaces before each line
+<b>2 | Eliminate tabs before each line
+<b>4 | Eliminate carriage returns
+<b>8 | Eliminate line feeds
 
-Example
-* Demonstrate
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
+>`* Demonstrate TEXT/ENDTEXT`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+>
+>`USE (_JAXFolder+"data\polldata")`<br>
+>
+>`TEXT TO cText TEXTMERGE NOSHOW`<br>
+>`Dear <<Name>,`<br>
+>
+>`We have you listed as <<IsParty()>> and would like to remind you that`<br>
+>`you live in voting precinct <<Precinct>>.  Your voting location is located`<br>
+>`<<VotingLoc>>.`<br>
+>
+>`Thank you,`<br>
+>
+>`Jack B Nimble`<br>
+>`Office of Voter Registration`<br>
+>`ENDTEXT`<br>
+>
+>`? cText`<br>
+>`USE`<br>
+>`RETURN`<br>
+>
+>`PROCEDURE IsParty`<br>
+>`RETURN ICASE(Party="R","Republican",Party="D","Democrat","Independent")`<br><br>
 
-USE (_JAXFolder+"data\polldata")
+### Note
+The text merge delimiters are set using the SET TEXTMERGE DELIMITERS command.<br>
 
-TEXT TO cText TEXTMERGE NOSHOW
-Dear <<Name>,
+When a textmerge field is evaluated, the results are trimmed of leading and trailing spaces.<br>
 
-We have you listed as <<IsParty()>> and would like to remind you that
-you live in voting precinct <<Precinct>>.  Your voting location is located
-<<VotingLoc>>.
+If a textmerge field cannot be evaluated, an error is generated.<br>
 
-Thank you,
+You have two ways of sending the results of the text command to a device.  <br>
+• You can capture the results in a variable using the TO parameter and sending the value to a file, printer, or console. <br>
+• You can direct console output to an alternate file or printer.<br>
 
-Jack B Nimble
-Office of Voter Registration
-ENDTEXT
+While textmerge can be used to create letters, there are more modern methods discussed at Merging Text.<br>
 
-? cText
-USE
-RETURN
-
-PROCEDURE IsParty
-RETURN ICASE(Party="R","Republican",Party="D","Democrate","Independent")
-
-Note
-The text merge delimiters are set using the SET TEXTMERGE DELIMITERS command.
-
-When a textmerge field is evaluated, the results are trimmed of leading and trailing spaces.
-
-If a textmerge field cannot be evaluated, an error is generated.
-
-You have two ways of sending the results of the text command to a device.  
-•	You can capture the results in a variable using the TO parameter and sending the value to a file, printer, or console. 
-•	You can direct console output to an alternate file or printer.
-
-While textmerge can be used to create letters, there are more modern methods discussed at Merging Text.
-
-See Also
-SET MEMOWIDTH Command
-SET TEXTMERGE Command
-SET TEXTMERGE DELIMITERS Command
+### See Also
+[[SET MEMOWIDTH]] Command<br>
+[[SET TEXTMERGE]] Command<br>
+[[SET TEXTMERGE DELIMITERS]] Command<br>
