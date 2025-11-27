@@ -1,39 +1,39 @@
-THROW nError [, cMessage]
+THROW nError [, cMessage]<br>
 
 
-Status
-Slated for Version 1.0
-Remarks
-Allows you to create a custom error message.
+### Status
+Slated for Version 1.0<br><br>
 
-Parameters
-nError
-Numeric expression between 0 and 999 or 7000 and 7999.
+### Remarks
+Allows you to create a custom error message.<br><br>
 
-cMessage
-Character expression containing the user defined message.
+### Parameters
+**nError**<br>
+Numeric expression between 7000 and 7999.<br>
 
-Example
-* Demonstrate
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+**cMessage**<br>
+Character expression containing the user defined message.<br><br>
 
-TRY
-	THROW 0, "TEST ERROR"
-CATCH TO loErr
-	? loErr.ErrorNo,loErr.Message
-ENDTRY
+### Example
+>`* Demonstrate THROW`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+>
+>`TRY`<br>
+>`	THROW 0, "TEST ERROR"`<br>
+>`CATCH TO loErr`<br>
+>`	? loErr.ErrorNo,loErr.Message`<br>
+>`ENDTRY`<br>
 
 
-Note
-If the nError is less than 1000 then 7000 is added to it and the result is a user defined error between 7000 and 7999.  If nError is not less than 1000 or between 7000 and 7999, a "Value or index is out of range" error is generated.
+### Note
+If the nError is less not between 7000 and 7999 then it defaults to 7999.<br>
 
-The original values in nError and cMessage are written out to the log file, if it's active.
+The original values in nError and cMessage are written out to the active log file.<br><br>
 
-See Also
-ON ERROR Command
-TRY/CATCH/FINALLY/ENDTRY Command
-ERROR Event
+### See Also
+[[TRY/CATCH/FINALLY/ENDTRY]] Command<br>
+[[ERROR Event]]<br>
