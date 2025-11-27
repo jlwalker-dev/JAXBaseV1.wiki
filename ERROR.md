@@ -31,4 +31,4 @@ If an error handler is currently set, JAXBase will attempt to execute it.<br><br
 ### See Also
 [[Error Method]]<br>
 [[DO CASE/CASE/OTHERWISE/ENDCASE]]<br>
-[[[TRY/CATCH/FINALLY/ENDTRY]]<br>
+[[TRY/CATCH/FINALLY/ENDTRY]]<br>
