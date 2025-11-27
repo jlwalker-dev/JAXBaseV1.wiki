@@ -1,43 +1,45 @@
-UNLOCK [RECORD nRecord] [IN nWorkArea | cAlias] [ALL]
+UNLOCK [RECORD nRecord] [IN nWorkArea | cAlias] [ALL]<br>
 
 
-Status
-Slated for Version 0.8
-Remarks
-Releases a locked record, multiple records, a file lock on a table, or all locks on all open tables.
+### Status
+Slated for Version 0.8<br><br>
 
-Parameters
-RECORD nRecord
-Numeric expression specifying record to unlock.
+### Remarks
+Releases a locked record, multiple records, a file lock on a table, or all locks on all open tables.<br><br>
 
-IN nWorkArea | cAlias
-Numeric work area literal or character literal of alias name of table to unlock.
+### Parameters
+**RECORD nRecord**<br>
+Numeric expression specifying record to unlock.<br>
 
-ALL
-Releases all locks on all tables.
+**IN nWorkArea | cAlias**<br>
+Numeric work area literal or character literal of alias name of table to unlock.<br>
 
-Example
-* Demonstrate
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+**ALL**<br>
+Releases all locks on all tables.<br><br>
 
-USE (_JAXFolder+"data\polldata")
-? LOCK(0)
-? RLOCK(5)
-? ISFLOCKED()
-UNOCK ALL
-? ISFLOCKED()
+### Example
+>`* Demonstrate UNLOCK`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+>
+>`USE (_JAXFolder+"data\polldata")`<br>
+>`? LOCK(0)`<br>
+>`? RLOCK(5)`<br>
+>`? ISFLOCKED()`<br>
+>`UNOCK ALL`<br>
+>`? ISFLOCKED()`<br>
 
 
-Note
-Specifying record 0 releases a header lock, otherwise releases a record lock for a specific record.
+### Note
+Specifying record 0 releases a header lock, otherwise releases a record lock for a specific record.<br>
 
-Record locks can only be released by the user that creates the locks.
+Record locks can only be released by the user that creates the locks.<br><br>
 
-See Also
-FLOCK() Function
-LOCK() Function
-RLOCK() Function
+### See Also
+[[FLOCK()]] Function<br>
+[[LOCK()]] Function<br>
+[[RLOCK()]] Function<br>
+[[USE]] Command<br>
