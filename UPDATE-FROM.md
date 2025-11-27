@@ -41,6 +41,6 @@ The FROM parameter of 0 means the current work area.<br>
 
 ### See Also
 [[APPEND FROM]] Command<br>
-[[OPEN DATABASE]] Command<br>
+[[OPEN]] Command<br>
 [[CREATE TABLE/CURSOR]] Command<br>
 [[Moving Data To and From a SQL Database]]<br>
