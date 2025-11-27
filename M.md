@@ -7,7 +7,7 @@
 &nbsp;&nbsp;&nbsp;[[MODIFY LABEL]]<br>
 &nbsp;&nbsp;&nbsp;[[MODIFY MENU]]<br>
 &nbsp;&nbsp;&nbsp;[[MODIFY PROJECT]]<br>
-&nbsp;&nbsp;&nbsp;[[MODIFY REPORT]]<br>
 &nbsp;&nbsp;&nbsp;[[MODIFY QUERY]]<br>
+&nbsp;&nbsp;&nbsp;[[MODIFY REPORT]]<br>
 &nbsp;&nbsp;&nbsp;[[MODIFY STRUCTURE]]<br>
 [[MOUSE]]<br>
