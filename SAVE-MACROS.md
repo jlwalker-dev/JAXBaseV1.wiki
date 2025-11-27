@@ -1,45 +1,45 @@
-SAVE MACROS TO cFile [ALL LIKE cSkeleton | EXCEPT cSkeleton]
+SAVE MACROS TO cFile [ALL LIKE cSkeleton | EXCEPT cSkeleton]<br>
 
 
-Status
-Slated for after Version 1.0
+### Status
+Slated for after Version 1.0<br><br>
 
-Remarks
-Saves all ON KEY LABEL macros to the specified file.
+### Remarks
+Saves all ON KEY LABEL macros to the specified file.<br><br>
 
-Parameters
-cFile
-Character literal name file that the macros will be saved.
+### Parameters
+### cFile<br>
+Character literal name file that the macros will be saved.<br>
 
-ALL LIKE Skeleton
-Specifies that all variables and arrays that match Skeleton will be saved.
+**ALL LIKE Skeleton**<br>
+Specifies that all variables and arrays that match Skeleton will be saved.<br>
 
-ALL EXCEPT Skeleton
-Specifies that all variables and arrays except those that match Skeleton will be saved.
+**ALL EXCEPT Skeleton**<br>
+Specifies that all variables and arrays except those that match Skeleton will be saved.<br>
 
-Example
-* Demonstrate SAVE MACROS
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
+>`* Demonstrate SAVE MACROS`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+>
+>`ON KEY LABEL F5 ? "HELLO"`<br>
+>`SAVE MACROS TO lcMacro`<br>
+>`ON KEY LABEL F5`<br>
+>`RESTORE MACROS FROM lcMacro`<br>
+>`KEYBOARD "{F5}"`<br>
 
-ON KEY LABEL F5 ? "HELLO"
-SAVE MACROS TO lcMacro
-ON KEY LABEL F5
-RESTORE MACROS FROM lcMacro
-KEYBOARD "{F5}"
 
+### Note
+If the file extension is not supplied, .fky is used.<br>
 
-Note
-If the file extension is not supplied, .fky is used.
+If a path is not supplied, the default path is used.<br>
 
-If a path is not supplied, the default path is used.
-
-See Also
-CLEAR Commands
-KEYBOARD Command
-ON KEY LABEL Command
-PLAY Command
-RESTORE MACROS Command
+### See Also
+[[CLEAR]] Commands<br>
+[[KEYBOARD]] Command<br>
+[[ON KEY LABEL]] Command<br>
+[[PLAY]] Command<br>
+[[RESTORE MACROS]] Command<br>
