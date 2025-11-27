@@ -1,28 +1,28 @@
-PRINT eExpression1 [, eExpression2 …]]
+PRINT eExpression1 [, eExpression2 …]]<br>
 
 
-Remarks
-Writes one or more expressions to the active console followed by an end of line character(s).
+### Remarks
+Writes one or more expressions to the active console, followed by an end of line expression.<br><br>
 
-Parameters
-cExpression1 [, cExpression2 …]
-Comma delimited character expressions containing keys you wish to send to the console.
+### Parameters
+**cExpression1 [, cExpression2 …]**<br>
+Comma-delimited character expressions containing keys you wish to send to the console.<br><br>
 
-Example
-* Demonstrate
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
+>`* Demonstrate PRINT`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+>
+>`? "HELLO "`<br>
+>`PRINT "WORLD!"`<br>
 
-? "HELLO "
-PRINT "WORLD!"
-
-Note
-Using the ? command causes an end of line character to be sent before the expressions that follow.  While this is expected in XBase languages, many programming languages send the end of line character(s) after.  The PRINT command makes it easier to translate output logic from other languages.
+### Note
+Using the ? command causes an end of line expression to be sent before the expressions that follow.  While this is expected in XBase languages, many programming languages send the end of line character(s) after.  The PRINT command makes it easier to translate output logic from other languages.<br><br>
 
 
-See Also
-? Command
-?? Command
+### See Also
+[[?]] Command<br>
+[[??]] Command<br>
