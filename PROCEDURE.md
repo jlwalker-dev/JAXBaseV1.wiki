@@ -1,53 +1,31 @@
-LPROCEDURE cName
+PROCEDURE cName<br>
 
 
-Remarks
-Creates a procedure for a program file to which it is associated.
+### Remarks
+Creates a procedure for a program file to which it is associated.<br><br>
 
-Abbreviation
-PROC
+### Abbreviation
+PROC<br><br>
 
-Parameters
-Character literal used as the procedure name.
+### Parameters
+**cName**<br>
+Character literal used as the procedure name.<br><br>
 
-Example
-* ---------------------------------------
-* Parent.prg
-* ---------------------------------------
-
-DO child.prg
-
-PROCEDURE Test1
-? “Test 1 routine executed”
-RETURN
-ENDPROCEDURE
-
-LPROCEDURE Test2
-? “Test 2 routine executed”
-RETURN
-ENDPROCEDURE
-
-* ---------------------------------------
-* Child.prg
-* ---------------------------------------
-TRY
-Do Test1
-CATCH
-? “Failed to call Test1 in Parent.prg”
-ENDTRY
-
-TRY
-	Do Test2
-CATCH
-	? “Failed to call Test2 in Parent.prg
-ENDTRY
-RETURN
+### Example
+>`* Demonstrate PROCEDURE`<br>
+>`DO Test1`<br>
+>`RETURN`<br>
+>
+>`PROCEDURE Test1`<br>
+>`? "Procedure TEST1 executed"`<br>
+>`RETURN`<br>
+>`ENDPROCEDURE`<br>
 
  
-Note
-A PROCEDURE code block, like LPROCEDURE is terminated with ENDRPOCEDURE, but JAXBase does not require the ENDPROCEDURE command as it is only included for readability.
+### Note
+A PROCEDURE code block, like LPROCEDURE is terminated with ENDRPOCEDURE, but JAXBase does not require the ENDPROCEDURE comman, and it is only included for readability.<br><br>
 
-See Also
-PROCEDURE Command
-DO Command
-User Defined Functions
+### See Also
+[[DO Program]] Command<br>
+[[LPROCEDURE]] Command<br>
+[[User Defined Functions]]<br>
