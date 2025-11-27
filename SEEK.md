@@ -35,3 +35,18 @@ CLEAR
 USE (_JAXFolder+"data\polldata")
 SEEK 203 ORDER PoolData_Precinct
 BROWSE
+
+Note
+If the indicated cIndexName is not in the index list, an attempt will be made to find it in the JAXBase path list and open it.  Failing that, an error is generated.
+
+If the ORDER parameter is omitted, the current controlling index is used.
+
+If the IN parameter is omitted, the current work area is used.
+
+If there is no table open in the specified work area or the alias is not found, an error is generated.
+
+
+See Also
+INDEX Command
+SEEK() Function
+USE Command
