@@ -5,7 +5,7 @@
 [[SCATTER]]<br>
 [[SEEK]]<br>
 [[SELECT]]<br>
-[[SELECT - SQL]]<br>
+[[SELECT (SQL]]<br>
 [[SKIP]]<br>
 [[SORT]]<br>
 [[STORE]]<br>
