@@ -30,7 +30,10 @@
 &nbsp;&nbsp;&nbsp;[[COPY TO ARRAY]]<br>
 [[COUNT]]<br>
 [[CREATE Commands]]<br>
+&nbsp;&nbsp;&nbsp;[[CREATE CLASS]]<br>
+&nbsp;&nbsp;&nbsp;[[CREATE CLASSLIB]]<br>
 &nbsp;&nbsp;&nbsp;[[CREATE CURSOR/TABLE]]<br>
+&nbsp;&nbsp;&nbsp;[[CREATE CLASSLIB]]<br>
 &nbsp;&nbsp;&nbsp;[[CREATE DATABASE]]<br>
 &nbsp;&nbsp;&nbsp;[[CREATE FORM]]<br>
 &nbsp;&nbsp;&nbsp;[[CREATE LABEL]]<br>
