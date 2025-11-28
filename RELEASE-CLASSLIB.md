@@ -1,15 +1,15 @@
-RELEASE CLASSLIB [cLibName1 [, cLibName2...]] [ALL]
+RELEASE CLASSLIB [cLibName1 [, cLibName2...]] [ALL]<br>
 
 
-Status
-Slated for after Version 1.0
+### Status
+Slated for after Version 1.0<br>
 
-Remarks
-Removes the indicated class library from memory and closes the VCX.
+### Remarks
+Removes the indicated class library from memory and closes the VCX.<br>
 
-Parameters
-cLibName
-Name of class library to release.
+### Parameters
+**cLibName**<br>
+Name of class library to release.<br>
 
-ALL
-Closes all open class libraries and removes them from memory.
+**ALL**<br>
+Closes all open class libraries and removes them from memory.<br>
