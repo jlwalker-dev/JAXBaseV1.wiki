@@ -1,19 +1,17 @@
-RD cDirectory
+RD cDirectory<br>
 
 
-Status
-Slated for Version 0.6
-Remarks
-Removes the indicated directory.
+### Remarks
+Removes the indicated directory.<br>
 
-Parameters
-cDirectory
-Character literal indicating the directory to remove.
+### Parameters
+**cDirectory**<br>
+Character literal indicating the directory to remove.<br>
 
-Note
-If any reason the directory cannot be removed, an error is generated.
+### Note
+If for any reason the directory cannot be removed, an error is generated.<br>
 
-See Also
-ADIR() Function
-DIRECTORY/DIR Commands
-MD Command
+See Also<br>
+[[ADIR()]] Function<br>
+[[DIRECTORY]] Commands<br>
+[[MD]] Command<br>
