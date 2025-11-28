@@ -23,7 +23,7 @@ File handling in JAXBase is done with the FILE class.  Each FILE object represen
 
 <br>
 <br>
- 
+
 >`* Example 2 – Copy ODD lines of file1 and append to file2`<br>
 >`oFile1=CREATEOBJECT("FILE")`<br>
 >`oFile2=CREATEOBJECT("FILE")`<br>
