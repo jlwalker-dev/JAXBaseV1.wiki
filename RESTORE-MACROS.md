@@ -1,47 +1,47 @@
-RESTORE MACROS FROM cFile [ALL LIKE cSkeleton | EXCEPT cSkeleton] [ADDITIVE]
+RESTORE MACROS FROM cFile [ALL LIKE cSkeleton | EXCEPT cSkeleton] [ADDITIVE]<br>
 
 
-Status
-Slated for after Version 1.0
+### Status
+Slated for after Version 1.0<br><br>
 
-Remarks
-Restores all macros from a macro file.
+### Remarks
+Restores all macros from a macro file.<br><br>
 
-Parameters
-cFile
-Name of macro file used to restore saved macros.
+### Parameters
+**cFile**<br>
+Name of macro file used to restore saved macros.<br>
 
-ALL LIKE Skeleton
-Specifies that all variables and arrays that match Skeleton will be saved.
+**ALL LIKE Skeleton**<br>
+Specifies that all variables and arrays that match Skeleton will be saved.<br>
 
-ALL EXCEPT Skeleton
-Specifies that all variables and arrays except those that match Skeleton will be saved.
+**ALL EXCEPT Skeleton**<br>
+Specifies that all variables and arrays except those that match Skeleton will be saved.<br><br>
 
-Example
-* Demonstrate RESTORE MACROS
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
+>`* Demonstrate RESTORE MACROS`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+>
+>`ON KEY LABEL F5 ? "HELLO"`<br>
+>`SAVE MACROS TO lcMacro`<br>
+>`ON KEY LABEL F5`<br>
+>`RESTORE MACROS FROM lcMacro`<br>
+>`KEYBOARD "{F5}"`<br>
 
-ON KEY LABEL F5 ? "HELLO"
-SAVE MACROS TO lcMacro
-ON KEY LABEL F5
-RESTORE MACROS FROM lcMacro
-KEYBOARD "{F5}"
 
+### Note
+If the file extension is not supplied, .fky is assumed.<br>
 
-Note
-If the file extension is not supplied, .fky is assumed.
+If the file does not contain valid macro definitions, an error is generated.<br>
 
-If the file does not contain valid macro definitions, an error is generated.
+Only the macro definitions found in the file will be altered.<br><br>
 
-Only the macro definitions found in the file will be altered.
-
-See Also
-CLEAR Commands
-KEYBOARD Command
-ON KEY LABEL Command
-PLAY Command
-RESTORE MACROS Command
+### See Also
+[[CLEAR]] Commands<br>
+[[KEYBOARD]] Command<br>
+[[ON KEY LABEL]] Command<br>
+[[PLAY]] Command<br>
+[[RESTORE MACROS]] Command<br>
