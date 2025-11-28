@@ -26,7 +26,7 @@
   * [[JAXBase Envrionment Variables]]
   * [[Environment Objects and Arrays]]
   * [[Class Reference]]
-  * [[JAXBase Concepts]]
+  * [[Advanced Topics]]
   * [[Appendix]]
 * [[Technical Documentation]]
   * [[A note from Jon]]
