@@ -1,40 +1,41 @@
-RELEASE [cVarList] [ALL]
+RELEASE [cVarList] [ALL]<br>
 
 
-Status
-Slated for Version 1.0
-Remarks
-Releases the specified variables from memory, freeing up resources.
+### Status
+Slated for Version 1.0<br><br>
 
-Parameters
-cVarList
-Comma delimited character literals specifying the names of variables to release from memory.
+### Remarks
+Releases the specified variables from memory, freeing up resources.<br><br>
 
-ALL
-Releases all variables from memory
+### Parameters
+**cVarList**<br>
+Comma-delimited character literals specifying the names of variables to release from memory.<br>
 
-Example
-* Demonstrate
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+**ALL**<br>
+Releases all variables from memory<br>
 
-A=5
-B=3
-C=7
-LIST MEMORY
+### Example
+>`* Demonstrate RELEASE`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`>`CLEAR`<br>
+>
+>`A=5`<br>
+>`B=3`<br>
+>`C=7`<br>
+>`LIST MEMORY`<br>
+>
+>`?`<br>
+>`RELEASE C,D`<br>
+>`LIST MEMORY`<br>
 
-?
-RELEASE C,D
-LIST MEMORY
 
+### Note
+If a variable name in the list does not exist, it is ignored.<br>
 
-Note
-If a variable name in the list does not exist, it is ignored.
-
-See Also
-LOCAL Command
-PRIVATE Command
-PUBLIC Command
+### See Also
+[[LOCAL]] Command<br>
+[[PRIVATE]] Command<br>
+[[PUBLIC]] Command<br>
