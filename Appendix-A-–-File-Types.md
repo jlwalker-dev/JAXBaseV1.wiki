@@ -1,7 +1,7 @@
 The recognized file types in JAXBase are as follows:<br>
 
 
-<b>PRG | <b>Source JAXBase code
+<b>PRG | <b>JAXBase File Type
 -- | --
 <i><b>JXP | Compiled   JAXBase code
 <i><b>APP | One or more   compiled JAXBase code files used to create an application
