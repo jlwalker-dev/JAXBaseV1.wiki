@@ -1,9 +1,9 @@
 ### Appenddixes
-[[Appendix A – File Types]]
-[[Appendix B – Table File Structure]]
-[[Appendix C – JAXBase Field Types]]
-[[APPENDIX D – JAXBase Data Types]]
-[[Appendix E – System Variables]]
-[[Appendix F – JAXBase Data Sessions]]
-[[Appendix G – DEF Files]]
-[[Appendix H – Collation Sequences]]
+[[Appendix A – File Types]]<br>
+[[Appendix B – Table File Structure]]<br>
+[[Appendix C – JAXBase Field Types]]<br>
+[[APPENDIX D – JAXBase Data Types]]<br>
+[[Appendix E – System Variables]]<br>
+[[Appendix F – JAXBase Data Sessions]]<br>
+[[Appendix G – DEF Files]]<br>
+[[Appendix H – Collation Sequences]]<br>
