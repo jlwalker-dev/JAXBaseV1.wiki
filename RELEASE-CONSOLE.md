@@ -1,16 +1,12 @@
-RELEASE CONSOLE [cConsole1 [, cConsole2...]] [ALL]
+RELEASE CONSOLE [cConsole1 [, cConsole2...]] [ALL]<br>
 
+### Remarks
+Removes the indicated class library from memory and closes the VCX.<br>
 
-Status
-Slated for after Version 0.6
+### Parameters
+**cLibName**<br>
+Name of class library to release.<br>
 
-Remarks
-Removes the indicated class library from memory and closes the VCX.
-
-Parameters
-cLibName
-Name of class library to release.
-
-ALL
-Closes all open class libraries and removes them from memory.
+ALL<br>
+Closes all open class libraries and removes them from memory.<br>
 
