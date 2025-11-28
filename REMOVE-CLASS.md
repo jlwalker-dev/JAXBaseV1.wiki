@@ -1,14 +1,15 @@
-REMOVE CLASS cClass of cLibrary
+REMOVE CLASS cClass of cLibrary<br>
 
 
-Status
-Slated for after Version 1.0
-Remarks
-Removes a class from a class library file (.vcx).
+### Status
+Slated for after Version 1.0<br><br>
 
-Parameters
-cClass
-Name of class to remove.
+### Remarks
+Removes a class from a class library file (.vcx).<br><br>
 
-cLibrary
-Name of library to remove the class from.
+### Parameters
+**cClass**
+Name of class to remove.<br>
+
+### cLibrary
+Name of library to remove the class from.<br>
