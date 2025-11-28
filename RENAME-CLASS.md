@@ -1,17 +1,18 @@
-RENAME CLASS cClass of cLibrary to cNewClass
+RENAME CLASS cClass of cLibrary to cNewClass<br>
 
 
-Status
-Slated for after Version 1.0
-Remarks
-Changes the name of a class definition in a class library file (.vcx).
+### Status
+Slated for after Version 1.0<br><br>
 
-Parameters
-cClass
-Name of class to change.
+### Remarks
+Changes the name of a class definition in a class library file (.vcx).<br><br>
 
-cLibrary
-Class library in which the class is located.
+### Parameters
+**cClass**<br>
+Name of class to change.<br>
 
-cNewClass
-New name of class.
+**cLibrary**<br>
+Class library in which the class is located.<br>
+
+**cNewClass**<br>
+New name of class.<br>
