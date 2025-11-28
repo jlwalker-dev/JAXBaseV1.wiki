@@ -23,7 +23,7 @@
     * [[$ through E]]
     * [[F through L]]
     * [[M through Y]]
-  * [[JAXBase Envrionment Variables]]
+  * [[Envrionment Variables]]
   * [[Environment Objects and Arrays]]
   * [[Class Reference]]
   * [[Advanced Topics]]
