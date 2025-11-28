@@ -1,0 +1,9 @@
+In JAXBase, like most xBase dialects, there are Date and DateTime values.  Date values hold just a month/day/year value while DateTime values also hold the time of day.  <br>
+
+On the downside of the Date and DateTime issue is regional differences.  While people in the United States look at 01/05/2024 and think January fifth, people in other countries will think May first.  Version 1.0 will have some regional data handling, but it will exist and be carried into Version 2 which will provide a much richer set of tools.<br>
+
+Date and DateTime values are both stored in memory as DateTime, but the time value is set to 00:00:00 in a Date value and is discarded when the data part is used.  Doing it this way makes it easier to use Date and DateTime values interchangeably. <br>
+
+Dates and DateTimes in JAXBase start at January 1, 0001 and go to December 31, 9999, based on the Gregorian Calendar.  However, dates are a funny thing, and many people do not realize that the Gregorian Calendar has never been fully adopted, world-wide.  While it is the de-facto standard for international purposes, some regions still use their calendars.  Further, the Gregorian Calendar has only been in use since 1582 and Great Britain and its colonies (like what is now known as the United States) did not adopt the Gregorian Calendar until 1752.  Thus, a Date prior to the adoption of the Gregorian calendar may not actually be the date that was used back then.<br>
+
+While it's possible to use a different calendar system, it might be easier to create a conversion routine to support the other calendar.  For example, one lunar calendar involves months that are 29.5 days long, losing about 11 days per the Gregorian Calendar.  There are books and online references that can help with this quest.  Ideally, once you have a reference point, you can work forward and backward to get the correct conversion value.<br>
