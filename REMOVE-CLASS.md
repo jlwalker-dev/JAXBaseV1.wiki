@@ -11,5 +11,5 @@ Removes a class from a class library file (.vcx).<br><br>
 **cClass**
 Name of class to remove.<br>
 
-### cLibrary
+**cLibrary**<br>
 Name of library to remove the class from.<br>
