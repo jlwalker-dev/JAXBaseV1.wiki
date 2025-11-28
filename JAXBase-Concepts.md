@@ -5,6 +5,7 @@
 [[DBF Fields]]<br>
 [[Debugging]]<br>
 [[Error Handling]]<br>
+[[File Handling]]<br>
 [[Indexes]]<br>
 [[Keyboard Commands]]<br>
 [[Logging]]<br>
