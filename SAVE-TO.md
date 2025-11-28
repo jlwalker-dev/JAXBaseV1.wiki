@@ -1,5 +1,7 @@
 SAVE TO cFile [ALL LIKE Skeleton | ALL EXCEPT Skeleton]<br>
 
+**Warning:** This command is deprecated and may be removed in a future version.<br><br>
+
 
 ### Status
 Slated for after Version 1.0<br><br>
