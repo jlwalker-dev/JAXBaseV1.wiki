@@ -1,4 +1,3 @@
-### Appenddixes
 [[Appendix A – File Types]]<br>
 [[Appendix B – Table File Structure]]<br>
 [[Appendix C – JAXBase Field Types]]<br>
