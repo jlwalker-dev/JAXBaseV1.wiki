@@ -31,13 +31,13 @@ If a private variable in the file is restored and there is no identical named pr
 
 Public variables are restored as public variables.
 
-Local variables are restored as local variables in the current scope.<br>
+Local variables are restored as local variables in the current scope.<br><br>
 
 
-See Also
-DIMENSION Command
-LOCAL Command
-PUBLIC Command
-PRIVATE Command
-SAVE TO Command
-JAXBase Concepts: Scope Clauses
+### See Also
+[[DIMENSION]] Command<br>
+[[LOCAL]] Command<br>
+[[PUBLIC]] Command<br>
+[[PRIVATE]] Command<br>
+[[SAVE TO]] Command<br>
+[[JAXBase Concepts: Scope Clauses]]<br>
