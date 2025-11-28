@@ -43,4 +43,4 @@
 &nbsp;&nbsp;&nbsp;[[SET ID]]<br>
 &nbsp;&nbsp;&nbsp;[[SET KBMINPUT]]<br>
 &nbsp;&nbsp;&nbsp;[[SET LOCK]]<br>
-&nbsp;&nbsp;&nbsp;[[SET LOGGINMG]]<br>
+&nbsp;&nbsp;&nbsp;[[SET LOGGING]]<br>
