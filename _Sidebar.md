@@ -24,7 +24,7 @@
     * [[F through L]]
     * [[M through Y]]
   * [[JAXBase Envrionment Variables]]
-  * [[JAXBase Environment Objects and Arrays]]
+  * [[Environment Objects and Arrays]]
   * [[JAXBase Class Reference]]
   * [[JAXBase Concepts]]
   * [[Appendix]]
