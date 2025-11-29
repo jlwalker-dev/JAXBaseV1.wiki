@@ -19,7 +19,7 @@ When a registered index is set as primary, it is simply the last index opened an
 
 
 ### See Also
-[[NDEX]] Command<br>
+[[INDEX]] Command<br>
 [[SET INDEX]] Command<br>
 [[PRIMARY()]] Function<br>
 
