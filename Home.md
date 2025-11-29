@@ -1,7 +1,7 @@
 # Just Another XBase
 
 **Bringing XBase into the 21st Century**<br>
-These pages will be under construction 2025.11.22 - 2025.12.07 and are little more than filler.
+These pages are under rapid construction 2025.11.22 through 2025.12.07.
 
 ![Main screen](https://github.com/jlwalker-dev/JAXBaseV1/blob/main/raw/main/docs/images/piratefox.png)
 
