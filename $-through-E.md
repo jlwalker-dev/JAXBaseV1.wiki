@@ -79,7 +79,7 @@ CREATEBINARY() (Ver 2)<br>
 [[CTOT()]]<br>
 CURSORGETPROP() (Ver 2)<br>
 CURSORSETPROP() (Ver 2)<br>
-[[CURSORTOJSON()]]<br>
+CURSORTOJSON() (Ver 2)<br>
 CURSORTOXML()<br>
 [[CURVAL()]]<br>
 [[DATE()]]<br>
@@ -92,7 +92,7 @@ DBSETPROP() (Ver 2)<br>
 [[DBUSED()]]<br>
 [[DELETED()]]<br>
 [[DESCENDING()]]<br>
-[[DIFFERENCE()]]<br>
+DIFFERENCE() (Ver 2)<br>
 [[DIRECTORY()]]<br>
 [[DISKSPACE()]]<br>
 [[DOY()]]<br>
