@@ -1,31 +1,31 @@
-SET NAMING TO [NATURAL | LOWER | UPPPER | PROPER] [ALL]
+SET NAMING TO [NATURAL | LOWER | UPPPER | PROPER] [ALL]<br>
 
 
-Remarks
-When a JAXBase command that contains a database, or table name is executed, SET NAMING will alter the name to fit the requested setting.
+### <br>Remarks
+When a JAXBase command that contains a database, or table name is executed, SET NAMING will alter the name to fit the requested setting.<br><br>
 
 
-Parameters
-NATURAL
-Makes no changes (default).
+### Parameters
+**NATURAL**<br>
+Makes no changes (default).<br>
 
-LOWER
-Filenames are set to lower case.
+**LOWER**<br>
+Filenames are set to lower case.<br>
 
-UPPER
-File names are set to upper case.
+**UPPER**<br>
+File names are set to upper case.<br>
 
-PROPER
-File names are set to proper case.  The first letter is upper case and any letter following a dash, underscore, or space are also set to upper case.
+**PROPER**<br>
+File names are set to proper case.  The first letter is upper case and any letter following a dash, underscore, or space are also set to upper case.<br>
 
-ALL - Version 1.0
-Fix case of paths that are not recognized system paths.  Examples would be the paths loaded and verified at runtime initiation, such as those paths found in the Environment Variables (_JAXWork, _JAXTemp, _JAXFolder) and verified paths defined in various Environment objects and arrays.
+**ALL**<br>
+Fix case of paths that are not recognized system paths.  Examples would be the paths loaded and verified at runtime initiation, such as those paths found in the Environment Variables (_JAXWork, _JAXTemp, _JAXFolder) and verified paths defined in various Environment objects and arrays.<br><br>
 
 
-Notes
-Omitting a parameter sets file and folder naming to NATURAL.
+### Notes
+Omitting a parameter sets file and folder naming to NATURAL.<br>
 
-When you SET NAMING, omitting the parameter ALL will set folder references back to NATURAL.
+When you SET NAMING, omitting the parameter ALL will set folder references back to NATURAL.<br>
 
-While Windows is not case specific with file names and paths, Linux and other operating systems are.  Using the SET NAMING can make it easier to move between operating systems as it allows you to avoid case mistakes on folders, files, and tables that are created by the application.
+While Windows is not case specific with file names and paths, Linux and other operating systems are.  Using the SET NAMING can make it easier to move between operating systems as it allows you to avoid case mistakes on folders, files, and tables that are created by the application.<br>
 
