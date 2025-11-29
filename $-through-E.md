@@ -1,6 +1,7 @@
 ### Function Reference $ through E<br>
 [[$]]<br>
 [[%]]<br>
+[[:: Scope Operator]]
 [[ABS()]]<br>
 [[ACLASS()]]<br>
 [[ACOPY()]]<br>
