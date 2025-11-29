@@ -25,6 +25,7 @@
 [[ALLTRIM()]]<br>
 [[ALOCFILE()]]<br>
 [[AMEMBERS()]]<br>
+[[AMEMORY()]]<br>
 [[ASC()]]<br>
 [[ASCAN()]]<br>
 [[ASELOBJ()]]<br>
