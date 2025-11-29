@@ -71,6 +71,7 @@ CHRTRANC() (Ver 2)<br>
 [[CPCONVERT()]]<br>
 [[CPCURRENT()]]<br>
 [[CPDBF()]]<br>
+[[CRC32()]]<br>
 [[CREATEBINARY()]]<br>
 [[CREATEOBJECT()]]<br>
 [[CTOBIN()]]<br>
