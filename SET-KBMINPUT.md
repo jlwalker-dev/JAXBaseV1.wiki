@@ -1,20 +1,16 @@
-SET KBMINPUT TO cFile
+SET KBMINPUT TO cFile<br>
 
 
-Remarks
-Causes JAXBase to ignore most keyboard and mouse activity and sets a text file as the input source for keyboard and mouse activity while a program is running.
+### Remarks
+Causes JAXBase to ignore most keyboard and mouse activity and sets a text file as the input source for keyboard and mouse activity while a program is running.<br><br>
 
 
-Status
-Slated for Version 1.0
+### Note
+The file specified by KBMINPUT is only used when a program is running.  Otherwise, the keyboard and mouse work as normal.<br>
 
+When KBMINPUT is in use, attempting to SET ASSERTS ON will set to NODIALOG instead.<br>
 
-Note
-The file specified by KBMINPUT is only used when a program is running.  Otherwise, the keyboard and mouse work as normal.
-
-When KBMINPUT is in use, attempting to SET ASSERTS ON will set to NODIALOG instead.
-
-When a file is set in SET INPUT while a program is running, the following keys are accepted from the keyboard.  Pressing one of the numeric keys will cause the next statement to be executed before the delay value is reset.  Execution delays work best in conjunction with the Trace window.
+When a file is set in SET INPUT while a program is running, the following keys are accepted from the keyboard.  Pressing one of the numeric keys will cause the next statement to be executed before the delay value is reset.  Execution delays work best in conjunction with the Trace window.<br>
 
 
 Key | Action
@@ -32,8 +28,8 @@ Space Bar | Pauses and restarts execution when the trace window is   displayed.
 8 | Sets a 10 second delay between statements when the   trace window is displayed.
 9 | Sets a 15 second delay between statements when the   trace window is displayed.
 
-See Also
-Automated Testing
+See Also<br>
+[[Automated Testing]]
 
 
 
