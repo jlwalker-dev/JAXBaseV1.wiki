@@ -4,7 +4,7 @@
 These pages are under rapid construction 2025.11.22 through 2025.12.07.
 
 ![Main screen](https://github.com/jlwalker-dev/JAXBaseV1/blob/main/raw/main/docs/images/piratefox.png)
-Fox-Pirate created by GROK Imaging<br>
+<br>Fox-Pirate created by GROK Imaging<br><br>
 
 ### Current status – November 2025
 - Version 0.5 in nearing completion  
