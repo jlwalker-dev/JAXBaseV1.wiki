@@ -1,0 +1,26 @@
+BINTOC(nExpression [, eFlags])
+
+
+Status
+Slated for Version 0.6
+
+Remarks
+Converts a numeric value to a binary character string.
+
+Parameters
+nExpression
+Numeric expression to convert.
+
+cFlags
+Expressed as a 1 to 4 byte string the first byte is 1, 2, 4, or 8, indicating length of the character string returned.  The second character is I indicating integer, D for decimal, and U for unsigned integer.  An integer can be any length, but a Decimal is only 4 bytes (Float) or 8 bytes (Currency/Double).  The optional third character will be R indicating the string is to be reversed.
+
+If omitted, the result will be a 4 character, signed integer representation ("4I").  If the string is just a single character 1,2,4, or 8 then a signed integer value representation of nExprssion is returned.
+
+If the value is larger than the specified results, an error is raised.  The following table indicates expression ranges.
+
+Value | Range
+-- | --
+1 | -127 to 127 or 0 to 255 if unsigned
+2 | -32,768 to 32,767 or 0 to 65,535 if unsigned
+4 | Approximately 1.5 E - 45 to 3.4 E + 38 for a decimal   value   or   -2,147,486,648 to 2,187,483,647 for signed integer   or    0 to 4,294,967,296 for unsigned integer
+8 | Approximately 2.2250738 E – 308 to 1.7976931 E + 308   for a decimal value   or    -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807   for signed integer   or   0 to 18,446,744,073,709,551,615 for unsigned integer
