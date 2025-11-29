@@ -68,11 +68,11 @@ CHRTRANC() (Ver 2)<br>
 [[COMMIT()]]<br>
 [[COMPILE()]]<br>
 [[COS()]]<br>
-[[CPCONVERT()]]<br>
-[[CPCURRENT()]]<br>
-[[CPDBF()]]<br>
+CPCONVERT() (Ver 2)<br>
+CPCURRENT() (Ver 2)<br>
+CPDBF() (Ver 2)<br>
 [[CRC32()]]<br>
-[[CREATEBINARY()]]<br>
+CREATEBINARY() (Ver 2)<br>
 [[CREATEOBJECT()]]<br>
 [[CTOBIN()]]<br>
 [[CTOD()]]<br>
@@ -87,8 +87,8 @@ CHRTRANC() (Ver 2)<br>
 [[DAY()]]<br>
 [[DBC()]]<br>
 [[DBF()]]<br>
-[[DBGETPROP()]]<br>
-[[DBSETPROP()]]<br>
+DBGETPROP() (Ver 2)<br>
+DBSETPROP() (Ver 2)<br>
 [[DBUSED()]]<br>
 [[DELETED()]]<br>
 [[DESCENDING()]]<br>
