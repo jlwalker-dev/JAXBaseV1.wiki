@@ -1,5 +1,5 @@
-SET NEAR ON|OFF
+SET NEAR ON|OFF<br>
 
 
-Remarks
-Determines where the record pointer is positioned after FIND or SEEK unsuccessfully searches for a record.
+### Remarks
+Determines where the record pointer is positioned after FIND or SEEK unsuccessfully searches for a record.<br><br>
