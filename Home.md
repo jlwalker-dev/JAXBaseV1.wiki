@@ -3,7 +3,7 @@
 **Bringing XBase into the 21st Century**<br>
 These pages will be under construction 2025.11.22 - 2025.12.07 and are little more that filler.
 
-![Main screen](https://github.com/jwalker-dev/JAXBaseV1/raw/main/docs/screenshot-main.png)
+![Main screen](https://github.com/jwalker-dev/JAXBaseV1/raw/main/docs/images/piratefox.png)
 
 ### Current status – November 2025
 - Version 0.5 in nearing completion  
