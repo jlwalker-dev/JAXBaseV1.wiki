@@ -1,0 +1,63 @@
+AFIELDS(ArrayName [,nWorkArea | cAlias])
+
+
+Remarks
+Creates an array containing the structure of the table and returns the number of rows created.
+
+Parameters
+ArrayName
+Name of the array to create and store the structure.
+
+nWorkArea
+A numeric expression for the workarea.
+
+cAlias
+A character expression for an open table or cursor alias.
+
+
+Example
+* Demonstrate the AFIELDS() function
+CLOSE ALL
+CLEAR ALL
+USE (_JAXFolder+"data\phonebook")
+AFIELDS(aStructure)
+
+DISPLAY MEMORY LIKE aStructure		&& Returns field structure
+
+Returns
+Numeric
+
+Note
+The array will contain the following information for each JAXBase field.
+
+Column | Data Type | Description
+-- | -- | --
+1 | Character | Field Name
+2 | Character | Field Type – See JAXBase Field Types
+3 | Numeric | Field Width
+4 | Numeric | Precision (number of decimal places)
+5 | Logical | .F.
+6 | Logical | .F.
+7 | Character | Empty String
+8 | Character | Empty String
+9 | Character | Empty String
+10 | Character | Empty String
+11 | Character | Empty String
+12 | Character | Empty String
+13 | Character | Empty String
+14 | Character | Empty String
+15 | Character | Empty String
+16 | Character | Empty String
+17 | Numeric | NextValue for autoincrementing (Slated for Version 2)
+18 | Numeric | Step for autoincrementing (Slated for Version 2)
+
+You can retrieve a SQL table's structure in JAXBase format or the native SQL format by using the AFIELDS() method in the SQL class.
+
+See Also
+ALEN( ) Function
+ALTER TABLE - SQL Command
+COPY STRUCTURE EXTENDED Command
+CREATE Command
+DIMENSION Command
+SQL Class
+JAXBase Field Types
