@@ -77,10 +77,10 @@ CREATEBINARY() (Ver 2)<br>
 [[CTOBIN()]]<br>
 [[CTOD()]]<br>
 [[CTOT()]]<br>
-[[CURSORGETPROP()]]<br>
-[[CURSORSETPROP()]]<br>
+CURSORGETPROP() (Ver 2)<br>
+CURSORSETPROP() (Ver 2)<br>
 [[CURSORTOJSON()]]<br>
-[[CURSORTOXML()]]<br>
+CURSORTOXML()<br>
 [[CURVAL()]]<br>
 [[DATE()]]<br>
 [[DATETIME()]]<br>
