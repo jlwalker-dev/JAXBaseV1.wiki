@@ -7,6 +7,7 @@ These pages are under rapid construction 2025.11.22 through 2025.12.07.
 <br>Fox-Pirate created by GROK Imaging<br><br>
 
 ### Current status – November 2025
+- Wokrking on converting documentation to wiki
 - Version 0.5 in nearing completion  
 - Most classes work, but are still in development
 - Implementing READ EVENTS and ON KEY LABEL earlier than planned
