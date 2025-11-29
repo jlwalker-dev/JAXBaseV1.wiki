@@ -34,7 +34,7 @@ If you are performing extensive logging (using values 4 or 8), it is better to w
 
 ### See Also
 [[JAXBase Environment Objects and Variables]]<br>
-[[Environment objects]]<br>
+[[Environment Objects and Arrays]]<br>
 [[Automated Testing]]<br>
 [[Debugging]]<br>
 [[Error Handling]]<br>
