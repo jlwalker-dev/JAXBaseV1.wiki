@@ -24,3 +24,35 @@ Value | Range
 2 | -32,768 to 32,767 or 0 to 65,535 if unsigned
 4 | Approximately 1.5 E - 45 to 3.4 E + 38 for a decimal   value   or   -2,147,486,648 to 2,187,483,647 for signed integer   or    0 to 4,294,967,296 for unsigned integer
 8 | Approximately 2.2250738 E – 308 to 1.7976931 E + 308   for a decimal value   or    -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807   for signed integer   or   0 to 18,446,744,073,709,551,615 for unsigned integer
+
+Example
+* Demonstrate 
+CLEAR ALL
+CLOSE ALL
+SET CONSOLE ON
+ACTIVATE CONSOLE
+CLEAR
+
+? BINTOC(1,"1")
+? BINTOC(255,"1S")
+? BINTOC(124.06,"4F")
+? BINTOC(124.06,"8F")
+
+
+
+Return Value
+Character
+
+Note
+When dealing with large numbers (4-byte Float, 8-byte Double, or Integers) you will lose precision when it returns scientific notation values.  
+
+JAXBase will protect integer values up to 72,057,594,037,927,936.
+
+JAXBase will protect precision of 8-byte decimal values in the range of -549,755,813,999.9999 to 549,755,813,999.9999 and outside of that range it is subject to exponential notation and loss of information.  Greater precision to the right of the decimal point reduces precision on the left.
+
+See Also
+CTOBIN( ) Function
+CREATEBINARY( ) Function
+Double Field Type
+Float Field Type
+Integer Field Type
