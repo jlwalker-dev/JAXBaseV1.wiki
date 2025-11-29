@@ -40,3 +40,12 @@ CLEAR
 
 Return Value
 Numeric
+
+See Also
+CDOW() Function
+DAY() Function
+DATE() Function
+DATETIME() Function
+SET FDOW Command
+SET FWEEK Command
+WEEK() Function
