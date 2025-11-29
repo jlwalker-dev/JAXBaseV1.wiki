@@ -43,6 +43,7 @@
 [[ATN2()]]<br>
 [[ATOKENS()]]<br>
 [[AUSED()]]<br>
+[[AVARIABLES()]]<br>
 [[BETWEEN()]]<br>
 [[BINDEVENT()]]<br>
 [[BINTOC()]]<br>
