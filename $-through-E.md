@@ -63,7 +63,7 @@ BINDEVENT() (Ver 2)<br>
 [[CEILING()]]<br>
 [[CHR()]]<br>
 [[CHRTRAN()]]<br>
-[[CHRTRANC()]]<br>
+CHRTRANC() (Ver 2)<br>
 [[CMONTH()]]<br>
 [[COMMIT()]]<br>
 [[COMPILE()]]<br>
