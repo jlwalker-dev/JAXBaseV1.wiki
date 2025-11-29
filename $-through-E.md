@@ -40,7 +40,7 @@
 [[ATCC()]]<br>
 [[ATCLINE()]]<br>
 [[ATLINE()]]<br>
-[[ATN()]]<br>
+[[ATN2()]]<br>
 [[ATOKENS()]]<br>
 [[AUSED()]]<br>
 [[BETWEEN()]]<br>
