@@ -1,21 +1,19 @@
-ADBOBJECTS(ArrayName, cSetting)
+ADBOBJECTS(ArrayName, cSetting)<br>
 
-Status
-Slated for Version 0.6
 
-Remarks
-Places the names of tables or views in the current database to an array. 
+### Remarks
+Places the names of tables or views in the current database to an array. <br>
 
-Parameters
-ArrayName
-Specifies the name of the array to place the results.  If the array name does not exist, it will be created.  If it does exist, it will be overwritten, and an array of the correct size will be created.
+### Parameters
+**ArrayName**<br>
+Specifies the name of the array to place the results.  If the array name does not exist, it will be created.  If it does exist, it will be overwritten, and an array of the correct size will be created.<br>
 
-A one dimensional array is created for VIEW and TABLE settings.  A two dimensional array is created for INDEX containing , for each index found, the table, the name of the index, the type of index, and the expression used to create the index.
+A one dimensional array is created for VIEW and TABLE settings.  A two-dimensional array is created for INDEX containing, for each index found, the table, the name of the index, the type of index, and the expression used to create the index.<br>
 
-cSetting
-Character expression "index","table" or "view" indicating which to return.
+**cSetting**<br>
+Character expression "index","table" or "view" indicating which to return.<br>
 
-Example
+### Example
 * Interrogate the JAXCorp database that you installed
 * onto your MySQL or SQL Server database server using
 * the CreateDSNFile program in the TOOLS folder.
@@ -30,45 +28,46 @@ nCount=ADBOBJECTS(gaTables,"table")
 DISPLAY MEMORY LIKE gaTables	&& List of all tables
 
 
-Return Value
-Numeric
+### Return Value
+Numeric<br><br>
 
-Note
-ADBOBJECTS() will return information for the currently open database.  If there is no database open, then an error will be generated.
-This function allows you to directly interrogate the database and retrieve information regarding the data definition in the dialect of the database engine. Notably when using the INDEX setting, you will receive the expression used to create the index using the syntax of that database engine.  MySQL and SQL Server expressions may differ, so care must be taken when writing code to move a table from one server to the other.
-A database opened by creating a SQL Class is addressable by the SET DATABASE command using the name property of the SQL Connection.  As an example:
-* Open a database using a SQL Class
-oSQL1=CREATEOBJECT("SQL")
-WITH oSQL1
-	.Name="SQLDB1"
-	.LoadDSN(DECRYPT(FILETOSTR(_JAXFolder+"\tools\dsn\JAXCorp.dsnx")))
-	.Connect()
-ENDWITH
+### Note
+ADBOBJECTS() will return information for the currently open database.  If there is no database open, then an error will be generated.<br>
+This function allows you to directly interrogate the database and retrieve information regarding the data definition in the dialect of the database engine. Notably when using the INDEX setting, you will receive the expression used to create the index using the syntax of that database engine.  MySQL and SQL Server expressions may differ, so care must be taken when writing code to move a table from one server to the other.<br>
 
-IF oSQL1.Connected()=false
-	? "Error opening JAXCorp"
-ENDIF
+A database opened by creating a SQL Class is addressable by the SET DATABASE command using the name property of the SQL Connection.<br>
 
-* Open the JAXSample database using a dsnx file
-cConnect=DECRYPT(FILETOSTR(_JAXFolder+"\tools\dsn\JAXSample.dsnx"))
-OPEN DATABASE JAX1 USING cConnect
+As an example:<br>
 
-? DBC()	&& Displays JAXSAMPLE
+>`* Open a database using a SQL Class`<br>
+>`oSQL1=CREATEOBJECT("SQL")`<br>
+>`WITH oSQL1`<br>
+>`	.Name="SQLDB1"`<br>
+>`	.LoadDSN(DECRYPT(FILETOSTR(_JAXFolder+"\tools\dsn\JAXCorp.dsnx")))`<br>
+>`	.Connect()`<br>
+>`ENDWITH`<br>
+>
+>`IF oSQL1.Connected()=false`<br>
+>`	? "Error opening JAXCorp"`<br>
+>`ENDIF`<br>
+>
+>`* Open the JAXSample database using a dsnx file`<br>
+>`cConnect=DECRYPT(FILETOSTR(_JAXFolder+"\tools\dsn\JAXSample.dsnx"))`<br>
+>`OPEN DATABASE JAX1 USING cConnect`<br>
+>
+>`? DBC()	&& Displays JAXSAMPLE`<br>
+>
+>`SELECT DATABASE (oSQL1.Name)`<br>
+>`? DBC()	&& Displays JAXCORP`<br>
 
-SELECT DATABASE (oSQL1.Name)
-? DBC()	&& Displays JAXCORP
 
-
-See Also
-ADATABASES( ) Function
-CREATE Command
-CREATE DATABASE Command
-CREATE TABLE - SQL Command
-CREATOBJECT() Function
-DBC() Function
-DISPLAY DATABASE Command
-INDBC( ) Function
-LIST DATABASE Command
-OPEN DATABASE Command
-SET DATABASE Command
-SQL Class
+### See Also
+[[ADATABASES()]] Function<br>
+[[CREATE Commands]]<br>
+[[CREATOBJECT()]] Function<br>
+[[DBC()]] Function<br>
+[[DISPLAY DATABASE]] Command<br>
+[[INDBC()]] Function<br>
+[[OPEN DATABASE]] Command<br>
+[[SET DATABASE]] Command<br>
+[[SQL Class]]<br>
