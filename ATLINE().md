@@ -17,22 +17,22 @@ Which occurrence to return.  If omitted, 1 is assumed.  A value less than 1 alwa
 The character to use to terminate a line, such as CHR(13).  If omitted, then the SET MEMOWIDTH value is used.  If using SET MEMOWIDTH and its value is set to 0 then 1 is always returned for a match.<br>
 
 ### Example
-* Demonstrate ATLINE()
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-
-lcString="Fourscore and seven years ago our fathers brought forth,"+CHR(13);
- 	+"on this continent, a new nation, conceived in liberty, and"+CHR	(13);
-+"dedicated to the proposition that all men are created equal."+CHR(13);
-+"Now we are engaged in a great civil war, testing whether that"+CHR(13);
-+"nation, or any nation so conceived, and so dedicated, can "+CHR(13);
-+"long endure."
-
-? ATLINE("and",lcString,1,chr(13))	&& Returns 1
-? ATLINE("and",lcString,2,chr(13))	&& Returns 2
-? ATLINE("now",lcString,1,chr(13))	&& Returns 0
+>`* Demonstrate ATLINE()`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>
+>`lcString="Fourscore and seven years ago our fathers brought forth,"+CHR(13);`<br>
+>` 	+"on this continent, a new nation, conceived in liberty, and"+CHR(13);`<br>
+>`+"dedicated to the proposition that all men are created equal."+CHR(13);`<br>
+>`+"Now we are engaged in a great civil war, testing whether that"+CHR(13);`<br>
+>`+"nation, or any nation so conceived, and so dedicated, can "+CHR(13);`<br>
+>`+"long endure."`<br>
+>
+>`? ATLINE("and",lcString,1,chr(13))	&& Returns 1`<br>
+>`? ATLINE("and",lcString,2,chr(13))	&& Returns 2`<br>
+>`? ATLINE("now",lcString,1,chr(13))	&& Returns 0`<br>
 
 
 ### Return Value
