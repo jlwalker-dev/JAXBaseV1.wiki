@@ -15,7 +15,7 @@ The acceptable low end of the range to check.<br>
 The acceptable high end of the range to check.<br><br>
 
 ### Example
-* Demonstrate BETWEEN() 
+>`* Demonstrate BETWEEN() `<br>
 >`CLEAR ALL`<br>
 >`CLOSE ALL`<br>
 >`SET CONSOLE ON`<br>
