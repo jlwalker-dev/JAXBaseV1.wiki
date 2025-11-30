@@ -1,45 +1,46 @@
-BETWEEN(eTestValue, eLowValue, eHighValue)
+BETWEEN(eTestValue, eLowValue, eHighValue)<br>
 
 
-Remarks
-Tests whether eTestValue is between eLowValue and eHighValue, inclusive.  Returns a logical true (.T.) or false (.F.).
+### Remarks
+Tests whether eTestValue is between eLowValue and eHighValue, inclusive.  Returns a logical true (.T.) or false (.F.).<br><br>
 
-Parameters
-eTestValue
-An expression representing the value to test.
+### Parameters
+**eTestValue**<br>
+An expression representing the value to test.<br>
 
-eLowValue
-The acceptable low end of the range to check.
+**eLowValue**<br>
+The acceptable low end of the range to check.<br>
 
-eHighValue
-The acceptable high end of the range to check.
+**eHighValue**<br>
+The acceptable high end of the range to check.<br><br>
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
+* Demonstrate BETWEEN() 
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+>
+>`* Returns .T.`<br>
+>`? BETWEEN(5,3,10)`<br>
+>`? BETWEEN("C","A","Z")`<br>
+>`? BETWEEN({01/15/2023},{10/01/2022},{5/16/2023 13:01:00})`<br>
+>
+>`* Returns .F.`<br>
+>`? BETWEEN(5,6,10)`<br>
+>`? BETWEEN("C","a","z")`<br>
 
-* Returns .T.
-? BETWEEN(5,3,10)
-? BETWEEN("C","A","Z")
-? BETWEEN({01/15/2023},{10/01/2022},{5/16/2023 13:01:00})
 
-* Returns .F.
-? BETWEEN(5,6,10)
-? BETWEEN("C","a","z")
+### Return Value
+Logical true (.T.) if the test succeeds, otherwise logical false (.F.)<br><br>
 
+### Note
+All values must be of the same data type.<br>
 
-Return Value
-Logical true (.T.) if the test succeeds, otherwise logical false (.F.)
+Dates and DateTimes can be intermingled as a DATE is actually stored as a DATETIME with the time portion set to 00:00:00.<br><br>
 
-Note
-All values must be of the same data type.
-Dates and DateTimes can be intermingled as a DATE is actually stored as a DATETIME with the time portion set to 00:00:00.
-
-See Also
-INLIST() Function
-MAX() Function
-MIN() Function
+### See Also
+[[INLIST()]] Function<br>
+[[MAX()]] Function<br>
+[[MIN()]] Function<br>
