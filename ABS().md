@@ -1,25 +1,23 @@
-ABS(nExpr)
+ABS(nExpr)>`
 
 
-Remarks
-Returns the absolute value of a numeric expression.
+### Remarks
+Returns the absolute value of a numeric expression.<br><br>
 
-Parameters
-nExpr
-Numeric expression that will be converted to its absolute value.
-
-
-Example
-? ABS(-1)	&& Returns 1
+### Parameters
+**nExpr**<br>
+Numeric expression that will be converted to its absolute value.<br><br>
 
 
+### Example
+>`? ABS(-1)	&& Returns 1`<br>
 
 
-Return Value
-Numeric
+### Return Value
+Numeric<br><br>
 
-See Also
-INT() Function
-ROUND() Function
-SIGN() Function
-ISODD() Function
+### See Also
+[[INT()]] Function<br>
+[[ROUND()]] Function<br>
+[[SIGN()]] Function<br>
+[[ISODD()]] Function<br>
