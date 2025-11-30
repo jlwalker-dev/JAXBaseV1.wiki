@@ -1,15 +1,15 @@
-ALEN(ArrayName [,nArrayAttribute])
+ALEN(ArrayName [,nArrayAttribute])<br>
 
 
-Remarks
-Returns the number of elements, rows, or columns in an array.
+### Remarks
+Returns the number of elements, rows, or columns in an array.<br>
 
-Parameters
-ArrayName
-Name of the array you wish to check.
+### Parameters
+**ArrayName**<br>
+Name of the array you wish to check.<br>
 
-nArrayAttributes
-Numeric expression that is used to determine if ALEN() returns the number of elements, rows, or columns.
+### nArrayAttributes<br>
+Numeric expression that is used to determine if ALEN() returns the number of elements, rows, or columns.<br>
 
 Value | Description
 -- | --
@@ -17,24 +17,26 @@ Value | Description
 1 | Returns the number of rows or elements.
 2 | Returns the number of columns.
 
-Example
+### Example
 DIMENSION aTest[5,7]
 ? ALEN(aTest)		&& Returns 35
 ? ALEN(aTest,1)	&& Returns 5
 ? ALEN(aTest,2)	&& Returns 7
 
+<br>
 
-Returns
-Numeric
+### Returns
+Numeric<br><br>
 
-Note
-If you only provide the array name, ALEN() returns the number of elements.
-Specifying the nArrayAttribute of 2 on a one-dimensional array returns 0.
+### Note
+If you only provide the array name, ALEN() returns the number of elements.<br>
 
-See Also
-ADEL( ) Function
-ADIR( ) Function
-AELEMENT( ) Function
-AINS( ) Function
-ASUBSCRIPT( ) Function
-DIMENSION Command
+Specifying the nArrayAttribute of 2 on a one-dimensional array returns 0.<br><br>
+
+### See Also
+[[ADEL()]] Function<br>
+[[ADIR()]] Function<br>
+[[AELEMENT()]] Function<br>
+[[AINS()]] Function<br>
+[[ASUBSCRIPT()]] Function<br>
+[[DIMENSION]] Command<br>
