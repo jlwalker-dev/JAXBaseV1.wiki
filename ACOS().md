@@ -20,12 +20,12 @@ Numeric<br><br>
 If the nExpression is out of range, an error will be generated.<br><br>
 
 See Also
-[[ASIN()]] Function
-[[ATAN()]] Function
-[[ATN2()]] Function
-[[ACOS()]] Function
-[[DTOR()]] Function
-[[RTOD()]] Function
-[[SIN()]] Function
-[[TAN()]] Function
-[[SET DECIMALS]] Command
+[[ASIN()]] Function<br>
+[[ATAN()]] Function<br>
+[[ATN2()]] Function<br>
+[[ACOS()]] Function<br>
+[[DTOR()]] Function<br>
+[[RTOD()]] Function<br>
+[[SIN()]] Function<br>
+[[TAN()]] Function<br>
+[[SET DECIMALS]] Command<br>
