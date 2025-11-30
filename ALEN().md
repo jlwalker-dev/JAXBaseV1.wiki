@@ -18,10 +18,10 @@ Value | Description
 2 | Returns the number of columns.
 
 ### Example
-DIMENSION aTest[5,7]
-? ALEN(aTest)		&& Returns 35
-? ALEN(aTest,1)	&& Returns 5
-? ALEN(aTest,2)	&& Returns 7
+>`DIMENSION aTest[5,7]`<br>
+>`? ALEN(aTest)		&& Returns 35`<br>
+>`? ALEN(aTest,1)	&& Returns 5`<br>
+>`? ALEN(aTest,2)	&& Returns 7`<br>
 
 <br>
 
