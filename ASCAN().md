@@ -42,10 +42,10 @@ nFlag | Bit | Description
 >`SET CONSOLE ON`<br>
 >`ACTIVATE CONSOLE`<br>
 >`CLEAR`<br>
-
+>
 >`USE (_JAXFolder+"data\counties")`<br>
 >`COPY ALL TO ARRAY laCounties FOR STATE="CT"`<br>
-
+>
 >`* The following all return the `<br>
 >`* array element for Hartfield, CT`<br>
 >`? ASCAN(laCounties,"Hart")`<br>
