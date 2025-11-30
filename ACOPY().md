@@ -21,19 +21,19 @@ Number of elements to copy.<br>
 The starting element in the target array where the copy will be placed.<br>
 
 ### Example
-* Test the ACOPY() function
-nPCount=APRINTERS(aPrnt)
-DIMENSION aNewList[20]
-
-IF PCount>0
-	IF pCount>20
-		=ACOPY(aPrnt,aNewList,1,20)
-	ELSE
-		=ACOPY(aPrnt,aNewList)
-	ENDIF
-ENDIF
-
-DISPLAY MEMO LIKE aNewList
+>`* Test the ACOPY() function`<br>
+>`nPCount=APRINTERS(aPrnt)`<br>
+>`DIMENSION aNewList[20]`<br>
+>
+>`IF PCount>0`<br>
+>`	IF pCount>20`<br>
+>`		=ACOPY(aPrnt,aNewList,1,20)`<br>
+>`	ELSE`<br>
+>`		=ACOPY(aPrnt,aNewList)`<br>
+>`	ENDIF`<br>
+>`ENDIF`<br>
+>
+>`DISPLAY MEMO LIKE aNewList`<br>
 
 ### Return Value
 Numeric<br><br>
