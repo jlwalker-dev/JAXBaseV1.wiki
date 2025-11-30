@@ -1,17 +1,17 @@
-ATN2(nYCoordinate, nXCoordinate)
+ATN2(nYCoordinate, nXCoordinate)<br>
 
 
-Remarks
-Returns the arc tangent in all four quadrants from specified values.
+### Remarks
+Returns the arc tangent in all four quadrants from specified values.<br>
 
-Parameters
-nYCoordinate
-Numeric expression of the Y coordinate.
+### Parameters
+**nYCoordinate**<br>
+Numeric expression of the Y coordinate.<br>
 
-nXCoordinate
-Numeric expression of the X coordinate.
+**nXCoordinate**<br>
+Numeric expression of the X coordinate.<br>
 
-Example
+### Example
 * Demonstrate ASCAN()
 CLEAR ALL
 CLOSE ALL
@@ -29,16 +29,16 @@ gnY=SIN(PI())
 ? ATN2(gnY,gnX)/PI()	&& Displays 1
 
 
-Return Value
-Numeric
+### Return Value
+Numeric<br>
 
-Note
-ATN2() returns the angle in radians between the line y=0 and the line connecting the given coordinates and the origin (0,0).  Use RTOD() to convert to degrees.
+### Note
+ATN2() returns the angle in radians between the line y=0 and the line connecting the given coordinates and the origin (0,0).  Use RTOD() to convert to degrees.<br>
 
-ATN() returns a value between PI/2 and -PI/2. 
+ATN() returns a value between PI/2 and -PI/2. <br><br>
 
-See Also
-ATAN( ) Function
-RTOD( ) Function
-SET DECIMALS Command
-TAN( ) Function
+### See Also
+[[ATAN()]] Function<br>
+[[RTOD()]] Function<br>
+[[SET DECIMALS]] Command<br>
+[[TAN()]] Function<br>
