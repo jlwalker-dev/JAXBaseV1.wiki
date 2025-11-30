@@ -33,7 +33,7 @@ A numeric expression indicating case sensitivity where if omitted, 0 or negative
 >`	laToSort[i]=INT(RAND()*1000)`<br>
 >`ENDFOR `<br>
 >
-? "Starting values"`<br>
+>`? "Starting values"`<br>
 >`DISPLAY MEMORY LIKE laToSort`<br>
 >
 >`? "After sorting elements 2 through 6 in descending order"`<br>
