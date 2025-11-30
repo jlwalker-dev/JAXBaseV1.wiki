@@ -24,7 +24,7 @@ A character expression.<br>
 ASC() will only return the ASCII value of the first character if given more than one.<br><br>
 
 ### See Also
-[[CHR() Function<br>
-[[SUBSTR() Function<br>
+[[CHR()]] Function<br>
+[[SUBSTR()]] Function<br>
 [[JAXBase Character Functions]]<br>
 
