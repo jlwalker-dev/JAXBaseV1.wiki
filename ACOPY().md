@@ -1,29 +1,26 @@
-ACOPY(SourceArray, TargetArray [,nFirstSourceElement [,nCount [,nFirstTargetElement]]])
+ACOPY(SourceArray, TargetArray [,nFirstSourceElement [,nCount [,nFirstTargetElement]]])<br>
 
 
-Status
-Slated for Version 0.6
-
-Remarks
+### Remarks
 Copies elements from one array to another.
 
-Parameters
-SourceArray
-The array to copy from.
+### Parameters
+**SourceArray**<br>
+The array to copy from.<br>
 
-TargetArray
-The array to copy to.
+**TargetArray**<br>
+The array to copy to.<br>
 
-nFirstSourceElement
-Which element to start with in the source array. 
+**nFirstSourceElement**<br>
+Which element to start with in the source array. <br>
 
-nCount
-Number of elements to copy.
+**nCount**<br>
+Number of elements to copy.<br>
 
-nFirstTargetElement
-The starting element in the target array where the copy will be placed.
+**nFirstTargetElement**<br>
+The starting element in the target array where the copy will be placed.<br>
 
-Example
+### Example
 * Test the ACOPY() function
 nPCount=APRINTERS(aPrnt)
 DIMENSION aNewList[20]
@@ -38,18 +35,19 @@ ENDIF
 
 DISPLAY MEMO LIKE aNewList
 
-Return Value
-Numeric
+### Return Value
+Numeric<br><br>
 
-Note
+### Note
 When copying from an array to an existing array, the target array's size is not altered, and you need to make sure that there is enough room for the copy.  
-The function copies from one array to the other as if they are one-dimensional, meaning it looks at the number of elements in the array and not the number of rows and columns.
-If the array does not exist, it will be created.  If the destination is not an array or large enough to accept the number of elements, an error will be generated.
+The function copies from one array to the other as if they are one-dimensional, meaning it looks at the number of elements in the array and not the number of rows and columns.<br>
 
-See Also
-ADEL( ) Function
-AELEMENT( ) Function
-AINS( ) Function
-ASCAN( ) Function
-ASORT( ) Function
-How JAXBase Deals with Arrays
+If the array does not exist, it will be created.  If the destination is not an array or large enough to accept the number of elements, an error will be generated.<br><br>
+
+### See Also
+[[ADEL()]] Function<br>
+[[AELEMENT()]] Function<br>
+[[AINS()]] Function<br>
+[[ASCAN()]] Function<br>
+[[ASORT()]] Function<br>
+[[How JAXBase Deals with Arrays]]<br>
