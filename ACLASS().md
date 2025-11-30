@@ -35,5 +35,4 @@ Returns 0 if the array cannot be created, otherwise the number of elements in th
 [[ADD CLASS]] Command<br>
 [[AMEMBERS()]] Function<br>
 [[CREATE CLASS]] Command<br>
-[[CREATE OBJECT]] Command<br>
 [[DEFINE CLASS]] Command<br>
