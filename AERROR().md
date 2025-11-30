@@ -1,17 +1,14 @@
-AERROR(ArrayName)
+AERROR(ArrayName)<br>
 
 
-Status
-Slated for Version 0.6
+### Remarks
+Puts one or more rows of error information from the error stack into the specified ArrayName and returns the number of rows in the array.<br><br>
 
-Remarks
-Puts one or more rows of error information from the error stack into the specified ArrayName and returns the number of rows in the array.
+### Parameters
+**ArrayName**<br>
+Name of the array to create with information from the error stack.<br><br>
 
-Parameters
-ArrayName
-Name of the array to create with information from the error stack.
-
-Example
+### Example
 * Test the AERROR() function
 TRY
 	DIMENSION aTest[3]
@@ -22,11 +19,11 @@ CATCH
 ENDTRY 
 
 
-Returns
-Numeric
+### Returns
+Numeric<br><br>
 
-Note
-When a JAXBase error occurs, the array contains one row.
+### Note
+When a JAXBase error occurs, the array contains one row.<br>
 
 Element | Description
 -- | --
@@ -38,7 +35,7 @@ Element | Description
 6 | Character value of the program where the error   occurred.
 7 | Numeric value of the line where the error occurred.
 
-When an error occurs in an ODBC call, the array contains one or more rows for each ODBC error.
+When an error occurs in an ODBC call, the array contains one or more rows for each ODBC error.<br>
 
 
 Element | Description
@@ -52,8 +49,8 @@ Element | Description
 7 | Character. The name of the database.
 
 
-The following table represents a function that is slated for Version 2
-When a communication error occurs, the array contains one or more rows for each error returned.
+The following table represents a function that is slated for Version 2<br>
+When a communication error occurs, the array contains one or more rows for each error returned.<br>
 
 Element | Description
 -- | --
@@ -65,12 +62,11 @@ Element | Description
 6 | Character. The address of the called program (such as   IP address).
 7 | Character. The empty string or other connection   information related to the address.
 
-See Also
-ERROR Command
-ERROR( ) Function
-MESSAGE( ) Function
-ON ERROR Command
-OPEN DATABASE Command
-JAXBase Error Messages
-JAX Classes:
-BARCODE, FTP, HTTP, IPC, PIP, POP3, PRINTER, SMPT, SMS, SQL, TCP, and UDP
+### See Also
+[[ERROR]] Command<br>
+[[ERROR()]] Function<br>
+[[MESSAGE()]] Function<br>
+[[ON ERROR]] Command<br>
+[[OPEN DATABASE]] Command<br>
+[[JAXBase Error Messages]]<br>
+[[JAX Classes]]
