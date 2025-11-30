@@ -1,18 +1,18 @@
-AMEMBERS(ArrayName, oObjectName [, nArrayContentsID] [, cFlags])
+AMEMBERS(ArrayName, oObjectName [, nArrayContentsID] [, cFlags])<br>
 
 
-Remarks
-Places the names of properties, procedures, and member objects for an object into an array.
+### Remarks
+Places the names of properties, procedures, and member objects for an object into an array.<br><br>
 
-Parameters
-ArrayName
-Name of the array that will hold the names of the member properties, procedures, or objects.
+### Parameters
+**ArrayName**<br>
+Name of the array that will hold the names of the member properties, procedures, or objects.<br>
 
-oObjectName
-Specifies the object you are interested in.  It can be expression that evaluates to an object.
+**oObjectName**<br>
+Specifies the object you are interested in.  It can be an expression that evaluates to an object.<br>
 
-nArrayContentsID
-Specifies what to place into the array based on the following table.
+**nArrayContentsID**<br>
+Specifies what to place into the array based on the following table.<br>
 
 Value | Description
 -- | --
@@ -20,36 +20,36 @@ Value | Description
 1 | Place the properties and methods of the object along   with member objects.  The array will be   two-dimensional with the first column holding the name.  The second column will hold "Property",   "Event", "Method", or "Object".
 2 | Returns a two-dimensional array with the name of all   child objects in column one, the class name in column two, and base class   name in column three.
 
-cFlags
-Modifies what is returned in the array based on the following flags.
+**cFlags**<br>
+Modifies what is returned in the array based on the following flags.<br>
 
 Flag | Description
 -- | --
 F | Add an extra column that lists the following attributes for each entry:<br>   P – Protected<br>   H – Hidden<br>   G – Public<br>   N – Native to the object<br>   U – User defined<br>   C – Changed since INIT<br>   I – Inherited<br>    R – Read Only
 
-Example
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+>
+>`lcForm=CREATEOBJECT("FORM")`<br>
+>
+>`AMEMBERS(lcArray, lcForm, 1)	&& Just return property names`<br>
+>`DISPLAY MEMORY LIKE lcArray	&& Display the form properties`<br>
 
-lcForm=CREATEOBJECT("FORM")
 
-AMEMBERS(lcArray, lcForm, 1)	&& Just return property names
-DISPLAY MEMORY LIKE lcArray	&& Display the form properties
+### Returns
+Numeric<br><br>
 
+### Note
+If the array name does not exist, it will be created.  If the array name already exists, it will be overwritten and the corresponding number of rows created, or 0 if none were created.  If no rows are created, the array will not be created, and if the array name already exists, it will not be changed.<br><br>
 
-Returns
-Numeric
-
-Note
-If the array name does not exist, it will be created.  If the array name already exists, it will be overwritten and the corresponding number of rows created, or 0 if none were created.  If no rows are created, the array will not be created, and if the array name already exists, it will not be changed.
-
-See Also
-ADD CLASS Command
-AINSTANCE( ) Function
-CREATE CLASS Command
-CREATE CLASSLIB Command
-CREATEOBJECT( ) Function
-DEFINE CLASS Command
+### See Also
+[[ADD CLASS]] Command<br>
+[[AINSTANCE()]] Function<br>
+[[CREATE CLASS]] Command<br>
+[[CREATE CLASSLIB]] Command<br>
+[[CREATEOBJECT()]] Function<br>
+[[DEFINE CLASS]] Command<br>
