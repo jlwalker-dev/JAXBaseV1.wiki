@@ -34,7 +34,6 @@ Value   (Additive) | Description
 
 ### Return Value
 Numeric<br><br>
-
  
 ### Note
 ATC() is case-insensitive.  Use AT() to perform a case-sensitive search.<br>
