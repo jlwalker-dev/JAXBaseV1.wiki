@@ -1,34 +1,37 @@
-BITNOT(nExpression)
+BITNOT(nExpression)<br>
 
 
-Remarks
-Performs a bitwise NOT operation on the nNumbericExpression.
-Parameters
-nNumericExpression
-Numeric expression used in the NOT operation.
+### Remarks
+Performs a bitwise NOT operation on the nNumbericExpression.<br><br>
 
-Example
-* Demonstrate BITNOT()
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Parameters
+**nNumericExpression**<br>
+Numeric expression used in the NOT operation.<br><br>
 
-A=15
-? BITNOT(A,B) 	&& Returns -16
+### Example
+>`* Demonstrate BITNOT()`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+
+>`A=15`<br>
+>`? BITNOT(A,B) 	&& Returns -16`<br>
 
 
-Return Value
-Numeric
-Note
-If nNumericExpression is not an integer value, it will be converted.
-See Also
-BITCLEAR( ) Function
-BITLSHIFT( ) Function
-BITNOT( ) Function
-BITOR( ) Function
-BITRSHIFT( ) Function
-BITSET( ) Function
-BITTEST( ) Function
-BITXOR( ) Function
+### Return Value
+Numeric<br><br>
+
+### Note
+If nNumericExpression is not an integer value, it will be converted.<br><br>
+
+### See Also
+[[BITCLEAR()]] Function<br>
+[[BITLSHIFT()]] Function<br>
+[[BITNOT()]] Function<br>
+[[BITOR()]] Function<br>
+[[BITRSHIFT()]] Function<br>
+[[BITSET()]] Function<br>
+[[BITTEST()]] Function<br>
+[[BITXOR()]] Function<br>
