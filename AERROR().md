@@ -9,14 +9,14 @@ Puts one or more rows of error information from the error stack into the specifi
 Name of the array to create with information from the error stack.<br><br>
 
 ### Example
-* Test the AERROR() function
-TRY
-	DIMENSION aTest[3]
-	aTest[4]=7
-CATCH
-	AERROR(aErrInfo)
-	DISPLAY MEMORY LINE aErrInfo	&& Displays the captured error information
-ENDTRY 
+>`* Test the AERROR() function`<br>
+>`TRY`<br>
+>`	DIMENSION aTest[3]`<br>
+>`	aTest[4]=7`<br>
+>`CATCH`<br>
+>`	AERROR(aErrInfo)`<br>
+>`	DISPLAY MEMORY LINE aErrInfo	&& Displays the captured error information`<br>
+>`ENDTRY `<br>
 
 
 ### Returns
