@@ -50,5 +50,5 @@ JAXBase will protect precision of 8-byte decimal values in the range of -549,755
 
 ### See Also
 [[CTOBIN()]] Function<br>
-[[CREATEBINARY()] Function<br>
+[[CREATEBINARY()]] Function<br>
 [[Data Types]]<br>
