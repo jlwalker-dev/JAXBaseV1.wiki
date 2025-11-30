@@ -15,11 +15,11 @@ A numeric expression indicating the row of a two-dimensional array or the elemen
 A numeric expression indicating the column of a two-dimensional array.<br><br>
 
 ### Example
-* Demonstrate the AELEMENT() function
-DIMENSION aTest1[3,7]
-
-? AELEMENT(aTest1,2,3)	&& Returns 10
-? AELEMENT(aTest1,3,7)	&& Returns 21
+>`* Demonstrate the AELEMENT() function`<br>
+>`DIMENSION aTest1[3,7]`<br>
+>
+>`? AELEMENT(aTest1,2,3)	&& Returns 10`<br>
+>`? AELEMENT(aTest1,3,7)	&& Returns 21`<br>
 
 
 ### Returns
