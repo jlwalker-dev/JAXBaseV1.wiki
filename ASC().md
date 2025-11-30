@@ -1,30 +1,30 @@
-ASC(cExpression)
+ASC(cExpression)<br>
 
 
-Remarks
-Returns the ASCII value of the first character of the character expression.
+### Remarks
+Returns the ASCII value of the first character of the character expression.<br>
 
-Parameters
-cExpression
-A character expression.
+### Parameters
+**cExpression**<br>
+A character expression.<br>
 
-Example
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
+### Example
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
 
-lcStr="FOUR SCORE"
+>`lcStr="FOUR SCORE"`<br>
+>
+>`FOR I=1 TO LEN(lcStr)`<br>
+>`	? ASC(SUBSTR(lcStr,I,1))`<br>
+>`ENDFOR`<br>
 
-FOR I=1 TO LEN(lcStr)
-	? ASC(SUBSTR(lcStr,I,1))
-ENDFOR
+### Note
+ASC() will only return the ASCII value of the first character if given more than one.<br><br>
 
-Note
-ASC() will only return the ASCII value of the first character if given more than one.
-
-See Also
-CHR( ) Function
-SUBSTR() Function
-JAXBase Character Functions
+### See Also
+[[CHR() Function<br>
+[[SUBSTR() Function<br>
+[[JAXBase Character Functions]]<br>
 
