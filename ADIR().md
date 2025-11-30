@@ -1,21 +1,21 @@
-ADIR(ArrayName [,cFileSkeleton, [,cAttribute, [,nFlag]]])
+ADIR(ArrayName [,cFileSkeleton, [,cAttribute, [,nFlag]]])<br>
 
 
-Remarks
-Puts information about files in the default path, or the specified location, and returns the number of rows returned in the array.
+### Remarks
+Puts information about files in the default path, or the specified location, and returns the number of rows returned to the array.<br>
 
-Parameters
-ArrayName
-Name of array to create.  
+### Parameters
+**ArrayName**<br>
+Name of array to create.  <br>
 
-cFileSkeleton
-A character expression of a valid path and file name.  The file name can consist of wildcards.
+**cFileSkeleton**<br>
+A character expression of a valid path and file name.  The file name can consist of wildcards.<br>
 
-cAttribute
-String expression containing any combination of the letters D, H, and S where D returns subdirectory names, H returns hidden file names, and S returns System file names.  By default, directory names, hidden and system files are not returned.
+**cAttribute**<br>
+String expression containing any combination of the letters D, H, and S where D returns subdirectory names, H returns hidden file names, and S returns System file names.  By default, directory names, hidden and system files are not returned.<br>
 
-nFlag
-Numeric expression indicating case of filenames returned.
+**nFlag**<br>
+Numeric expression indicating case of filenames returned.<br><br>
 
 
 nFlag | Description
@@ -27,17 +27,17 @@ nFlag | Description
 11 | Returns the full path and filename in upper case
 12 | Returns the full path and filename in lower case
 
-Example
-* Demonstrate the ADIR() function
-CLEAR ALL
-CLOSE ALL
-CLEAR
+### Example
+>`* Demonstrate the ADIR() function`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`CLEAR`<br>
+>
+>`ADIR(aMyDir,_JAXFolder+"data\*.dbf")`<br>
+>
+>`* Displays file name, size, date last modified, time last modified, attributes`<br>
+>`DISPLAY MEMO LIKE aMyDir`<br>
 
-ADIR(aMyDir,_JAXFolder+"data\*.dbf")
 
-* Displays file name, size, date last modified, time last modified, attributes
-DISPLAY MEMO LIKE aMyDir	
-
-
-Returns
-Numeric
+### Returns
+Numeric<br>
