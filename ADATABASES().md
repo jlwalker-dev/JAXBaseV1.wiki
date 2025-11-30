@@ -9,9 +9,9 @@ Returns a two-dimensional array containing the names of open databases in column
 Name of the array to place the results.<br>
 
 ### Example
-* Get a list of all open databases
-nCount=ADATABASES(aDBList)
-DISPLAY MEMORY LIKE aDBList
+>`* Get a list of all open databases`<br>
+>`nCount=ADATABASES(aDBList)`<br>
+>`DISPLAY MEMORY LIKE aDBList`<br>
 
 
 ### Return Value
