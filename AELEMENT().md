@@ -1,20 +1,20 @@
-AELEMENT(ArrayName, nRowSubscript [, nColumnSubscript])
+AELEMENT(ArrayName, nRowSubscript [, nColumnSubscript])<br>
 
 
-Remarks
-Returns the element number of an array from the provided subscript information.
+### Remarks
+Returns the element number of an array from the provided subscript information.<br>
 
-Parameters
-Arrayname
-Name of the array whose element you want returned.
+### Parameters
+**Arrayname**<br>
+Name of the array whose element you want returned.<br>
 
-nRowSubscript
-A numeric expression indicating the row of a two-dimensional array or the element of a one-dimensional array.
+**nRowSubscript**<br>
+A numeric expression indicating the row of a two-dimensional array or the element of a one-dimensional array.<br>
 
-nColumnSubscript
-A numeric expression indicating the column of a two-dimensional array.
+**nColumnSubscript**<br>
+A numeric expression indicating the column of a two-dimensional array.<br><br>
 
-Example
+### Example
 * Demonstrate the AELEMENT() function
 DIMENSION aTest1[3,7]
 
@@ -22,37 +22,38 @@ DIMENSION aTest1[3,7]
 ? AELEMENT(aTest1,3,7)	&& Returns 21
 
 
-Returns
-Numeric
+### Returns
+Numeric<br>
 
-Note
-AELEMENT() with invalid subscript references generates and error.
-AELEMENT() with a missing column on a two-dimensional array will generate an error.
-AELEMENT() on a one-dimensional array will return the same number as the nRowSubscript.
-Attempting to use AELEMENT against a non-array variable or property will generate an error.
+### Note
+AELEMENT() with invalid subscript references generates and error.<br>
+AELEMENT() with a missing column on a two-dimensional array will generate an error.<br>
+AELEMENT() on a one-dimensional array will return the same number as the nRowSubscript.<br>
+Attempting to use AELEMENT against a non-array variable or property will generate an error.<br>
 
-All arrays are stored as one-dimensional arrays in JAXBase.  A two-dimensional array can be addressed as a two-dimensional array or as a one-dimensional array.  Elements in a two-dimensional array start at 1,1 and move right across the row, then down a row and at column 1.  As an example, a two-dimensional array named aTest with 2 columns and 2 rows is arranged in memory as:
+All arrays are stored as one-dimensional arrays in JAXBase.  A two-dimensional array can be addressed as a two-dimensional array or as a one-dimensional array.  Elements in a two-dimensional array start at 1,1 and move right across the row, then down a row and at column 1.  As an example, a two-dimensional array named aTest with 2 columns and 2 rows is arranged in memory as:<br>
 
-Array aTest
+### Array aTest
 
-Row	Col	Element
-1	1	1
-1	2	2
-2	1	3
-2	2	4
+Row | Col | Element<br>
+ == | == | ==
+1 | 1 | 1<br>
+1 | 2 | 2<br>
+2 | 1 | 3<br>
+2 | 2 | 4<br>
 
-Thus, the above two-dimensional array can be represented as aTest[3] or aTest[2,1] to get the same element value.
+Thus, the above two-dimensional array can be represented as aTest[3] or aTest[2,1] to get the same element value.<br>
 
-See Also
-ADEL( ) Function
-ADIR( ) Function
-AFIELDS( ) Function
-AINS( ) Function
-ALEN( ) Function
-ASCAN( ) Function
-ASORT( ) Function
-ASUBSCRIPT( ) Function
-DIMENSION Command
-DISPLAY MEMORY Command
-How JAXBase Deals with Arrays
+### See Also
+[[ADEL()]] Function<br>
+[[ADIR()]] Function<br>
+[[AFIELDS()]] Function<br>
+[[AINS()]] Function<br>
+[[ALEN()] Function<br>
+[[ASCAN()]] Function<br>
+[[ASORT()]] Function<br>
+[[ASUBSCRIPT()]] Function<br>
+[[DIMENSION]] Command<br>
+[[DISPLAY MEMORY]] Command<br>
+[[How JAXBase Deals with Arrays]]<br>
 
