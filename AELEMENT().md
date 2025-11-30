@@ -35,8 +35,8 @@ All arrays are stored as one-dimensional arrays in JAXBase.  A two-dimensional a
 
 ### Array aTest
 
-Row | Col | Element<br>
- == | == | ==
+Row | Col | Element
+ == | == | ==  
 1 | 1 | 1<br>
 1 | 2 | 2<br>
 2 | 1 | 3<br>
