@@ -21,29 +21,29 @@ Character expression containing the right boundary. Default is ">>".<br>
 Logical flag indicating whether to include the bounding strings in the results.  Default is true (.T.).<br>
 
 ### Example
-* Demonstrate ATOKENS
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
-
-TEXT
-Dear <<Name>>,
-
-I sent you a bill for services rendered on <<Date1>> for an
-Amount of <<Balance>> and have yet to receive payment.  It
-Is now <<days>> days overdue.
-
-Please bring your account up to date by <<Date2>>.
-
-Thank you,
-
-John Smith's Services
-ENDTEXT
-
-? ATOKENS(aToks)
-DISPLAY MEMORY LIKE aToks	
+>`* Demonstrate ATOKENS`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+>
+>`TEXT`<br>
+>`Dear <<Name>>,`<br>
+>
+>`I sent you a bill for services rendered on <<Date1>> for an`<br>
+>`Amount of <<Balance>> and have yet to receive payment.  It`<br>
+>`Is now <<days>> days overdue.`<br>
+>
+>`Please bring your account up to date by <<Date2>>.`<br>
+>
+>`Thank you,`<br>
+>
+>`John Smith's Services`<br>
+>`ENDTEXT`<br>
+>
+>`? ATOKENS(aToks)`<br>
+>`DISPLAY MEMORY LIKE aToks`<br>
  
 ### Return Value
 Numeric<br>
