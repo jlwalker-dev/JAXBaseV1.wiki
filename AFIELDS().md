@@ -1,34 +1,34 @@
-AFIELDS(ArrayName [,nWorkArea | cAlias])
+AFIELDS(ArrayName [,nWorkArea | cAlias])<br>
 
 
-Remarks
+### Remarks
 Creates an array containing the structure of the table and returns the number of rows created.
 
-Parameters
-ArrayName
-Name of the array to create and store the structure.
+### Parameters
+**ArrayName**<br>
+Name of the array to create and store the structure.<br>
 
-nWorkArea
-A numeric expression for the workarea.
+**nWorkArea**<br>
+A numeric expression for the workarea.<br>
 
-cAlias
-A character expression for an open table or cursor alias.
+**cAlias**<br>
+A character expression for an open table or cursor alias.<br>
 
 
-Example
-* Demonstrate the AFIELDS() function
-CLOSE ALL
-CLEAR ALL
-USE (_JAXFolder+"data\phonebook")
-AFIELDS(aStructure)
+### Example
+>`* Demonstrate the AFIELDS() function`<br>
+>`CLOSE ALL`<br>
+>`CLEAR ALL`<br>
+>`USE (_JAXFolder+"data\phonebook")`<br>
+>`AFIELDS(aStructure)`<br>
 
-DISPLAY MEMORY LIKE aStructure		&& Returns field structure
+>`DISPLAY MEMORY LIKE aStructure		&& Returns field structure`<br>
 
-Returns
-Numeric
+### Returns
+Numeric<br><br>
 
-Note
-The array will contain the following information for each JAXBase field.
+### Note
+The array will contain the following information for each JAXBase field.<br>
 
 Column | Data Type | Description
 -- | -- | --
@@ -51,13 +51,13 @@ Column | Data Type | Description
 17 | Numeric | NextValue for autoincrementing (Slated for Version 2)
 18 | Numeric | Step for autoincrementing (Slated for Version 2)
 
-You can retrieve a SQL table's structure in JAXBase format or the native SQL format by using the AFIELDS() method in the SQL class.
+You can retrieve a SQL table's structure in JAXBase format or the native SQL format by using the AFIELDS() method in the SQL class.<br><br>
 
-See Also
-ALEN( ) Function
-ALTER TABLE - SQL Command
-COPY STRUCTURE EXTENDED Command
-CREATE Command
-DIMENSION Command
-SQL Class
-JAXBase Field Types
+### See Also
+[[ALEN()]] Function<br>
+[[ALTER TABLE]] Command<br>
+[[COPY STRUCTURE]] Command<br>
+[[CREATE CURSOR/TABLE]] Command<br>
+[[DIMENSION]] Command<br>
+[[SQL Class]]<br>
+[[JAXBase Field Types]]<br>
