@@ -1,31 +1,31 @@
-ACOS(nExpression)
+ACOS(nExpression)><br>
 
 
-Remarks
-Returns the arc cosine of the numeric expression.
+### Remarks
+Returns the arc cosine of the numeric expression.<br>
 
-Parameters
-nExpression
-The numeric expression to use whose arc cosign is returned.  The value of nExpression can start at -1 and go as high as +1.  The value returned ranges from zero to PI (3.14159265)
+### Parameters
+**nExpression**<br>
+The numeric expression to use whose arc cosign is returned.  The value of nExpression can start at -1 and go as high as +1.  The value returned ranges from zero to PI (3.14159265)<br><br>
 
-Example
-? ACOS(.5)		&& Returns 1.05
-? RTOD(ACOS(.5))	&& Returns 60
+### Example
+>`? ACOS(.5)		&& Returns 1.05`<br>
+>`? RTOD(ACOS(.5))	&& Returns 60`<br>
 
 
-Return Value
-Numeric
+### Return Value
+Numeric<br><br>
 
-Note
-If the nExpression is out of range, an error will be generated.
+### Note
+If the nExpression is out of range, an error will be generated.<br><br>
 
 See Also
-ASIN( ) Function
-ATAN( ) Function
-ATN2( ) Function
-ACOS( ) Function
-DTOR( ) Function
-RTOD( ) Function
-SIN( ) Function
-TAN( ) Function
-SET DECIMALS Command
+[[ASIN()]] Function
+[[ATAN()]] Function
+[[ATN2()]] Function
+[[ACOS()]] Function
+[[DTOR()]] Function
+[[RTOD()]] Function
+[[SIN()]] Function
+[[TAN()]] Function
+[[SET DECIMALS]] Command
