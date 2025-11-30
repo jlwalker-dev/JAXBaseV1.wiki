@@ -1,12 +1,12 @@
-ALLTRIM(cExpression, [, nFlags][, cParseChar1 [, cParseChar2 [, ...]]])
+ALLTRIM(cExpression, [, nFlags][, cParseChar1 [, cParseChar2 [, ...]]])<br>
 
 
-Remarks
-Removes leading and trailing characters matching default or provided parameters.
+### Remarks
+Removes leading and trailing characters matching default or provided parameters.<br><br>
 
-Parameters
-cExpression
-Character or Binary Character expression that is to be trimmed.
+### Parameters
+**cExpression**<br>
+Character or Binary Character expression that is to be trimmed.<br>
 
 nFlags – May be omitted
 0 – (default) Case sensitive comparison of parse characters.
@@ -14,32 +14,32 @@ nFlags – May be omitted
 2 – Remove only the first leading and trailing of each parse expression (case sensitive)
 3 – Remove only the first leading and trailing of each parse expression (case insensitive)
 
-cParseChars1 [, cParseChars2 [, ...]]
-Optional parameters specifying one or more-character strings to remove from the beginning and end of cExpression.
+**cParseChars1 [, cParseChars2 [, ...]]**<br>
+Optional parameters specifying one or more-character strings to remove from the beginning and end of cExpression.<br>
 
-Example
-SET CONSOLE ON
-ACTIVATE CONSOLE
-SET MEMO WIDTH TO 0	&& Turns off memo width tracking
-CLEAR ALL
-CLEAR
+### Example
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`SET MEMO WIDTH TO 0	&& Turns off memo width tracking`<br>
+>`CLEAR ALL`<br>
+>`CLEAR`<br>
+>
+>`aStr=”aAbBcCHELLO THERE!aABbCc”`<br>
+>
+>`? ALLTRIM(aStr,”A”,”a”,”B”,”b”,”c”)`<br>
+>`? ALLTRIM(aStr,”A”,”a”,”B”,”b”,”c”,1)`<br>
+>`? ALLTRIM(aStr,”A”,”a”,”B”,”b”,”c”,2)`<br>
+>`? ALLTRIM(aStr,”A”,”a”,”B”,”b”,”c”,3)`<br>
 
-aStr=”aAbBcCHELLO THERE!aABbCc”
+### Returns
+Character<br><br>
 
-? ALLTRIM(aStr,”A”,”a”,”B”,”b”,”c”)
-? ALLTRIM(aStr,”A”,”a”,”B”,”b”,”c”,1)
-? ALLTRIM(aStr,”A”,”a”,”B”,”b”,”c”,2)
-? ALLTRIM(aStr,”A”,”a”,”B”,”b”,”c”,3)
+### Note
+If no parse characters are provided, then both CHR(0) and CHR(32) are assumed.<br><br>
 
-Returns
-Character
-
-Note
-If no parse characters are provided, then both CHR(0) and CHR(32) are assumed.
-
-See Also
-ALINES() Function
-ATLINE( ) Function
-MEMLINES( ) Function
-SET MEMOWIDTH Command
-JAXBase Character Functions
+### See Also
+[[ALINES()]] Function<br>
+[[ATLINE()]] Function<br>
+[[MEMLINES()]] Function<br>
+[[SET MEMOWIDTH]] Command<br>
+[[JAXBase Character Functions]]<br>
