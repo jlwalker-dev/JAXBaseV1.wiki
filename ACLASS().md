@@ -17,7 +17,7 @@ The Object you wish to interrogate.<br><br>
 >`CLEAR`<br>
 >`lnCount=ACLASS(laNames,"MyTextBox")`<br>
 >`DISPLAY MEMORY LIKE mytextbox`<br>
->`
+>
 >`DEFINE CLASS MYTXBOX AS TEXTBOX`<br>
 >`ENDDEFINE`<br>
 >
