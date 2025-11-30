@@ -12,21 +12,21 @@ Numeric expression of the Y coordinate.<br>
 Numeric expression of the X coordinate.<br>
 
 ### Example
-* Demonstrate ASCAN()
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
-
-? PI()				&& Displays 3.14
-? ATN(0,-1)			&& Displays 3.14
-
-gnX=COS(PI())
-gnY=SIN(PI())
-
-? ATN2(gnY,gnX)		&& Displays 3.14
-? ATN2(gnY,gnX)/PI()	&& Displays 1
+>`* Demonstrate ASCAN()`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+>
+>`? PI()			&& Displays 3.14`<br>
+>`? ATN(0,-1)			&& Displays 3.14`<br>
+>
+>`gnX=COS(PI())`<br>
+>`gnY=SIN(PI())`<br>
+>
+>`? ATN2(gnY,gnX)		&& Displays 3.14`<br>
+>`? ATN2(gnY,gnX)/PI()		&& Displays 1`<br>
 
 
 ### Return Value
