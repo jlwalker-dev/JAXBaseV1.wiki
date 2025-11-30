@@ -1,33 +1,30 @@
-AFONT(ArrayName [,cFontName])
+AFONT(ArrayName [,cFontName])<br>
 
 
-Status
-Slated for Version 0.6
+### Remarks
+Places available font information into an array.<br><br>
 
-Remarks
-Places available font information into an array.
+### Parameters
+**ArrayName**<br>
+Name of array to place the font information into.<br>
 
-Parameters
-ArrayName
-Name of array to place the font information into.
+**cFontName**<br>
+Specifies the name of the font for which information is placed into the array.<br><br>
 
-cFontName
-Specifies the name of the font for which information is placed into the array.
-
-Example
-* Demonstrate the AFONT() function
-CLOSE ALL
-CLEAR ALL
-
-? AFONT(afInfo)
-
-LIST MEMO LIKE afInfo
+### Example
+>`* Demonstrate the AFONT() function`<br>
+>`CLOSE ALL`<br>
+>`CLEAR ALL`<br>
+>
+>`? AFONT(afInfo)`<br>
+>
+>`LIST MEMO LIKE afInfo`<br>
 
 
-Note
-Due to differences in Windows and Linux, the AFONT() function simply retrieves font information with name as the only filter.
+### Note
+Due to differences in Windows and Linux, the AFONT() function simply retrieves font information with name as the only filter.<br>
 
-If the cFontName parameter is not passed, all available font information is loaded to the array.
+If the cFontName parameter is not passed, all available font information is loaded to the array.<br>
 
-See Also
-TXTWDITH() Function
+### See Also
+[[TXTWDITH()]] Function<br>
