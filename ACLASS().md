@@ -1,42 +1,39 @@
-ACLASS(ArrayName, ClassObject)
+ACLASS(ArrayName, ClassObject)<br>
 
 
-Status
-Slated for Version 1.0
+### Remarks
+Returns an array containing the hierarchy of the class names. <br><br>
 
-Remarks
-Returns an array containing the hierarchy of the class names. 
+### Parameters
+**ArrayName**<br>
+The name of the array to place the results.  If the array name does not exist, it is created.  If the name exists, it is overwritten to the correct size.  The array will be returned as a one-dimensional array.<br>
 
-Parameters
-ArrayName
-The name of the array to place the results.  If the array name does not exist, it is created.  If the name exists, it is overwritten to the correct size.  The array will be returned as a one-dimensional array.
+**ClassObject**<br>
+The Object you wish to interrogate.<br><br>
 
-ClassObject
-The Object you wish to interrogate.
-
-Example
-* Create two custom classes and get the
-* names of the class hierarchy 
-CLEAR
-lnCount=ACLASS(laNames,"MyTextBox")
-DISPLAY MEMORY LIKE mytextbox
-
-DEFINE CLASS MYTXBOX AS TEXTBOX
-ENDDEFINE
-
-DEFINE CLASS MYTEXTBOX AS MYTXBOX
-ENDDEFINE
+### Example
+>`* Create two custom classes and get the`<br>
+>`* names of the class hierarchy `<br>
+>`CLEAR`<br>
+>`lnCount=ACLASS(laNames,"MyTextBox")`<br>
+>`DISPLAY MEMORY LIKE mytextbox`<br>
+>`
+>`DEFINE CLASS MYTXBOX AS TEXTBOX`<br>
+>`ENDDEFINE`<br>
+>
+>`DEFINE CLASS MYTEXTBOX AS MYTXBOX`<br>
+>`ENDDEFINE`<br>
 
 
-Return Value
-Numeric
+### Return Value
+Numeric<br><br>
 
-Note
-Returns 0 if the array cannot be created, otherwise the number of elements in the array.
+### Note
+Returns 0 if the array cannot be created, otherwise the number of elements in the array.<br>
 
-See Also
-ADD CLASS Command
-AMEMBERS() Function
-CREATE CLASS Command
-CREATE OBJECT Command
-DEFINE CLASS Command
+### See Also
+[[ADD CLASS]] Command<br>
+[[AMEMBERS()]] Function<br>
+[[CREATE CLASS]] Command<br>
+[[CREATE OBJECT]] Command<br>
+[[DEFINE CLASS]] Command<br>
