@@ -15,7 +15,7 @@ Numeric expression used in the NOT operation.<br><br>
 >`SET CONSOLE ON`<br>
 >`ACTIVATE CONSOLE`<br>
 >`CLEAR`<br>
-
+>
 >`A=15`<br>
 >`? BITNOT(A,B) 	&& Returns -16`<br>
 
