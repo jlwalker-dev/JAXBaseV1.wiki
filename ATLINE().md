@@ -1,26 +1,22 @@
-ATLINE(cSearchExpression, cExpressionToSearch, [,nOccurence] [, cParseCharacter))
+ATLINE(cSearchExpression, cExpressionToSearch, [,nOccurence] [, cParseCharacter))<br>
 
+### Remarks
+Search an expression for a matching expression returning which line it was found.<br>
 
-Status
-Version 0.6
+### Parameters
+**cSearchExpression**<br>
+The character expression to be used in the search.<br>
 
-Remarks
-Search an expression for a matching expression returning which line it was found.
+**cExpresionToSearch**<br>
+The character expression to be used in the search.  The expression may be a character field or memo field.<br>
 
-Parameters
-cSearchExpression
-The character expression to be used in the search.
+**nOccurrence**<br>
+Which occurrence to return.  If omitted, 1 is assumed.  A value less than 1 always returns 0.<br>
 
-cExpresionToSearch
-The character expression to be used in the search.  The expression may be a character field or memo field.
+**cParseCharacter**<br>
+The character to use to terminate a line, such as CHR(13).  If omitted, then the SET MEMOWIDTH value is used.  If using SET MEMOWIDTH and its value is set to 0 then 1 is always returned for a match.<br>
 
-nOccurrence
-Which occurrence to return.  If omitted, 1 is assumed.  A value less than 1 always returns 0.
-
-cParseCharacter
-The character to use to terminate a line, such as CHR(13).  If omitted, then the SET MEMOWIDTH value is used.  If using SET MEMOWIDTH and its value is set to 0 then 1 is always returned for a match.
-
-Example
+### Example
 * Demonstrate ATLINE()
 CLEAR ALL
 CLOSE ALL
@@ -39,30 +35,29 @@ lcString="Fourscore and seven years ago our fathers brought forth,"+CHR(13);
 ? ATLINE("now",lcString,1,chr(13))	&& Returns 0
 
 
-
-Return Value
-Numeric
+### Return Value
+Numeric<br>
 
  
-Note
-ATLINE() is a case sensitive search.
+### Note
+ATLINE() is a case-sensitive search.<br>
 
-If the search is successful, the line where the match was found is returned, otherwise 0 is returned.
+If the search is successful, the line where the match was found is returned, otherwise 0 is returned.<br>
 
-If using SET MEMOWIDTH and its value is set to 0 then 1 is always returned for a match.
+If using SET MEMOWIDTH and its value is set to 0 then 1 is always returned for a match.<br>
 
 
-See Also
-$ Operator
-AT( ) Function
-ATC( ) Function
-ATCLINE( ) Function
-INLIST( ) Function
-LEFT( ) Function
-MLINE( ) Function
-OCCURS( ) Function
-RAT( ) Function
-RATLINE( ) Function
-RIGHT( ) Function
-SUBSTR( ) Function
-SET MEMOWIDTH Command
+### See Also
+[[$ Operator]]<br>
+[[AT()]] Function<br>
+[[ATC()]] Function<br>
+[[ATCLINE()]] Function<br>
+[[INLIST()]] Function<br>
+[[LEFT()]] Function<br>
+[[MLINE()]] Function<br>
+[[OCCURS()]] Function<br>
+[[RAT()]] Function<br>
+[[RATLINE()]] Function<br>
+[[RIGHT()]] Function<br>
+[[SUBSTR()]] Function<br>
+[[SET MEMOWIDTH]] Command<br>
