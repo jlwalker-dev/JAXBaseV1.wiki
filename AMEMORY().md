@@ -1,15 +1,12 @@
-AMEMORY(ArrayName,cTypes,lReturnRef)
+AMEMORY(ArrayName,cTypes,lReturnRef)<br>
 
 
-WARNING
-AMEMORY() is under development, and this page may undergo changes before Version 1.0 is released.  Full support is slated for Version 2.
+### Remarks
+Returns an array of memory objects found in the application.<br><br>
 
-Remarks
-Returns an array of memory objects found in the application.
-
-Parameters
-cTypes
-A character expression defining what memory types to return.  You may specify more than one by supplying a comma-delimited list.  
+### Parameters
+**cTypes**<br>
+A character expression defining what memory types to return.  You may specify more than one by supplying a comma-delimited list.  <br>
 
 Type | Description
 -- | --
@@ -20,16 +17,16 @@ MENUS | Returns a list of all instantiated menus
 OBJECTS | Returns a list of all objects
 VARIABLES | Returns a list of all variables that are not arrays or   objects
 
-lReturnRef
-If True (.T.), objects, menus, and forms will be returned, by reference, into column 8 of the array.
+**lReturnRef**
+If True (.T.), objects, menus, and forms will be returned, by reference, into column 8 of the array.<br>
 
 
-Example
+### Example
 
 
 
  
-Note
+### Note
 AMEMORY returns an array in the following format.
 
 Column | Description
@@ -43,11 +40,11 @@ Column | Description
 7 | Columns (0 if not an array)
 8 | Object reference
 
-Object references are read-only.
+Object references are read-only.<br>
 
-Items with a scope of L cannot be accessed directly.  The highest level of a private object or memory variable takes precedence over other variables or objects of the same name at a lower level.
+Items with a scope of L cannot be accessed directly.  The highest level of a private object or memory variable takes precedence over other variables or objects of the same name at a lower level.<br>
 
 
-See Also
-LIST MEMORY Command
-AVARIABLE() Function
+### See Also
+[[DISP MEMORY]] Command<br>
+[[AVARIABLE()]] Function<br>
