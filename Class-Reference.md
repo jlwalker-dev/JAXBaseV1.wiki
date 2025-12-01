@@ -26,7 +26,8 @@
 [[OPTIONBUTTON]]<br>
 [[OPTIONGROUP]]<br>
 [[PAGE]]<br>
-[[PAGEFRAME]]<br 
+[[PAGEFRAME]]<br>
+[[PGP]]<br>
 [[PIPE]]<br>
 [[POP]]<br>
 [[PRINTER]]<br>
