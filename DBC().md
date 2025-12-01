@@ -5,7 +5,7 @@ DBC(nWorkArea|cAlias)<br>
 Returns the name of the current database.<br><br>
 
 ### Parameters
-**nWorkArea|cAlias**
+**nWorkArea|cAlias**<br>
 Expression indicating the work area or alias to interrogate.<br><br>
 
 ### Example
