@@ -7,7 +7,7 @@
 [[FILTER()]]<br>
 [[FLOCK()]]<br>
 [[FLOOR()]]<br>
-[[FONTMETRIC()]]<br>
+FONTMETRIC() (Ver 2)<br>
 [[FOR()]]<br>
 [[FORCEEXT()]]<br>
 [[FORCEPATH()]]<br>
