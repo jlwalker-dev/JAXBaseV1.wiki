@@ -36,7 +36,7 @@ Character expression that indicates which alias to use.<br><br>
 >
 >`SCATTER NAME oRec1		&& Fetch the values of record 1`<br>
 >`oRec2=CURVAL(100,.T.)	&& Fetch the values of record 100`<br>
->`DISP MEMO LIKE orec*	&& Display the two records`<br>
+>`DISP MEMO LIKE orec*	&& Display the two records`<br><br>
 
 
 ### Return Value
