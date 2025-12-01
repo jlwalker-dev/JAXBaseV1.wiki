@@ -1,33 +1,29 @@
-EXP(nExpression)
+EXP(nExpression)<br>
 
 
-Status
-Slated for Version 0.6
+### Remarks
+Returns the value of _**ex**_ where _**x**_ is a specified numeric expression.<br><br>
 
-Remarks
-Returns the value of ex where x is a specified numeric expression.
-
-Parameters
-nExpression
-Numeric expression specifying the exponent x, in the exponential expression ex.
+### Parameters
+**nExpression**
+Numeric expression specifying the exponent _**x**_, in the exponential expression _**ex**_.<br>
 
 Example
-* Demonstrate EXP()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+>`* Demonstrate EXP()`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+>
+>`? EXP(0)	&& Displays 1.00`<br>
+>`? EXP(1)	&& Displays 2.72`<br>
+>`? EXP(2)	&& Displays 7.39`<br>
 
-? EXP(0)	&& Displays 1.00
-? EXP(1)	&& Displays 2.72
-? EXP(2)	&& Displays 7.39
 
+### Return Value
+Numeric<br><br>
 
-Return Value
-Numeric
-
-See Also
-LOG() Fuction
-LOG10() Function
+### See Also
+[[LOG()]] Fuction<br>
+[[LOG10()]] Function<br>
