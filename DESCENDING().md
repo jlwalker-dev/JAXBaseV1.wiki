@@ -1,51 +1,38 @@
-DECENDING([cIndexName | nIndexNumber [,nWorkArea | cAlias]])
+DECENDING([cIndexName | nIndexNumber [,nWorkArea | cAlias]])<br>
 
 
-Status
-Slated for Version 0.8
+### Remarks
+Returns a value of true (.T.) if the indicated index or compound index tag is ordered in descending order.<br><br>
 
-Remarks
-Returns a value of true (.T.) if the indicated index or compound index tag is ordered in descending order.
+### Parameters
+**cIndexName**<br>
+Character expression of an open index.  0 for the current selected index.<br>
 
-Parameters
-cIndexName
-Character expression of an open index.  0 for the current selected index.
+**nIndexNumber**<br>
+Numeric expression related to the list of open indexes.<br>
 
-nIndexNumber
-Numeric expression related to the list of open indexes.
+**nWorkArea**<br>
+Numeric expression indicating the work area to check.<br>
 
-nWorkArea
-Numeric expression indicating the work area to check.
-
-cTableAlias
-Character expression indicating the alias of the table to check.
-
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+**cTableAlias**<br>
+Character expression indicating the alias of the table to check.<br>
 
 
 
+### Return Value
+Logical<br><br>
 
-Return Value
-Logical
+### Note
+DESCENDING() returns a value of true (.T) under two conditions.  <br>
+•	The selected index was created with the DESCENDING keyword and opened normally.<br>
+•	The selected index with opened with the DESCENDING keyword in a USE, SET INDEX, or SET ORDER command.<br>
 
-Note
-DESCENDING() returns a value of true (.T) under two conditions.  
-•	The selected index was created with the DESCENDING keyword and opened normally.
-•	The selected index with opened with the DESCENDING keyword in a USE, SET INDEX, or SET ORDER command.
+If you do not include any parameters, then DESCENDING() looks at the controlling index in the current work area.<br>
 
-If you do not include any parameters, then DESCENDING() looks at the controlling index in the current workarea.
+If there is no index currently selected, DESCENDING() returns a value of false (.F.).<br><br>
 
-If there is no index currently selected, DESCENDING() returns a value of false (.F.).
-
-See Also
-INDEX Command
-SET INDEX Command
-SET ORDER Command
-USE Command
+### See Also
+[[INDEX]] Command<br>
+[[SET INDEX]] Command<br>
+[[SET ORDER]] Command<br>
+[[USE]] Command<br>
