@@ -25,6 +25,8 @@ GETCP() (Ver 2)<br>
 [[GETFILE()]]<br>
 GETFIELDSTATE() (Ver 2)<br>
 GETFONT() (Ver 2)<br>
+[[GETFORM()]]<br>
+[[GETFORMOBJECT()]]<br>
 GETNEXTMODIFIED() (Ver 2)<br>
 [[GETJSON()]]<br>
 [[GETPICT()]]<br>
