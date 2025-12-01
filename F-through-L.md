@@ -23,8 +23,8 @@ GETCP() (Ver 2)<br>
 [[GETDIR()]]<br>
 [[GETENV()]]<br>
 [[GETFILE()]]<br>
-[[GETFIELDSTATE()]]<br>
-[[GETFONT()]]<br>
+GETFIELDSTATE() (Ver 2)<br>
+GETFONT() (Ver 2)<br>
 [[GETNEXTMODIFIED()]]<br>
 [[GETJSON()]]<br>
 [[GETPICT()]]<br>
