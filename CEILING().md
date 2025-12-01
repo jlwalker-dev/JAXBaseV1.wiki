@@ -1,33 +1,32 @@
-CEILING(nExpression)
+CEILING(nExpression)<br>
 
 
-Remarks
-Returns the next highest integer that is greater than or equal to nExpression.
+### Remarks
+Returns the next highest integer that is greater than or equal to nExpression.<br><br>
 
-Parameters
-nExpression
-Numeric expression used by CEILING() to get the next highest integer.
+### Parameters
+**nExpression**<br>
+Numeric expression used by CEILING() to get the next highest integer.<br><br>
 
 Example
-* Demonstrate CEILING()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+>`* Demonstrate CEILING()`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+>
+>`? CEILING(10)		&& Displays 10`<br>
+>`? CEILING(10.01)	&& Displays 11`<br>
+>`? CEILING(-10.1)	&& Displays -10`<br>
 
-? CEILING(10)		&& Displays 10
-? CEILING(10.01)	&& Displays 11
-? CEILING(-10.1)	&& Displays -10
+### Return Value
+Numeric<br><br>
 
-Return Value
-Numeric
+### Note
+CEILING() rounds a number with a fractional decimal component to the next highest integer.<br><br>
 
-Note
-CEILING() rounds a number with a fractional decimal component to the next highest integer.
+### See Also
+[[FLOOR()]] Function<br>
+[[ROUND()]] Function<br>
 
-See Also
-FLOOR( ) Function
-ROUND( ) Function
-Integer Field Type
