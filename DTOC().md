@@ -1,43 +1,43 @@
-DTOC(dExpression | tExpression)
+DTOC(dExpression | tExpression)<br>
 
 
-Remarks
-Returns the Date or DateTime in the regional format.
+### Remarks
+Returns the Date or DateTime in the regional format.<br><br>
 
-Parameters
-dExpression
-Date expression used to return the value.
+### Parameters
+**dExpression**<br>
+Date expression used to return the value.<br>
 
-tExpression
-DateTime expression used to return the value.
+**tExpression**<br>
+DateTime expression used to return the value.<br>
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CENTURY ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
 
-SET DATE TO AMERICAN
-? DTOC(DATE())	&& Returns date in mm-dd-yyyy format
+	* Demonstrate DTOC()
+	CLEAR ALL
+	CLOSE ALL
+	SET CENTURY ON
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
 
-SET DATE TO BRITISH
-? DTOC(DATE())	&& Returns the date in dd-mm-yyyy format
+	SET DATE TO AMERICAN
+	? DTOC(DATE())	&& Returns date in mm-dd-yyyy format
+
+	SET DATE TO BRITISH
+	? DTOC(DATE())	&& Returns the date in dd-mm-yyyy format
 
 
-Return Value
-Character
+### Return Value
+Character<br><br>
 
-Note
-The year will be displayed as yy if CENTURY is OFF.
+### Note
+The year will be displayed as yy if CENTURY is OFF.<br>
 
-If a DateTime value is provided, only the date portion will be displayed.
+If a DateTime value is provided, only the date portion will be displayed.<br><br>
 
-See Also
-CTOD() Function
-SET CENTURY Command
-SET DATE Command
-TTOC() Funciton
+### See Also
+[[CTOD()]] Function<br>
+[[SET CENTURY]] Command<br>
+[[SET DATE]] Command<br>
+[[TTOC()]] Funciton<br>
