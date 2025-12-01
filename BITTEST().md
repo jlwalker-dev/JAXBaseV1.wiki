@@ -1,45 +1,46 @@
-BITTEST(nExpression1, nExpression2)
+BITTEST(nExpression1, nExpression2)<br>
 
 
-Remarks
-Returns a logical True (.T.) value if the specified bit is set.
+### Remarks
+Returns a logical True (.T.) value if the specified bit is set.<br><br>
 
-Parameters
-nExpression1
-Numeric expression to test.
+### Parameters
+**nExpression1**<br>
+Numeric expression to test.<br>
 
-nExpression2
-Numeric expression of bit to test.
+**nExpression2**<br>
+Numeric expression of bit to test.<br><br>
 
-Example
-* Demonstrate BITTEST()
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
+>`* Demonstrate BITTEST()`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+>
+>`A=15`<br>
+>`? BITTEST(A,0) 	&& Returns .T.`<br>
+>`? BITTEST(A,1) 	&& Returns .T.`<br>
+>`? BITTEST(A,2) 	&& Returns .T.`<br>
+>`? BITTEST(A,3) 	&& Returns .T.`<br>
+>`? BITTEST(A,4) 	&& Returns .F.`<br>
 
-A=15
-? BITTEST(A,0) 	&& Returns .T.
-? BITTEST(A,1) 	&& Returns .T.
-? BITTEST(A,2) 	&& Returns .T.
-? BITTEST(A,3) 	&& Returns .T.
-? BITTEST(A,4) 	&& Returns .F.
 
+### Return Value
+Numeric<br>
 
-Return Value
-Numeric
+### Note
+If either numeric expression is not an integer, it will be converted.<br>
 
-Note
-If either numeric expression is not an integer, it will be converted.
-The valid bit range for nExpression2 is 0 to 31.
+The valid bit range for nExpression2 is 0 to 31.<br><br>
 
-See Also
-BITCLEAR( ) Function
-BITLSHIFT( ) Function
-BITNOT( ) Function
-BITOR( ) Function
-BITRSHIFT( ) Function
-BITSET( ) Function
-BITTEST( ) Function
-BITXOR( ) Function
+### See Also
+[[BITCLEAR()]] Function<br>
+[[BITLSHIFT()]] Function<br>
+[[BITNOT()]] Function<br>
+[[BITOR()]] Function<br>
+[[BITRSHIFT()]] Function<br>
+[[BITSET()]] Function<br>
+[[BITTEST()]] Function<br>
+[[BITXOR()]] Function<br>
