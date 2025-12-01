@@ -1,41 +1,40 @@
-CMONTH(dExpression | tExpression)
+CMONTH(dExpression | tExpression)<br>
 
 
-Remarks
-Returns the name of the month for the specified date.
+### Remarks
+Returns the name of the month for the specified date.<br><br>
 
-Parameters
-dExpression
-Date expression used to return the name of the month.
+### Parameters
+**dExpression**<br>
+Date expression used to return the name of the month.<br>
 
-tExpression
-DateTime expression used to return the name of the month.
-
-
-
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET STRICTDATE TO 0
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
-
-? CMONTH({01/01/2025})	&& Displays January
-? CMONTH({07/01/2025})	&& Displays July
+**tExpression**<br>
+DateTime expression used to return the name of the month.<br><br>
 
 
-Return Value
-Chracter
 
-Note
-CMONTH() returns the name of the month as a string in proper noun format.
+### Example
+>`* Demonstrate CMONTH()`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET STRICTDATE TO 0`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+>
+>`? CMONTH({01/01/2025})	&& Displays January`<br>
+>`? CMONTH({07/01/2025})	&& Displays July`<br>
 
-See Also
-DATE() Function
-DATETIME( ) Function
-DMY( ) Function
-MDY( ) Function
-MONTH( ) Function
+
+### Return Value
+Chracter<br><br>
+
+### Note
+CMONTH() returns the name of the month as a string in proper noun format.<br><br>
+
+### See Also
+[[DATE()]] Function<br>
+[[DATETIME()]] Function<br>
+[[DMY()]] Function<br>
+[[MDY()]] Function<br>
+[[MONTH()]] Function<br>
