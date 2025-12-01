@@ -34,4 +34,4 @@ See Also
 CAPSLOCK() Function
 NUMLOCK() Function
 
-(https://www.pinvoke.net/default.aspx/user32/GetKeyState.html)
+https://www.pinvoke.net/default.aspx/user32/GetKeyState.html
