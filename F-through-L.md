@@ -25,7 +25,7 @@ GETCP() (Ver 2)<br>
 [[GETFILE()]]<br>
 GETFIELDSTATE() (Ver 2)<br>
 GETFONT() (Ver 2)<br>
-[[GETNEXTMODIFIED()]]<br>
+GETNEXTMODIFIED() (Ver 2)<br>
 [[GETJSON()]]<br>
 [[GETPICT()]]<br>
 [[GETPRINTER()]]<br>
