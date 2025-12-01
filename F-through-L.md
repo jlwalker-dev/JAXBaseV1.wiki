@@ -17,8 +17,8 @@ FONTMETRIC() (Ver 2)<br>
 [[FTIME()]]<br>
 [[FULLPATH()]]<br>
 [[FV()]]<br>
-[[GETAUTOINCVALUE()]]<br>
-[[GETCP()]]<br>
+GETAUTOINCVALUE() (Ver 2)<br>
+GETCP() (Ver 2)<br>
 [[GETDATE()]]<br>
 [[GETDIR()]]<br>
 [[GETENV()]]<br>
