@@ -18,8 +18,8 @@ Under most circumstances, a failed commit can be tried again if the problem is f
 If an ENDTRANSACTION is encountered and the transaction is still open, a COMMIT() will be attempted and if it fails, an error is generated.<br><br>
 
 ### See Also
-[[BEGIN TRANSACTION]] Command
-[[ENDTRANSACTION]] Command
-[[OPEN DATABASE]] Command
-[[ROLLBACK()]] Function
-[[SQL Class]]
+[[BEGIN TRANSACTION]] Command<br>
+[[ENDTRANSACTION]] Command<br>
+[[OPEN DATABASE]] Command<br>
+[[ROLLBACK()]] Function<br>
+[[SQL Class]]<br>
