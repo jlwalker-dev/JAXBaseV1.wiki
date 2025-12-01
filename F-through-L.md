@@ -45,6 +45,7 @@ IDXCOLLATE() (Ver 2)<br>
 [[IIF()]]<br>
 [[INDEXSEEK()]]<br>
 [[INLIST()]]<br>
+[[INKEY()]]<br>
 [[INPUTBOX()]]<br>
 [[INSMODE()]]<br>
 [[INT()]]<br>
