@@ -28,6 +28,5 @@ ERROR() returns the error number and MESSAGE() returns the error text related to
 ERROR() is reset by RETURN or RETRY.<br><br>
 
 ### See Also
-[[ON ERROR]] Command<br>
-[[TRY/CATCH]] Command<br>
+[[TRY/CATCH/FINALLY/ENDTRY]] Command<br>
 [[ERROR Method]]<br>
