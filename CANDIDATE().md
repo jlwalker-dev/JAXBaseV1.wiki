@@ -1,40 +1,31 @@
-CANDIDATE(nIndexNumber [,nWorkArea } cAlias])
+CANDIDATE(nIndexNumber [,nWorkArea } cAlias])<br>
 
 
-Status
-Slated for Version 1.0
+### Status
+Slated for Version 1.0<br><br>
 
-Remarks
-Returns a value of true (.T.) if the index is a candidate index.
-Parameters
-nIndexNumber
-Numeric expression indicating the index to use.  Any index in JAXBase can be marked as candidate indexes.
+### Remarks
+Returns a value of true (.T.) if the index is a candidate index.<br><br>
 
-nWorkArea
-Numeric expression indicating the work area.
+### Parameters
+**nIndexNumber**<br>
+Numeric expression indicating the index to use.  Any index in JAXBase can be marked as candidate indexes.<br>
 
-cAlias
-Character expression indicating the table alias to query.
+**nWorkArea**<br>
+Numeric expression indicating the work area.<br>
 
-
-Example
-* Demonstrate BOF()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+**cAlias**<br>
+Character expression indicating the table alias to query.<br><br>
 
 
-Return Value
-Logical
+### Return Value
+Logical<br><br>
 
-Note
-If workarea and table alias are omitted, the current workarea is used.
+### Note
+If workarea and table alias are omitted, the current workarea is used.<br>
 
-If nIndexNumber is less than 1, an error is generated.  If nIndexNumber goes beyond the scope of open indexes, it will return false (.F.).
+If nIndexNumber is less than 1, an error is generated.  If nIndexNumber goes beyond the scope of open indexes, it will return false (.F.).<br><br>
 
 
-See Also
-INDEX Command
+### See Also
+[[INDEX]] Command<br>
