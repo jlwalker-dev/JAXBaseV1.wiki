@@ -2,7 +2,7 @@ CURREC(nRecNo [, lRecStatus] [, nWorkAreak | cAlias])<br>
 
 
 ### Remarks
-Returns a record object directly from the current record in a JAXBase table.
+Returns a record object directly from the current record in a JAXBase table.<br><br>
 
 ### Parameters
 **nRecNo**<br>
@@ -21,7 +21,7 @@ _RECNO | Integer | Absolute record number
 Numeric expression that indicates which work area to use.<br>
 
 **cAlias**<br>
-Character expression that indicates which alias to use.<br>
+Character expression that indicates which alias to use.<br><br>
 
 ### Example
 >`* Demonstrate CURVAL()`<br>
