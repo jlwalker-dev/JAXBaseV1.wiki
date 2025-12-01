@@ -1,42 +1,43 @@
-BITRSHIFT(nExpression1, nExpression2)
+BITRSHIFT(nExpression1, nExpression2)<br>
 
-Remarks
-Moves the bits in nExpression1 right by nExpression2 positions.
+### Remarks
+Moves the bits in nExpression1 right by nExpression2 positions.<br><br>
 
-Parameters
-nExpression1
-Numeric Expression to alter.
+### Parameters
+**nExpression1**<br>
+Numeric Expression to alter.<br>
 
-nExpression2
-Numeric expression indicating how many bits to move.
-
-
-Example
-* Demonstrate BITLSHIFT()
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
-
-A=255
-B=2			&& 0 is first bit position
-? BITRSHIFT(A,B) 	&& Returns 63
+**nExpression2**<br>
+Numeric expression indicating how many bits to move.<br><br>
 
 
-Return Value
-Numeric
+### Example
+>`* Demonstrate BITLSHIFT()`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+.
+>`A=255`<br>
+>`B=2			&& 0 is first bit position`<br>
+>`? BITRSHIFT(A,B) 	&& Returns 63`<br>
 
-Note
-BITRSHIFT() operations will only support a nNumericExpression2 up to 31
-If either numeric expression is not an integer, it will be converted.
 
-See Also
-BITCLEAR( ) Function
-BITLSHIFT( ) Function
-BITNOT( ) Function
-BITOR( ) Function
-BITRSHIFT( ) Function
-BITSET( ) Function
-BITTEST( ) Function
-BITXOR( ) Function
+### Return Value
+Numeric<br>
+
+### Note
+BITRSHIFT() operations will only support a nNumericExpression2 from 0 to 31<br>
+
+If either numeric expression is not an integer, it will be converted.<br><br>
+
+### See Also
+[[BITCLEAR()]] Function<br>
+[[BITLSHIFT()]] Function<br>
+[[BITNOT()]] Function<br>
+[[BITOR()]] Function<br>
+[[BITRSHIFT()]] Function<br>
+[[BITSET()]] Function<br>
+[[BITTEST()]] Function<br>
+[[BITXOR()]] Function<br>
