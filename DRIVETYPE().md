@@ -1,33 +1,31 @@
-DRIVETYPE(cDevice)
+DRIVETYPE(cDevice)<br>
 
 
-Status
-Slated for Version 0.6
+### Remarks
+Returns the type of the specified device or volume.<br><br>
 
-Remarks
-Returns the type of the specified device or volume.
+### Parameters
+**cDevice**<br>
+In Windows, a device is a drive letter while in Linux, a device has a name that follows the convention sdX (example: sd0) or nvmeXnY (example: nvme0n1).<br><br>
 
-Parameters
-cDevice
-In Windows, a device is a drive letter while in Linux, a device has a name that follows the convention sdX (example: sd0) or nvmeXnY (example: nvme0n1).
+### Example
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+	* Demonstrate 
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
 
-ADRIVES(aDriveList)
-? DRIVETYPE(aDriveList[1])
+	ADRIVES(aDriveList)
+	? DRIVETYPE(aDriveList[1])
 
-Return Value
-Numeric
 
-Note
-The values returned by DRIVETYPE() are:
+### Return Value
+Numeric<br>
+
+### Note
+The values returned by DRIVETYPE() are:<br>
 
 Value | Description
 -- | --
@@ -38,6 +36,7 @@ Value | Description
 5 | Optical drive (CD, DVD, Blu-Ray)
 6 | RAM drive
 
-See Also
-ADRIVES() Function
-JUSTDRIVE() Function
+
+### See Also
+[[ADRIVES()]] Function<br>
+[[JUSTDRIVE()]] Function<br>
