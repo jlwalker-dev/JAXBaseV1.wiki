@@ -55,11 +55,11 @@ IDXCOLLATE() (Ver 2)<br>
 [[ISDIGIT()]]<br>
 [[ISEXCLUSIVE()]]<br>
 [[ISFLOCKED()]]<br>
-[[ISLEADBYTE()]]<br>
+ISLEADBYTE()<br>
 [[ISLOWER()]]<br>
 [[ISNULL()]]<br>
 [[ISODD()]]<br>
-[[ISPEN()]]<br>
+ISPEN()<br>
 [[ISREADONLY()]]<br>
 [[ISRLOCKED()]]<br>
 [[ISUPPER()]]<br>
