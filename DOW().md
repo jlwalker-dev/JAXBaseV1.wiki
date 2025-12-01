@@ -1,18 +1,18 @@
-DOW(dExpression | tExpression [, nFirstDayOfWeek])
+DOW(dExpression | tExpression [, nFirstDayOfWeek])<br>
 
 
-Remarks
-Returns a numeric day-of-the-week value from a Date or DateTime expression
+### Remarks
+Returns a numeric day-of-the-week value from a Date or DateTime expression<br><br>
 
-Parameters
-dExpression
-Date expression used to get the DOW() value
+### Parameters
+**dExpression**<br>
+Date expression used to get the DOW() value<br>
 
-tExpression
-DateTime expression used to get the DOW() value
+**tExpression**<br>
+DateTime expression used to get the DOW() value<br>
 
-nFirstDayOfWeek
-Accepted, but slated for Version 2.  Currently, Sunday is the first day of the week.
+**nFirstDayOfWeek**<br>
+Accepted, but slated for Version 2.  Currently, Sunday is the first day of the week.<br>
 
 Value | Description
 -- | --
@@ -25,27 +25,28 @@ Value | Description
 6 | Friday
 7 | Saturday
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
 
-? DOW(DATE())
-? DOW(DATETIME())
+	* Demonstrate 
+	CLEAR ALL
+	CLOSE ALL
+	SET EXCLUSIVE ON
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+
+	? DOW(DATE())
+	? DOW(DATETIME())
 
 
-Return Value
-Numeric
+### Return Value
+Numeric<br><br>
 
-See Also
-CDOW() Function
-DAY() Function
-DATE() Function
-DATETIME() Function
-SET FDOW Command
-SET FWEEK Command
-WEEK() Function
+### See Also
+[[CDOW()]] Function<br>
+[[DAY()]] Function<br>
+[[DATE()]] Function<br>
+[[DATETIME()]] Function<br>
+[[SET FDOW]] Command<br>
+[[SET FWEEK]] Command<br>
+[[WEEK()]] Function<br>
