@@ -71,15 +71,15 @@ ISPEN()<br>
 [[JUSTFULLPATH()]]<br>
 [[JUSTPATH()]]<br>
 [[JUSTSTEM()]]<br>
-[[KBBUFFER()]]<br>
+KBBUFFER() (Ver 2)<br>
 [[KEY()]]<br>
 [[LASTKEY()]]<br>
 [[LEFT()]]<br>
-[[LEFTC()]]<br>
+LEFTC() (Ver 2)<br>
 [[LEN()]]<br>
-[[LENC()]]<br>
+LENC() (Ver 2)<br>
 [[LIKE()]]<br>
-[[LIKEC()]]<br>
+LIKEC() (Ver 2)<br>
 [[LINENO()]]<br>
 [[LOADPICTURE()]]<br>
 [[LOCK()]]<br>
