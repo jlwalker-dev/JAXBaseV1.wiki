@@ -1,45 +1,41 @@
-EVALUATE(cExpression)
+EVALUATE(cExpression)<br>
 
 
-Status
-Slated for Version 0.6
+### Remarks
+Evaluates a character expression.<br><br>
 
-Remarks
-Evaluates a character expression.
+### Parameters
+**cExpression**<br>
+Character expression representing an eExpression.<br><br>
 
-Parameters
-cExpression
-Character expression representing an eExpression.
+### Example
+>`* Demonstrate EVALUATE()`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+>
+>`A="2+3"`<br>
+>`? EVALUATE(A)	&& Returns 5`<br>
+>
+>`A="2>3"`<br>
+>`? EVALUATE(A)	&& Returns .F.`<br>
+>
+>`B=7`<br>
+>`A="B+2"`<br>
+>`? EVALUATE(A)	&& Returns 9`<br>
 
-Example
-* Demonstrate EVALUATE()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Return Value
+JAXBase data type or object<br><br>
 
-A="2+3"
-? EVALUATE(A)	&& Returns 5
+### Note
+cExpression must represent a valid JAXBase expression or an error will be generated.<br>
 
-A="2>3"
-? EVALUATE(A)	&& Returns .F.
+Maximum cExpression length is 255 characters.<br>
 
-B=7
-A="B+2"
-? EVALUATE(A)	&& Returns 9
+EVALUATE() is usually faster than macro substitution, so use it whenever possible.<br><br>
 
-Return Value
-JAXBase data type or object
-
-Note
-cExpression must represent a valid JAXBase expression or an error will be generated.
-
-Maximum cExpression length is 255 characters.
-
-EVALUATE() is usually faster than macro substitution, so use it whenever possible.
-
-See Also
-TYPE() Function
-VARTYPE() Function
+### See Also
+[[TYPE()]] Function<br>
+[[VARTYPE()]] Function<br>
