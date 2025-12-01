@@ -1,41 +1,41 @@
-DTOS(dExpression | tExpression)
+DTOS(dExpression | tExpression)<br>
 
 
-Remarks
-Returns a date as a string of numbers in year month date format.
+### Remarks
+Returns a date as a string of numbers in year month date format.<br><br>
 
-Parameters
-dExpression
-Date expression used to create the return value.
+### Parameters
+**dExpression**<br>
+Date expression used to create the return value.<br><br>
 
-tExpression
-DateTime expression used to create the return value.
+**tExpression**<br>
+DateTime expression used to create the return value.<br><br>
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
 
-? DTOS(DATE())	&& Returns date portion
-? DTOS(DATETIME())	&& Returns date portion
+	* Demonstrate DTOS()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+
+	? DTOS(DATE())	&& Returns date portion
+	? DTOS(DATETIME())	&& Returns date portion
 
 
-Return Value
-Character
+### Return Value
+Character<br><br>
 
-Note
-This function is useful for indexing Date or DateTime fields.
+### Note
+This function is useful for indexing Date or DateTime fields.<br>
 
-The format of the returned string is yyyymmdd and is not affected by the SET CENTURY setting.
+The format of the returned string is yyyymmdd and is not affected by the SET CENTURY setting.<br><br>
 
-See Also
-DATE() Function
-DYM() Function
-DATETIME() Function
-CTOD() Function
-DTOC() Function
-DTOT() Function
+### See Also
+[[DATE()]] Function<br>
+[[DYM()]] Function<br>
+[[DATETIME()]] Function<br>
+[[CTOD()]] Function<br>
+[[DTOC()]] Function<br>
+[[DTOT()]] Function<br>
