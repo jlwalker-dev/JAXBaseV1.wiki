@@ -1,47 +1,49 @@
-DBF([nWorkArea | cAlias])
+DBF([nWorkArea | cAlias])<br>
 
-Remarks
-Returns the name of a table open in a specified work area or opened with the specified alias.
+### Remarks
+Returns the name of a table open in a specified work area or opened with the specified alias.<br><br>
 
-Parameters
-nWorkArea
-Numeric expression indicating the work area to check.
+### Parameters
+**nWorkArea**<br>
+Numeric expression indicating the work area to check.<br>
 
-cTableAlias
-Character expression indicating the alias of the table to check.
+**cTableAlias**<br>
+Character expression indicating the alias of the table to check.<br><br>
 
-Example
-* Interrogate the JAXCorp database that you installed
-* onto your MySQL or SQL Server database server using
-* the CreateDSNFile program in the TOOLS folder.
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
+>`* Interrogate the JAXCorp database that you installed`<br>
+>`* onto your MySQL or SQL Server database server using`<br>
+>`* the CreateDSNFile program in the TOOLS folder.`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+>
+>`SET NAMING TO LOWER`<br>
+>`cConnect=DECRYPT(FILETOSTR(_JAXFolder+"\tools\dsn\JAXCorp.dsnx"))`<br>
+>`OPEN DATABASE USING cConnect`<br>
+>`SELECT 1`<br>
+>`SELECT * FROM CUSTOMERS INTO CURSOR Cust`<br>
+>
+>`SELECT 15`<br>
+>`USE (_JAXFolder+"data\counties")
+>
+>`? DBF("cust")	&& Returns jaxcorp!customers`<br>
+>`? DBF(1)	&& Returns counties`<br>
 
-SET NAMING TO LOWER
-cConnect=DECRYPT(FILETOSTR(_JAXFolder+"\tools\dsn\JAXCorp.dsnx"))
-OPEN DATABASE USING cConnect
-SELECT 1
-SELECT * FROM CUSTOMERS INTO CURSOR Cust
+<br>
 
-SELECT 15
-USE (_JAXFolder+"data\counties")
+### Return Value
+Character<br><br>
 
-? DBF("cust")	&& Returns jaxcorp!customers
-? DBF(1)	&& Returns counties
+### Note
+If no parameter is given, the current work area is assumed.<br>
 
-Return Value
-Character
+If no table is open in the specified work area, an empty string is returned.<br><br>
 
-Note
-If no parameter is given, the current work area is assumed.
-
-If no table is open in the specified work area, an empty string is returned.
-
-See Also
-FIELD( ) Function
-NDX( ) Function
-SET FULLPATH Command
-USE Command
+### See Also
+[[FIELD()]] Function<br>
+[[NDX()]] Function<br>
+[[SET FULLPATH]] Command<br>
+[[USE]] Command<br>
