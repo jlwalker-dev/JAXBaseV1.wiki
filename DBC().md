@@ -1,37 +1,43 @@
-DBC()
+DBC(nWorkArea|cAlias)<br>
 
 
-Remarks
-Returns the name of the current database.
+### Remarks
+Returns the name of the current database.<br><br>
 
-Example
-* Interrogate the JAXCorp database that you installed
-* onto your MySQL or SQL Server database server using
-* the CreateDSNFile program in the TOOLS folder.
-CLEAR ALL
-CLOSE ALL
-CLEAR
+### Parameters
+**nWorkArea|cAlias**
+Expression indicating the work area or alias to interrogate.<br><br>
 
-SET NAMING TO LOWER
-cConnect=DECRYPT(FILETOSTR(_JAXFolder+"\tools\dsn\JAXCorp.dsnx"))
-OPEN DATABASE JAXCorp USING cConnect
+### Example
+>`* Interrogate the JAXCorp database that you installed`<br>
+>`* onto your MySQL or SQL Server database server using`<br>
+>`* the CreateDSNFile program in the TOOLS folder.`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`CLEAR`<br>
+>
+>`SET NAMING TO LOWER`<br>
+>`cConnect=DECRYPT(FILETOSTR(_JAXFolder+"\tools\dsn\JAXCorp.dsnx"))`<br>
+>`OPEN DATABASE JAXCorp USING cConnect`<br>
+>
+>`? DBC()	&& Returns JAXCORP`<br>
+>`CLOSE DATABASE`<br>
+>`? DBC()	&& Return the empty string`<br>
 
-? DBC()	&& Returns JAXCORP
-CLOSE DATABASE
-? DBC()	&& Return the empty string
 
+### Return Value
+Character<br><br>
 
-Return Value
-Character
+### Note
+DBC() returns an empty string if there is no current controlling database.<br>
 
-Note
-DBC() returns an empty string if there is no current database.
+Use SET DATABASE to specify the current controlling database.<br>
 
-Use SET DATABASE to specify the current database.
+If no parameter is provided, DBC() will only return the current controlling database.  Otherwise, if a result set in the specified work area or alias came from a SQL backend, DBC will return that database only if it is still open.  You can use zero (0) to specify the current work area.<br><br>
 
-See Also
-CREATE DATABASE
-CLOSE DATABASE
-OPEN DATABASE
-SET DATABASE
-SQL Class
+### See Also
+[[CREATE DATABASE]] Command<br>
+[[CLOSE DATABASE]] Command<br>
+[[OPEN DATABASE]] Command<br>
+[[SET DATABASE]] Command<br>
+[[SQL Class]]<br>
