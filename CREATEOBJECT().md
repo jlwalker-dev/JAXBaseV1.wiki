@@ -1,38 +1,38 @@
+CREATEOBJECT(cClassName [,eParameter1, eParameter2, ...])<br>
 
-Remarks
-Creates an object from a built in or user defined class definition.
+### Remarks
+Creates an object from a built in or user defined class definition.<br><br>
 
-Parameters
-cClassName
-Name of the built in JAXBase class or a user defined class.
+### Parameters
+**cClassName**<br>
+Name of the built-in JAXBase class or a user defined class.<br>
 
-eParametersArray
-A two-dimensional array with the first column holding the property name and the second column holding the value to place into the property.  
+**eParametersArray**<br>
+A two-dimensional array with the first column holding the property name and the second column holding the value to place into the property.  <br><br>
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
+>`* Demonstrate CREATEOBJECT()`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET EXCLUSIVE ON`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+>
+>`aForm=CREATEOBJECT("FORM")`<br>
+>`? aForm.Name		&& Displays FORM1`<br>
 
-aForm=CREATEOBJECT("FORM")
-? aForm.Name		&& Displays FORM1
+### Return Value
+Class Object<br><br>
 
+### Note
+Properties names in the array that do not exist will attempt to be added to the class.  If a property cannot be added or updated, an error will be generated.<br>
 
-Return Value
-Class Object
+The value of empty string will default to the empty value of that property.<br><br>
 
-Note
-Properties names in the array that do not exist will attempt to be added to the class.  If a property cannot be added or updated, an error will be generated.
-
-The value of empty string will default to the empty value of that property.
-
-See Also
-DEFINE CLASS Command
-GETOBJECT( ) Function
-NEWOBJECT( ) Function
-RELEASE Command
-SET CLASSLIB Command
+### See Also
+[[DEFINE CLASS]] Command<br>
+[[GETOBJECT()]] Function<br>
+[[NEWOBJECT()]] Function<br>
+[[RELEASE]] Command<br>
+[[SET CLASSLIB]] Command<br>
