@@ -1,43 +1,43 @@
-DELETED([nWorkArea | cAlias])
+DELETED([nWorkArea | cAlias])<br>
 
 
-Remarks
-Returns whether the current record is deleted.
+### Remarks<br>
+Returns whether the current record is deleted.<br><br>
 
-Parameters
-nWorkArea
-Numeric expression indicating the work area to check.
+### Parameters
+**nWorkArea**<br>
+Numeric expression indicating the work area to check.<br>
 
-cTableAlias
-Character expression indicating the alias of the table to check.
+**cTableAlias**
+Character expression indicating the alias of the table to check.<br><br>
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
+>`* Demonstrate DELETED()`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET EXCLUSIVE ON`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+>
+>`USE (_JAXFolder+"data\counties")`<br>
+>`GOTO TOP`<br>
+>`DELETE`<br>
+>`? DELETED()	&& Returns .T.`<br>
+>`RECALL`<br>
+>`? DELETED()	&& Returns .F.`<br>
 
-USE (_JAXFolder+"data\counties")
-GOTO TOP
-DELETE
-? DELETED()	&& Returns .T.
-RECALL
-? DELETED()	&& Returns .F.
 
+### Return Value
+Logical<br>
 
-Return Value
-Logical
+### Note
+Only local tables and cursors from tables or SQL tables can be queried with DELETED().<br>
 
-Note
-Only local tables and cursors from tables or SQL tables can be queried with DELETED().
+DELETED() returns a value of True (.T.) if the current record is marked for deletion.<br><br>
 
-DELETED() returns a value of True (.T.) if the current record is marked for deletion.
-
-See Also
-DELETE Command
-PACK Command
-RECALL Command
-SET DELETED Command
+### See Also
+[[DELETE]] Command<br>
+[[PACK]] Command<br>
+[[RECALL]] Command<br>
+[[SET DELETED]] Command<br>
