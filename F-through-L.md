@@ -34,7 +34,7 @@ GETNEXTMODIFIED() (Ver 2)<br>
 [[GETTIME()]]<br>
 [[GETWORDCOUNT()]]<br>
 [[GETWORDNUM()]]<br>
-[[GETCURSORADAPTER()]]<br>
+GETCURSORADAPTER() (Ver 2)<br>
 [[GOMONTH()]]<br>
 [[GUID()]]<br>
 [[HEADER()]]<br>
