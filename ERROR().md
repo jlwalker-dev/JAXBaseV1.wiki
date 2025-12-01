@@ -1,34 +1,33 @@
-ERROR()
+ERROR()<br>
 
 
-Remarks
-Returns the last program error captured by JAXBase.  An ON ERROR, TRY…CATCH, or Error method must be active to be able to use the ERROR() function.
+### Remarks
+Returns the last program error captured by JAXBase.  An ON ERROR, TRY…CATCH, or Error method must be active to be able to use the ERROR() function.<br>
 
-Example
-* Demonstrate ERROR()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
+>`* Demonstrate ERROR()`<br>
+>`CLEAR ALL`<br>
+>`CLOSE ALL`<br>
+>`SET CONSOLE ON`<br>
+>`ACTIVATE CONSOLE`<br>
+>`CLEAR`<br>
+>
+>`TRY`<br>
+>`	ERROR 10`<br>
+>`CATCH`<br>
+>`	? ERROR()`<br>
+>`ENDTRY`<br>
 
-TRY
-	ERROR 10
-CATCH
-	? ERROR()
-ENDTRY
 
+### Return Value
+Numeric<br>
 
-Return Value
-Numeric
+### Note
+ERROR() returns the error number and MESSAGE() returns the error text related to the error.<br>
 
-Note
-ERROR() returns the error number and MESSAGE() returns the error text related to the error.
+ERROR() is reset by RETURN or RETRY.<br><br>
 
-ERROR() is reset by RETURN or RETRY.
-
-See Also
-ON ERROR Command
-TRY/CATCH Command
-ERROR Method
+### See Also
+[[ON ERROR]] Command<br>
+[[TRY/CATCH]] Command<br>
+[[ERROR Method]]<br>
