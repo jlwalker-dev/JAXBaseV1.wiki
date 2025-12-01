@@ -41,7 +41,7 @@ GETCURSORADAPTER() (Ver 2)<br>
 [[HEXTOINT()]]<br>
 [[HOUR()]]<br>
 [[ICASE()]]<br>
-[[IDXCOLLATE()]]<br>
+IDXCOLLATE() (Ver 2)<br>
 [[IIF()]]<br>
 [[INDEXSEEK()]]<br>
 [[INLIST()]]<br>
