@@ -84,6 +84,6 @@ ISPEN()<br>
 [[LOADPICTURE()]]<br>
 [[LOCK()]]<br>
 [[LOG()]]<br>
-[[LOG()]]<br>
+[[LOG10()]]<br>
 [[LOWER()]]<br>
 [[LTRIM()]]<br>
