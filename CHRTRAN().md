@@ -22,8 +22,8 @@ Character expression containing the characters that will replace the cSearchExpr
 >`ACTIVATE CONSOLE`<br>
 >`CLEAR`<br>
 >
->`? CHRTRAN("Moby Dick","oi","0!") 		&& Displays M0by D!ck
->`? CHRTRAN(">   PASSWORD   <"," AO","")	&& Displays >PSSWRD<
+>`? CHRTRAN("Moby Dick","oi","0!") 		&& Displays M0by D!ck`<br>
+>`? CHRTRAN(">   PASSWORD   <"," AO","")	&& Displays >PSSWRD<`<br>
 
 
 ### Return Value
