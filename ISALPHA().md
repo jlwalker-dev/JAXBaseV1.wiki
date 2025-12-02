@@ -1,36 +1,36 @@
-ISALPHA(cExpression [,lAll])
+ISALPHA(cExpression [,lAll])<br>
 
 
 
-Remarks
-Returns a logical true (.T.) if the specified character(s) are between A and Z.
+### Remarks
+Returns a logical true (.T.) if the specified character(s) are between A and Z.<br><br>
 
-Parameters
-cExpression
-Character expression to check.
+### Parameters
+**cExpression**<br>
+Character expression to check.<br>
 
-lAll
-If false (.F.) or omitted, check the first character, otherwise check all characters.
+**lAll**<br>
+If false (.F.) or omitted, check the first character, otherwise check all characters.<br><br>
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
 
-? ISALPHA("A")		&& Returns .T.
-? ISALPHA("ALPHA3",.T.)	&& Returns .F.
+	* Demonstrate 
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? ISALPHA("A")		&& Returns .T.
+	? ISALPHA("ALPHA3",.T.)	&& Returns .F.
 
 
-Return Value
-Logical
+### Return Value
+Logical<br><br>
 
-Note
-Setting lAll to true (.T.) will force ISALPHA() to check all characters in the expression.  Each character checked must be a letter between A and Z (case insensitive).
+### Note
+Setting lAll to true (.T.) will force ISALPHA() to check all characters in the expression.  Each character checked must be a letter between A and Z (case-insensitive).<br><br>
 
-See Also
-ISBLANK()
-ISDIGIT()
+### See Also
+[[ISBLANK()]] Function<br>
+[[ISDIGIT()]] Function<br>
