@@ -1,17 +1,17 @@
-MONTH(dExpression | tExpression)
+MONTH(dExpression | tExpression)<br>
 
 
-Remarks
-Returns the month number from a Date or DateTime expression.
+### Remarks
+Returns the month number from a Date or DateTime expression.<br><br>
 
-Parameters
-dExpression
-Date expression used to extract the month.
+### Parameters
+**dExpression**<br>
+Date expression used to extract the month.<br>
 
-tExpression
-DateTime expression used to extract the month.
+**tExpression**<br>
+DateTime expression used to extract the month.<br><br>
 
-Example
+### Example
 
 	* Demonstrate MONTH()
 	CLEAR ALL
@@ -26,14 +26,14 @@ Example
 	? MONTH({2023/7/1})
 
 
-Return Value
-Numeric
+### Return Value
+Numeric<br><br>
 
-Note
-MONTH() returns a number between 1 and 12 with January is month 1 and December is the 12th month.
+### Note
+MONTH() returns a number between 1 and 12 with January is month 1 and December is the 12th month.<br><br>
 
-See Also
-CMONTH() Function
-DAY() Function
-QUARTER() Function
-YEAR() Function
+### See Also
+[[CMONTH()]] Function<br>
+[[DAY()]] Function<br>
+[[QUARTER()]] Function<br>
+[[YEAR()]] Function<br>
