@@ -1,33 +1,34 @@
-REPLICATE(cExpression, nTimes)
+REPLICATE(cExpression, nTimes)<br>
 
 
-Remarks
-Returns a string of specified characters repeated a specified number of times.
+### Remarks
+Returns a string of specified characters repeated a specified number of times.<br><br>
 
-Parameters
-cExpression
-Character expression containing one or more characters.
+### Parameters
+**cExpression**<br>
+Character expression containing one or more characters.<br>
 
-nTimes
-Numeric expression containing the number of times to repeat cExpression.
+**nTimes**<br>
+Numeric expression containing the number of times to repeat cExpression.<br><br>
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
 
-? REPLICATE("+====",10)
+	* Demonstrate REPLICATE()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? REPLICATE("+====",10)
 
 
-Return Value
-Character
+### Return Value
+Character<br><br>
 
-Note
-The maximum length of the resulting character string is limited to available memory.
+### Note
+The maximum length of the resulting character string is limited to available memory.<br><br>
 
-See Also
-SPACE() Function
-CLEAR Commands
+### See Also
+[[SPACE()]] Function<br>
+[[CLEAR]] Commands<br>
