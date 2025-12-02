@@ -33,6 +33,6 @@ Numeric<br>
 FV() assumes on-time payments earning compound interest providing the ability to create an investment plan.<br><br>
 
 ### See Also
-[[CALCUALTE]] Command<br>
+[[CALCULATE]] Command<br>
 [[FV()]] Function<br>
 [[PV()]] Function<br>
