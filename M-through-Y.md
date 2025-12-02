@@ -37,14 +37,14 @@ OLDVAL() (Ver 2)<br>
 [[QUARTER()]]<br>
 [[RAND()]]<br>
 [[RAT()]]<br>
-[[RATC()]]<br>
+RATC() (Ver 2)<br>
 [[RATLINE()]]<br>
 [[RECCOUNT()]]<br>
 [[RECNO()]]<br>
-[[RELATION()]]<br>
+RELATION() (Ver 2)<br>
 [[REMOVEPROPERTY()]]<br>
 [[REPLICATE()]]<br>
-[[REQUERY()]]<br>
+REQUERY() (Ver 2)<br>
 [[RGB()]]<br>
 [[RIGHT()]]<br>
 RIGHTC() (Ver 2)<br>
