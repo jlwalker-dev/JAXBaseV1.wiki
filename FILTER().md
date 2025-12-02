@@ -1,41 +1,37 @@
-FILTER(nWorkArea | cAlias)
+FILTER(nWorkArea | cAlias)<br>
+
+### Remarks
+Returns the current filter to the specified work area or alias.<br><br>
+
+### Parameters
+**nWorkArea**<br>
+Numeric expression indicating the work area to check.<br>
+
+**cTableAlias**<br>
+Character expression indicating the alias of the table to check.<br><br>
+
+### Example
+
+	* Demonstrate FILTER()
+	CLEAR ALL
+	CLOSE ALL
+	SET EXCLUSIVE ON
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	USE (_JAXFolder+"data\counties.dbf")
+	SET FILTER TO State="WI"
+	? FILTER()
+	COUNT TO A
+	? RECCOUNT(), A
 
 
-Status
-Slated for Version 0.8
+### Return Value
+Character<br><br>
 
-Remarks
-Returns the current filter to the specified work area or alias.
+### Note
+If an alias is given and it does not exist, an error is generated.  If a work area is given or the parameter omitted, and there is no open table, then an empty character string is returned.<br><br>
 
-Parameters
-nWorkArea
-Numeric expression indicating the work area to check.
-
-cTableAlias
-Character expression indicating the alias of the table to check.
-
-Example
-* Demonstrate FILTER()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
-
-USE (_JAXFolder+"data\counties.dbf")
-SET FILTER TO State="WI"
-? FILTER()
-COUNT TO A
-? RECCOUNT(), A
-
-
-Return Value
-Character
-
-Note
-If an alias is given and it does not exist, an error is generated.  If a work area is given or the parameter omitted, and there is no open table, then an empty character string is returned.
-
-See Also
-SET FILTER Command
-Filter Property
+### See Also
+[[SET FILTER]] Command<br>
