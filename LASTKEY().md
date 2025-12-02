@@ -1,31 +1,28 @@
-LASTKEY()
+LASTKEY()<br>
 
 
-Status
-Slated for Version 1.0
+### Remarks
+Returns an integer expression corresponding to the last key pressed.<br><br>
 
-Remarks
-Returns an integer expression corresponding to the last key pressed.
+### Example
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
-
-? "Press a key"
-? INKEY(0), LASTKEY()
+* Demonstrate  LASTKEY()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? "Press a key"
+	? INKEY(0), LASTKEY()
 
 
-Return Value
-Numeric
+### ### Return Value
+Numeric<br>
 
-Note
-The values returned by LASTKEY() are identical to the values returned by INKEY().
+### Note
+The values returned by LASTKEY() are identical to the values returned by INKEY().<br><br>
 
-See Also
-INKEY() Function
-READKEY() Function
+### See Also
+[[INKEY()]] Function<br>
+[[READKEY()]] Function<br>
