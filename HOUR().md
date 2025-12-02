@@ -1,40 +1,40 @@
-HOUR(dExpression | tExpression)
+HOUR(dExpression | tExpression)<br>
 
 
+### Remarks
+Returns the hour from a DateTime expression.<br><br>
 
-Remarks
-Returns the hour from a DateTime expression.
+### Parameters
+**dExpression**<br>
+Expression holding a Date value.<br>
 
-Parameters
-dExpression
-Expression holding a Date value.
+**tExpression**<br>
+Expression holding a DateTime value.<br><br>
 
-tExpression
-Expression holding a DateTime value.
+### Example
 
-Example
-* Demonstrate HOUR()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
-
-? HOUR(DATETIME())
+	* Demonstrate HOUR()
+	CLEAR ALL
+	CLOSE ALL
+	SET EXCLUSIVE ON
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? HOUR(DATETIME())
 
 
-Return Value
-Numeric
+### Return Value
+Numeric### 
 
-Note
-If dExpression is provided, HOUR() always returns 0.
+### Note
+If dExpression is provided, HOUR() always returns 0.<br>
 
-The return value is always based on the 24 hour clock.
+The return value is always based on the 24-hour clock.<br><br>
 
-See Also
-DATE()
-DATETIME()
-GETDATE()
-GETTIME()
-TIME()
+### See Also
+[[DATE()]] Function<br>
+[[DATETIME()]] Function<br>
+[[GETDATE()]] Function<br>
+[[GETTIME()]] Function<br>
+[[TIME()]] Function<br>
