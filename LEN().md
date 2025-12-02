@@ -1,37 +1,37 @@
-LEN(cExpression)
+LEN(cExpression)<br>
 
 
-Remarks
-Returns the number of characters in a character expression.
+### Remarks
+Returns the number of characters in a character expression.<br><br>
 
-Parameters
-cExpression
-Character expression used to return the number of characters.
+### Parameters
+**cExpression**<br>
+Character expression used to return the number of characters.<br><br>
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
 
-? LEN("ABC")
-? LEN("  Abcdefg  ")
+	* Demonstrate LEN()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? LEN("ABC")
+	? LEN("  Abcdefg  ")
 
-Return Value
-Character
+### Return Value
+Character<br>
 
-See Also
-AT()
-ATC() Function
-ATCLINE() Function
-ATLine() Function
-LEFT() Function
-LTRIM() Function
-RAT() Function
-RATLINE() Function
-RIGHT() Function
-RTRIM() Function
-SUBSTR() Function
+### See Also
+[[AT()]] Command<br>
+[[ATC()]] Function<br>
+[[ATCLINE()]] Function<br>
+[[ATLine()]] Function<br>
+[[LEFT()]] Function<br>
+[[LTRIM()]] Function<br>
+[[RAT()]] Function<br>
+[[RATLINE()]] Function<br>
+[[RIGHT()]] Function<br>
+[[RTRIM()]] Function<br>
+[[SUBSTR()]] Function<br>
