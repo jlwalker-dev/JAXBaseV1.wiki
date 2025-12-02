@@ -1,18 +1,15 @@
-INKEY([nSeconds] [,cHideCursor])
+INKEY([nSeconds] [,cHideCursor])<br>
 
 
-Status
-Slated for Version 1.0
+### Remarks
+Returns a numeric value corresponding to the first key press or mouse.<br><br>
 
-Remarks
-Returns a numeric value corresponding to the first key press or mouse.
+### Parameters
+**nSeconds**<br>
+Specifies the number of seconds to wait for a keystroke.  <br>
 
-Parameters
-nSeconds
-Specifies the number of seconds to wait for a keystroke.  
-
-cHideCursor
-Shows or hides the cursor or performs other tasks based on the following.
+### cHideCursor<br>
+Shows or hides the cursor or performs other tasks based on the following.<br>
 
 cHideCursor | Description
 -- | --
@@ -21,24 +18,26 @@ H | Hide cursor
 M | Check for a mouse click
 E | Expand the keyboard macro if assigned.  Read the entire macro using successive   INKEYS with cHideCursor containing E.
 
-Example
-* Demonstrate INKEY()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+<br>
 
-? "Press a key"
-? "Key pressed =",INKEY(0)
+### Example
+
+	* Demonstrate INKEY()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? "Press a key"
+	? "Key pressed =",INKEY(0)
 
 
-Return Value
-Numeric
+### Return Value
+Numeric<br>
 
-Note
-If you do not specify a value for nSeconds, INKEY() immediately returns a value for a keystroke.  If nSeconds is 0, INKEY() waits indefinitely for a keystroke.
+### Note
+If you do not specify a value for nSeconds, INKEY() immediately returns a value for a keystroke.  If nSeconds is 0, INKEY() waits indefinitely for a keystroke.<br>
 
  
 INKEY Values
@@ -121,9 +120,11 @@ SPACEBAR | 32 | 32 | 32 | 57
 . or > | 46 | 62 |   | 52
 / or ? | 47 | 63 |   | 53
 
-See Also
-KEYBOARD Command
-KeyPress Event
-LASTKEY()
-ON KEY LABEL Command
-SET TYPEAHEAD Command
+<br>
+
+### See Also
+[[KEYBOARD]] Command<br>
+[[KeyPress Event]]<br>
+[[LASTKEY()]] Function<br>
+[[ON KEY LABEL]] Command<br>
+[[SET TYPEAHEAD]] Command<br>
