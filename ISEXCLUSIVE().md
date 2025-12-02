@@ -1,40 +1,38 @@
-ISEXCLUSIVE([nWorkArea | cAlias])
+ISEXCLUSIVE([nWorkArea | cAlias])<br>
 
 
-Status
-Slated for Version 0.8
+### Remarks
+Returns a logical true (.T.) if the table is opened in exclusive mode.<br>
 
-Remarks
-Returns a logical true (.T.) if the table is opened in exclusive mode.
+### Parameters
+**nWorkArea**<br>
+Numeric expression indicating the work area to check.<br>
 
-Parameters
-nWorkArea
-Numeric expression indicating the work area to check.
+**cTableAlias**<br>
+Character expression indicating the alias of the table to check.<br><br>
 
-cTableAlias
-Character expression indicating the alias of the table to check.
+### Example
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+	* Demonstrate ISEXCLUSIVE()
+	CLEAR ALL
+	CLOSE ALL
+	SET EXCLUSIVE OFF
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
 
-USE (_JAXFolder+"data\counties") EXLUSIVE
-? ISEXCLUSIVE()
+	USE (_JAXFolder+"data\counties") EXLUSIVE
+	? ISEXCLUSIVE()
 
 
-Return Value
-Logical
+### Return Value
+Logical<br>
 
-Note
-A table must be opened using the EXCLUSIVE keyword or while SET EXCLUSIVE is set ON.
+### Note
+A table must be opened using the EXCLUSIVE keyword or while SET EXCLUSIVE is set ON.<br>
 
-Cursors, by their nature, are always opened in EXCLUSIVE mode and ISEXCLUSIVE() will always return a true (.T.) for a cursor.
+Cursors, by their nature, are always opened in EXCLUSIVE mode and ISEXCLUSIVE() will always return a true (.T.) for a cursor.<br><br>
 
-See Also
-SET EXCLUSIVE Command
-USE Command
+### See Also
+[[SET EXCLUSIVE]] Command<br>
+[[USE]] Command<br>
