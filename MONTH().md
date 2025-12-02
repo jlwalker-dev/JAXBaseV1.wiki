@@ -1,9 +1,6 @@
 MONTH(dExpression | tExpression)
 
 
-Status
-Slated for Version 0.6
-
 Remarks
 Returns the month number from a Date or DateTime expression.
 
@@ -15,18 +12,18 @@ tExpression
 DateTime expression used to extract the month.
 
 Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-SET STRICTDATE TO 0
-SET DATE TO AMERICAN
-ACTIVATE CONSOLE
-CLEAR
 
-? MONTH({12/14/2025)}
-? MONTH({2023/7/1})
+	* Demonstrate MONTH()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	SET STRICTDATE TO 0
+	SET DATE TO AMERICAN
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? MONTH({12/14/2025)}
+	? MONTH({2023/7/1})
 
 
 Return Value
