@@ -27,7 +27,7 @@ Date value to get the MINUTE() value<br><br>
 Numeric<br><br>
 
 ### Note
-The minute value of a Date value is always 0.<br><br>
+The minute result of a Date value is always 0.<br><br>
 
 ### See Also
 [[CTOT()]] Function<br>
