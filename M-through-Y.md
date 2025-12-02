@@ -10,6 +10,7 @@
 [[MLINE()]]<br>
 [[MOD()]]<br>
 [[MONTH()]]<br>
+[[NAMING()]]<br>
 [[NDX()]]<br>
 [[NORMALIZE()]]<br>
 [[NUMLOCK()]]<br>
