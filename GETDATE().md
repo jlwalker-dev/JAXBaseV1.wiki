@@ -2,7 +2,7 @@ GETDATE([lDateOnly, [dExpression | tExpression]])<br>
 
 
 ### Remarks
-Opens the Date/Time dialog and return a Dates or DateTime value based lDateOnly setting.<br><br>
+Opens the Date/Time dialog and return a Date or DateTime value based lDateOnly setting.<br><br>
 
 ### Parameters
 **lDateOnly**<br>
