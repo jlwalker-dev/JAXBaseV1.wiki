@@ -1,9 +1,6 @@
 ISRLCOCKED(nRecord [,nWorkArea | cAlias])
 
 
-Status
-Slated for Version 0.8
-
 Remarks
 Returns a true (.T.) value if the record is locked, otherwise returns false (.F.).
 
@@ -18,19 +15,20 @@ cAlias
 Character expression indicating the alias of the table to check.
 
 Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
 
-USE (_JAXFolder+"data\counties") EXLUSIVE
-
-IF RLOCK()
-? ISRLOCKED()
-ENDIF
+	* Demonstrate ISRLOCKED()
+	CLEAR ALL
+	CLOSE ALL
+	SET EXCLUSIVE ON
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	USE (_JAXFolder+"data\counties") EXLUSIVE
+	
+	IF RLOCK()
+		? ISRLOCKED()
+	ENDIF
 
 
 Return Value
