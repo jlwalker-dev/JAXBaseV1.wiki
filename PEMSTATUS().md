@@ -1,24 +1,21 @@
-PEMSTATUS(oObject, cName)
+PEMSTATUS(oObject, cName)<br>
 
 
-Status
-Slated for Version 2.0
+### Remarks
+Returns information on a property, event, or method in an object.<br><br>
 
-Remarks
-Returns information on a property, event, or method in an object.
+### Parameters
+**cObject**<br>
+Object to use.<br>
 
-Parameters
-cObject
-Object to use.
+**cName**<br>
+Character expression containing the name of the property, event, or method on which to get information.<br>
 
-cName
-Character expression containing the name of the property, event, or method on which to get information.
+### Return Value
+Object<br>
 
-Return Value
-Object
-
-Note
-PEMSTATUS returns an object with the following properties.
+### Note
+PEMSTATUS returns an object with the following properties.<br>
 
 Property | Data   Type | Description
 -- | -- | --
@@ -29,4 +26,6 @@ Protected | Logical | Returns true (.T.) if protected
 ReadOnly | Logical | Returns true (.T.) if read-only
 Type | Character | Returns "P", "E", "M"   indicating if a property, event, or method
 UserDefined | Logical | Returns true (.T.) if user-defined
+
+<br>
 
