@@ -1,40 +1,41 @@
-JUSTFNAME(cExpression)
+JUSTFNAME(cExpression)]] Function<br>
 
 
-Remarks
+### Remarks
+Returns the file stem and extension in the format _fname.ext_<br>
+
+### Parameters
+**cExpression**<br>
+Character expression with drive-path-file information.<br><br>
+
+### Example
+
+	* Demonstrate JUSTFNAME()
+	CLEAR ALL
+	CLOSE ALL
+	SET EXCLUSIVE ON
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	SET NAMING TO LOWER
+	? JUSTFNAME("FILE.TXT")			&& Returns "file.txt"
+	? JUSTFNAME("MyObj.property)		&& Returns "myobj.property"
+	? JUSTFNAME("c:\TEMP.TEST\Test.jpg")	&& Returns "test.jpg"
 
 
-Parameters
-cExpression
-Character expression with drive-path-file information.
+### Return Value
+Character<br><br>
 
-Example
-* Demonstrate JUSTFNAME()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Note
+File name validation is not performed.  JUSTFNAME simply strips a file name from the expression and returns it.  If none is found, an empty string is returned.<br>
 
-SET NAMING TO LOWER
-? JUSTFNAME("FILE.TXT")			&& Returns "file.txt"
-? JUSTFNAME("MyObj.property)		&& Returns "myobj.property"
-? JUSTFNAME("c:\TEMP.TEST\Test.jpg")	&& Returns "test.jpg"
+SET NAMING TO affects JUSTFNAME.<br><br>
 
-
-Return Value
-Character
-
-Note
-File name validation is not performed.  JUSTFNAME simply strips a file name from the expression and returns it.  If none is found, an empty string is returned.
-
-SET NAMING TO affects JUSTFNAME.
-
-See Also
-JUSTDRIVE()
-JUSTEXT()
-JUSTFULLPATH()
-JUSTPATH()
-JUSTSTEM()
-SET NAMING Command
+### See Also
+[[JUSTDRIVE()]] Function<br>
+[[JUSTEXT()]] Function<br>
+[[JUSTFULLPATH()]] Function<br>
+[[JUSTPATH()]] Function<br>
+[[JUSTSTEM()]] Function<br>
+[[SET NAMING]] Command
