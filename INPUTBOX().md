@@ -46,7 +46,7 @@ If the cInputPrompt is longer than 64 characters, it will be trimmed.<br>
 
 ### See Also
 [[GETDATE()]] Function<br>
-[[GETDIRECTORY()]] Function<br>
+[[GETDIR()]] Function<br>
 [[GETFILE()]] Function<br>
 [[GETTIME()]] Function<br>
 [[MESSAGEBOX()]] Function<br>
