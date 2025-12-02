@@ -1,14 +1,14 @@
-MEMLINES(cExpression)
+MEMLINES(cExpression)<br>
 
 
-Remarks
-Returns the number of lines in a character expression or memo field.
+### Remarks
+Returns the number of lines in a character expression or memo field.<br><br>
 
-Parameters
-cExpression
-A character expression or memo field name.
+### Parameters
+**cExpression**<br>
+A character expression or memo field name.<br><br>
 
-Example
+### Example
 
 	* Demonstrate MEMLINES()
 	CLEAR ALL
@@ -31,17 +31,17 @@ Example
 	? MEMLINES(lcString)	&& Returns 11
 
 
-Return Value
-Numeric
+### Return Value
+Numeric<br><br>
 
-Note
-SET MEMOWIDTH affects how lines in a large string or memo field are counted.  If MEMOWIDTH is 0 then a CHR(13) is considered the end of a line.  If MEMOWIDTH is set to a positive number, then if the number of characters in a line reach that value, the line is broken there and or at a CHR(13) character.
+### Note
+SET MEMOWIDTH affects how lines in a large string or memo field are counted.  If MEMOWIDTH is 0 then a CHR(13) is considered the end of a line.  If MEMOWIDTH is set to a positive number, then if the number of characters in a line reach that value, the line is broken there and or at a CHR(13) character.<br><br>
 
-See Also
-ALINES() Function
-ATLINE() Function
-COPY MEMO Command
-MLINE() Function
-MODIFY MEMO Command
-SCATTER Command
-SET MEMOWIDTH Command
+### See Also
+[[ALINES()]] Function<br>
+[[ATLINE()]] Function<br>
+[[COPY MEMO]] Command<br>
+[[MLINE()]] Function<br>
+[[MODIFY MEMO]] Command<br>
+[[SCATTER]] Command<br>
+[[SET MEMOWIDTH]] Command<br>
