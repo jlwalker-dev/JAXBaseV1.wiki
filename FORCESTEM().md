@@ -26,7 +26,7 @@ String containing the new stem.<br><br>
 Character<br><br>
 
 ### Note
-What FORCEPATH() returns is dictated by the SET NAMING command.  Further, FORCEPATH() does not do any checking.  It assumes that it is being given a legal Path and File information.<br><br>
+What FORCESTEM() returns is dictated by the SET NAMING command.  Further, FORCESTEM() does not do any checking.  It assumes that it is being given legal Path and File information.<br><br>
 
 ### See Also
 [[ADDBS()]] Function<br>
