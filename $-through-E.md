@@ -90,6 +90,7 @@ CURSORTOXML()<br>
 DBGETPROP() (Ver 2)<br>
 DBSETPROP() (Ver 2)<br>
 [[DBUSED()]]<br>
+[[DEFAULTEXT()]]<br>
 [[DELETED()]]<br>
 [[DESCENDING()]]<br>
 DIFFERENCE() (Ver 2)<br>
