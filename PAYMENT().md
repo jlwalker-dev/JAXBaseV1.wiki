@@ -30,7 +30,7 @@ Numeric expression specifying the total number of payments to be made.<br><br>
 Numeric<br><br>
 
 ### Note
-PAYMENT() assumes on-time payments and fixed interest providing the ability to create a payment plan.<br><br>
+PAYMENT() assumes on-time payments and fixed interest, providing the ability to create a payment plan.<br><br>
 
 ### See Also
 [[CALCUALTE]] Command<br>
