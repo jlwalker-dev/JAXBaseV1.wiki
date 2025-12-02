@@ -1,20 +1,20 @@
-ISRLCOCKED(nRecord [,nWorkArea | cAlias])
+ISRLCOCKED(nRecord [,nWorkArea | cAlias])<br>
 
 
-Remarks
-Returns a true (.T.) value if the record is locked, otherwise returns false (.F.).
+### Remarks
+Returns a true (.T.) value if the record is locked, otherwise returns false (.F.).<br><br>
 
-Parameters
-nRecord
-Numeric expression for physical record to check.  If nRecord is 0, or if there are no parameters, then it returns the lock status for the current record.
+### Parameters
+**nRecord**<br>
+Numeric expression for physical record to check.  If nRecord is 0, or if there are no parameters, then it returns the lock status for the current record.<br>
 
-nWorkArea
-Numeric expression indicating the work area to check.
+**nWorkArea**<br>
+Numeric expression indicating the work area to check.<br>
 
-cAlias
-Character expression indicating the alias of the table to check.
+**cAlias**<br>
+Character expression indicating the alias of the table to check.<br><br>
 
-Example
+### Example
 
 	* Demonstrate ISRLOCKED()
 	CLEAR ALL
@@ -31,16 +31,16 @@ Example
 	ENDIF
 
 
-Return Value
-Logical
+### Return Value
+Logical<br><br>
 
  
-Note
-If nRecord is 0, or if there are no parameters, then it returns the lock status for the current record.
+### Note
+If nRecord is 0, or if there are no parameters, then it returns the lock status for the current record.<br>
 
-A record lock remains until an UNLOCK is given against it, the table is closed, or JAXBase terminates.
+A record lock remains until an UNLOCK is given against it, the table is closed, or JAXBase terminates.<br><br>
 
-See Also
-RLOCK()
-FLOCK()
-ISFLOCKED()
+### See Also
+[[RLOCK()]] Function<br>
+[[FLOCK()]] Function<br>
+[[ISFLOCKED()]] Function<br>
