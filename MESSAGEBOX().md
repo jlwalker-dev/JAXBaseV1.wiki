@@ -43,15 +43,15 @@ Numeric value of number of milliseconds to wait for a key before closing the dia
 
  
 Example
-* Demonstrate MESSAGEBOX()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
 
-MESSAGEBOX("Press the OK button!",0+48,"Example",15000)
+	* Demonstrate MESSAGEBOX()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	MESSAGEBOX("Press the OK button!",0+48,"Example",15000)
 
 
 Return Value
