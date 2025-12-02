@@ -20,6 +20,7 @@ FONTMETRIC() (Ver 2)<br>
 GETAUTOINCVALUE() (Ver 2)<br>
 GETCP() (Ver 2)<br>
 [[GETDATE()]]<br>
+[[GETDATETIME()]]<br>
 [[GETDIR()]]<br>
 [[GETENV()]]<br>
 [[GETFILE()]]<br>
