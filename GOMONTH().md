@@ -38,5 +38,4 @@ GOMONTH() does not support dates earlier than 1752.<br><br>
 [[CMONTH()]] Function<br>
 [[DATETIME()]] Function<br>
 [[GETDATE()]] Function<br>
-[[GETDATETIME()]] Function<br>
 [[GETTIME()]] Function<br>
