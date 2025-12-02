@@ -1,33 +1,34 @@
-VARTYPE(eExpression)
+VARTYPE(eExpression)<br>
 
 
-Remarks
-Returns the data type of the expression
+### Remarks
+Returns the data type of the expression<br><br>
 
-Parameters
-eExpression
-Expression for which a type is returned.
+### Parameters
+**eExpression**<br>
+Expression for which a type is returned.<br>
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
 
-a=7
+	* Demonstrate VARTYPE()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	a=7
+	
+	? VARTYPE(1+2)	&& Returns N
+	? VARTYPE(a)		&& Returns N
+	? VARTYPE("a")	&& Returns C
 
-? VARTYPE(1+2)	&& Returns N
-? VARTYPE(a)		&& Returns N
-? VARTYPE("a")	&& Returns C
 
+### Return Value
+Character<br><br>
 
-Return Value
-Character
-
-Note
-The possible values returned are as follows.
+### Note
+The possible values returned are as follows.<br><br>
 
 Value | Description
 -- | --
@@ -46,10 +47,10 @@ W | Blob field
 X | Null
 Y | Currency Field
 
-See Also
-DATE() Function
-DATETIME() Function
-EVALUATE() Function
-VARTYPE() Function
-ISNULL() Function
+### See Also
+[[DATE()]] Function<br>
+[[DATETIME()]] Function<br>
+[[EVALUATE()]] Function<br>
+[[VARTYPE()]] Function<br>
+[[ISNULL()]] Function<br>
 
