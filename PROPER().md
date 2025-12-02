@@ -1,15 +1,15 @@
-PRIMARY([1])
+PROPER(cExpression)
 
 
 Status
-Slated for Version 1
+Slated for Version 0.6
 
 Remarks
-Returns the name of the primary registered index in a JAXBase table.
-Parameters
-1
-Returns the fully qualified name of the index registered to a JAXBase table.  
+Changes the characters in cExpression to proper case
 
+Parameters
+cExpression
+Character expression to change to proper case where the start of each word is capitalized, as in a person's name.
 
 Example
 * Demonstrate 
@@ -20,20 +20,14 @@ SET CONSOLE ON
 ACTIVATE CONSOLE
 CLEAR
 
-
-
-
+? PROPER("ALTER EGO")
 
 Return Value
-Character
-
-Note
-If the 1 parameter is omitted, the index name part of the file is returned.
-
+Charcter
 
 See Also
-INDEX Command
-REMOVE INDEX Command
-SET ORDER Command
-SET PRIMARY TO Command
-USE Command
+ISALPHA() Function
+ISLOWER() Function
+ISUPPER() Function
+LOWER() Function
+UPPER() Function
