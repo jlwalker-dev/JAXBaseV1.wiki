@@ -12,23 +12,24 @@ nLine
 Numeric expression indicating which line to extract.
 
 Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
 
-SET MEMOWIDTH TO 0
-lcString="Fourscore and seven years ago our fathers brought forth,"+CHR(13);
- 	+"on this continent, a new nation, conceived in liberty, and"+CHR	(13);
-+"dedicated to the proposition that all men are created equal."+CHR(13);
-+"Now we are engaged in a great civil war, testing whether that"+CHR(13);
-+"nation, or any nation so conceived, and so dedicated, can "+CHR(13);
-+"long endure."
+	* Demonstrate MLINE()
+	CLEAR ALL
+	CLOSE ALL
+	SET EXCLUSIVE ON
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	SET MEMOWIDTH TO 0
+	lcString="Fourscore and seven years ago our fathers brought forth,"+CHR(13);
+ 		+"on this continent, a new nation, conceived in liberty, and"+CHR	(13);
+		+"dedicated to the proposition that all men are created equal."+CHR(13);
+		+"Now we are engaged in a great civil war, testing whether that"+CHR(13);
+		+"nation, or any nation so conceived, and so dedicated, can "+CHR(13);
+		+"long endure."
 
-? MLINE(2)	&& Displays line starting with "on this continent"
+	? MLINE(2)	&& Displays line starting with "on this continent"
 
 
 Return Value
