@@ -1,39 +1,36 @@
-WEEK(dExpression | tExpression)
+WEEK(dExpression | tExpression)<br>
+
+### Remarks
+Returns a numeric value indicating the week of the year.<br><br>
+
+### Parameters
+**dExpression**<br>
+Date expression to be used to return week number<br>
+
+**tExpression**<br>
+DateTime expression to be used to return week number<br><br>
+
+### Example
+
+	* Demonstrate WEEK()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? WEEK(DATE())
 
 
-Status
-Slated for Version 0.6
+### Return Value
+Numeric<br><br>
 
-Remarks
-Returns a numeric value indicating the week of the year.
+### Note
+WEEK() is affected by SET FDOW and SET FWEEK Command.<br><br>
 
-Parameters
-dExpression
-Date expression to be used to return week number
-
-tExpression
-DateTime expression to be used to return week number
-
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
-
-? WEEK(DATE())
-
-
-Return Value
-Numeric
-
-Note
-WEEK() is affected by SET FDOW and SET FWEEK Command.
-
-See Also
-CDOW() Function
-DAY() Function
-DOW() Function
-SET FDOW Command
-SET FWEEK Command
+### See Also
+[[CDOW()]] Function<br>
+[[DAY()]] Function<br>
+[[DOW()]] Function<br>
+[[SET FDOW]] Command<br>
+[[SET FWEEK]] Command<br>
