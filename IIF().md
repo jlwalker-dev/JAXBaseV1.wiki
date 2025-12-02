@@ -1,38 +1,38 @@
-IIF(lCondition, eExpression1, eExpression2)
+IIF(lCondition, eExpression1, eExpression2)<br>
 
 
-Remarks
-Returns one of two expressions based on the provided condition.
+### Remarks
+Returns one of two expressions based on the provided condition.<br>
 
-Parameters
-lCondition
-Logical condition expression.
+### Parameters
+**lCondition**<br>
+Logical condition expression.<br>
 
-eExpression1
-Expression to return if lCondition is true (.T.)
+**eExpression1**<br>
+Expression to return if lCondition is true (.T.)<br>
 
-eExpression2
-Expression to return if lCondition is false (.F.)
+**eExpression2**
+Expression to return if lCondition is false (.F.)<br><br>
 
 
-Example
-* Demonstrate IIF()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
 
-IIF(HOUR(SECONDS())<12,"AM","PM")
+	* Demonstrate IIF()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	IIF(HOUR(SECONDS())<12,"AM","PM")
 
-Return Value
-JAXBase data type or object
 
-Note
-Also known as an immediate IF, can replace simple IF / ENDIF statements and is especially useful in report and label expressions to conditionally specify field contents.
+### Return Value
+JAXBase data type or object<br><br>
 
-See Also
-ICASE() Function
-IF / ENDIF Command
-IF Statements
+### Note
+Also known as an immediate IF, can replace simple IF / ENDIF statements and is especially useful in report and label expressions to conditionally specify field contents.<br><br>
+
+### See Also
+[[ICASE()]] Function<br>
+[[IF/ELSEIF/ELSE/ENDIF]] Command<br>
