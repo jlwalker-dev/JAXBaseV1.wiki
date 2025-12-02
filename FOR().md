@@ -1,46 +1,44 @@
-FOR(nIndexNumber [, nWorkArea | cAlias])
+FOR(nIndexNumber [, nWorkArea | cAlias])<br>
 
 
-Status
-Slated for Version 0.8
+### Remarks
+Returns the FOR filter expression for the specified index.<br><br>
 
-Remarks
-Returns the FOR filter expression for the specified index.
+### Parameters
+**nIndexNumber**<br>
+Numeric expression indicating which index to interrogate from the index list.<br>
 
-Parameters
-nIndexNumber
-Numeric expression indicating which index to interrogate from the index list.
+**nWorkArea**<br>
+Numeric expression indicating the work area to check.<br>
 
-nWorkArea
-Numeric expression indicating the work area to check.
+**cTableAlias**<br>
+Character expression indicating the alias of the table to check.<br><br>
 
-cTableAlias
-Character expression indicating the alias of the table to check.
+### Example
 
-Example
-* Demonstrate FOR()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+	* Demonstrate FOR()
+	CLEAR ALL
+	CLOSE ALL
+	SET EXCLUSIVE ON
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	USE (_JAXFolder+"data\counties.dbf")
+	SET INDEX TO COUNTIES_STATE
+	SET INDEX TO COUNTIES_NAME
+	
+	? FOR(2)
 
-USE (_JAXFolder+"data\counties.dbf")
-SET INDEX TO COUNTIES_STATE
-SET INDEX TO COUNTIES_NAME
+### Return Value
+Charcter<br><br>
 
-? FOR(2)
+### Note
+If the second parameter is not provided, the current work area is use.<br>
 
-Return Value
-Charcter
+If an alias is given and not found, an error is generated.<br>
 
-Note
-If the second parameter is not provided, the current work area is use.
+If there is no index open or the nIndexNumber goes beyond the limits of the index list, and empty character value is returned.<br>
 
-If an alias is given and not found, an error is generated.
-
-If there is no index open or the nIndexNumber goes beyond the limits of the index list, and empty character value is returned.
-
-See Also
-INDEX Command
+### See Also
+[[INDEX]] Command<br>
