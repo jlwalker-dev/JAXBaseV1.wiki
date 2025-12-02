@@ -1,22 +1,20 @@
-GETFILE([cFileExtensions] [,cText [,cOpenButtonCaption [,nButtonType [,cCaption]]]])
+GETFILE([cFileExtensions] [,cText [,cOpenButtonCaption [,nButtonType [,cCaption]]]])<br>
 
-Status
-Slated for Version 0.6
 
-Remarks
-Displays the Open File dialog box.
+### Remarks
+Displays the Open File dialog box.<br><br>
 
-Parameters
-cFileExtensions
-Character expression with list of comma or semicolon delimited extensions.
+### Parameters
+**cFileExtensions**<br>
+Character expression with list of comma or semicolon delimited extensions.<br>
 
-cText
-Character expression to display in the File Name label.
+**cText**<br>
+Character expression to display in the File Name label.<br>
 
-cOpenButtonCaption
-Character expression to display in the Open Button's caption.
+**cOpenButtonCaption**<br>
+Character expression to display in the Open Button's caption.<br>
 
-nButtonType
+**nButtonType**<br>
 
 Value | Buttons Displayed
 -- | --
@@ -24,31 +22,31 @@ Value | Buttons Displayed
 1 | OK, New, Cancel
 2 | OK, None, Cancel
 
-cCaption
-Character expression to display as the dialog caption.
+**cCaption**<br>
+Character expression to display as the dialog caption.<br>
 
-Example
-* Demonstrate GETFILE()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
 
-? GETFILE("dbf,idx","Select",2,"Please select a file")
+	* Demonstrate GETFILE()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? GETFILE("dbf,idx","Select",2,"Please select a file")
 
 
-Return Value
-Character
+### Return Value
+Character<br><br>
 
  
-Note
-GETFILE() returns the string Untitled is the New or None buttons are Clicked and returns an empty character string if the Cancel button is clicked.
+### Note
+GETFILE() returns the string Untitled is the New or None buttons are Clicked and returns an empty character string if the Cancel button is clicked.<br><br>
 
-See Also
-FULLPATH() Function
-GETDIR() Function
-GETPICT() Function
-LOCFILE() Function
-PUTFILE() Function
+### See Also
+[[FULLPATH()]] Function<br>
+[[GETDIR()]] Function<br>
+[[GETPICT()]] Function<br>
+[[LOCFILE()]] Function<br>
+[[PUTFILE()]] Function<br>
