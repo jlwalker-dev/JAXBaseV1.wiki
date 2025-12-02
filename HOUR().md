@@ -25,7 +25,7 @@ Expression holding a DateTime value.<br><br>
 
 
 ### Return Value
-Numeric### 
+Numeric<br>
 
 ### Note
 If dExpression is provided, HOUR() always returns 0.<br>
