@@ -1,17 +1,17 @@
-MLINE(cExpression, nLine)
+MLINE(cExpression, nLine)<br>
 
 
-Remarks
-Returns the indicated line of a character expression or memo field.
+### Remarks
+Returns the indicated line of a character expression or memo field.<br><br>
 
-Parameters
-cExpression
-Character expression or memo field used extract the indicated line.
+### Parameters
+**cExpression**<br>
+Character expression or memo field used extract the indicated line.<br>
 
-nLine
-Numeric expression indicating which line to extract.
+**nLine**<br>
+Numeric expression indicating which line to extract.<br><br>
 
-Example
+### Example
 
 	* Demonstrate MLINE()
 	CLEAR ALL
@@ -32,14 +32,14 @@ Example
 	? MLINE(2)	&& Displays line starting with "on this continent"
 
 
-Return Value
-Character
+### Return Value
+Character<br>
 
-Note
-SET MEMOWIDTH affects how lines are calculated.  If MEMOWIDTH is set to 0 then a line terminates at a CHR(13) character.  If MEMOWIDTH is greater than 0, then lines terminate either after that many characters or at a CHR(13) character.
+### Note
+SET MEMOWIDTH affects how lines are calculated.  If MEMOWIDTH is set to 0 then a line terminates at a CHR(13) character.  If MEMOWIDTH is greater than 0, then lines terminate either after that many characters or at a CHR(13) character.<br><br>
 
-See Also
-ALINES() Function
-ATLINE() Function
-MEMLINES() Function
-SET MEMOWIDTH Command
+### See Also
+[[ALINES()]] Function<br>
+[[ATLINE()]] Function<br>
+[[MEMLINES()]] Function<br>
+[[SET MEMOWIDTH]] Command<br>
