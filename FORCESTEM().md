@@ -1,46 +1,46 @@
-FORCEPATH(cFileName, cPath)
+FORCEPATH(cFileName, cPath)<br>
 
 
-Remarks
-Returns a string where the original file path is replaced with the specified file path.
+### Remarks
+Returns a string where the original file path is replaced with the specified file path.<br><br>
 
-Parameters
-cFileName
-String containing a file name.
+### Parameters
+**cFileName**<br>
+String containing a file name.<br>
 
-cPath
-String containing the new path.
+**cPath**<br>
+String containing the new path.<br><br>
 
-Example
-* Demonstrate FORCEPATH()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
-SET NAMING TO LOWER
-? FORCEPATH("counties.dbf","C:\DATA")	&& Returns c:\data\counties.dbf
-? FORCEPATH("","C:\DATA")			&& Returns c:\data\
-? FORCEPATH("C:\TEST.TXT","C:\DATA")	&& Returns c:\data\counties.dbf
-? FORCEPATH("C:\TEST","C:\DATA")		&& Returns c:\data\test
-? FORCEPATH("C:\TEST\","C:\DATA")		&& Returns c:\data\
+### Example
 
-Return Value
-Character
+	* Demonstrate FORCEPATH()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	SET NAMING TO LOWER
+	? FORCEPATH("counties.dbf","C:\DATA")	&& Returns c:\data\counties.dbf
+	? FORCEPATH("","C:\DATA")		&& Returns c:\data\
+	? FORCEPATH("C:\TEST.TXT","C:\DATA")	&& Returns c:\data\counties.dbf
+	? FORCEPATH("C:\TEST","C:\DATA")	&& Returns c:\data\test
+	? FORCEPATH("C:\TEST\","C:\DATA")	&& Returns c:\data\
 
-Note
-What FORCEPATH() returns is dictated by the SET NAMING command.  Further, FORCEPATH() does not do any checking.  It assumes that it is being given a legal Path and File information.
+### Return Value
+Character<br><br>
 
-See Also
-ADDBS() Function
-DEFAULTEXT() Function
-FILE() Function
-FORCEPATH() Function
-JUSTDRIVE() Function
-JUSTEXT() Function
-JUSTFNAME() Function
-JUSTFULLPATH() Function
-JUSTPATH() Function
-JUSTSTEM() Function
-SET NAMING Command
+### Note
+What FORCEPATH() returns is dictated by the SET NAMING command.  Further, FORCEPATH() does not do any checking.  It assumes that it is being given a legal Path and File information.<br><br>
+
+### See Also
+[[ADDBS()]] Function<br>
+[[DEFAULTEXT()]] Function<br>
+[[FILE()]] Function<br>
+[[FORCEPATH()]] Function<br>
+[[JUSTDRIVE()]] Function<br>
+[[JUSTEXT()]] Function<br>
+[[JUSTFNAME()]] Function<br>
+[[JUSTFULLPATH()]] Function<br>
+[[JUSTPATH()]] Function<br>
+[[JUSTSTEM()]] Function<br>
+[[SET NAMING]] Command<br>
