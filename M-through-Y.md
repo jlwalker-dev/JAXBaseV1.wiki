@@ -1,5 +1,7 @@
 ### Functions Reference M - Y<br>
 [[MAX()]]<br>
+[[MD5()]]<br>
+[[MD5RECORD()]]<br>
 [[MDY()]]<br>
 [[MEMLINES()]]<br>
 [[MESSAGE()]]<br>
