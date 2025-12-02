@@ -1,38 +1,30 @@
+PUTFILE()<br>
+
+
+### Remarks
+
+
+### Parameters
 
 
 
 
-Status
-Slated for Version 0.6
-
-Remarks
-
-
-Parameters
-
-
-
-
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
+	* Demonstrate PUTFILE()
+	CLEAR ALL
+	CLOSE ALL
+	SET EXCLUSIVE ON
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
 
 
+### Return Value
 
 
+### Note
 
 
-
-Return Value
-
-
-Note
-
-
-See Also
+### See Also
 
