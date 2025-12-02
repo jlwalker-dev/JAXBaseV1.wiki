@@ -21,7 +21,7 @@ String containing the new path.<br><br>
 	CLEAR
 	SET NAMING TO LOWER
 	? FORCEPATH("counties.dbf","C:\DATA")	&& Returns c:\data\counties.dbf
-	? FORCEPATH("","C:\DATA")			&& Returns c:\data\
+	? FORCEPATH("","C:\DATA")				&& Returns c:\data\
 	? FORCEPATH("C:\TEST.TXT","C:\DATA")	&& Returns c:\data\counties.dbf
 	? FORCEPATH("C:\TEST","C:\DATA")		&& Returns c:\data\test
 	? FORCEPATH("C:\TEST\","C:\DATA")		&& Returns c:\data\
