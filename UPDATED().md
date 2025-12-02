@@ -1,33 +1,31 @@
-Updated()
+Updated()<br>
 
-Remarks
-
-
-Parameters
+### Remarks
 
 
-
-
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Parameters
 
 
 
 
+### Example
+
+* Demonstrate UPDATED()
+	CLEAR ALL
+	CLOSE ALL
+	SET EXCLUSIVE ON
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	
 
 
-
-Return Value
-
-
-Note
+### Return Value
 
 
-See Also
+### Note
+
+
+### See Also
 
