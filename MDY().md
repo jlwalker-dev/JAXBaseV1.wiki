@@ -13,16 +13,15 @@ DateTime expression to return the specified format
 
 Example
 
-* Demonstrate MDY()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-SET STRICTDATE TO 0
-ACTIVATE CONSOLE
-CLEAR
-
-? MDY({1998-05-15})	&& Displays May 05, 1998
+	* Demonstrate MDY()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	SET STRICTDATE TO 0
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? MDY({1998-05-15})	&& Displays May 05, 1998
 
 
 Return Value
