@@ -49,9 +49,17 @@ Top | Numeric | Pixels oObject is from top of object
 Width | Numeric | Width of object
 
 <br>
-The first row will contain the oObject with zero as Left and Width.  Subsequent rows will contain the hierarchy of objects that contain oObject, and the left and width values indicate where oObject is in relation to each object in the hierarchy.<br>
+The first row will contain the oObject with zero as Left and Width.  Subsequent rows will contain the hierarchy of objects that contain oObject, and the left and width values indicate where oObject is in relation to each object in the hierarchy.<br><br>
 
-As an example: If you create a form with a container that holds a pageframe and an object that is placed on a page, the OBJTOCLIENT() array will contain 5 rows.  The first row will be for oObject, the second row will contain the page information, the third row will contain the pageframe information, the fourth row will contain the container information, and the fifth row will contain the form information.  If the form is part of a form set, there will be an additional row for the formset, but all numeric properties for a formset are always zero as it is not a visual object.<br>
+As an example: <br>
+If you create a form with a container that holds a pageframe and an object that is placed on a page, the OBJTOCLIENT() array will contain 5 rows.  <br>
+ * The first row will be for oObject
+ * The second row will contain the page information
+ * The third row will contain the pageframe information
+ * The fourth row will contain the container information
+ * and the fifth row will contain the form information.  
+
+If the form is part of a form set, there will be an additional row for the formset, but all numeric properties for a formset are always zero as it is not a visual object.<br>
 
 
 ### See Also
