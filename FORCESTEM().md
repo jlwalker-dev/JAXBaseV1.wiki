@@ -1,30 +1,26 @@
-FORCEPATH(cFileName, cPath)<br>
+FORCESTEM(cFileName, cStem)<br>
 
 
 ### Remarks
-Returns a string where the original file path is replaced with the specified file path.<br><br>
+Returns a string where the original file stem is replaced with the specified file stem.<br><br>
 
 ### Parameters
 **cFileName**<br>
 String containing a file name.<br>
 
-**cPath**<br>
-String containing the new path.<br><br>
+**cStem**<br>
+String containing the new stem.<br><br>
 
 ### Example
 
-	* Demonstrate FORCEPATH()
+	* Demonstrate FORCESTEM()
 	CLEAR ALL
 	CLOSE ALL
 	SET CONSOLE ON
 	ACTIVATE CONSOLE
 	CLEAR
 	SET NAMING TO LOWER
-	? FORCEPATH("counties.dbf","C:\DATA")	&& Returns c:\data\counties.dbf
-	? FORCEPATH("","C:\DATA")		&& Returns c:\data\
-	? FORCEPATH("C:\TEST.TXT","C:\DATA")	&& Returns c:\data\counties.dbf
-	? FORCEPATH("C:\TEST","C:\DATA")	&& Returns c:\data\test
-	? FORCEPATH("C:\TEST\","C:\DATA")	&& Returns c:\data\
+	? FORCESTEM("counties.dbf","txt")	&& Returns counties.txt
 
 ### Return Value
 Character<br><br>
