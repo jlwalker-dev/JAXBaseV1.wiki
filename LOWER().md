@@ -1,30 +1,30 @@
-LOWER(cExpression)
+LOWER(cExpression)<br>
 
 
-Remarks
-Changes the characters in cExpression to all lower case.
+### Remarks
+Changes the characters in cExpression to all lower case.<br><br>
 
-Parameters
-cExpression
-Character expression to change to lower case.
+### Parameters
+**cExpression**<br>
+Character expression to change to lower case.<br><br>
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
 
-? LOWER("ALTER EGO")
+	* Demonstrate LOWER()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? LOWER("ALTER EGO")
 
-Return Value
-Charcter
+### Return Value
+Charcter<br><br>
 
-See Also
-ISALPHA() Function
-ISLOWER() Function
-ISUPPER() Function
-PROPER() Function
-UPPER() Function
+### See Also
+[[ISALPHA()]] Function<br>
+[[ISLOWER()]] Function<br>
+[[ISUPPER()]] Function<br>
+[[PROPER()]] Function<br>
+[[UPPER()]] Function<br>
