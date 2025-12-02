@@ -1,40 +1,38 @@
-FV(nPayment, nInterestRate, nPeriods)
+FV(nPayment, nInterestRate, nPeriods)<br>
 
 
-Status
-Slated for Version 0.6
+### Remarks
+Returns the present value amount of each payment (positive or negative).<br><br>
 
-Remarks
-Returns the present value amount of each payment (positive or negative).
+### Parameters
+**nPayment**<br>
+Numeric expression specifying the periodic payment amount.<br>
 
-Parameters
-nPayment
-Numeric expression specifying the periodic payment amount.
+**nInterestRate**<br>
+Numeric expression specifying the interest rate per period.  If calculating monthly payments with annual interest, divide the interest rate by 12.<br>
 
-nInterestRate
-Numeric expression specifying the interest rate per period.  If calculating monthly payments with annual interest, divide the interest rate by 12.
+**nPeriods**<br>
+Numeric expression specifying the total number of payments to be made.<br><br>
 
-nPeriods
-Numeric expression specifying the total number of payments to be made.
+### Example
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
-
-? FV(500, .075/12, 48)	&& Displays 27887.93
+	* Demonstrate  FV()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? FV(500, .075/12, 48)	&& Displays 27887.93
 
 
-Return Value
-Numeric
+### Return Value
+Numeric<br>
 
-Note
-FV() assumes on-time payments earning compound interest providing the ability to create an investment plan.
+### Note
+FV() assumes on-time payments earning compound interest providing the ability to create an investment plan.<br><br>
 
-See Also
-CALCUALTE Command
-FV() Function
-PV() Function
+### See Also
+[[CALCUALTE]] Command<br>
+[[FV()]] Function<br>
+[[PV()]] Function<br>
