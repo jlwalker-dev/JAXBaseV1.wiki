@@ -6,7 +6,7 @@ Returns an integer expression corresponding to the last key pressed.<br><br>
 
 ### Example
 
-* Demonstrate  LASTKEY()
+	* Demonstrate  LASTKEY()
 	CLEAR ALL
 	CLOSE ALL
 	SET CONSOLE ON
