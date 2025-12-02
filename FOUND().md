@@ -38,7 +38,6 @@ If there is no table open in the work area you specify, FOUND() returns false (.
 
 ### See Also
 [[CONTINUE]] Command<br>
-[[FIND]] Command<br>
 [[LOCATE]] Command<br>
 [[SEEK]] Command<br>
 [[SEEK()]] Function<br>
