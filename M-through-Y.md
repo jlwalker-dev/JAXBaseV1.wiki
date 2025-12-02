@@ -72,9 +72,9 @@ STRCONV() (Ver 2)<br>
 [[STRTOFILE()]]<br>
 [[STRTRAN()]]<br>
 [[STUFF()]]<br>
-[[STUFFC()]]<br>
+STUFFC() (Ver 2)<br>
 [[SUBSTR()]]<br>
-[[SUBSTRC()]]<br>
+SUBSTRC() (Ver 2)<br>
 [[SYSID()]]<br>
 [[TAN()]]<br>
 [[TARGET()]]<br>
