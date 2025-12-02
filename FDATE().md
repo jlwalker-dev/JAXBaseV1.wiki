@@ -1,37 +1,34 @@
-FDATE(cFileName)
+FDATE(cFileName)<br>
 
 
-Status
-Slated for Version 0.6
+### Remarks
+Returns the last modified DateTime of the specified file.<br><br>
 
-Remarks
-Returns the last modified DateTime of the specified file.
+### Parameters
+**cFileName**<br>
+A character expression indicating the name of a file.<br>
 
-Parameters
-cFileName
-A character expression indicating the name of a file.
+### Example
 
-Example
-* Demonstrate FDATE()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
-
-? FDATE(_JAXFolder+"data\counties.dbf")
+	* Demonstrate FDATE()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? FDATE(_JAXFolder+"data\counties.dbf")
 
 
-Return Value
-Numeric
+### Return Value
+Numeric<br><br>
 
-Note
-FDATE() returns the last modified date of a file.  If a Fully Qualified File Name (FQFN) is not given, then JAXBase will search for the file in the default path list.  If the file is not found then an error is generated.
+### Note
+FDATE() returns the last modified date of a file.  If a Fully Qualified File Name (FQFN) is not given, then JAXBase will search for the file in the default path list.  If the file is not found, then an error is generated.<br><br>
 
-See Also
-DATETIME() Fucntion
-FTIME() Function
-LUPDATE() Fuction
-FULLPATH() Function
-SET PATH Command
+### See Also
+[[DATETIME()]] Fucntion<br>
+[[FTIME()]] Function<br>
+[[LUPDATE()]] Fuction<br>
+[[FULLPATH()]] Function<br>
+[[SET PATH]] Command<br>
