@@ -1,48 +1,46 @@
-ISUPPER(cExpression [,lAll [,cIgnore]])
+ISUPPER(cExpression [,lAll [,cIgnore]])<br>
 
 
-Status
-Slated for Version 0.6
+### Remarks
+Returns a value of true if the checked characters in the string are alpha and upper case.<br><br>
 
-Remarks
-Returns a value of true if the checked characters in the string are alpha and upper case.
+### Parameters
+**cExpresssion**<br>
+Character expression to check.<br>
 
-Parameters
-cExpresssion
-Character expression to check.
+**lAll**
+Logical expression indicating if all characters should be checked (default is .F.)<br>
 
-lAll
-Logical expression indicating if all characters should be checked (default is .F.)
+**cIgnore**
+Character expression indicating which characters should be ignored (default is empty string).<br><br>
 
-cIgnore
-Character expression indicating which characters should be ignored (default is empty string).
+### Example
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+	* Demonstrate 
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? ISUPPER("ABCd")				&& Returns .F.
+	? ISUPPER("ABCD",.T.)			&& Returns .T.
+	? ISLOWER("ALPHA-NUMERIC",.T.,"-")	&& Returns .T.
 
-? ISUPPER("ABCd")				&& Returns .F.
-? ISUPPER("ABCD",.T.)			&& Returns .T.
-? ISLOWER("ALPHA-NUMERIC",.T.,"-")	&& Returns .T.
 
-Return Value
-Logical
+### Return Value
+Logical<br><br>
 
  
-Note
-A non-alpha character or lower-case alpha character found during the check, returns false (.F.). 
+### Note
+A non-alpha character or lower-case alpha character found during the check, returns false (.F.). <br>
 
-If lAll is true (.T.), then all characters are checked, otherwise just the first character.
+If lAll is true (.T.), then all characters are checked, otherwise just the first character.<br>
 
-If cIgnore is omitted, all characters are checked, otherwise if lAll is .F. then the first character that is not ignored will be checked and if lAll is .T. then all characters that are not in cIgnore are checked.  
+If cIgnore is omitted, all characters are checked, otherwise if lAll is .F. then the first character that is not ignored will be checked and if lAll is .T. then all characters that are not in cIgnore are checked.  <br><br>
 
-See Also
-ISALPHA() Function
-ISUPPER() Function
-LOWER() Function
-UPPER() Function
+### See Also
+[[ISALPHA()]] Function<br>
+[[ISUPPER()]] Function<br>
+[[LOWER()]] Function<br>
+[[UPPER()]] Function<br>
