@@ -66,7 +66,7 @@ SETFLDSTATE() (Ver 2)<br>
 [[SPACE()]]<br>
 [[SQRT()]]<br>
 [[STR()]]<br>
-[[STRCONV()]]<br>
+STRCONV() (Ver 2)<br>
 [[STREXTRACT()]]<br>
 [[STRFORMAT()]]<br>
 [[STRTOFILE()]]<br>
