@@ -1,44 +1,44 @@
-INLIST(eExpression1, eExpression2 [, eExpression3 ..])
+INLIST(eExpression1, eExpression2 [, eExpression3 ..])<br>
 
 
-Remarks
-Indicates if an expression matches an of a set of expressions.
+### Remarks
+Indicates if an expression matches an of a set of expressions.<br><br>
 
-Parameters
-eExpression1
-Expression to test.
+### Parameters
+**eExpression1**<br>
+Expression to test.<br>
 
-eExpression2 [,eExpresion3…]
-List of expressions to test against.
+**eExpression2 [,eExpresion3…]**<br>
+List of expressions to test against.<br><br>
 
-Example
-* Demonstrate INLIST()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
 
-? INLIST("C","A","B","C","D","E")
-? INLIST("c","A","B","C","D","E")
+	* Demonstrate INLIST()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? INLIST("C","A","B","C","D","E")
+	? INLIST("c","A","B","C","D","E")
 
 
-Return Value
-Logical
+### Return Value
+Logical<br><br>
 
-Note
-Returns true (.T.) if the first expression matches one of included list elements.
+### Note
+Returns true (.T.) if the first expression matches one of included list elements.<br>
 
-All expressions must be of the same type.
+All expressions must be of the same type.<br>
 
-INLIST() is case sensitive.
+INLIST() is case sensitive.<br><br>
 
-See Also
-$ Operator
-BETWEEN() Function
-AT() Function
-ATLINE() Function
-OCCURS() Function
-RAT() Function
-RATLINE() Function
+### See Also
+[[$]] Operator<br>
+[[BETWEEN()]] Function<br>
+[[AT()]] Function<br>
+[[ATLINE()]] Function<br>
+[[OCCURS()]] Function<br>
+[[RAT()]] Function<br>
+[[RATLINE()]] Function<br>
