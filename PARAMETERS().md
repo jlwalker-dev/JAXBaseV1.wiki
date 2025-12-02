@@ -1,39 +1,37 @@
-PARAMETERS()
+PARAMETERS()<br>
 
 
-Status
-Slated for Version 0.6
+### Remarks
+Returns the number of parameters most recently passed to a program, procedure, method, or user defined function.<br><br>
 
-Remarks
-Returns the number of parameters most recently passed to a program, procedure, method, or user defined function.
+### Example
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+	* Demonstrate PARAMETERS()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	DO TEST1 WITH 1,5,.T.,"HI"
+	RETURN
 
-DO TEST1 WITH 1,5,.T.,"HI"
-RETURN
-
-PROCEDURE TEST1
-APARAMETERS aParms
-? PARAMETERS()
-RETURN
+	PROCEDURE TEST1
+	APARAMETERS aParms
+	? PARAMETERS()
+	RETURN
 
 
-Return Value
-Numeric
+### Return Value
+Numeric<br><br>
 
-Note
-PARAMETERS() is useful to know how many parameters were passed, allowing error checking and decisions on default values.
+### Note
+PARAMETERS() is useful to know how many parameters were passed, allowing error checking and decisions on default values.<br><br>
 
-See Also
-APARAMETERS Command
-DO Command
-FUNCTION Command
-LPARAMETERS Command
-PARAMETERS Command
-PROCEDURE Command
+### See Also
+[[APARAMETERS]] Command<br>
+[[DO]] Command<br>
+[[FUNCTION]] Command<br>
+[[LPARAMETERS]] Command<br>
+[[PARAMETERS]] Command<br>
+[[PROCEDURE]] Command<br>
