@@ -1,46 +1,45 @@
-ISFLOCKED([nWorkArea | cAlias])
+ISFLOCKED([nWorkArea | cAlias])<br>
 
 
-Status
-Slated for Version 0.8
+### Remarks
+Returns a value of true (.T.) if the table header is locked, otherwise returns a value of false (.F.).<br><br>
 
-Remarks
-Returns a value of true (.T.) if the table header is locked, otherwise returns a value of false (.F.).
+### Parameters
+**nWorkArea**<br>
+Numeric expression indicating the work area to check.<br>
 
-Parameters
-nWorkArea
-Numeric expression indicating the work area to check.
+**cTableAlias**<br>
+Character expression indicating the alias of the table to check.<br><br>
 
-cTableAlias
-Character expression indicating the alias of the table to check.
+### Example
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+	* Demonstrate ISFLOCKED()
+	CLEAR ALL
+	CLOSE ALL
+	SET EXCLUSIVE OFF
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
 
-USE (_JAXFolder+"data\counties") EXLUSIVE
-? FLOCKED()	&& Returns .T.
+	USE (_JAXFolder+"data\counties") EXCLUSIVE
+	? FLOCKED()	&& Returns .T.
 
-SELECT * FROM COUNTIES FOR STATE="WY" INTO CURSOR WYNOT
-? FLOCKED("WYNOT")	&& Cursor returns .T.
+	SELECT * FROM COUNTIES FOR STATE="WY" INTO CURSOR WYNOT
+	? FLOCKED("WYNOT")	&& Cursor returns .T.
 
-Return Value
-Logical
 
-Note
-Tables opened with the EXCLUSIVE keyword, while EXCLUSIVE is set ON, all cursors, or a table with a lock on the header will all return a value of true (.T.) .
+### Return Value
+Logical<br><br>
 
-If the alias is not found, an error is generated.
+### Note
+Tables opened with the EXCLUSIVE keyword, while EXCLUSIVE is set ON, all cursors, or a table with a lock on the header will all return a value of true (.T.) .<br>
 
-See Also
-FLOCK() Function
-ISRLOCKED() Function
-LOCK() Function
-RLOCK() Function
-SELECT SQL Command
-USE Command
+If the alias is not found, an error is generated.<br><br>
+
+### See Also
+[[FLOCK()]] Function<br>
+[[ISRLOCKED()]] Function<br>
+[[LOCK()]] Function<br>
+[[RLOCK()]] Function<br>
+[[SELECT SQL]] Command<br>
+[[USE]] Command<br>
