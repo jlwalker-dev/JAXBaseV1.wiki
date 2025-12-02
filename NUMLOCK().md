@@ -1,35 +1,33 @@
-NUMLOCK([lExpression])
+NUMLOCK([lExpression])<br>
 
 
-Status
-Slated for Version 1.0
+### Remarks
+Returns the current state of the Num Lock key and optionally sets the state.<br><br>
 
-Remarks
-Returns the current state of the Num Lock key and optionally sets the state.
+### Parameters
+**lExpression**<br>
+Logical expression that, if it is present, will set the state of the Num Lock key.<br><br>
 
-Parameters
-lExpression
-Logical expression that, if it is present, will set the state of the Num Lock key.
+### Example
 
-Example
-* Demonstrate NUMLOCK()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
-
-IF NUMLOCK()
-	? "NUMLOCK is set on"
-ELSE
-	? "NUMLOCK is set off"
-ENDIF
+	* Demonstrate NUMLOCK()
+	CLEAR ALL
+	CLOSE ALL
+	SET EXCLUSIVE ON
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	IF NUMLOCK()
+		? "NUMLOCK is set on"
+	ELSE
+		? "NUMLOCK is set off"
+	ENDIF
 
 
-Return Value
-Logical
+### Return Value
+Logical<br><br>
 
-See Also
-CAPSLOCK() Function
-INSMODE() Function
+### See Also
+[[CAPSLOCK()]] Function<br>
+[[INSMODE()]] Function<br>
