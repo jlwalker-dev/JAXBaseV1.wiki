@@ -1,21 +1,17 @@
-ORDER([nWorkArea | cAlias [, nSwitch]])
+ORDER([nWorkArea | cAlias [, nSwitch]])<br>
 
+### Remarks
+Returns the name of the controlling index for the specified table.<br><br>
 
-Status
-Slated for Version 0.6
+### Parameters
+**nWorkArea**<br>
+Numeric expression indicating the work area to check.<br>
 
-Remarks
-Returns the name of the controlling index for the specified table.
+**cAlias**<br>
+Character expression indicating the alias of the table to check.<br>
 
-Parameters
-nWorkArea
-Numeric expression indicating the work area to check.
-
-cAlias
-Character expression indicating the alias of the table to check.
-
-nSwitch
-Numeric value that dictates what is returned in regards to the currently controlling index.
+**nSwitch**<br>
+Numeric value that dictates what is returned in regards to the currently controlling index.<br>
 
 
 Value | Description
@@ -24,36 +20,37 @@ Value | Description
 1 | Controlling index file name
 2 | .T. if controlling index opened with keyword DESCENDING
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
 
-USE (_JAXFolder+"data\counties")
-SET INDEX TO Counties_ByState DESCENDING
+	* Demonstrate ORDER()
+	CLEAR ALL
+	CLOSE ALL
+	SET EXCLUSIVE ON
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	USE (_JAXFolder+"data\counties")
+	SET INDEX TO Counties_ByState DESCENDING
+	
+	? ORDER()	&& Return Name
+	? ORDER(0,1)	&& Return file name
+	? ORDER(0,2)	&& .T. if opened with DESCENDING keyword
 
-? ORDER()	&& Return Name
-? ORDER(0,1)	&& Return file name
-? ORDER(0,2)	&& .T. if opened with DESCENDING keyword
 
-
-Return Value
-Character or logical
+### Return Value
+Character or logical<br><br>
 
  
-Note
-Tables often have several indexes open at the same time. ODER() allows you to know which one is in control, where it's located, and if it's set for DESCENDING order.  nSwitch value of 2 does not care if the index was created with a descending order, only if it was opened with the DESCENDING keyword.
+### Note
+Tables often have several indexes open at the same time. ODER() allows you to know which one is in control, where it's located, and if it's set for DESCENDING order.  nSwitch value of 2 does not care if the index was created with a descending order, only if it was opened with the DESCENDING keyword.<br>
 
-A nWorkArea value of 0 means the current work area.
+A nWorkArea value of 0 means the current work area.<br><br>
 
-See Also
-DESCENDING() Function
-INDEX Command
-SET INDEX Command
-SET ORDER Command
-USE Command
+### See Also
+[[DESCENDING()]] Function<br>
+[[INDEX]] Command<br>
+[[SET INDEX]] Command<br>
+[[SET ORDER]] Command<br>
+[[USE]] Command<br>
 
