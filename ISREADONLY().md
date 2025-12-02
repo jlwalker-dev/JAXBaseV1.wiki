@@ -1,42 +1,37 @@
-ISREADONLY([nWorkArea, cAlias])
+ISREADONLY([nWorkArea, cAlias])<br>
 
 
-Status
-Slated for Version 0.8
+### Remarks
+Returns a logical value to indicate if the table is read only.<br><br>
 
-Remarks
-Returns a logical value to indicate if the table is read only.
+### Parameters
+**nWorkArea**<br>
+Numeric expression indicating the work area to check.<br>
 
-Parameters
-nWorkArea
-Numeric expression indicating the work area to check.
+**cAlias**<br>
+Character expression indicating the alias of the table to check.<br><br>
 
-cAlias
-Character expression indicating the alias of the table to check.
+### Example
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+	* Demonstrate ISREADONLY()
+	CLEAR ALL
+	CLOSE ALL
+	SET EXCLUSIVE ON
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	USE (_JAXFolder+"data\counties") READONLY
+	? ISREADONLY()
+	
 
-USE (_JAXFolder+"data\counties") READONLY
-? ISREADONLY()
+### Return Value
+Logical<br><br>
 
-SELECT * FROM COUNTIES INTO CUROSOR MyCurs READONLY
-? ISREADONLY("MyCurs")
+### Note
+A table or cursor must be opened or created with the READONLY keyword.<br><br>
 
-
-Return Value
-Logical
-
-Note
-A table or cursor must be opened or created with the READONLY keyword.
-
-See Also
-ISEXCLUSIVE() Function
-SELECT Command
-USE Command
+### See Also
+[[ISEXCLUSIVE()]] Function<br>
+[[SELECT]] Command<br>
+[[USE]] Command<br>
