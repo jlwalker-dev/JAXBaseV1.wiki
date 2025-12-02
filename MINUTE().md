@@ -1,17 +1,17 @@
-MINUTE(tExpression | dExpression)
+MINUTE(tExpression | dExpression)<br>
 
 
-Remarks
-Returns the minute portion of the specified DateTime value.
+### Remarks
+Returns the minute portion of the specified DateTime value.<br><br>
 
-Parameters
-tExpression
-DateTime value to get the MINUTE() value
+### Parameters
+**tExpression**<br>
+DateTime value to get the MINUTE() value<br>
 
-dExpression
-Date value to get the MINUTE() value
+**dExpression**<br>
+Date value to get the MINUTE() value<br><br>
 
-Example 
+### Example 
 
 	* Demonstrate MINUTE()
 	CLEAR ALL
@@ -23,18 +23,18 @@ Example
 	? MINUTE(DATETIME())
 
 
-Return Value
-Numeric
+### Return Value
+Numeric<br><br>
 
-Note
-The minute value of a Date value is always 0.
+### Note
+The minute value of a Date value is always 0.<br><br>
 
-See Also
-CTOT() Function
-DATE() Function
-DATETIME() Function
-DTOT() Function
-HOUR() Function
-SEC() Function
-SET SECONDS Command
-TIME() Function
+### See Also
+[[CTOT()]] Function<br>
+[[DATE()]] Function<br>
+[[DATETIME()]] Function<br>
+[[DTOT()]] Function<br>
+[[HOUR()]] Function<br>
+[[SEC()]] Function<br>
+[[SET SECONDS]] Command<br>
+[[TIME()]] Function<br>
