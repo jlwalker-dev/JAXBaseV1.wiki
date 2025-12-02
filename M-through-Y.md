@@ -12,13 +12,13 @@
 [[MONTH()]]<br>
 [[NAMING()]]<br>
 [[NDX()]]<br>
-[[NORMALIZE()]]<br>
+NORMALIZE() (Ver 2)<br>
 [[NUMLOCK()]]<br>
 [[NVL()]]<br>
 [[OBJTOCLIENT()]]<br>
 [[OBJTOJSON()]]<br>
 [[OCCURS()]]<br>
-[[OLDVAL()]]<br>
+OLDVAL() (Ver 2)<br>
 [[ONKEY()]]<br>
 [[ORDER()]]<br>
 [[OS()]]<br>
@@ -46,7 +46,7 @@
 [[REQUERY()]]<br>
 [[RGB()]]<br>
 [[RIGHT()]]<br>
-[[RIGHTC()]]<br>
+RIGHTC() (Ver 2)<br>
 [[RLOCK()]]<br>
 [[ROLLBACK()]]<br>
 [[ROUND()]]<br>
@@ -58,7 +58,7 @@
 [[SEEK()]]<br>
 [[SELECT()]]<br>
 [[SET()]]<br>
-[[SETFLDSTATE()]]<br>
+SETFLDSTATE() (Ver 2)<br>
 [[SIGN()]]<br>
 [[SIN()]]<br>
 [[SOUNDEX()]]<br>
@@ -88,7 +88,7 @@
 [[TXNLEVEL()]]<br>
 [[TXTWIDTH()]]<br>
 [[TYPE()]]<br>
-[[UNBINDEVENTS()]]<br>
+UNBINDEVENTS() (Ver 2)<br>
 [[UPDATED()]]<br>
 [[UPPER()]]<br>
 [[USED()]]<br>
