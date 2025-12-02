@@ -35,7 +35,7 @@ Character<br><br>
 ### Note
 If nIndex does not match an index entry, an empty character value is returned.<br>
 
-If nIndex references a structural index (Slated for Version 2.0) then the name is returned in the format CDXNameStem + pipe character (|) + IndexName.  If it is an IDX file, just the file name stem of the IDX file is returned.<br><br>
+If nIndex references a structural index (Slated for Version 2.0) then the name is returned in the format CDXNameStem + pipe character "|" + IndexName.  If it is an IDX file, just the file name stem of the IDX file is returned.<br><br>
 
 ### See Also
 [[INDEX]] Command<br>
