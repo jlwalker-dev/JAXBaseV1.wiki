@@ -10,7 +10,7 @@ Updated()<br>
 
 ### Example
 
-* Demonstrate UPDATED()
+	* Demonstrate UPDATED()
 	CLEAR ALL
 	CLOSE ALL
 	SET EXCLUSIVE ON
