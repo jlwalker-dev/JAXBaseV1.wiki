@@ -1,44 +1,42 @@
-GOMONTH(dExpression | tExpression, nNumberOfMonths)
+GOMONTH(dExpression | tExpression, nNumberOfMonths)<br>
 
 
-Status
-Slated for Version 0.6
+### Remarks
+Returns the date that is a specified number of months before or after a given Date or DateTime expression.<br><br>
 
-Remarks
-Returns the date that is a specified number of months before or after a given Date or DateTime expression.
+### Parameters
+**dExpression**<br>
+Starting Date expression.<br>
 
-Parameters
-dExpression
-Starting Date expression.
+**tExpression**<br>
+Starting DateTime expression.<br>
 
-tExpression
-Starting DateTime expression.
+**nNumberOfMonths**<br>
+Numeric expression, negative or positive, indicating how many months before or after the specified Date or DateTime.<br><br>
 
-nNumberOfMonths
-Numeric expression, negative or positive, indicating how many months before or after the specified Date or DateTime.
+### Example
 
-Example
-* Demonstrate GOMONTH()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+	* Demonstrate GOMONTH()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
 
-FOR I=-1 TO -10 STEP -1
-? GOMONTH(DATE(),I)
-ENDFOR
+	FOR I=-1 TO -10 STEP -1
+		? GOMONTH(DATE(),I)
+	ENDFOR
 
-Return Value
-Date
 
-Note
-GOMONTH() does not support dates earlier than 1752.
+### Return Value
+Date<br><br>
 
-See Also
-CMONTH() Function
-DATETIME() Function
-GETDATE() Function
-GETDATETIME() Function
-GETTIME() Function
+### Note
+GOMONTH() does not support dates earlier than 1752.<br><br>
+
+### See Also
+[[CMONTH()]] Function<br>
+[[DATETIME()]] Function<br>
+[[GETDATE()]] Function<br>
+[[GETDATETIME()]] Function<br>
+[[GETTIME()]] Function<br>
