@@ -17,7 +17,7 @@ Returns an integer expression corresponding to the last key pressed.<br><br>
 	? INKEY(0), LASTKEY()
 
 
-### ### Return Value
+### Return Value
 Numeric<br>
 
 ### Note
