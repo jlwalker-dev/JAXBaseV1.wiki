@@ -1,39 +1,35 @@
-LOG10(nExpression)
+LOG10(nExpression)<br>
+
+### Remarks
+Returns the common logarithm value of the specified numeric expression.<br>
+
+### Parameters
+**nExpression**<br>
+The numeric expression to which you want to get the log10 value.<br><br>
+
+### Example
+
+	* Demonstrate LOG10()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? LOG10(1)	&& Displays 0.00
+	? LOG10(100)	&& Displays 2.00
+	? LOG10(1000)	&& Displays 3.00
 
 
-Status
-Slated for Version 0.6
+### Return Value
+Numeric<br><br>
 
-Remarks
-Returns the common logarithm value of the specified numeric expression.
+### Note
+The base for the common logarithm is 10.<br>
 
-Parameters
-nExpression
-The numeric expression to which you want to get the log10 value.
+The number of decimal places returned is specified by the SET DECIMALS command.<br><br>
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
-
-? LOG10(1)	&& Displays 0.00
-? LOG10(100)	&& Displays 2.00
-? LOG10(1000)	&& Displays 3.00
-
-
-Return Value
-Numeric
-
-Note
-The base for the common logarithm is 10.
-
-The number of decimal places returned is specified by the SET DECIMALS command.
-
-See Also
-EXP() Function
-LOG() Function
-SET DECIMALS Command
+### See Also
+[[EXP()]] Function<br>
+[[LOG()]] Function<br>
+[[SET DECIMALS]] Command<br>
