@@ -48,7 +48,7 @@ Care must be taken when attempting to lock two or more tables as it is possible 
 
 ### See Also
 [[CLEAR]] Commands<br>
-[[CLOSE DATABASES]] Command<br>
+[[CLOSE DATABASE]] Command<br>
 [[CLOSE TABLES]] Command<br>
 [[ISFLOCKED()]] Function<br>
 [[ISRLOCKED()]] Function<br>
