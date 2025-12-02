@@ -1,16 +1,16 @@
-MOD(nDividend, nDivisor)
+MOD(nDividend, nDivisor)<br>
 
-Remarks
-Returns the modulus; the remainder of the nDividend divided by the nDivisor.
+### Remarks
+Returns the modulus; the remainder of the nDividend divided by the nDivisor.<br><br>
 
-Parameters
-nDividend
-The numeric expression to divide.
+### Parameters
+**nDividend**<br>
+The numeric expression to divide.<br>
 
-nDivisor
-The numeric expression of how many times to divide nDividend.
+**nDivisor**<br>
+The numeric expression of how many times to divide nDividend.<br>
 
-Example
+### Example
 
 	* Demonstrate MOD()
 	CLEAR ALL
@@ -24,11 +24,11 @@ Example
 	? MOD(15.7/5)	&& Returns 0.7
 
 
-Return Value
-Numeric
+### Return Value
+Numeric<br><br>
 
-Note
-The MOD() function and % operator produce identical results.
+### Note
+The MOD() function and % operator produce identical results.<br><br>
 
-See Also
-% Operator
+### See Also
+[[%]] Operator<br>
