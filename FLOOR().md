@@ -1,31 +1,31 @@
-FLOOR(nExpression)
+FLOOR(nExpression)<br>
 
 
-Remarks
+### Remarks
 Returns the next lowest integer that is less than or equal to the specified value.
 
-Parameters
-nExpression
-The numeric expression used to find the FLOOR() value.
+### Parameters
+**nExpression**<br>
+The numeric expression used to find the FLOOR() value.<br><br>
 
 Example
-* Demonstrate FLOOR()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
 
-? FLOOR(100.3)	&& Returns 100
-? FLOOR(-50.7)	&& Returns -51
-? FLOOR(10)		&& Returns 10
+	* Demonstrate FLOOR()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? FLOOR(100.3)	&& Returns 100
+	? FLOOR(-50.7)	&& Returns -51
+	? FLOOR(10)		&& Returns 10
 
 
-Return Value
-Numeric
+### Return Value
+Numeric<br><br>
 
-See Also
-CEILING()
-INT()
-ROUND()
+### See Also
+[[CEILING()]] Function<br>
+[[INT()]] Function<br>
+[[ROUND()]] Function<br>
