@@ -1,7 +1,7 @@
 MD5(cFieldList, lIncludeMemo])<br>
 
 
-### Note
+### Remark
 Using the record from the table in the current work area, returns a MD5 checksum for the list of fields indicated by the comma-delimited cFieldList.<br>
 
 
