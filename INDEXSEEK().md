@@ -1,54 +1,51 @@
-INDEXSEEK(eExpression [, nWorkArea | cAlias [, nIndex | cIndexName [, nSession]])
+INDEXSEEK(eExpression [, nWorkArea | cAlias [, nIndex | cIndexName [, nSession]])<br>
 
 
-Status
-Slated for Version 0.8
+### Remarks
+Performs a SEEK() function without moving the record pointer and returns the record number.<br><br>
 
-Remarks
-Performs a SEEK() function without moving the record pointer and returns the record number.
+### Parameters
+**eExpression**<br>
+Expression that holds the value to search for in the index.<br>
 
-Parameters
-eExpression
-Expression that holds the value to search for in the index.
+**nWorkArea**<br>
+Numeric expression indicating the work area to check.  0 or negative indicates the current work area.<br>
 
-nWorkArea
-Numeric expression indicating the work area to check.  0 or negative indicates the current work area.
+**cAlias**<br>
+Character expression indicating the alias of the table to check.<br>
 
-cAlias
-Character expression indicating the alias of the table to check.
+**nIndex**
+Index number from the open index list.  0 or negative means the current controlling index.<br>
 
-nIndex
-Index number from the open index list.  0 or negative means the current controlling index.
+**cIndexName**
+Index name from the open index list.<br>
 
-cIndexName
-Index name from the open index list.
+**nSession**<br>
+Session ID of work area or alias.  0 or negative means the current data session.<br>
 
-nSession
-Session ID of work area or alias.  0 or negative means the current data session.
+### Example
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
-
-USE (_JAXFolder+"data\counties")
-GOTO TOP
-? RECNO(),state,county
-? INDEXSEEK("YORK",0,"counties_name")
-? RECNO(),state,county
-
+	* Demonstrate INDEXSEEK()
+	CLEAR ALL
+	CLOSE ALL
+	SET EXCLUSIVE ON
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	USE (_JAXFolder+"data\counties")
+	GOTO TOP
+	? RECNO(),state,county
+	? INDEXSEEK("YORK",0,"counties_name")
+	? RECNO(),state,county
 
  
-Return Value
-Numeric
+### Return Value
+Numeric<br><br>
 
-Notes
-If a match is not found, -1 is returned.
+### Notes
+If a match is not found, -1 is returned.<br><br>
 
-See Also
-SEEK Command
-SEEK() Function
+### See Also
+[[SEEK]] Command<br>
+[[SEEK()]] Function<br>
