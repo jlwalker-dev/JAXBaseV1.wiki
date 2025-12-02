@@ -33,6 +33,6 @@ Numeric<br><br>
 PV() assumes on-time payments and fixed interest providing the ability to create a investment plan.<br><br>
 
 ### See Also
-[[CALCUALTE]] Command<br>
+[[CALCULATE]] Command<br>
 [[FV()]] Function<br>
 [[PAYMENTS()]] Function<br>
