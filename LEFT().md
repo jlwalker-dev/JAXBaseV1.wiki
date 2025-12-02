@@ -1,42 +1,42 @@
-LEFT(cExpression, nExpression)
+LEFT(cExpression, nExpression)<br>
 
 
-Remarks
-Returns a number of characters starting at the leftmost character.
+### Remarks
+Returns a number of characters starting at the leftmost character.<br><br>
 
-Parameters
-cExpression
-Character expression to use to return the leftmost characters.
+### Parameters
+**cExpression**<br>
+Character expression to use to return the leftmost characters.<br>
 
-nExpression
-Numeric expression indicating how many characters to return.
+**nExpression**
+Numeric expression indicating how many characters to return.<br><br>
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
 
-? LEFT("ABCDEFG",4)
+	* Demonstrate LEFT()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? LEFT("ABCDEFG",4)
 
 
-Return Value
-Character
+### Return Value
+Character<br>
 
 Note
-If there are fewer characters in cExpression than requested by nExpression, the entire expression is returned.  If nExpression is 0, the empty string is returned and if nExpression is negative, an error is generated.
+If there are fewer characters in cExpression than requested by nExpression, the entire expression is returned.  If nExpression is 0, the empty string is returned and if nExpression is negative, an error is generated.<br><br>
 
-See Also
-AT()
-ATC() Function
-ATCLINE() Function
-ATLine() Function
-LTRIM() Function
-RAT() Function
-RATLINE() Function
-RIGHT() Function
-RTRIM() Function
-SUBSTR() Function
+### See Also
+[[AT()]] Command<br>
+[[ATC()]] Function<br>
+[[ATCLINE()]] Function<br>
+[[ATLine()]] Function<br>
+[[LTRIM()]] Function<br>
+[[RAT()]] Function<br>
+[[RATLINE()]] Function<br>
+[[RIGHT()]] Function<br>
+[[RTRIM()]] Function<br>
+[[SUBSTR()]] Function<br>
