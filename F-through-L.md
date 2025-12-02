@@ -39,6 +39,7 @@ GETCURSORADAPTER() (Ver 2)<br>
 [[GUID()]]<br>
 [[HEADER()]]<br>
 [[HEXTOINT()]]<br>
+[[HEXTONUM()]]<br>
 [[HOUR()]]<br>
 [[ICASE()]]<br>
 IDXCOLLATE() (Ver 2)<br>
