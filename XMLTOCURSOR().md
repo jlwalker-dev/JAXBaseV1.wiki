@@ -1,21 +1,18 @@
-XMLTOCURSOR(cExpression[, cCursor [,nFlags]])
+XMLTOCURSOR(cExpression[, cCursor [,nFlags]])<br>
 
 
-Status
-Slated for Version 2.0
+### Remarks
+Converts an XML expression to a cursor and returns number of records created.<br><br>
 
-Remarks
-Converts an XML expression to a cursor and returns number of records created.
+### Parameters
+**cExpression**<br>
+Expression holding XML text.<br>
 
-Parameters
-cExpression
-Expression holding XML text.
+**cCursor**<br>
+Name of cursor to create.<br>
 
-cCursor
-Name of cursor to create.
-
-nFlags
-Specifies how to manage the XML text.
+**nFlags**<br>
+Specifies how to manage the XML text.<br>
 
 nFlag   (Additive) | Description
 -- | --
@@ -25,13 +22,14 @@ nFlag   (Additive) | Description
 8 | Ignore text data over 254 characters
 16 | Ignore binary fields over 254 characters
 
-Return Value
-Numeric
+<br>
+### Return Value
+Numeric<br><br>
 
-Note
-If an error occurs, the created cursor may be lost and the appended cursor may be partially updated.
+### Note
+If an error occurs, the created cursor may be lost and the appended cursor may be partially updated.<br><br>
 
-See Also
-CURSORTOXML()
-CURSORTOJSON()
-JSONTOCURSOR()
+### See Also
+[[CURSORTOXML()]] Function<br>
+[[CURSORTOJSON()]] Function<br>
+[[JSONTOCURSOR()]] Function<br>
