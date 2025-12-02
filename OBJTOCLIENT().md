@@ -52,7 +52,7 @@ Width | Numeric | Width of object
 The first row will contain the oObject with zero as Left and Width.  Subsequent rows will contain the hierarchy of objects that contain oObject, and the left and width values indicate where oObject is in relation to each object in the hierarchy.<br><br>
 
 As an example: <br>
-If you create a form with a container that holds a pageframe and an object that is placed on a page, the OBJTOCLIENT() array will contain 5 rows.  <br>
+If you create a form with a container that holds a pageframe and an textbox that is placed on a page, the OBJTOCLIENT() array for that textbox will contain 5 rows.  <br>
  * The first row will be for oObject
  * The second row will contain the page information
  * The third row will contain the pageframe information
