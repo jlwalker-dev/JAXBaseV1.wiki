@@ -77,7 +77,7 @@ STUFFC() (Ver 2)<br>
 SUBSTRC() (Ver 2)<br>
 [[SYSID()]]<br>
 [[TAN()]]<br>
-[[TARGET()]]<br>
+TARGET() (Ver 2)<br>
 [[TEXTMERGE()]]<br>
 [[TEXTPOS()]]<br>
 [[TIME()]]<br>
@@ -86,7 +86,7 @@ SUBSTRC() (Ver 2)<br>
 [[TTOC()]]<br>
 [[TTOD()]]<br>
 [[TOSEC()]]<br>
-[[TXNLEVEL()]]<br>
+TXNLEVEL() (Ver 2)<br>
 [[TXTWIDTH()]]<br>
 [[TYPE()]]<br>
 UNBINDEVENTS() (Ver 2)<br>
