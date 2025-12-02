@@ -4,7 +4,6 @@
 [[MD5RECORD()]]<br>
 [[MDY()]]<br>
 [[MEMLINES()]]<br>
-[[MESSAGE()]]<br>
 [[MESSAGEBOX()]]<br>
 [[MIN()]]<br>
 [[MINUTE()]]<br>
