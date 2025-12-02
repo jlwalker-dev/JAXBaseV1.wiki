@@ -1,30 +1,30 @@
-UPPER(cExpression)
+UPPER(cExpression)<br>
 
 
-Remarks
-Changes the characters in cExpression to upper case
+### Remarks
+Changes the characters in cExpression to upper case<br><br>
 
-Parameters
-cExpression
-Character expression to change to upper case.
+### Parameters
+**cExpression**<br>
+Character expression to change to upper case.<br><br>
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
 
-? UPPER("alter ego")
+	* Demonstrate UPPER()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? UPPER("alter ego")
 
-Return Value
-Charcter
+### Return Value
+Charcter<br><br>
 
-See Also
-ISALPHA() Function
-ISLOWER() Function
-ISUPPER() Function
-LOWER() Function
-PROPER() Function
+### See Also
+[[ISALPHA()]] Function<br>
+[[ISLOWER()]] Function<br>
+[[ISUPPER()]] Function<br>
+[[LOWER()]] Function<br>
+[[PROPER()]] Function<br>
