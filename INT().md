@@ -1,30 +1,30 @@
-INT(nExpression)
+INT(nExpression)<br>
 
 
-Remarks
-Returns the integer portion of nExpression
+### Remarks
+Returns the integer portion of nExpression<br><br>
 
-Parameters
-nExpression
-Numeric expression to use with the INT() function.
+### Parameters
+**nExpression**<br>
+Numeric expression to use with the INT() function.<br><br>
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
 
-? INT(PI())
-? INT(123.114)
+	* Demonstrate INT()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? INT(PI())
+	? INT(123.114)
 
 
-Return Value
-Numeric
+### Return Value
+Numeric<br><br>
 
-See Also
-CEILING() Function
-FLOOR() Function
-ROUND() Function
+### See Also
+[[CEILING()]] Function<br>
+[[FLOOR()]] Function<br>
+[[ROUND()]] Function<br>
