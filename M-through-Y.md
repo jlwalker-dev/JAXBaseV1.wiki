@@ -28,6 +28,7 @@ OLDVAL() (Ver 2)<br>
 [[PEMSTATUS()]]<br>
 [[PI()]]<br>
 [[PIXELPOS()]]<br>
+[[PRIMARY()]]<br>
 [[PROGRAM()]]<br>
 [[PROPER()]]<br>
 [[PUTJSON()]]<br>
