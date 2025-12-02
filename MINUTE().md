@@ -11,16 +11,16 @@ DateTime value to get the MINUTE() value
 dExpression
 Date value to get the MINUTE() value
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+Example 
 
-? MINUTE(DATETIME())
+	* Demonstrate MINUTE()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? MINUTE(DATETIME())
 
 
 Return Value
