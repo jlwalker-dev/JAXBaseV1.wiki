@@ -1,33 +1,31 @@
-PROPER(cExpression)
+PROPER(cExpression)<br>
 
 
-Status
-Slated for Version 0.6
+### Remarks
+Changes the characters in cExpression to proper case<br><br>
 
-Remarks
-Changes the characters in cExpression to proper case
+### Parameters
+**cExpression**<br>
+Character expression to change to proper case where the start of each word is capitalized, as in a person's name.<br><br>
 
-Parameters
-cExpression
-Character expression to change to proper case where the start of each word is capitalized, as in a person's name.
+### Example
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+	* Demonstrate PROPER()
+	CLEAR ALL
+	CLOSE ALL
+	SET EXCLUSIVE ON
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? PROPER("ALTER EGO")
 
-? PROPER("ALTER EGO")
+### Return Value
+Charcter<br><br>
 
-Return Value
-Charcter
-
-See Also
-ISALPHA() Function
-ISLOWER() Function
-ISUPPER() Function
-LOWER() Function
-UPPER() Function
+### See Also
+[[ISALPHA()]] Function<br>
+[[ISLOWER()]] Function<br>
+[[ISUPPER()]] Function<br>
+[[LOWER()]] Function<br>
+[[UPPER()]] Function<br>
