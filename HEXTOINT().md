@@ -1,36 +1,34 @@
-HEXTOINT(cHex)
+HEXTOINT(cHex)<br>
 
 
-Status
-Slated for Version 0.6
+### Remarks
+Returns a numeric value based on the provided character expression.<br><br>
 
-Remarks
-Returns a numeric value based on the provided character expression.
-
-Parameters
-cHex
-Character expression containing a valid hexadecimal expression.
+### Parameters
+**cHex**<br>
+Character expression containing a valid hexadecimal expression.<br><br>
 
 Example
-* Demonstrate HEXTOINIT()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
 
-? HEXTOINT("F")
-? HEXTOINT("0x01FA")
+	* Demonstrate HEXTOINIT()
+	CLEAR ALL
+	CLOSE ALL
+	SET EXCLUSIVE ON
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? HEXTOINT("F")
+	? HEXTOINT("0x01FA")
 
 
-Return Value
-Numeric value
+### Return Value
+Numeric value<br><br>
 
-Note
-The hex string may start with "0x" or "0X", which will be trimmed.
+### Note
+The hex string may start with "0x" or "0X", which will be trimmed.<br>
 
-Hex strings start at 0x0 with a maximum value of 0xFFFFFFFFFFFFFFFF.
+Hex strings start at 0x0 with a maximum value of 0xFFFFFFFFFFFFFFFF.<br><br>
 
-See Also
-INTTOHEX()
+### See Also
+[[INTTOHEX()]] Function<br>
