@@ -1,34 +1,35 @@
-YEAR(dExpression | tExpression)
+YEAR(dExpression | tExpression)<br>
 
 
-Remarks
-Returns the year portion of a Date or DateTime expression.
+### Remarks
+Returns the year portion of a Date or DateTime expression.<br><br>
 
-Parameters
-dExpression
-Date expression to be used to return week number
+### Parameters
+**dExpression**<br>
+Date expression to be used to return week number<br>
 
-tExpression
-DateTime expression to be used to return week number
+**tExpression**<br>
+DateTime expression to be used to return week number<br><br>
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
 
-? YEAR(DATE())
+	* Demonstrate YEAR()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? YEAR(DATE())
 
 
-Return Value
-Numeric
+### Return Value
+Numeric<br><br>
 
-Note
-YEAR() returns the full year (1 – 9999) and is not affected by the SET CENTURY Command.
+### Note
+YEAR() returns the full year (1 – 9999) and is not affected by the SET CENTURY Command.<br><br>
 
-See Also
-DATE() Function
-DATETIME() Function
-SET CENTURY Command
+### See Also
+[[DATE()]] Function<br>
+[[DATETIME()]] Function<br>
+[[SET CENTURY]] Command<br>
