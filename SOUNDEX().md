@@ -30,4 +30,4 @@ The formula for creating a soundex representation is taken from https://physics.
 SOUNDEX() returns a four-character string and is not case-sensitive.<br><br>
 
 ### See Also
-DIFFERENCE() Function<br>
+[[DIFFERENCE()]] Function<br>
