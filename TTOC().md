@@ -35,7 +35,6 @@ Value | Description
 ### Return Value
 Character<br><br>
 
- 
 ### Note
 An invalid parameter sent as either parameter returns an empty value.<br>
 
