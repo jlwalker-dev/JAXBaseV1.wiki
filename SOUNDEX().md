@@ -1,35 +1,33 @@
-SOUNDEX(cExpression)
+SOUNDEX(cExpression)<br>
 
 
-Status
-Slated for Version 0.6
+### Remarks
+Returns a phonetic representation of the specified character expression.<br><br>
 
-Remarks
-Returns a phonetic representation of the specified character expression.
+### Parameters
+**cExpression**<br>
+Character expression to use in the soundex calculation.<br><br>
 
-Parameters
-cExpression
-Character expression to use in the soundex calculation.
+### Example
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
-
-? SOUNDEX("JAXBase")
-? SOUNDEX("Allen")
+	* Demonstrate SOUNDEX()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? SOUNDEX("JAXBase")
+	? SOUNDEX("Allen")
 
 
-Return Value
-Character
+### Return Value
+Character<br><br>
 
-Note
-The formula for creating a soundex representation is taken from https://physics.nist.gov/cuu/Reference/soundex.html
+### Note
+The formula for creating a soundex representation is taken from https://physics.nist.gov/cuu/Reference/soundex.html<br>
 
-SOUNDEX() returns a four-character string and is not case sensitive.
+SOUNDEX() returns a four-character string and is not case-sensitive.<br><br>
 
-See Also
-DIFFERENCE() Function
+### See Also
+DIFFERENCE() Function<br>
