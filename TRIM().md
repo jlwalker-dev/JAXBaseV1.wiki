@@ -1,29 +1,30 @@
-TRIM(cExpression)
+TRIM(cExpression)<br>
 
 
-Remarks
-Remove the blank spaces from the right side of the expression.  
+### Remarks
+Remove the blank spaces from the right side of the expression.  <br><br>
 
-Parameters
-cExpression
-Character expression to use in TRIM()
+### Parameters
+**cExpression**<br>
+Character expression to use in TRIM()<br><br>
 
-Example
-* Demonstrate TRIM()
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
 
-? LEN(TRIM("HELLO WORLD!         "))
+	* Demonstrate TRIM()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? LEN(TRIM("HELLO WORLD!         "))
 
 
-Return Value
-Character
+### Return Value
+Character<br>
 
-See Also
-ALLTRIM() Function
-LTRIM() Function
-STR() Function
-RTRIM() Function
+### See Also
+[[ALLTRIM()]] Function<br>
+[[LTRIM()]] Function<br>
+[[STR()]] Function<br>
+[[RTRIM()]] Function<br>
