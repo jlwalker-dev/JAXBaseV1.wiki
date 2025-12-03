@@ -1,50 +1,48 @@
-STRFORMAT(cExpression [, eExpression1 [, eExpression2 ...]])
+STRFORMAT(cExpression [, eExpression1 [, eExpression2 ...]])<br>
 
 
-Status
-Slated for Version 1.0
+### Remarks
+Merges values into a string formatted use specifier codes.<br><br>
 
-Remarks
-Merges values into a string formatted use specifier codes.
+### Parameters
+**cExpression**<br>
+Character expression containing codes that indicate how to merge the eExpressions into the string.<br>
 
-Parameters
-cExpression
-Character expression containing codes that indicate how to merge the eExpressions into the string.
+**eExpression1, eExpression2 …**<br>
+Expressions that will be merged into cExpression.<br><br>
 
-eExpression1, eExpression2 …
-Expressions that will be merged into cExpression.
+### Example
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+	* Demonstrate STRFORMAT()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	* The following returns "Dear John, you own me $12.43"
+	? STRFORMAT("Dear {0}, you owe me {0:c}","John",12.43)
+	
+	? STRFORMAT("{0:0.000}",523.99437)	&& Returns "523.994"
+	
+	* Returns "one for the money and 2 for the show"
+	? STRFORMAT("{%1} for the money and {%2} for the show","one",2)
+	
+	? STRFORMAT("{0} + {0} = {1}",1,2)	&& Returns "1 + 1 = 2"
 
-* The following returns "Dear John, you own me $12.43"
-? STRFORMAT("Dear {0}, you owe me {0:c}","John",12.43)
+### Return Value
+Character<br><br>
 
-? STRFORMAT("{0:0.000}",523.99437)	&& Returns "523.994"
+### Note
+STRFORMAT() uses codes like some popular languages where each {code} token accepts a value from the eExpression list.  If there are 7 {code} tokens in the string, 7 eExpressions are expected.  If there are not the right amount, an error is generated.<br>
 
-* Returns "one for the money and 2 for the show"
-? STRFORMAT("{%1} for the money and {%2} for the show","one",2)
+String format data {x} simply requires that you have the same number of eExpressions as the different {x} codes.  Thus, if you have {0}, {1}, and {2} but the first two are repeated several times, it only requires you to have three eExpressions to convert.<br>
 
-? STRFORMAT("{0} + {0} = {1}",1,2)	&& Returns "1 + 1 = 2"
+The following table shows various codes to use in the {} brackets. <br> 
 
-Return Value
-Character
+When you see x:, that stands for a number starting at zero and increasing with each {code} token.  Such as the following example: "{0:c}, {1:c}, {2}"<br>
 
-Note
-STRFORMAT() uses codes like some popular languages where each {code} token accepts a value from the eExpression list.  If there are 7 {code} tokens in the string, 7 eExpressions are expected.  If there are not the right amount, an error is generated.
-
-String format data {x} simply requires that you have the same number of eExpressions as the different {x} codes.  Thus, if you have {0}, {1}, and {2} but the first two are repeated several times, it only requires you to have three eExpressions to convert.
- 
-The following table shows various codes to use in the {} brackets.  
-
-When you see x:, that stands for a number starting at zero and increasing with each {code} token.  Such as the following example: "{0:c}, {1:c}, {2}"
-
-Number Formats
+<br>**Number Formats**
 
 Code | Data   Type | Description
 -- | -- | --
@@ -54,7 +52,7 @@ Code | Data   Type | Description
 {x:g} |   |  
 {x:n} |   |  
 
-Custom Number Formats
+<br>**Custom Number Formats**
 
 Code | Data   Type | Description
 -- | -- | --
@@ -64,7 +62,7 @@ Code | Data   Type | Description
 {x:0,0} |   |  
 {x:0,0%} |   |  
 
-Date and Time Formats
+<br>**Date and Time Formats**
 
 Code | Data   Type | Description
 -- | -- | --
@@ -81,7 +79,7 @@ Code | Data   Type | Description
 {x:U} |   |  
 {x:Y} |   |  
 
-String Format
+<br>**String Format**
 
 Code | Data   Type | Description
 -- | -- | --
@@ -89,7 +87,7 @@ Code | Data   Type | Description
 {x,10} |   |  
 {x,-10} |   |  
 
-See Also
-STR()
-TOSTRING()
-TRANSFORM()
+### See Also
+[[STR()]] Function<br>
+[[TOSTRING()]] Function<br>
+[[TRANSFORM()]] Function<br>
