@@ -1,5 +1,5 @@
 ### Remarks
-All objects that are visible in JAXBase must be attached to a form class.  A form provides the visible pallet area for displaying information and allowing user control.<br>
+All objects that are visible in JAXBase must be attached to a form class.  A form provides the visible pallet area for displaying information and allowing user control.<br><br>
 
 ### Properties
 
@@ -81,21 +81,17 @@ MouseLeave | Executed when    the user moves the mouse out of the control
 Valid | Executed before    the control loses focus
 
 
-### Example
-
-
-
 ### Notes
-While the _Objects_ collection cannot be modified directly, you can modify the properties of elements.
+While the _Objects_ collection cannot be modified directly, you can modify the properties of elements.<br>
 
-When DataSession is set to 2, a private data session is set up for the form and will remain open until the form is released from memory.  The CLOSE DATASESSION command will not close a Form's private data session.
+When DataSession is set to 2, a private data session is set up for the form and will remain open until the form is released from memory.  The CLOSE DATASESSION command will not close a Form's private data session.<br>
 
-When a form with a private data session calls an external program or method, data session 1 is selected before that external program or method is executed.   When control passes back to the form, the form's private data session is selected.
+When a form with a private data session calls an external program or method, data session 1 is selected before that external program or method is executed.   When control passes back to the form, the form's private data session is selected.<br><br>
 
 
 ### See Also
-CLOSE DATASESSION Command
-SELECT Command
-USE Command
-ASESSIONS() Function
+[[CLOSE DATASESSION]] Command<br>
+[[SELECT]] Command<br>
+[[USE]] Command<br>
+[[ASESSIONS()]] Function<br>
 
