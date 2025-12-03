@@ -1,36 +1,37 @@
-RECCOUNT([nWorkArea | cAlias])
+RECCOUNT([nWorkArea | cAlias])<br>
 
 
-Remarks
-Returns the number of records in the specified table.
+### Remarks
+Returns the number of records in the specified table.<br><br>
 
-Parameters
-nWorkArea
-Numeric expression indicating the work area to check.
+### Parameters
+**nWorkArea**<br>
+Numeric expression indicating the work area to check.<br>
 
-cTableAlias
-Character expression indicating the alias of the table to check.
+**cTableAlias**<br>
+Character expression indicating the alias of the table to check.<br>
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
 
-USE (_JAXFolder+"data\counties")
-? RECCOUNT()
+	* Demonstrate RECCOUNT()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	USE (_JAXFolder+"data\counties")
+	? RECCOUNT()
 
 
-Return Value
-Numeric
+### Return Value
+Numeric<br><br>
 
-Note
-If no parameter is provided, the current work area is used.  If an alias is provided and not found, an error is generated.
+### Note
+If no parameter is provided, the current work area is used.  If an alias is provided and not found, an error is generated.<br><br>
 
-See Also
-FSIZE() Function
-HEADER() Function
-RECNO() Function
-RECSIZE() Function
+### See Also
+[[FSIZE()]] Function<br>
+[[HEADER()]] Function<br>
+[[RECNO()]] Function<br>
+[[RECSIZE()]] Function<br>
