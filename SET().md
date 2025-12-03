@@ -1,15 +1,12 @@
-SET(cSetting [, 1|2|3|4])
+SET(cSetting [, 1|2|3|4])<br>
 
-Status
-Full support by Version 1.0
 
-Parameters
-cSetting
-Specifies a character expression of the SET command for which you want to return information. The current setting of the specified command is returned as a character or numeric string.
+### Parameters
+**cSetting**
+Specifies a character expression of the SET command for which you want to return information. The current setting of the specified command is returned as a character or numeric string.<br>
 
-1| 2 | 3 | 4 
-Specifies additional information to return about a SET command. 
- 
+**1| 2 | 3 | 4 **<br>
+Specifies additional information to return about a SET command. <br><br>
 
 Setting | Description | Status
 -- | -- | --
@@ -136,13 +133,13 @@ TOPIC,1 |   | nContextID
 UDFPARMS |   | VALUE   or REFERENCE
 UNIQUE |   | ON or OFF
 
+<br>
 
-Return Value
-JAXBase data type
+### Return Value
+JAXBase data type<br><br>
 
-
-See Also
-DISPLAY STATUS Comand
-LIST Commands
-SET Command Overview
+### See Also
+[[DISPLAY STATUS]] Comand<br>
+[[LIST]] Commands<br>
+[[SET Command Overview]]<br>
 
