@@ -1,24 +1,22 @@
-TXTWIDTH(cExpression, cFont, nSize [, cStyle]])
+TXTWIDTH(cExpression, cFont, nSize [, cStyle]])<br>
 
 
-Status
-Slated for Version 0.6
 
-Remarks
-Returns the width of a string in pixels based on the current or specified font information.
+### Remarks
+Returns the width of a string in pixels based on the current or specified font information.<br><br>
 
-Parameters
-cExpression
-Expression containing the character string to measure.
+### Parameters
+**cExpression**<br>
+Expression containing the character string to measure.<br>
 
-cFont
-Required character expression holding the name of the font to use.  The font name will match the first available font in a case-insensitive search.  In Windows, "COURIER" will usually match "Courier New" while in Linux it will usually match "Courier".
+**cFont**<br>
+Required character expression holding the name of the font to use.  The font name will match the first available font in a case-insensitive search.  In Windows, "COURIER" will usually match "Courier New" while in Linux it will usually match "Courier".<br>
 
-nSize
-Required numeric expression indicating font size.
+**nSize**<br>
+Required numeric expression indicating font size.<br>
 
-cStyle
-Optional character expression indicating font styles. Omitted or empty string means normal style.
+**cStyle**<br>
+Optional character expression indicating font styles. Omitted or empty string means normal style.<br>
 
 Character | Font   Style
 -- | --
@@ -31,25 +29,28 @@ S | Shadow
 T | Transparent
 U | Underline
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+<br>
 
-? TXTWIDTH("hello!", "Courier", 10)
+### Example
 
-
-
-Return Value
-Numeric
-
-Note
-If the font and size combination is not available, TXTWIDTH will return 0.
+	* Demonstrate TXTWIDTH()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? TXTWIDTH("hello!", "Courier", 10)
 
 
-See Also
-GETFONT() Function
-LEN() Function
+
+### Return Value
+Numeric<br>
+
+### Note
+If the font and size combination is not available, TXTWIDTH will return 0.<br><br>
+
+
+### See Also
+[[GETFONT()]] Function<br>
+[[LEN()]] Function<br>
