@@ -1,19 +1,19 @@
-STRTOFILE(cExpression, cFileName [,nFlag])
+STRTOFILE(cExpression, cFileName [,nFlag])<br>
 
 
-Remarks
-Write a file or append a string to a file.
+### Remarks
+Write a file or append a string to a file.<br><br>
 
-Parameters
-cExpression
-Character expression holding a string to write to the file.
+### Parameters
+**cExpression**<br>
+Character expression holding a string to write to the file.<br>
 
-cFileName
-Character expression holding file name to which the string is written.
+**cFileName**<br>
+Character expression holding file name to which the string is written.<br>
 
-nFlag
+**nFlag**<br>
 Numeric expression indicating how to write the data to the file.
-The default is 0 for Overwrite with no terminator.  Values are additive except for 4 & 8 which are mutually exclusive and will generate an error if both bits are set.
+The default is 0 for Overwrite with no terminator.  Values are additive except for 4 & 8 which are mutually exclusive and will generate an error if both bits are set.<br>
 
 Value | Bit | Description
 -- | -- | --
@@ -22,13 +22,13 @@ Value | Bit | Description
 4 | 0100 | Unicode support slated for Version 2
 8 | 1000 | Unicode support slated for Version 2
 
-Return Value
-Numeric
+### Return Value
+Numeric<br><br>
 
-Note
-The return value is how many bytes were written to the file.
+### Note
+The return value is how many bytes were written to the file.<br><br>
 
-See Also
-FILETOSTR() Function
-SET SAFETY Command
-FILE Class
+### See Also
+[[FILETOSTR()]] Function<br>
+[[SET SAFETY]] Command<br>
+[[FILE Class]]<br>
