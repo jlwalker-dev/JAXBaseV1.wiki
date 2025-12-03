@@ -1,39 +1,40 @@
-TTOD(tDateTime)
+TTOD(tDateTime)<br>
 
 
-Remarks
-Returns a DateTime value as a Date value.
+### Remarks
+Returns a DateTime value as a Date value.<br><br>
 
-Parameters
-tDateTime
-Expression containing the DateTime value to convert.
+### Parameters
+**tDateTime**<br>
+Expression containing the DateTime value to convert.<br><br>
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
 
-a=DATETIME()
-? a
-? TTOD(a)
+	* Demonstrate TTOD()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	a=DATETIME()
+	? a
+	? TTOD(a)
 
 
-Return Value
-Date
+### Return Value
+Date<br>
 
-See Also
-DATE() Function
-DATETIME() Function
-HOUR() Function
-MINUTE() Function
-SEC() Function
-SECONDS() Function
-SET CENTURY Command
-SET HOUR Command
-SET SECOND Command
-TIME() Function
-TOSEC() Function
-TTOC() Function
+### See Also
+[[DATE()]] Function<br>
+[[DATETIME()]] Function<br>
+[[HOUR()]] Function<br>
+[[MINUTE()]] Function<br>
+[[SEC()]] Function<br>
+[[SECONDS()]] Function<br>
+[[SET CENTURY]] Command<br>
+[[SET HOUR]] Command<br>
+[[SET SECOND]] Command<br>
+[[TIME()]] Function<br>
+[[TOSEC()]] Function<br>
+[[TTOC()]] Function<br>
