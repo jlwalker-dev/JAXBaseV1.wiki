@@ -1,20 +1,17 @@
-SAVEPICTURE(oPicture, cFileName [,nType])
+SAVEPICTURE(oPicture, cFileName [,nType])<br>
 
 
-Status
-Slated for Version 0.6
+### Remarks
+Saves a picture from a JAXBase picture class object.<br><br>
 
-Remarks
-Saves a picture from a JAXBase picture class object.
+### Parameters
+**oPicture**<br>
+JAXBase picture class object.<br>
 
-Parameters
-oPicture
-JAXBase picture class object.
+**cFileName**<br>
+Character expression holding a valid filename.<br>
 
-cFileName
-Character expression holding a valid filename.
-
-nType
+**nType**<br>
 Indicates in what format to save the picture based on the following table.
 
 Value | Picture Type
@@ -23,13 +20,15 @@ Value | Picture Type
 1 | JPG
 2 | PNG
 
-Return Value
-Logical
+<br>
 
-Note
-SAVEPICTURE() returns a logical true (.T.) value upon successful completion, otherwise an error is generated indicating the problem.
+### Return Value
+Logical<br><br>
 
-See Also
-LOADPICTURE() Function
-SET SAFETY Command
+### Note
+SAVEPICTURE() returns a logical true (.T.) value upon successful completion, otherwise an error is generated indicating the problem.<br><br>
+
+### See Also
+[[LOADPICTURE()]] Function<br>
+[[SET SAFETY]] Command<br>
 
