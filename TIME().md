@@ -25,7 +25,7 @@ DateTime expression which will have its Time component returned.<br><br>
 	? DATETIME(), TIME(DATETIME())
 
 
-### ### Return Value
+### Return Value
 Character<br><br>
 
 ### Note
