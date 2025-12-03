@@ -1,33 +1,33 @@
-RTRIM(cExpression, [cExpr2 [, cExpr3...]])
+RTRIM(cExpression, [cExpr2 [, cExpr3...]])<br>
 
 
-Remarks
-Remove the blank spaces from the right side of the expression.
+### Remarks
+Remove the blank spaces from the right side of the expression.<br><br>
 
-Parameters
-cExpression
-Character expression to use in RTRIM()
+### Parameters
+**cExpression**<br>
+Character expression to use in RTRIM()<br>
 
-cExpr2 [, cExpr3…]
+**cExpr2 [, cExpr3…]**
+List of characters or strings to remove from the end of the string.<br>
+
+### Example
+
+	* Demonstrate RTRIM()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? LEN(RTRIM("HELLO WORLD!         "))
 
 
-Example
-* Demonstrate 
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Return Value
+Character<br><br>
 
-? LEN(RTRIM("HELLO WORLD!         "))
-
-
-Return Value
-Character
-
-See Also
-ALLTRIM() Function
-LTRIM() Function
-STR() Function
-TRIM() Function
+### See Also
+[[ALLTRIM()]] Function<br>
+[[LTRIM()]] Function<br>
+[[STR()]] Function<br>
+[[TRIM()]] Function<br>
