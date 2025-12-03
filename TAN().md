@@ -29,4 +29,4 @@ Numeric<br><br>
 [[DTOR()]] Function<br>
 [[RTOD()]] Function<br>
 [[SET DECIMALS]] Command<br>
-[[SINE()]] Function<br>
+[[SIN()]] Function<br>
