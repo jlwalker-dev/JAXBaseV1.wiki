@@ -94,4 +94,4 @@ When a form with a private data session calls an external program or method, dat
 [[SELECT]] Command<br>
 [[USE]] Command<br>
 [[ASESSIONS()]] Function<br>
-
+[[Class Reference]]<br>
