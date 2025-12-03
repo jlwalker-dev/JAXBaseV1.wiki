@@ -8,8 +8,8 @@ Remove the blank spaces from the right side of the expression.<br><br>
 **cExpression**<br>
 Character expression to use in RTRIM()<br>
 
-**cExpr2 [, cExpr3…]**
-List of characters or strings to remove from the end of the string.<br>
+**cExpr2 [, cExpr3…]**<br>
+List of characters or strings to remove from the end of the string.<br><br>
 
 ### Example
 
