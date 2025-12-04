@@ -69,4 +69,4 @@ The AERROR array will always have at least one element. If no error occurred, th
 [[Program()]] Function<br>
 [[TRY/CATCH/FINALLY/ENDTRY]] Command<br>
 [[Error Method]]<br>
-[[Debugging and Error Handling]]<br>
+[[Error Handling]]<br>
