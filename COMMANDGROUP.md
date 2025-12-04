@@ -85,4 +85,6 @@ AddControl allows you to add a button to a control as a parameter.  If no parame
 Captions provides a way to quickly add buttons to the control by specifying a semicolon delimited list.  The width of the buttons will be determined by the captions, and the width of the widest button will be used to set the other buttons to that same width.  Each time you update the _Captions_ property, all existing buttons are removed, and new buttons are created.
 
 ### See Also
+[[CommandButton]]<br>
+[[Form]]<br>
 [[Class Reference]]<br>
