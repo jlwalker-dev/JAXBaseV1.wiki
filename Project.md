@@ -1,4 +1,12 @@
-# November 22, 2025
+#December 4, 2025
+The wiki is pretty much equivalent to the most recent PDF, and I've dropped PDF documentation updates.  The wiki is just too flexible and doesn't lag like Word does after I crossed over the 500-page mark.  I'll eventually make the wiki available in an off-line format.
+
+##November 28, 2025
+Converting documentation is progressing and version 0.5 in nearing completion.  Most classes work, but are still in development, but many are ready for unit testing.  I spent some time with GROK, and I am implementing READ EVENTS and ON KEY LABEL earlier than planned.  One new feature is the ability to offer unlimited READ EVENTS.
+
+The project has been updated to .NET 9 and I've just download ZXING for barcode support.
+
+## November 22, 2025
 I started the wiki today, and I'll be spending a lot of time over the holiday season transferring my language Programming Guide over.  I'm going to try to keep the two synced up, but if push comes to shove, the wiki will likely win as it's just a lot easier.
 
 ## November 21, 2025
