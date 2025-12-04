@@ -33,6 +33,7 @@ StackOrder | Numeric | | 1 | 0=Free form<br>1=Horizontal<br>2=Vertical
 TabIndex | Numeric |   | 0 | This controls position in the tab order of controls
 TabStop | Numeric |   | .T. | Indicates if this control can be reached via the TAB key
 Top | Numeric |   | 0 | Topmost position of control in the parent
+Value | Numeric | | 0 | Holds the Objects array index position of the selected control. If none are selected, 0 is returned.
 Visible | Logical |   | .T. | If .F. then this control is invisible
 Width | Numeric |   | 150 | Width of control
 
@@ -61,7 +62,7 @@ Init | Executed when a control is created
 LostFocus | Executed when a control loses focus
 MouseEnter | Executed when the user moves the mouse into the control
 MouseLeave | Executed when the user moves the mouse out of the control
-Valid | Executed when a button is pressed
+Valid | Executed before the _optiongroup_ loses focus
 
 ### Example
 
