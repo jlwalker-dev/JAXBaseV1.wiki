@@ -7,10 +7,10 @@ A: Probably not.  JAXBase is designed to force the XBase developer into good pro
 A: Because 64-bit execution is on the horizon and no more 640 KB limits.  Further, why keep paying for Windows (time and again) when Linux has so much to offer?
 
 **Q: Can I sell software built with this?**  
-A: Yes – GNU General Public License version 2 (GPL-2.0).  However, be warned that Version 1, like most legacy XBase systems (VFP 9, DBase, etc) does not attempt to meet modern security standards.  Every effort will be made to make it a fully functional, object-oriented, production ready system, but in reality, it's being built as a proof of concept.  Version 2 will use either C++ or Rust and a cross-platform UI like Qt.
+A: Yes – GNU General Public License version 2 (GPL-2.0).  However, be warned that Version 1, like most legacy XBase systems (VFP 9, DBase, etc) does not attempt to meet modern security standards.  Every effort will be made to make it a fully functional, object-oriented, production ready system, but in reality, it's being built as a proof of concept.  Version 2 will be written in either C++ or Rust and implement a cross-platform UI like Qt.
 
 **Q: Will you ever support REPORTS/LABELS?**  
-A: The short answer is yes.  The more nuanced answer is yes, but rendering will occur through an external application like LibreOffice.  There are no plans to ever put a report/label rendering engine into JAXBase.
+A: The short answer is yes.  The more nuanced answer is yes, but rendering will occur through an external application like LibreOffice.  There are no plans to ever put a report/label rendering engine into JAXBase, though a lightweight rendering engine might become an add-on executable or library.
 
 **Q: Why did you get rid of all those legacy commands?  My application needs to be rewritten!**<br>
 A: Most of the commands removed lent themselves to poor user experiences.  I am sorry if you have been using a program developed in the last century, but much has changed since then.  If you do not think JAXBase is right for you, then please feel free to continue using what you have.  However, if being able to move to a powerful open source xBase system that works on both Linux and Windows, then is asking you to update your application to large of a price?
