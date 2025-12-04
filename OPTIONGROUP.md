@@ -1,0 +1,93 @@
+### Remarks
+An _optiongroup_ holds a block of related _optionbutton_ objects.
+
+### Properties
+
+Property | Data Type | Attributes |   | Description
+-- | -- | -- | -- | --
+AError | Array | P |   | Array of _ERROR class for errors captured by the ERROR event, if active.
+Anchor | Numeric |   | 0 | Defines how the edges of the control are bound to the edges of the container
+Autosize | Logical |   | .T. | Specifies if the control can automatically resize to fit the buttons into the container.
+BackColor | Numeric |   | 240,240,240 | Integer value representing the RBG background color
+BaseClass | Character | P | LABEL | JAXBase class this control inherits from
+Captions | Character |   | bgroupx | Semi-colon delimited list of captions for each _optionbutton _in the group
+Class | Character | P | LABEL | Name of the class control is based upon
+ClassID | Character | P |   | JAXBase object ID assigned at initialization
+ClassLibrary | Character | P |   | Indicates if the class is part of a class library
+ControlCount | Numeric | | | | Number of _optionbutton_ objects in the Objects array
+Enabled | Logical |   | .T. | Indicates if the control can respond to user events
+FontBold | Logical |   | .F. | .T. sets the control's font as bold
+FontItalic | Logical |   | .F. | .T. sets the control's font as italics
+FontName | Character |   | Ariel | Name of font in use
+FontSize | Numeric |   | 10 | Size of font
+FontStrikeThrough | Logical |   | .F. | .T. sets the control's font as strike-through
+FontUnderline | Logical |   | .F. | .T. sets the control's font to underline
+ForeColor | Numeric |   | 0,0,0 | Integer value representing the RBG foreground color
+Height | Numeric |   | 150 | Height, in pixels
+Left | Numeric |   | 0 | Leftmost position of control in the parent
+Name | Character | C | CGROUPx | Name of object
+Parent | Object | R |   | Object to which the form is attached
+ParentClass | Character | P |   | Class of parent object
+RightToLeft | Logical |   | .F. | Displays text in right to left order
+StackOrder | Numeric | | 1 | 0=Free form<br>1=Horizontal<br>2=Vertical
+TabIndex | Numeric |   | 0 | This controls position in the tab order of controls
+TabStop | Numeric |   | .T. | Indicates if this control can be reached via the TAB key
+Top | Numeric |   | 0 | Topmost position of control in the parent
+Visible | Logical |   | .T. | If .F. then this control is invisible
+Width | Numeric |   | 150 | Width of control
+
+
+
+### Methods
+
+Method | Description
+-- | --
+AddControl | Adds an _optionbutton_ to the Objects array.  If an _optionbutton_ object is not provided, then one is created.
+AddMethod | Adds a user defined method to an object
+AddProperty | Adds a property to an object
+MEUpdate | Allows you to insert new code into most methods or events before initialization.  Methods or events that contain code after initialization cannot be updated.
+Refresh | Repaints the control and updates any values
+RemoveControl | Removes an _optionbutton_ from the Objects array by name or index.
+
+### Events
+
+Event | Description
+-- | --
+Click | Executed when the user clicks on the control
+Destroy | Executed before a control is released from memory
+Error | Executed if an unhandled error occurs
+GotFocus | Executed when a control receives focus
+Init | Executed when a control is created
+LostFocus | Executed when a control loses focus
+MouseEnter | Executed when the user moves the mouse into the control
+MouseLeave | Executed when the user moves the mouse out of the control
+Valid | Executed when a button is pressed
+
+### Example
+
+	* Demonstrate OptionGroup class
+	oGrp1=CREATEOBJECT("optiongroup")
+	oGrp1.AutoSize=.T.
+	oGrp1.StackOrder=1 		&& Vertical group
+	oGrp1.Captions="Rock;Paper;Scissors;Lizard;Spock"	&& Create 5 oprions
+	oGrp1.Top=30
+	oGrp1.Left=25
+	
+	frmTest=CREATEOBJECT("form")
+	frmText.Height=200
+	frmText.Width=200
+	frmText.ADDOBJECT(oGrp1)
+	frmText.SHOW()
+
+### Notes
+AddControl allows you to add an _optionbutton_ to a control as a parameter.  If no parameter is passed, a blank _optionbutton_ is created.
+
+Captions provides a way to quickly add option buttons to the control by specifying a semicolon delimited list.  The width of the buttons will be determined by the captions, and the width of the widest button will be used to set the other buttons to that same width.  Each time you update the _Captions_ property, all existing buttons are removed, and new buttons are created.
+
+Attempting to add an _optionbutton_ to a parent control other than an _optiongroup_ will raise an error.
+
+
+### See Also
+[[OptionButton]]<br>
+[[Form]]<br>
+[[Class Reference]]<br>
