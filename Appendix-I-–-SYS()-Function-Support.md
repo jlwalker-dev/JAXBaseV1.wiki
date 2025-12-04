@@ -38,6 +38,6 @@ SYS(2023) | Temporary   path | _JAXTemp   variable
 SYS(2024) | Detect Report   Cancellation | Printer class   Status property="Canceled"
 SYS(2029) | Table Type | _TABLE.HeaderByte
 SYS(2040) | Detect report   status | Printer class   Status property
-SYS(2300) | Add or remove   code page | Version 2.0
+SYS(2300) | Add or remove   code page | _Version 2.0 feature_
 SYS(2450) | App path   search order | _JAX.PathList
 SYS(2910) | Set or return   number of dropdown items to display | ComboBox   MaxItems property
