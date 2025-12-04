@@ -6,3 +6,4 @@
 [[Appendix F – JAXBase Data Sessions]]<br>
 [[Appendix G – DEF Files]]<br>
 [[Appendix H – Collation Sequences]]<br>
+[[Appendix I - SYS() Function Support]]><br>
