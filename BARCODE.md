@@ -24,7 +24,7 @@ Text | Character |   |   | Barcode text to encode or decoded from image
 
 <br>
 
-###Methods
+### Methods
 
 Method | Description
 -- | --
@@ -33,7 +33,7 @@ Write |  Create a graphic representation of the barcode in the image area
 
 <br>
 
-###Events
+### Events
 
 Event | Description
 -- | --
@@ -53,6 +53,6 @@ ERROR | If an error    occurs, the error is written to the log, if it is enabled
 
 
 
-See Also
+### See Also
 [[Reading and Writing Barcodes]]<br>
 [[Class Reference]]<br>
