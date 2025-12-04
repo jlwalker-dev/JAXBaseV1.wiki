@@ -5,14 +5,17 @@
 ![Main screen](https://github.com/jlwalker-dev/JAXBaseV1/blob/main/raw/main/docs/images/piratefox.png)
 <br>Fox-Pirate created by GROK Imaging<br><br>
 
-### Current status – November 2025
-- Working on converting documentation to wiki
-- Version 0.5 in nearing completion  
-- Most classes work, but are still in development
-- Implementing READ EVENTS and ON KEY LABEL earlier than planned
-- True global keyboard hook
-- Unlimited READ EVENTS
-- Built on .NET 8/9 Desktop
+### Current status – December 2025
+- The wiki is pretty much equivalent to the most recent PDF
+- PDF documentation updates are officially done.  The wiki is just too flexible!
+- The rest of the year will be spent adding to the documentation and planning out next steps
+- Version 0.6 is dependent on getting the following done:
+  * All visual classes and most non-web classes must be unit tested
+  * Must be able to display a barcode on a form
+  * Must be able to play a sound clip
+  * Must have a functional table editor
+  * Must have a basic form editor
+  * The TCP class must be unit tested
 
 ### Quick links
 - [[Installation]]
