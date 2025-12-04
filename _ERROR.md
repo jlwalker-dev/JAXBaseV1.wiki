@@ -70,3 +70,4 @@ The AERROR array will always have at least one element. If no error occurred, th
 [[TRY/CATCH/FINALLY/ENDTRY]] Command<br>
 [[Error Method]]<br>
 [[Error Handling]]<br>
+[[Class Reference]]<br>
