@@ -61,9 +61,11 @@ Destroy | Executed before a control is released from memory
 Error | Executed if an unhandled error occurs
 GotFocus | Executed when a control receives focus
 Init | Executed when a control is created
+InteractiveChange | Executed when the control is changed by the user
 LostFocus | Executed when a control loses focus
 MouseEnter | Executed when the user moves the mouse into the control
 MouseLeave | Executed when the user moves the mouse out of the control
+ProgrammaticChange | Executed when the control is changed by code
 Valid | Executed before the _optiongroup_ loses focus
 
 <br><br>
