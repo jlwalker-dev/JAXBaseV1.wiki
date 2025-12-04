@@ -80,11 +80,11 @@ Valid | Executed when a button is pressed
 	frmText.SHOW()
 
 ### Notes
-AddControl allows you to add an _optionbutton_ to a control as a parameter.  If no parameter is passed, a blank _optionbutton_ is created.
+AddControl allows you to add an _optionbutton_ to a control as a parameter.  If no parameter is passed, a blank _optionbutton_ is created.<br>
 
-Captions provides a way to quickly add option buttons to the control by specifying a semicolon delimited list.  The width of the buttons will be determined by the captions, and the width of the widest button will be used to set the other buttons to that same width.  Each time you update the _Captions_ property, all existing buttons are removed, and new buttons are created.
+Captions provides a way to quickly add option buttons to the control by specifying a semicolon delimited list.  The width of the buttons will be determined by the captions, and the width of the widest button will be used to set the other buttons to that same width.  Each time you update the _Captions_ property, all existing buttons are removed, and new buttons are created.<br>
 
-Attempting to add an _optionbutton_ to a parent control other than an _optiongroup_ will raise an error.
+Attempting to add an _optionbutton_ to a parent control other than an _optiongroup_ will raise an error.<br><br>
 
 
 ### See Also
