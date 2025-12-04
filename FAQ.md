@@ -1,7 +1,7 @@
 # FAQ
 
-**Q: Does it run my 25-year-old VFP 6 app?**  
-A: Probably not.  JAXBase is designed to force the XBase developer into good programming habits.  Gone is ON ERROR and other MS-DOS legacy commands.  Using JAXBase, you'll have a fully cross-platform* environment that takes advantage of modern programming capabilities while maintaining the ease of use that XBase users love.
+**Q: Does it run my 25-year-old VFP code?**  
+A: Probably not, unless you spend a little time modifying it.  JAXBase is designed to force the XBase developer into good programming habits.  Gone is ON ERROR and other MS-DOS legacy commands.  Using JAXBase, you'll have a fully cross-platform* environment that takes advantage of modern programming capabilities while maintaining the ease of use that XBase users love.
 
 **Q: Why not just use Wine + real VFP?**  
 A: Because 64-bit execution is on the horizon and no more 640 KB limits.  Further, why keep paying for Windows (time and again) when Linux has so much to offer?  Finally, when was the last time you got an update to VFP?
