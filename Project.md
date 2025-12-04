@@ -1,7 +1,14 @@
-#December 4, 2025
-The wiki is pretty much equivalent to the most recent PDF, and I've dropped PDF documentation updates.  The wiki is just too flexible and doesn't lag like Word does after I crossed over the 500-page mark.  I'll eventually make the wiki available in an off-line format.
+# December 4, 2025
+The wiki is pretty much equivalent to the most recent PDF, and I've dropped PDF documentation updates.  The wiki is just too flexible and doesn't lag like Word does after I crossed over the 500-page mark.  I'll eventually make the wiki available in an off-line format.  The rest of the year will be spent adding to the documentation and planning out next steps.  While I hope to see Version 0.6 out by the end of March, I'm not going to rush it.  Version 6 must have the following:
+  * All visual classes and most non-web classes must be unit tested
+  * Must be able to display a barcode on a form
+  * Must be able to play a sound clip
+  * Must have a functional table editor
+  * Must have a basic form editor
+  * The TCP class must be unit tested
 
-##November 28, 2025
+
+## November 28, 2025
 Converting documentation is progressing and version 0.5 in nearing completion.  Most classes work, but are still in development, but many are ready for unit testing.  I spent some time with GROK, and I am implementing READ EVENTS and ON KEY LABEL earlier than planned.  One new feature is the ability to offer unlimited READ EVENTS.
 
 The project has been updated to .NET 9 and I've just download ZXING for barcode support.
