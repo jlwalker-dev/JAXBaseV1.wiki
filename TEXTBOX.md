@@ -67,9 +67,11 @@ Error | Executed if an    unhandled error occurs
 ErrorMessage | Executed if    validation fails, displays "Validation Error" if ErrorText    property is empty
 GotFocus | Executed when a    control receives focus
 Init | Executed when an    control is created
-LostFocus | Executed when a    control loses focus
-MouseEnter | Executed when    the user moves the mouse into the control
-MouseLeave | Executed when    the user moves the mouse out of the control
+InteractiveChange | Executed when the control is changed by the user
+LostFocus | Executed when a control loses focus
+MouseEnter | Executed when the user moves the mouse into the control
+MouseLeave | Executed when the user moves the mouse out of the control
+ProgrammaticChange | Executed when the control is changed by code
 Valid | Executed before    the control loses focus
 
 
