@@ -37,7 +37,7 @@ Value | Numeric | | 0 | Holds the Objects array index position of the selected c
 Visible | Logical |   | .T. | If .F. then this control is invisible
 Width | Numeric |   | 150 | Width of control
 
-
+<br><br>
 
 ### Methods
 
@@ -49,6 +49,8 @@ AddProperty | Adds a property to an object
 MEUpdate | Allows you to insert new code into most methods or events before initialization.  Methods or events that contain code after initialization cannot be updated.
 Refresh | Repaints the control and updates any values
 RemoveControl | Removes an _optionbutton_ from the Objects array by name or index.
+
+<br><br>
 
 ### Events
 
@@ -63,6 +65,8 @@ LostFocus | Executed when a control loses focus
 MouseEnter | Executed when the user moves the mouse into the control
 MouseLeave | Executed when the user moves the mouse out of the control
 Valid | Executed before the _optiongroup_ loses focus
+
+<br><br>
 
 ### Example
 
