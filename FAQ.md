@@ -1,5 +1,3 @@
-# FAQ
-
 **Q: Does it run my 25-year-old VFP code?**  
 A: Probably not, unless you spend a little time modifying it.  JAXBase is designed to force the XBase developer into good programming habits.  Gone is ON ERROR and other MS-DOS legacy commands.  Using JAXBase, you'll have a fully multi-platform (Version 1 is Windows and Linux only) environment that takes advantage of modern programming capabilities while maintaining the ease of use that XBase users love.
 
