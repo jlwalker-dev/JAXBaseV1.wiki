@@ -1,7 +1,7 @@
 # FAQ
 
 **Q: Does it run my 25-year-old VFP code?**  
-A: Probably not, unless you spend a little time modifying it.  JAXBase is designed to force the XBase developer into good programming habits.  Gone is ON ERROR and other MS-DOS legacy commands.  Using JAXBase, you'll have a fully cross-platform* environment that takes advantage of modern programming capabilities while maintaining the ease of use that XBase users love.
+A: Probably not, unless you spend a little time modifying it.  JAXBase is designed to force the XBase developer into good programming habits.  Gone is ON ERROR and other MS-DOS legacy commands.  Using JAXBase, you'll have a fully multi-platform (Version 1 is Windows and Linux only) environment that takes advantage of modern programming capabilities while maintaining the ease of use that XBase users love.
 
 **Q: Why not just use Wine + real VFP?**  
 A: Because 64-bit execution is on the horizon and no more 640 KB limits.  Further, why keep paying for Windows (time and again) when Linux has so much to offer?  Finally, when was the last time you got an update to VFP?
@@ -40,5 +40,3 @@ A: The short answer is, "Microsoft".  Granted, there is a good chance that nobod
 **Q: Will JAXBase work on tablets or phones?**<br>
 A: JAXBase is being designed to run on Linux and Windows desktops.  While it is possible that tablets and phones, which are predominantly Android or IOS devices, will be supported in Version 2.0, that is too far down the road to give a realistic answer.
 
-** Q: How advanced of a C# programmer are you?**<br>
-A: I suspect I am at or slightly beyond the level of a second year C# developer for syntax and C# concepts, but I have been in the industry for over 40 years and have a decent idea how to look things up and get things working.  Anyone with several years of C# development will start any question about what I did with "Why did you", to which my answer is "I'm a VFP developer".  If I were a developer with 40+ years of experience in any other language, I probably would have never thought about writing JAXBase.
