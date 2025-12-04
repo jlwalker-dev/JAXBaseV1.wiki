@@ -9,5 +9,5 @@ The EMPTY class has the ADDOBJECT method.  While it is hidden, it is not protect
 ### See Also<br>
 [[GATHER NAME]] Command<br>
 [[SCATTER NAME]] Command<br>
-[[AError[]]] Property<br>
+[[AError[] ]] Property<br>
 [[Class Reference]]<br>
