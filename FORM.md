@@ -63,7 +63,7 @@ Width | Numeric |   | 150 | Wdith of form
 WindowState | Numeric | | 0 | 0 - Normal<br>1 - Minimized<br>2 - Maximized
 WindowType | Numeric | | 0 | 0 - Modeless<br>1 - Modal
 
-D – Read/Write before initialization, read only once initialized<br>
+D – Read/Write at design time, read only at runtime<br>
 R – Read Only<br>
 
 
