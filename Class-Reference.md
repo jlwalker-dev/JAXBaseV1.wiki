@@ -20,6 +20,7 @@
 [[HTTP]]<br>
 [[IMAGE]]<br>
 [[IPC]]<br>
+[[IRC]]<br>
 [[LABEL]]<br>
 [[LINE]]<br>
 [[LISTBOX]]<br>
@@ -33,15 +34,16 @@
 [[PIPE]]<br>
 [[POP3]]<br>
 [[PRINTER]]<br>
+[[SEPARATOR]]<br>
 [[SHAPE]]<br>
 [[SMS]]<br>
 [[SMTP]]<br>
 [[SOUND]]<br>
 [[SPINNER]]<br>
 [[SQL]]<br>
-[[TEXTBOX]]<br>
-[[TOOLSTRIP]]<br>
 [[TCP]]<br>
+[[TEXTBOX]]<br>
 [[TIMER]]<br>
+[[TOOLSTRIP]]<br>
 [[UDP]]<br>
 [[VIDEO]]<br>
