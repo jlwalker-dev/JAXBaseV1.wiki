@@ -19,6 +19,7 @@
 [[GRID]]<br>
 [[HTTP]]<br>
 [[IMAGE]]<br>
+[[IPC]]<br>
 [[LABEL]]<br>
 [[LINE]]<br>
 [[LISTBOX]]<br>
