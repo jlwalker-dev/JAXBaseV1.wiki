@@ -20,7 +20,7 @@ ClassID | Character | P |   | JAXBase object ID   assigned at initialization
 ClassLibrary | Character | P |   | Indicates if the   class is part of a class library
 Closable | Logical |   | .T. | If .T. then the   close icon is visible and active
 Comment | Character | | |
-ControlBox | Logical | .T. |
+ControlBox | Logical | | .T. |
 ControlCount | Numeric | R | 0 | Number of objects   on the form.
 DataSession | Numeric | D | 1 | Data session ID:   1 – Default, 2 – Private data session
 DataSessionID | Numeric | P | 1 | Data session to which this form is attached
