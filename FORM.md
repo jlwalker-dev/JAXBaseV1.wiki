@@ -15,15 +15,15 @@ BaseClass |   |   | FORM | JAXBase Class   this control inherits from
 BindControls | Logical | | .T. | 
 BorderStyle | Numeric |   | 3 | Border style: 0 –   None, 1 – Fixed Single,    2 – Fixed Dialog,   3 – Sizable (Default)
 Caption | Character |   | FORMx | Form's caption
-Class | Character | P | FORM | Name of the class   control is based upon
-ClassID | Character | P |   | JAXBase object ID   assigned at initialization
-ClassLibrary | Character | P |   | Indicates if the   class is part of a class library
+Class | Character | R | FORM | Name of the class   control is based upon
+ClassID | Character | R |   | JAXBase object ID   assigned at initialization
+ClassLibrary | Character | R |   | Indicates if the   class is part of a class library
 Closable | Logical |   | .T. | If .T. then the   close icon is visible and active
 Comment | Character | | |
 ControlBox | Logical | | .T. |
 ControlCount | Numeric | R | 0 | Number of objects   on the form.
 DataSession | Numeric | D | 1 | Data session ID:   1 – Default, 2 – Private data session
-DataSessionID | Numeric | P | 1 | Data session to which this form is attached
+DataSessionID | Numeric | R | 1 | Data session to which this form is attached
 Enabled | Logical |   | .T. | Indicates if the   form can respond to user events
 FontBold | Logical |   | .F. | .T. sets the   controls font as bold
 FontItalic | Logical |   | .F. | .T. sets the   controls font as italics
@@ -47,7 +47,7 @@ MinHeight | Numeric |   | -1 | Minimum allowed   height of form
 MinWidth | Numeric |   | -1 | Minimum allowed   width of form
 Moveable | Logical | | .T. | 
 Name | Character | D | FORMx | Name of form
-Objects | Object[] | P |   | Array of child   objects attached to form
+Objects | Object[] | R |   | Array of child   objects attached to form
 Parent | Object | R |   | Object to which   the form is attached
 ParentClass | Character | P |   | Class of parent   object
 Picture | Character | | | Name of picture file used as the background image
