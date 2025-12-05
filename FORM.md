@@ -6,19 +6,24 @@ All objects that are visible in JAXBase must be attached to a form class.  A for
 Property | Data Type | Attributes | Default Value | Description
 -- | -- | -- | -- | --
 Activecontrol | Object | R |   | Direct reference   to the current active control
+ActiveForm | Numeric | 0 | 
 AError | Array | P |   | Array of _ERROR   class for errors captured by the ERROR event, if active.
 AlwaysOnTop | Logical |   | .F. | Indicates if the   form is always on top
 AutoCenter | Logical |   | .F. | Is form centered   on the viewing area when initialized
 BackColor | Numeric |   | 240,240,240 | Integer   representing the RBG color of the background
 BaseClass |   |   | FORM | JAXBase Class   this control inherits from
+BindControls | Logical | | .T. | 
 BorderStyle | Numeric |   | 3 | Border style: 0 –   None, 1 – Fixed Single,    2 – Fixed Dialog,   3 – Sizable (Default)
 Caption | Character |   | FORMx | Form's caption
 Class | Character | P | FORM | Name of the class   control is based upon
 ClassID | Character | P |   | JAXBase object ID   assigned at initialization
 ClassLibrary | Character | P |   | Indicates if the   class is part of a class library
 Closable | Logical |   | .T. | If .T. then the   close icon is visible and active
+Comment | Character | | |
+ControlBox | Logical | .T. |
 ControlCount | Numeric | R | 0 | Number of objects   on the form.
 DataSession | Numeric | D,1 | 1 | Data session ID:   1 – Default, 2 – Private data session
+DataSessionID | Numeric | P | 1 | Data session to which this form is attached
 Enabled | Logical |   | .T. | Indicates if the   form can respond to user events
 FontBold | Logical |   | .F. | .T. sets the   controls font as bold
 FontItalic | Logical |   | .F. | .T. sets the   controls font as italics
@@ -36,18 +41,27 @@ LockScreen | Logical |   | .F. | .T. changes to   the form are hidden until set
 MaxButton | Logical |   | .T. | .T. means the   maximize button is visible and enabled
 MaxHeight | Numeric |   | -1 | Maximum allowed   height of form
 MaxWdith | Numeric |   | -1 | Maximum allowed   width of form
+MDIForm | Logical | | .F. | Indicates if the form is a (MDI) multiple-document interface compliant form
 MinButton | Logical |   | .T. | .T. means the   minimize button is visible and enabled
 MinHeight | Numeric |   | -1 | Minimum allowed   height of form
 MinWidth | Numeric |   | -1 | Minimum allowed   width of form
+Moveable | Logical | | .T. | 
 Name | Character | D | FORMx | Name of form
 Objects | Object[] | P |   | Array of child   objects attached to form
 Parent | Object | R |   | Object to which   the form is attached
 ParentClass | Character | P |   | Class of parent   object
+Picture | Character | | | Name of picture file used as the background image
 ScaleFactor | Numeric | D,2 | 0 | Scale Factor   between Text and Graphic user interfaces
 ScrollBars | Numeric |   | 0 | Type of scroll   bars displayed on the form   0 – None   (default), 1 – Horizontal, 2 – Vertical, 3 – Both
+ShowInTaskBar | Logical | | .T. | 
+ShowWindow | Numeric |   | 0 | 0 - In Screen<br>1 - In Top Level Form<br>2 - As Top Level Form
+TabIndex | Numeric | | 1 | Position this control is in the Tab List
+TabStop | Logical | | .F. | Indicates if this control can be selected using the tab key
 Top | Numeric |   | 0 | Topmost position   of form in display area
 Visible | Logical |   | .T. | Indicates if   control is visible
 Width | Numeric |   | 150 | Wdith of form
+WindowState | Numeric | | 0 | 0 - Normal<br>1 - Minimized<br>2 - Maximized
+WindowType | Numeric | | 0 | 0 - Modeless<br>1 - Modal
 
 D – Read/Write before initialization, read only once initialized<br>
 R – Read Only<br>
