@@ -22,7 +22,7 @@ Closable | Logical |   | .T. | If .T. then the   close icon is visible and acti
 Comment | Character | | |
 ControlBox | Logical | .T. |
 ControlCount | Numeric | R | 0 | Number of objects   on the form.
-DataSession | Numeric | D,1 | 1 | Data session ID:   1 – Default, 2 – Private data session
+DataSession | Numeric | D | 1 | Data session ID:   1 – Default, 2 – Private data session
 DataSessionID | Numeric | P | 1 | Data session to which this form is attached
 Enabled | Logical |   | .T. | Indicates if the   form can respond to user events
 FontBold | Logical |   | .F. | .T. sets the   controls font as bold
@@ -51,7 +51,7 @@ Objects | Object[] | P |   | Array of child   objects attached to form
 Parent | Object | R |   | Object to which   the form is attached
 ParentClass | Character | P |   | Class of parent   object
 Picture | Character | | | Name of picture file used as the background image
-ScaleFactor | Numeric | D,2 | 0 | Scale Factor   between Text and Graphic user interfaces
+ScaleFactor | Numeric | D | 0 | Scale Factor   between Text and Graphic user interfaces
 ScrollBars | Numeric |   | 0 | Type of scroll   bars displayed on the form   0 – None   (default), 1 – Horizontal, 2 – Vertical, 3 – Both
 ShowInTaskBar | Logical | | .T. | 
 ShowWindow | Numeric |   | 0 | 0 - In Screen<br>1 - In Top Level Form<br>2 - As Top Level Form
