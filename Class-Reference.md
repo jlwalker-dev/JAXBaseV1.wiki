@@ -24,13 +24,14 @@
 [[LINE]]<br>
 [[LISTBOX]]<br>
 [[MENU]]<br>
+[[MENUITEM]]<br>
 [[OPTIONBUTTON]]<br>
 [[OPTIONGROUP]]<br>
 [[PAGE]]<br>
 [[PAGEFRAME]]<br>
 [[PGP]]<br>
 [[PIPE]]<br>
-[[POP]]<br>
+[[POP3]]<br>
 [[PRINTER]]<br>
 [[SHAPE]]<br>
 [[SMS]]<br>
@@ -39,6 +40,7 @@
 [[SPINNER]]<br>
 [[SQL]]<br>
 [[TEXTBOX]]<br>
+[[TOOLSTRIP]]<br>
 [[TCP]]<br>
 [[TIMER]]<br>
 [[UDP]]<br>
