@@ -6,8 +6,8 @@ All objects that are visible in JAXBase must be attached to a form class.  A for
 Property | Data Type | Attributes | Default Value | Description
 -- | -- | -- | -- | --
 Activecontrol | Object | R |   | Direct reference   to the current active control
-ActiveForm | Numeric | 0 | 
-AError | Array | P |   | Array of _ERROR   class for errors captured by the ERROR event, if active.
+ActiveForm | Numeric | | 0 | 
+AError | Array | R |   | Array of _ERROR   class for errors captured by the ERROR event, if active.
 AlwaysOnTop | Logical |   | .F. | Indicates if the   form is always on top
 AutoCenter | Logical |   | .F. | Is form centered   on the viewing area when initialized
 BackColor | Numeric |   | 240,240,240 | Integer   representing the RBG color of the background
@@ -49,7 +49,7 @@ Moveable | Logical | | .T. |
 Name | Character | D | FORMx | Name of form
 Objects | Object[] | R |   | Array of child   objects attached to form
 Parent | Object | R |   | Object to which   the form is attached
-ParentClass | Character | P |   | Class of parent   object
+ParentClass | Character | R |   | Class of parent   object
 Picture | Character | | | Name of picture file used as the background image
 ScaleFactor | Numeric | D | 0 | Scale Factor   between Text and Graphic user interfaces
 ScrollBars | Numeric |   | 0 | Type of scroll   bars displayed on the form   0 – None   (default), 1 – Horizontal, 2 – Vertical, 3 – Both
@@ -65,7 +65,7 @@ WindowType | Numeric | | 0 | 0 - Modeless<br>1 - Modal
 
 D – Read/Write before initialization, read only once initialized<br>
 R – Read Only<br>
-P – Protected and cannot be modified<br>
+
 
 1 – The data session is read/write before initialization, read only once initialized.  Once initialized, the value in DataSession is the actual data session ID.<br>
 2 – Scale factors (Under Consideration)<br><br>
