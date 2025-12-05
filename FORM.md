@@ -21,7 +21,7 @@ ClassLibrary | Character | R |   | Indicates if the   class is part of a class 
 Closable | Logical |   | .T. | If .T. then the   close icon is visible and active
 Comment | Character | | |
 ControlBox | Logical | | .T. |
-ControlCount | Numeric | R | 0 | Number of objects   on the form.
+ControlCount | Numeric |  | 0 | Number of objects   on the form.
 DataSession | Numeric | D | 1 | Data session ID:   1 – Default, 2 – Private data session
 DataSessionID | Numeric | R | 1 | Data session to which this form is attached
 Enabled | Logical |   | .T. | Indicates if the   form can respond to user events
