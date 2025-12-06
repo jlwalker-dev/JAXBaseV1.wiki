@@ -21,7 +21,7 @@ Column | Description
 -- | --
 1 | Definition: CODE, CLASS
 2 | Code block type: PROGRAM, PROCEDURE, base class name
-3 | Name of code block
+3 | Name of class or code block
 4 | Location of code block in compiled file
 
 <br>
