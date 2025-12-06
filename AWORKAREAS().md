@@ -21,5 +21,5 @@ Column | Description
 2 | Type (C=Cursor, T=DBF table, V=View)
 3 | Alias
 4 | Table name
-5 | Table FQFN
+5 | Table FQFN if DBF table<br>Database!Table if a SQL result, otherwise blank
 6 | Record count (numeric)
