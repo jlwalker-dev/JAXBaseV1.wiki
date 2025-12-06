@@ -27,8 +27,9 @@ Numeric<br><br>
 ### Note
 If the array name already exists and there are references returned, the array overwrites what's there and is given the corresponding number of elements.  If the array name does not exist, it creates it.<br>
 
-Class elements assigned to arrays using CREATEOBJECT(), NEWOBJECT(), or linked to variables, such as in the DO FORM command, are recognized.<br><br>
+Class elements assigned to arrays using CREATEOBJECT(), NEWOBJECT(), or linked to variables, such as in the DO FORM command, are recognized.<br>
 
+If an object's class or baseclass properties match cClassName, it will be added to the array.<br><br>
 
 ### See Also
 [[ADD CLASS]] Command<br>
