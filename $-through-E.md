@@ -36,6 +36,7 @@ AEVENTS() (Ver 2)<br>
 [[ASUBSCRIPT()]]<br>
 [[AT()]]<br>
 AT_C() (Ver 2)<br>
+[[ATAGINFO()]]<br>
 [[ATC()]]<br>
 ATCC() (Ver 2)<br>
 ATCLINE() (Ver 2)<br>
