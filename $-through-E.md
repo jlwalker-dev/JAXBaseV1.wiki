@@ -44,6 +44,7 @@ ATCLINE() (Ver 2)<br>
 [[ATOKENS()]]<br>
 [[AUSED()]]<br>
 [[AVARIABLES()]]<br>
+[[AWORKAREAS()]]<br>
 [[BETWEEN()]]<br>
 BINDEVENT() (Ver 2)<br>
 [[BINTOC()]]<br>
