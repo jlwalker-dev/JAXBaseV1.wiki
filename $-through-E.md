@@ -26,6 +26,7 @@ AEVENTS() (Ver 2)<br>
 [[ALOCFILE()]]<br>
 [[AMEMBERS()]]<br>
 [[AMEMORY()]]<br>
+[[APROCINFO()]]<br>
 [[ASC()]]<br>
 [[ASCAN()]]<br>
 [[ASELOBJ()]]<br>
