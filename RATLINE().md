@@ -1,5 +1,4 @@
-RATLINE(cSearchExpression, cExpressionToSearch, [,nOccurence] [, cParseCharacter))<br>
-
+RATLINE(cSearchExpression, cExpressionToSearch, [,nOccurence] [, lCaseSensitive))<br>
 
 ### Remarks
 Search an expression for the last matching expression, returning which line it was found.<br><br>
@@ -12,10 +11,10 @@ The character expression to be used in the search.<br>
 The character expression to be used in the search.  The expression may be a character field or memo field.<br>
 
 **nOccurrence**<br>
-Which occurrence to return.  If omitted, 1 is assumed.  A value less than 1 always returns 0.<br>
+Which occurrence to return from the last.  If omitted, 0 is assumed (the last occurrence).  A value less than 1 always returns 0.<br>
 
-**cParseCharacter**<br>
-The character to use to terminate a line, such as CHR(13).  If omitted, then the SET MEMOWIDTH value is used.  If using SET MEMOWIDTH and its value is set to 0 then 1 is always returned for a match.<br><br>
+**lCaseSensitive**<br>
+Optional logical value to indicate if the search is case-sensitive.  Default is True (.T.).<br><br>
 
 ### Example
 
