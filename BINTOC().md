@@ -48,7 +48,10 @@ JAXBase will attempt to protect integer values from scientific notation up to 72
 
 JAXBase will attempt to protect precision of 8-byte decimal values in the range of -549,755,813,999.9999 to 549,755,813,999.9999 and outside that range it is subject to exponential notation and loss of information.  Greater precision to the right of the decimal point reduces the ultimate value before moving to scientific notation.<br>
 
-All numbers are stored as double precision in JAXBase and converted as needed.  BINTOC() will cut off anything to the right of the decimal if saving as an integer type.<br><br>
+All numbers are stored as double precision in JAXBase and converted as needed.  BINTOC() will cut off anything to the right of the decimal if saving as an integer type.<br>
+
+Because of the way JAXBase stores internally and due to limits on four character conversion of numbers, it is best to convert an integer using BINTOC() as I8 if its value is over 8,388,608<br><br>
+
 
 ### See Also
 [[CTOBIN()]] Function<br>
