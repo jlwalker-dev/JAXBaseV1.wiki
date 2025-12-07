@@ -50,6 +50,7 @@ Because the Gregorian Calendar did not become widely adopted in most of Europe a
 [[DAY()]] Function<br>
 [[DATE()]] Function<br>
 [[DATETIME()]] Function<br>
+[[DOY()]] Function<br>
 [[SET FDOW]] Command<br>
 [[SET FWEEK]] Command<br>
 [[WEEK()]] Function<br>
