@@ -7,7 +7,7 @@ Converts a numeric value to a binary character string.<br><br>
 **nExpression**<br>
 Numeric expression to convert.<br>
 
-**cFlags**<br>
+**eFlags**<br>
 Expressed as a 1 to 4 byte string the first byte is 1, 2, 4, or 8, indicating length of the character string returned.  The second character is I indicating integer, D for decimal, and U for unsigned integer.  An integer can be any length, but a Decimal is only 4 bytes (Float) or 8 bytes (Currency/Double).  The optional third character will be R indicating the string is to be reversed.<br>
 
 If omitted, the result will be a 4 character, signed integer representation ("4I").  If the string is just a single character 1,2,4, or 8 then a signed integer value representation of nExprssion is returned.<br>
