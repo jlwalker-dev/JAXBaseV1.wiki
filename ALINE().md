@@ -1,4 +1,4 @@
-ALINES(ArrayName, cExpression [, nFlags][, cParseChar1 [, cParseChar2 [, ...]]])<br>
+ALINE(ArrayName, cExpression [, nFlags][, cParseChar1 [, cParseChar2 [, ...]]])<br>
 
 
 ### Remarks
