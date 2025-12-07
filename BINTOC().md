@@ -24,18 +24,18 @@ Value | Range
 <br>
 
 ### Example
->`* Demonstrate BINTOC()'<br>
->`CLEAR ALL'<br>
->`CLOSE ALL'<br>
->`SET CONSOLE ON'<br>
->`ACTIVATE CONSOLE'<br>
->`CLEAR'<br>
->
->`? BINTOC(1,"1")'<br>
->`? BINTOC(255,"1S")'<br>
->`? BINTOC(124.06,"4F")'<br>
->`? BINTOC(124.06,"8F")'<br>
 
+	* Demonstrate BINTOC()
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	? BINTOC(1,"1")
+	? BINTOC(255,"1S")
+	? BINTOC(124.06,"4F")
+	? BINTOC(124.06,"8F")
 
 
 ### Return Value
