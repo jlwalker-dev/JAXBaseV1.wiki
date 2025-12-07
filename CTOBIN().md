@@ -47,7 +47,11 @@ Example
 Numeric<br>
 
 ### Note
-If cExpression or cFlags have  invalid information, an error is generated.<br><br>
+If cExpression or cFlags have invalid information, an error is generated.<br><br>
+
+All numbers are stored as double precision in JAXBase and converted as needed.  BINTOC() saves I4 as a four character single precision and I8 as an eight character double after removing anything to the right of the decimal.  CTOBIN() will convert 4 and 8 character strings to a double value internally, but set the decimals to 0 if the _cFlags_ starts with "I".<br>
+
+Because of the way JAXBase stores internally and due to limits on four character conversion of numbers, it is best to convert an integer using BINTOC() as I8 if its value is over 8,388,608<br><br>
 
 ### See Also
 [[BINTOC()]] Function<br>
