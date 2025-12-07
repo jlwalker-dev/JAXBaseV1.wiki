@@ -1,4 +1,4 @@
-RATLINE(cSearchExpression, cExpressionToSearch, [,nOccurence] [, lCaseSensitive))<br>
+RATLINE(cSearchExpression, cExpressionToSearch, [,nOccurence [, nFlag]]))<br>
 
 ### Remarks
 Search an expression for the last matching expression, returning which line it was found.<br><br>
@@ -13,8 +13,8 @@ The character expression to be used in the search.  The expression may be a char
 **nOccurrence**<br>
 Which occurrence to return from the last.  If omitted, 0 is assumed (the last occurrence).  A value less than 1 always returns 0.<br>
 
-**lCaseSensitive**<br>
-Optional logical value to indicate if the search is case-sensitive.  Default is True (.T.).<br><br>
+**nFlag**<br>
+Optional numeric flag, where 0 = case-sensitive and 1=case-insensetive search.  Default is 0 (case-sensitive).<br><br>
 
 ### Example
 
