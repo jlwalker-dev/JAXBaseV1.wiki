@@ -44,9 +44,11 @@ Character<br><br>
 ### Note
 When dealing with large numbers (4-byte Float, 8-byte Double, or Integers) you will lose precision when it returns scientific notation values.  <br>
 
-JAXBase will protect integer values up to 72,057,594,037,927,936.<br>
+JAXBase will attempt to protect integer values from scientific notation up to 72,057,594,037,927,936.<br>
 
-JAXBase will protect precision of 8-byte decimal values in the range of -549,755,813,999.9999 to 549,755,813,999.9999 and outside that range it is subject to exponential notation and loss of information.  Greater precision to the right of the decimal point reduces precision on the left.<br><br>
+JAXBase will attempt to protect precision of 8-byte decimal values in the range of -549,755,813,999.9999 to 549,755,813,999.9999 and outside that range it is subject to exponential notation and loss of information.  Greater precision to the right of the decimal point reduces the ultimate value before moving to scientific notation.<br>
+
+All numbers are stored as double precision in JAXBase and converted as needed.  BINTOC() will cut off anything to the right of the decimal if saving as an integer type.<br><br>
 
 ### See Also
 [[CTOBIN()]] Function<br>
