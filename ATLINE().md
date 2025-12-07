@@ -1,4 +1,4 @@
-ATLINE(cSearchExpression, cExpressionToSearch, [,nOccurence] [, cParseCharacter))<br>
+ATLINE(cSearchExpression, cExpressionToSearch, [,nOccurence [, nFlag]]))<br>
 
 ### Remarks
 Search an expression for a matching expression returning which line it was found.<br>
@@ -13,8 +13,9 @@ The character expression to be used in the search.  The expression may be a char
 **nOccurrence**<br>
 Which occurrence to return.  If omitted, 1 is assumed.  A value less than 1 always returns 0.<br>
 
-**cParseCharacter**<br>
-The character to use to terminate a line, such as CHR(13).  If omitted, then the SET MEMOWIDTH value is used.  If using SET MEMOWIDTH and its value is set to 0 then 1 is always returned for a match.<br>
+**nFlag**<br>
+Optional numeric flag, where 0 = case-sensitive and 1=case-insensetive search.  Default is 0 (case-sensitive).<br><br>
+
 
 ### Example
 >`* Demonstrate ATLINE()`<br>
