@@ -12,7 +12,7 @@ Name of the array to create that holds the individual lines parsed from cExpress
 The character expression or field to parse.<br>
 
 **nFlags**<br>
-Numeric expression alters how the ALINES() function works and are described by the following table.<br>
+Numeric expression alters how the ALINE() function works and are described by the following table.<br>
 
 Bit | Additive Value | Description
 -- | -- | --
@@ -40,9 +40,9 @@ Specifies one or more parse characters used to break the data into separate line
 >`+"nation, or any nation so conceived, and so dedicated, can "+CHR(13);`<br>
 >`+"long endure."`<br>
 >
->`? ALINES(aGettysburg1,lcString)			&& Displays 6`<br>
+>`? ALINE(aGettysburg1,lcString)			&& Displays 6`<br>
 >
->`? ALINES(aGettysburg2,lcString,0,',','.')	&& Displays 10`<br>
+>`? ALINE(aGettysburg2,lcString,0,',','.')	&& Displays 10`<br>
 >
 >`SET ALTERNATE TO GETTY.TXT`<br>
 >`SET ALTERNATE ON`<br>
