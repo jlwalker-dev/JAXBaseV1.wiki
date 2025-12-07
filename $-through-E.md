@@ -21,7 +21,7 @@ AEVENTS() (Ver 2)<br>
 [[AINSTANCE()]]<br>
 [[ALEN()]]<br>
 [[ALIAS()]]<br>
-[[ALINES()]]<br>
+[[ALINE()]]<br>
 [[ALLTRIM()]]<br>
 [[ALOCFILE()]]<br>
 [[AMEMBERS()]]<br>
