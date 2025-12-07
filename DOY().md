@@ -7,7 +7,11 @@ Returns the day of the year starting with 1 as January 1, and December 31 as eit
 ### Notes
 Because the Gregorian Calendar did not become widely adopted in most of Europe and its colonies until 1752, any date before 1/1/1752 will return a value of 0.<br><br>
 
-### See Also
-[[DATE()]] Function
-[[DATETIME()]] Function
-[[DOW()]] Funciton
+[[CDOW()]] Function<br>
+[[DAY()]] Function<br>
+[[DATE()]] Function<br>
+[[DATETIME()]] Function<br>
+[[DOW()]] Function<br>
+[[SET FDOW]] Command<br>
+[[SET FWEEK]] Command<br>
+[[WEEK()]] Function<br>
