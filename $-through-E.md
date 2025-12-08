@@ -110,7 +110,6 @@ DIFFERENCE() (Ver 2)<br>
 [[DTOT()]]<br>
 [[EMPTY()]]<br>
 [[EOF()]]<br>
-[[ERROR()]]<br>
 [[EVALUATE()]]<br>
 [[EVL()]]<br>
 [[EXECSCRIPT()]]<br>
