@@ -26,4 +26,4 @@ Numeric work area literal or character literal for alias name of table to use.<b
 <br>
 
 ### See Also
-[[CURVAL]] Function<br>
+[[CURVAL()]] Function<br>
