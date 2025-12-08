@@ -28,3 +28,6 @@ Numeric expression or character expression that indicates which work area or ali
 ### Return Value
 JAXBase Record Object<br><br>
 
+
+### See Also
+[[CURREC()]] Function<br>
