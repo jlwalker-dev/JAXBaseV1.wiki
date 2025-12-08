@@ -28,6 +28,8 @@ Numeric value<br><br>
 ### Note
 The hex string may start with "0x" or "0X", which will be trimmed.<br>
 
+An invalid hex string will return -1 as a result.<br>
+
 Hex strings start at 0x0 with a maximum value of 0xFFFFFFFFFFFFFFFF.<br><br>
 
 ### See Also
