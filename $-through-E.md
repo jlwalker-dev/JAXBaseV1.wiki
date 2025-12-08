@@ -82,8 +82,8 @@ CREATEBINARY() (Ver 2)<br>
 [[CTOT()]]<br>
 CURSORGETPROP() (Ver 2)<br>
 CURSORSETPROP() (Ver 2)<br>
-CURSORTOJSON() (Ver 2)<br>
-CURSORTOXML()<br>
+[[CURSORTOJSON()]]<br>
+[[CURSORTOXML()]]<br>
 [[CURVAL()]]<br>
 [[DATE()]]<br>
 [[DATETIME()]]<br>
