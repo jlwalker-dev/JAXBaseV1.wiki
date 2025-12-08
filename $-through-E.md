@@ -80,6 +80,7 @@ CREATEBINARY() (Ver 2)<br>
 [[CTOBIN()]]<br>
 [[CTOD()]]<br>
 [[CTOT()]]<br>
+[[CURREC()]]<br>
 CURSORGETPROP() (Ver 2)<br>
 CURSORSETPROP() (Ver 2)<br>
 [[CURSORTOJSON()]]<br>
