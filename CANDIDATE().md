@@ -11,11 +11,8 @@ Returns a value of true (.T.) if the index is a candidate index.<br><br>
 **nIndexNumber**<br>
 Numeric expression indicating the index to use.  Any index in JAXBase can be marked as candidate indexes.<br>
 
-**nWorkArea**<br>
-Numeric expression indicating the work area.<br>
-
-**cAlias**<br>
-Character expression indicating the table alias to query.<br><br>
+**nWorkArea | cAlias**<br>
+Numeric expression indicating the work area or character expression indicating the table alias to query.<br><br>
 
 
 ### Return Value
