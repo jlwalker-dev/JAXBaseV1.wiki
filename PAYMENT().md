@@ -23,7 +23,7 @@ Numeric expression specifying the total number of monthly payments to be made.<b
 	ACTIVATE CONSOLE
 	CLEAR
 	
-	? PAYMENT(100000, 10.5, 240)	&& Displays 998.38
+	? PAYMENT(100000, 10.5/12, 240)	&& Displays 998.38
 
 
 ### Return Value
