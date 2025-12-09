@@ -6,9 +6,7 @@ The header class exposes the internal header information of a table or cursor.
 
 Property | Data Type | Attributes | Default Value | Description
 -- | -- | -- | -- | --
-AError | Array | P |   | Array of _ERROR   class for errors captured by the ERROR event, if active.
 Alias | Character | | | Alias name
-BaseClass | Character | P | CUSTOM | JAXBase class   this control inherits from
 Buffered | Logical | | | 
 Class | Character | P | CUSTOM | Name of the class   control is based upon
 ClassID | Character | P |   | JAXBase object ID   assigned at initialization
@@ -18,18 +16,16 @@ Connection | Character | | |
 DBCLink | Character | | | 
 Enabled | Logical |   | .T. | Indicates if the   form can respond to user events
 Exlusive | Logical | | | 
+Fields | Array | | | Array in the format as specified in [[AFIELDS]] function
 FQFN | Character | | | Fully Qualified File Name of the table including drive and path designations
 HasMemo | Logical | | | 
 HeaderByte | Numeric | | |
 HeaderLen | Numeric | | |
+IDX | Array | | | Array describing the index with the following columns<br>1 - Name (character)<br>2 - Is Registered (logical)<br>3 - Key Clause (character)<br>4 - For Clause (character)<br>5 - DESCENDING or ASCENDING (character)<br>6 - Index type (character)<br>  * R - Regular<br>  * C - Candidate<br>  * U - Unique
 IsDBC | Logical | | | 
 LastUpdate | Character | | Displayed in YY/MM/DD format
-Left | Numeric |   | 0 | Leftmost position   of form in the display area
-Name | Character | D | FORMx | Name of form
 NoUpdate | Logical | | | 
 Objects | Object[] | P |   | Array of child   objects attached to form
-Parent | Object | R |   | Object to which   the form is attached
-ParentClass | Character | P |   | Class of parent   object
 RecordLen | Numeric | | |
 TableName | Character | | | 
 TableType | Character | | | 
