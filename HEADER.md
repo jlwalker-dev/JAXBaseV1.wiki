@@ -8,9 +8,6 @@ Property | Data Type | Attributes | Default Value | Description
 -- | -- | -- | -- | --
 Alias | Character | | | Alias name
 Buffered | Logical | | | 
-Class | Character | P | CUSTOM | Name of the class   control is based upon
-ClassID | Character | P |   | JAXBase object ID   assigned at initialization
-ClassLibrary | Character | P |   | Indicates if the   class is part of a class library
 CodePage | Numeric | | |
 Connection | Character | | | 
 DBCLink | Character | | | 
