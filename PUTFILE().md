@@ -1,11 +1,15 @@
-PUTFILE()<br>
+PUTFILE([cCustomText] [, cFileName] [, cFileExtensions])<br>
 
 
 ### Remarks
 
 
 ### Parameters
+**cCustomText**<br>
 
+**cFileName**<br>
+
+**cFileExtensions**<br>
 
 
 
