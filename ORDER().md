@@ -46,6 +46,8 @@ Character or logical<br><br>
 ### Note
 Tables often have several indexes open at the same time. ODER() allows you to know which one is in control, where it's located, and if it's set for DESCENDING order.  nSwitch value of 2 does not care if the index was created with a descending order, only if it was opened with the DESCENDING keyword.<br>
 
+Invalid nSwitch values default to 0.<br>
+
 A nWorkArea value of 0 means the current work area.<br><br>
 
 ### See Also
