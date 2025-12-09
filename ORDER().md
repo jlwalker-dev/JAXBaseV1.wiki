@@ -19,6 +19,7 @@ Value | Description
 0 or omitted | Controlling index name
 1 | Controlling index file name
 2 | .T. if controlling index opened with keyword DESCENDING
+3 | Controlling index position in the index list
 
 ### Example
 
