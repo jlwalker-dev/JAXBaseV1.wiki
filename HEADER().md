@@ -33,6 +33,6 @@ If no parameter is given, the current work area is assumed.  If an alias is prov
 Altering the header object will not alter the underlying table as it is simply a copy of the table's header.<br><br>
 
 ### See Also
-[[FSIZE()]] Function<br>
-[[RECSIZE()]] Function<br>
+[[USE]] Command<br>
 [[HEADER]] Class<br>
+[[CREATE CURSOR/TABLE]] Command<br>
