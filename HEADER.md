@@ -12,7 +12,7 @@ CodePage | Numeric |  Code page of the table (Ver 2)
 Connection | Character  | SQL Connection associated with this table
 DBCLink | Character | Is this a VFP Database Container?
 Exlusive | Logical | Opened exclusively if .T.
-Fields | Array | Array in the format as specified in [[AFIELDS]] function
+Fields | Array | Array in the format as specified in [[AFIELDS()]] function
 FQFN | Character | Fully Qualified File Name of the table including drive and path designations
 HasMemo | Logical | Has a memo field if .T.
 HeaderByte | Numeric | Header byte
