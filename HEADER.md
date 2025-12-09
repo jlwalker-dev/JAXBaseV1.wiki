@@ -21,7 +21,7 @@ FQFN | Character | | | Fully Qualified File Name of the table including drive an
 HasMemo | Logical | | | 
 HeaderByte | Numeric | | |
 HeaderLen | Numeric | | |
-IDX | Array | | | Array describing the index with the following columns<br>1 - Name (character)<br>2 - Is Registered (logical)<br>3 - Key Clause (character)<br>4 - For Clause (character)<br>5 - DESCENDING or ASCENDING (character)<br>6 - Index type (character)<br>  * R - Regular<br>  * C - Candidate<br>  * U - Unique
+IDX | Array | | | Array describing the index with the following columns<br>1 - Name (character)<br>2 - Is Registered (logical)<br>3 - Key Clause (character)<br>4 - For Clause (character)<br>5 - DESCENDING or ASCENDING (character)<br>6 - Index type (character)<br>**R** - Regular<br>**C** - Candidate<br>**U** - Unique
 IsDBC | Logical | | | 
 LastUpdate | Character | | Displayed in YY/MM/DD format
 NoUpdate | Logical | | | 
