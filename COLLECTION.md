@@ -5,18 +5,18 @@
 
 Property | Data Type | Attributes | Default Value | Description
 -- | -- | -- | -- | --
-AError | Array | P |   | Array of _ERROR   class for errors captured by the ERROR event, if active.
-BaseClass | Character | P | CUSTOM | JAXBase class   this control inherits from
-Class | Character | P | CUSTOM | Name of the class   control is based upon
-ClassID | Character | P |   | JAXBase object ID   assigned at initialization
-ClassLibrary | Character | P |   | Indicates if the   class is part of a class library
-Enabled | Logical |   | .T. | Indicates if the   form can respond to user events
-KeyPreview | Logical |   | .F. | .T. means the   form will intercept keystrokes and send them to the KeyPress event
-Left | Numeric |   | 0 | Leftmost position   of form in the display area
-Name | Character | D | FORMx | Name of form
-Objects | Object[] | P |   | Array of child   objects attached to form
-Parent | Object | R |   | Object to which   the form is attached
-ParentClass | Character | P |   | Class of parent   object
+AError | Array | P |   | Array of _ERROR class for errors captured by the ERROR event, if active.
+BaseClass | Character | P | COLLECTION | JAXBase class this control inherits from
+Class | Character | P | COLLECTION | Name of the class control is based upon
+ClassID | Character | P |   | JAXBase object ID assigned at initialization
+ClassLibrary | Character | P |   | Indicates if the class is part of a class library
+Enabled | Logical |   | .T. | Indicates if the control can respond to user events
+KeyPreview | Logical |   | .F. | .T. means the form will intercept keystrokes and send them to the KeyPress event
+Left | Numeric |   | 0 | Leftmost position of control in the parent
+Name | Character | D | COLLECTION | Name of control
+Objects | Object[] | P |   | Array of child objects attached to control
+Parent | Object | R |   | Object to which the control is attached
+ParentClass | Character | P |   | Class of parent object
 
 <br>
 
