@@ -13,7 +13,7 @@ Returns the operating system type<br>
 	ACTIVATE CONSOLE
 	CLEAR
 	
-	? OS()	&& Returns WINDOWS or LINUX
+	? OS()	&& Returns WINDOWS, MAC, FREEBSD, LINUX, or UKNOWN
 
 
 ### Return Value
