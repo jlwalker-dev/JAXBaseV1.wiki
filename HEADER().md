@@ -28,7 +28,9 @@ Character expression indicating the alias of the table to check.<br>
 Numeric<br><br>
 
 ### Note
-If no parameter is given, the current work area is assumed.  If an alias is provided and it is not found, an error is generated.<br><br>
+If no parameter is given, the current work area is assumed.  If an alias is provided and it is not found, an error is generated.<br>
+
+Altering the header object will not alter the underlying table as it is simply a copy of the table's header.<br><br>
 
 ### See Also
 [[FSIZE()]] Function<br>
