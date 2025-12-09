@@ -37,5 +37,5 @@ Changing the properties of a header object that was copied from the header of a 
 
 ### See Also
 [[AFIELDS()]] Function<br>
-[[CREATE TABLE]] Command<br>
+[[CREATE CURSOR/TABLE]] Command<br>
 [[USE]] Command<br>
