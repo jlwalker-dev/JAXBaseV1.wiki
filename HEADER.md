@@ -20,7 +20,7 @@ HeaderLen | Numeric | Header length
 IDX | Array | Array describing the index with the following columns<br>1 - Name (character)<br>2 - Is Registered (logical)<br>3 - Key Clause (character)<br>4 - For Clause (character)<br>5 - DESCENDING or ASCENDING (character)<br>6 - Index type (character)<br>&nbsp;&nbsp;&nbsp;**R** - Regular<br>&nbsp;&nbsp;&nbsp;**C** - Candidate<br>&nbsp;&nbsp;&nbsp;**U** - Unique
 IsDBC | Logical | .T. if a database container
 LastUpdate | Character | Displayed in YY/MM/DD format
-NoUpdate | Logical | Cannot be updated if .T.
+NoUpdate | Logical | Table or cursor cannot be updated if .T.
 RecordLen | Numeric | Length of each record
 TableName | Character | Name of the table or cursor
 TableType | Character | **T** - Table<br>**C** - Cursor<br>**V** - View (Ver 2)
