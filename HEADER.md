@@ -36,3 +36,6 @@ A header class that is created using CreateObject() will take on the properties 
 Changing the properties of a header object that was copied from the header of a current table or cursor will not alter the table or cursor.<br><br>
 
 ### See Also
+[[AFIELDS()]] Function<br>
+[[CREATE TABLE]] Command<br>
+[[USE]] Command<br>
