@@ -35,3 +35,4 @@ Altering the header object will not alter the underlying table as it is simply a
 ### See Also
 [[FSIZE()]] Function<br>
 [[RECSIZE()]] Function<br>
+[[HEADER]] Class<br>
