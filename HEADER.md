@@ -23,7 +23,6 @@ HasMemo | Logical | | |
 HeaderByte | Numeric | | |
 HeaderLen | Numeric | | |
 IsDBC | Logical | | | 
-KeyPreview | Logical |   | .F. | .T. means the   form will intercept keystrokes and send them to the KeyPress event
 LastUpdate | Character | | Displayed in YY/MM/DD format
 Left | Numeric |   | 0 | Leftmost position   of form in the display area
 Name | Character | D | FORMx | Name of form
