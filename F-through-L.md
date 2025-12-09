@@ -31,7 +31,6 @@ GETNEXTMODIFIED() (Ver 2)<br>
 [[GETJSON()]]<br>
 [[GETPICT()]]<br>
 [[GETPRINTER()]]<br>
-[[GETTIME()]]<br>
 [[GETWORDCOUNT()]]<br>
 [[GETWORDNUM()]]<br>
 GETCURSORADAPTER() (Ver 2)<br>
