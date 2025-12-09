@@ -9,10 +9,10 @@ Returns the amount of each payment on a fixed-interest loan.<br><br>
 Numeric expression specifying the original loan amount.<br>
 
 **nInterestRate**<br>
-Numeric expression specifying the interest rate per period.  If calculating monthly payments with annual interest, divide the interest rate by 12.<br>
+Interest rate per period.  If monthly, divide by 12.
 
 nPayments
-Numeric expression specifying the total number of payments to be made.<br><br>
+Numeric expression specifying the total number of monthly payments to be made.<br><br>
 
 ### Example
 
@@ -23,16 +23,18 @@ Numeric expression specifying the total number of payments to be made.<br><br>
 	ACTIVATE CONSOLE
 	CLEAR
 	
-	? PAYMENT(100000, .105/12, 240)	&& Displays 998.38
+	? PAYMENT(100000, 10.5, 240)	&& Displays 998.38
 
 
 ### Return Value
 Numeric<br><br>
 
 ### Note
-PAYMENT() assumes on-time payments and fixed interest, providing the ability to create a payment plan.<br><br>
+PAYMENT() assumes on-time payments and fixed interest, providing the ability to create a payment plan.<br>
+
+Warning: The interest calculated is based on payment periods and does not take into account number of days per period.  Some industries track the number of days per period and adjust the interest accordingly, either because of regulation, laws, or as a common practice.<br><br>
 
 ### See Also
-[[CALCUALTE]] Command<br>
+[[CALCULATE]] Command<br>
 [[FV()]] Function<br>
 [[PV()]] Function<br>
