@@ -8,4 +8,4 @@ The image registry is designed to make it easier to handle images in JAXBase.  W
 
 
 ### Notes
-cImage can contain any alphanumeric character along with underscore, dash, and period.  The image name must start with a letter and is not case-sensitive.
+cImage can contain any alphanumeric character along with underscore, dash, and period.  The image name must start with a letter and is not case-sensitive.<br>
