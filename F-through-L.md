@@ -44,7 +44,7 @@ GETCURSORADAPTER() (Ver 2)<br>
 IDXCOLLATE() (Ver 2)<br>
 [[IIF()]]<br>
 [[IMAGEREGISTER()]]<br>
-[[IMAGE()}}<br>
+[[IMAGE()]]<br>
 [[INDEXSEEK()]]<br>
 [[INLIST()]]<br>
 [[INKEY()]]<br>
