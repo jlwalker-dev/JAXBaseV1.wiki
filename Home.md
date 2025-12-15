@@ -7,6 +7,7 @@
 
 ### Current status – December 15, 2025
 - The wiki is in the process of surpassing the most recent PDF.
+- the GitHub issues section is now live and will be added to as time permits.
 - PDF documentation updates are officially done.  The wiki is just too flexible!
 - The rest of the year will be spent adding to the documentation and planning out next steps
 - Version 0.6 is dependent on getting the following done:
