@@ -10,12 +10,12 @@
 - the GitHub issues section is now live and will be added to as time permits.
 - PDF documentation updates are officially done.  The wiki is just too flexible!
 - The rest of the year will be spent adding to the documentation and planning out next steps
-- Version 0.6 is dependent on getting the following done:
-  * All visual classes and most non-web classes must be unit tested
+- Version 0.6 is the first open-source version and will be dependent on getting the following done:
+  * All visual classes and most other non-web related classes must be unit tested
   * Must be able to display a barcode on a form
   * Must be able to play a sound clip
-  * Must have a functional table editor
-  * Must have a basic form editor
+  * Must have a basic table editor written in JAXCode
+  * Must have a basic form editor written in JAXCode
   * The TCP class must be unit tested
 
 ### Quick links
