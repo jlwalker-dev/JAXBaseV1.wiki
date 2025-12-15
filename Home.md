@@ -5,8 +5,8 @@
 ![Main screen](https://github.com/jlwalker-dev/JAXBaseV1/blob/main/raw/main/docs/images/piratefox.png)
 <br>Fox-Pirate created by GROK Imaging<br><br>
 
-### Current status – December 2025
-- The wiki is pretty much equivalent to the most recent PDF
+### Current status – December 15, 2025
+- The wiki is in the process of surpassing the most recent PDF.
 - PDF documentation updates are officially done.  The wiki is just too flexible!
 - The rest of the year will be spent adding to the documentation and planning out next steps
 - Version 0.6 is dependent on getting the following done:
