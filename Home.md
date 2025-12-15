@@ -6,6 +6,7 @@
 <br>Fox-Pirate created by GROK Imaging<br><br>
 
 ### Current status – December 15, 2025
+- Currently working on getting Version 0.5 mapped out.
 - The wiki is in the process of surpassing the most recent PDF.
 - the GitHub issues section is now live and will be added to as time permits.
 - PDF documentation updates are officially done.  The wiki is just too flexible!
