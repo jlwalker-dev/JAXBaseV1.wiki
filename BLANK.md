@@ -1,4 +1,4 @@
-BLANK [FIELDS FieldList] [Scope] [FOR lExpression1] [WHILE lExpression2] [IN nWorkArea | cTableAlias]
+BLANK [FIELDS FieldList] [Scope] [FOR lExpression1] [WHILE lExpression2] [IN nWorkArea | cTableAlias] [SESSION nSession]
 
 
 ### Status
@@ -22,6 +22,8 @@ Logical expression<br>
 **IN nWorkArea | cAlias**<br>
 Numeric work area literal or character literal for alias name of table to use.<br>
 
+**SESSION**
+Numeric data session expression for target data session.<br><br>
 
 ### Example
 >`Demonstrate BLANK`<br>
