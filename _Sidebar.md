@@ -5,6 +5,7 @@
 * [[READ EVENTS & Global Hotkeys]]
 * [[Building from Source]]
 * [[Roadmap]]
+* [[Licensing and Copyright]]
 * [[FAQ]]
 * [[Updates]]
   * [[Project]]
