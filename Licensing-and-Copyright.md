@@ -1,4 +1,4 @@
-## The entire JAXBase project is protected by the GNU General Public License version 2 (GPL-2.0)
+## JAXBase is protected by the GNU General Public License version 2 (GPL-2.0)
 
 Since few of us are lawyers, here's a quick outline of what that means.<br>
 
