@@ -11,7 +11,7 @@ JAXBase is a fully object-oriented language with full inheritance.  DODEFAULT wi
 
 If you wish to pass parameters to the underlying method, use the [[DODEFAULT()]] function.<br>
 
-**WARNING:** Unlike other languages, the underlying code is never executed if there is executable code in the method.  For instance, if you place code into the _REFRESH _method of a form, unless you also include **DODEFAULT**, the form will never refresh.<br><br>
+**WARNING:** Unlike other languages, the underlying code is never executed if there is executable code in the method.  For instance, if you place code into the _REFRESH_ method of a form, unless you also include **DODEFAULT** or **DODEFAULT()**, the form will never refresh.<br><br>
 
 ### See Also
 [[DODEFAULT()]] Function<br>
