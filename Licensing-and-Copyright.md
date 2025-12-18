@@ -1,6 +1,6 @@
 ## JAXBase is protected by the GNU General Public License version 2 (GPL-2.0)
 
-My name is Jon Walker, and I created JAXBase out of a personal need to see if my ideas on modernizing the XBase language could be realized.  After three years of very part-time work on the project, I see the realization of my dream in the not too distant future.  Since I would like to see JAXBase flurish, there's really only two ways to do that.  Get a bunch of money together to start a company, or go the open-source route.<br><br>
+My name is Jon Walker, and I created JAXBase out of a personal need to see if my ideas on modernizing the XBase language could be realized.  After three years of very part-time work on the project, I see the realization of my dream in the not too distant future.  Since I would like to see JAXBase flurish, there's really only two ways to do that.  Get a bunch of money together to start a company, or go the open-source route.<br>
 
 Long ago, I accepted the fact that I don't have the business acumen of the Silicon Valley mob, so it is my intent that the JAXBase system remain an open-source project with protections to make sure it always remains open-source.  While I hope many people in the future will create really great applications and make lots of money selling solutions, books, and swag, I want the language and development environment to remain open-source and cross-platform forever.<br><br>
 
