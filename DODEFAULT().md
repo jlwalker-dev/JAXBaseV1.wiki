@@ -46,7 +46,7 @@ If there is no underlying user code or JAXBase action to be executed, the comman
 
 If no return value is specified, .T. is returned.<br>
 
-**WARNING:** Unlike other languages, the underlying code is never executed if there is executable code in the method.  For instance, if you place code into the _REFRESH _method of a form, unless you also include **DODEFAULT** or **DODEFAULT()**, the form will never refresh.<br><br>
+**WARNING:** Unlike other languages, the underlying code is never executed if there is executable code in the method.  For instance, if you place code into the _REFRESH_ method of a form, unless you also include **DODEFAULT** or **DODEFAULT()**, the form will never refresh.<br><br>
 
 
 ### See Also
