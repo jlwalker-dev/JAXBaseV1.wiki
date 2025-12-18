@@ -17,5 +17,3 @@ Here's a quick overview of how it safeguards open source code:
 No Additional Restrictions — You cannot impose extra limits (like NDAs or proprietary sublicensing) on recipients. The license flows through to all users.
 
 In essence, GPL-2.0 uses copyleft to "infect" derivatives virally, forcing them to stay open and free, while permissive licenses (like MIT) allow proprietary reuse. This makes it ideal for projects wanting to prevent proprietary appropriation, though it can limit compatibility with non-GPL code in combined works.<br><br><br>
-
-**Use of Copyrighted Libraries or Applications** — While JAXBase will never require the purchase of any software, if a feature of JAXBase would be greatly improved by a library or application that has copyright protection, the user would be expected to legally obtain a copy of that software if they wanted to implement the advanced or improved feature.
