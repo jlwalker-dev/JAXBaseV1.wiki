@@ -52,3 +52,4 @@ If no return value is specified, .T. is returned.<br>
 ### See Also
 [[DODEFAULT]] Command<br>
 [[NODEFAULT]] Command<br>
+[[:: Scope operator]]<br>
