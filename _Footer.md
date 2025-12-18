@@ -1,2 +1,2 @@
-© 2025 Jon Lee Walker<br>
-Thanks to Grok for tutoring me on the finer points of C# sub-classing and event handling.
+This wiki is protected by the GNU General Public License version 2 (GPL-2.0)
+Authored by Jon Lee Walker
