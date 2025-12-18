@@ -1,6 +1,6 @@
 ## JAXBase is protected by the GNU General Public License version 2 (GPL-2.0)
 
-Since few of us are lawyers, here's a quick outline of what that means.<br>
+Since few of us are lawyers, here's a quick layman's outline of what that means.<br>
 
 The GNU General Public License version 2 (GPL-2.0), released in 1991, is a strong copyleft open source license designed to protect the freedoms of users and ensure that open source code remains free and open in perpetuity.<br><br>
 
