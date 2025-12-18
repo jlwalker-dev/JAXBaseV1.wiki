@@ -100,15 +100,15 @@ DBSETPROP() (Ver 2)<br>
 DIFFERENCE() (Ver 2)<br>
 [[DIRECTORY()]]<br>
 [[DISKSPACE()]]<br>
-[[DOY()]]<br>
-[[DYM()]]<br>
 [[DODEFAULT()]]<br>
 [[DOW()]]<br>
+[[DOY()]]<br>
 [[DRIVETYPE()]]<br>
 [[DTOC()]]<br>
 [[DTOR()]]<br>
 [[DTOS()]]<br>
 [[DTOT()]]<br>
+[[DYM()]]<br>
 [[EMPTY()]]<br>
 [[EOF()]]<br>
 [[EVALUATE()]]<br>
