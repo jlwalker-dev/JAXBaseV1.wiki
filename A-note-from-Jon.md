@@ -8,7 +8,7 @@ I'm not going to make any excuses or apologies.  I'm old school when it comes to
 
 **_Debugging code takes twice as much intelligence as writing code, so if you write code to the best of your ability, then by definition you can't debug it._**<br>
 <br> 
-You'll find that I eschew advanced coding whenever possible, and I comment the hell out of it when I can't.<br><br>
+You'll find that I eschew "advanced" coding whenever possible, and I comment the hell out of it when I can't.<br><br>
 
 I firmly believe in well commented code and try to make sure it's well commented before unit testing is over.  You'll also find that I prefer long variable names, when the variable means something other than a simple counter.  Additionally, I sometimes drop into VFP naming nomenclature.<br>
 <br>
