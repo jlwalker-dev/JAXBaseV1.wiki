@@ -1,3 +1,4 @@
+The following table lists the errors returned by JAXBase.  Any error over 9999 is considered an unhandled error.<br><br>
 
 Error | Description
  -- | --
