@@ -27,7 +27,7 @@
   * [[Envrionment Variables]]
   * [[Environment Objects and Arrays]]
   * [[Class Reference]]
-  * [[Errors list]]
+  * [[Errors List]]
   * [[Advanced Topics]]
   * [[Appendix]]
 * [[Technical Documentation]]
