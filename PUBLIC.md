@@ -1,4 +1,4 @@
-PUBLIC var1 [,var2 [,var3..]]<br>
+PUBLIC var1 [AS eType] [,var2 [AS eType]..]]<br>
 
 
 ### Remarks
@@ -6,8 +6,18 @@ The PUBLIC command creates a variable or array whose scope is the entire applica
 
 
 ### Parameters
-**var1 [,var2 [,var3..]]**<br>
+**var1, var2**<br>
 Variable list containing variables or array declarations.<br>
+
+**AS eType**
+JAXBase type the forces the variable to only accept values of that type.<br>
+
+Type | Description
+ -- | --
+C<br>Character | Character variable
+D<br>Date | Date only variable
+
+<br>
 
 ### Example
 >`PUBLIC a,b,c[3]`<br>
