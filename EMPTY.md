@@ -9,7 +9,7 @@ The EMPTY class can be attached to another object, and THIS, THISFORM, and THISF
 The EMPTY class is marked internally with the given class name, base class, and class ID which will show up in the debug and logs, but is not directly accessible as to prevent name collisions.<br><br>
 
 ### See Also
-[[GATHER NAME]] Command<br>
-[[SCATTER NAME]] Command<br>
+[[GATHER]] Command<br>
+[[SCATTER]] Command<br>
 [[AError]] Property<br>
 [[Class Reference]]<br>
