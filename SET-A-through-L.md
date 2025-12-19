@@ -7,6 +7,7 @@
 &nbsp;&nbsp;&nbsp;[[SET BROWSEIME]]<br>
 &nbsp;&nbsp;&nbsp;[[SET CARRY]]<br>
 &nbsp;&nbsp;&nbsp;[[SET CENTURY]]<br>
+&nbsp;&nbsp;&nbsp;[[SET CLASSERROR]]<br>
 &nbsp;&nbsp;&nbsp;[[SET CLASSLIB]]<br>
 &nbsp;&nbsp;&nbsp;[[SET COLLATE]]<br>
 &nbsp;&nbsp;&nbsp;[[SET CONFIRM]]<br>
