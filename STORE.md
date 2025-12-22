@@ -12,21 +12,32 @@ One or more expressions that evaluate to JAXBase data types, objects, or .NULL.<
 One or more character literal names of variables to which the expressions are assigned.<br><br>
 
 ### Example
->`* Demonstrate STORE`<br>
->`CLEAR ALL`<br>
->`CLOSE ALL`<br>
->`SET CONSOLE ON`<br>
->`ACTIVATE CONSOLE`<br>
->`CLEAR`<br>
->
->`STORE 0,1,2 TO A,B,C`<br>
->`? A,B,C`<br><br>
+
+	* Demonstrate STORE
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	STORE 0,1,2 TO A,B,C
+	? A,B,C
 
 
 ### Note
 There must be the same number of expressions as variable names, or an error will be generated.<br>
 
-If you assign a value to an array instead of an array element, then that value is assigned to all elements of the array.<br><br>
+If you assign a value to an array instead of an array element, then that value is assigned to all elements of the array.<br>
+
+If you assign an object to a variable, and then assign that variable to another variable, changes you make to the second variable are reflected in the first. The following example will demonstrate this.<br>
+
+	atst=CREATEOBJECT("FORM")
+	atst.Caption="HELLO"
+	btst=atst
+	btst.Caption="Good Bye!"
+	? btst.Caption, atst.Caption
+
+<br>
 
 ### See Also
 [[Arrays, Variables, and Objects]]<br>
