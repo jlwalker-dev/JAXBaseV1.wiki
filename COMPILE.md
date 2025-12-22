@@ -1,4 +1,4 @@
-COMPILE cFileName CODEPAGE nCodePage<br>
+COMPILE cFileName [CODEPAGE nCodePage]<br>
 
 ### Remarks
 Compiles source files and definitions into JAXBase runtime files.<br>
