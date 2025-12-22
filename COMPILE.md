@@ -1,7 +1,7 @@
 COMPILE cFileName [CODEPAGE nCodePage]<br>
 
 ### Remarks
-Compiles source files and definitions into JAXBase runtime files.<br>
+Compiles source files and definitions into JAXBase runtime files.<br><br>
 
 ### Abbreviation
 COMP<br>
@@ -14,7 +14,7 @@ Literal filename of the file to compile.  If no extension is provided, then PRG 
 Specifies the code page to use when compiling.<br>
 
 ### Example
-COMPILE TEST.*<br>
+COMPILE TEST.*<br><br>
 
 
 ### Notes
@@ -24,7 +24,7 @@ The compile command uses the extension of the specified file to determine what t
 
 If you use a wildcard in cFileName then all matching files will be compiled.<br>
 
-CODEPAGE is not accepted with DATABASE, FORM, CLASSLIB, LABEL, MENU, PROJECT, or REPORT as you are extracting from a table definition, creating an intermediary file, and finally compiling into a tokenized format.  To set the global code page setting for development, use SET CPCOMPILE.<br>
+CODEPAGE is not accepted with DATABASE, FORM, CLASSLIB, LABEL, MENU, PROJECT, or REPORT as you are extracting from a table definition, creating an intermediary file, and finally compiling into a tokenized format.  To set the global code page setting for development, use SET CPCOMPILE.<br><br>
 
 ### See Also
 [[CREATE COMMMAND]] Command<br>
