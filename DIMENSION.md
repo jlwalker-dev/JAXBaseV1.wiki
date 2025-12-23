@@ -16,17 +16,17 @@ You may specify that all elements of an array to be of a type. The allowed data 
 
 Code | Accepted | Compatible   Value Types
 -- | -- | --
-<b>B | Double<br>Doub | Double, Float, Integer, Numeric, Currency
-<b>C | Character<br>Char<br>String<br>Str | Character, VarChar, VarBinary, Memo, General, or Blob
-<b>D | Date<br>DT | Date or DateTime
-<b>F | Float | Double, Float, Integer, Numeric, Currency
-<b>I | Integer<br>Int | Double, Float, Integer, Numeric, Currency 
-<b>L | Logical<br>Log<br>Bool<br>Boolean | Logical, numeric 1 (.T.) and 0 (.F.)
-<b>N | Numeric<br>Number<br>Num | Double, Float, Integer, Numeric, Currency
-<b>O | Object<br>Obj | Any JAXBase Class Object
-<b>T | DateTime<br>DTTM | Date or DateTime
-<b>V | VarChar<br>VarC | Character, VarChar, VarBinary, Memo, General, Blob
-<b>Y | Currency<br>Curr | Double, Float, Integer, Numeric, Currency
+<b>B | B<br>Double<br>Doub | Double, Float, Integer, Numeric, Currency
+<b>C | C<br>Character<br>Char<br>String<br>Str | Character, VarChar, VarBinary, Memo, General, or Blob
+<b>D | D<br>Date<br>DT | Date or DateTime
+<b>F | F<br>Float | Double, Float, Integer, Numeric, Currency
+<b>I | I<br>Integer<br>Int | Double, Float, Integer, Numeric, Currency 
+<b>L | L<br>Logical<br>Log<br>Bool<br>Boolean | Logical, numeric 1 (.T.) and 0 (.F.)
+<b>N | N<br>Numeric<br>Number<br>Num | Double, Float, Integer, Numeric, Currency
+<b>O | O<br>Object<br>Obj | Any JAXBase Class Object
+<b>T | T<br>DateTime<br>DTTM | Date or DateTime
+<b>V | V<br>VarChar<br>VarC | Character, VarChar, VarBinary, Memo, General, Blob
+<b>Y | Y<br>Currency<br>Curr | Double, Float, Integer, Numeric, Currency
 
 ### Example
 
