@@ -47,16 +47,14 @@ All array elements are initialized to false(.F.) unless AS cType is used, in whi
 
 Arrays set AS cTYPE that receive compatible data types will convert as needed, otherwise an error will be generated.<br>
 
-In Version 1:<br>
-* <b>Y</b> and <b>B</b> types are converted to <b>N</b>.  
-* <b>I</b> type is converted to <b>N</b> with decimals fixed at 0.
-  * All numbers are stored as 64-bit double values, but Integers are returned as 32-bit values<br>
-  * Integer values outside the range -2,147,483,648 to 2,147,483,647 will cause an error.<br>
+<b>In Version 1:</b><br>
+* All numeric types are converted and stored as double internally.
+  * <b>I</b> type values outside the range -2,147,483,648 to 2,147,483,647 will cause an error.<br>
   * Version 2 will support the <b>Long</b> type.
 
 An array that is not set AS cType can hold any data type in each array element.<br>
 
-Arrays passed as parameters via DO / WITH are passed by reference unless they are part of an expression or you are sending one element of the array, in which case that parameter is sent by value.<br><br>
+Arrays passed as parameters via DO / WITH are passed by reference unless they are part of an expression, or you are sending one element of the array, in which case that parameter is sent by value.<br><br>
 
 ### See Also
 [[APARAMETERS]] Command<br>
