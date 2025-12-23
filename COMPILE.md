@@ -27,7 +27,7 @@ If you use a wildcard in cFileName then all matching files will be compiled.<br>
 CODEPAGE is not accepted with DATABASE, FORM, CLASSLIB, LABEL, MENU, PROJECT, or REPORT as you are extracting from a table definition, creating an intermediary file, and finally compiling into a tokenized format.  To set the global code page setting for development, use SET CPCOMPILE.<br><br>
 
 ### See Also
-[[CREATE COMMMAND]] Command<br>
+[[CREATE COMMAND]] Command<br>
 [[CREATE CLASS]] Command<br>
 [[CREATE CLASSLIB]] Command<br>
 [[CREATE FORM]] Command<br>
