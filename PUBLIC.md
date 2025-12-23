@@ -1,4 +1,4 @@
-PUBLIC var1 [AS eType] [,var2 [AS eType]..]]<br>
+PUBLIC var1 [AS cType] [,var2 [AS cType], [var3 [AS cType]..]]]<br>
 
 
 ### Remarks
@@ -9,19 +9,29 @@ The PUBLIC command creates a variable or array whose scope is the entire applica
 **var1, var2**<br>
 Variable list containing variables or array declarations.<br>
 
-**AS eType**
-JAXBase type the forces the variable to only accept values of that type.<br>
+**AS cType**<br>
+You may specify that all elements of an array to be of a type. The allowed data types are as follows.<br>
 
-Type | Description
- -- | --
-C<br>Character | Character variable
-D<br>Date | Date only variable
+Code | Accepted | Compatible   Value Types
+-- | -- | --
+<b>B | B<br>Double<br>Doub | Double, Float, Integer, Numeric, Currency
+<b>C | C<br>Character<br>Char<br>String<br>Str | Character, VarChar, VarBinary, Memo, General, or Blob
+<b>D | D<br>Date<br>DT | Date or DateTime
+<b>F | F<br>Float | Double, Float, Integer, Numeric, Currency
+<b>I | I<br>Integer<br>Int | Double, Float, Integer, Numeric, Currency 
+<b>L | L<br>Logical<br>Log<br>Bool<br>Boolean | Logical, numeric 1 (.T.) and 0 (.F.)
+<b>N | N<br>Numeric<br>Number<br>Num | Double, Float, Integer, Numeric, Currency
+<b>O | O<br>Object<br>Obj | Any JAXBase Class Object
+<b>T | T<br>DateTime<br>DTTM | Date or DateTime
+<b>V | V<br>VarChar<br>VarC | Character, VarChar, VarBinary, Memo, General, Blob
+<b>Y | Y<br>Currency<br>Curr | Double, Float, Integer, Numeric, Currency
 
 <br>
 
 ### Example
->`PUBLIC a,b,c[3]`<br>
->`DISPLAY memory like *`<br>
+
+	PUBLIC a,b,c[3]
+	DISPLAY memory like *
 
 
 ### Note
