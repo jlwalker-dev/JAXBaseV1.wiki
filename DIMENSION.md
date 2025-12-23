@@ -47,6 +47,8 @@ All array elements are initialized to false(.F.) unless AS cType is used, in whi
 
 Arrays set AS cTYPE that receive compatible data types will convert as needed, otherwise an error will be generated.<br>
 
+VarChar is that same as Character for memory variables in Version 1.<br>
+
 <b>In Version 1:</b><br>
 * All numeric types are converted and stored as double internally.
   * <b>I</b> type values outside the range -2,147,483,648 to 2,147,483,647 will cause an error.<br>
