@@ -20,7 +20,7 @@ Code | Accepted | Compatible   Value Types
 <b>C | Character<br>Char<br>String<br>Str | Character, VarChar, VarBinary, Memo, General, or Blob
 <b>D | Date<br>DT | Date or DateTime
 <b>F | Float | Double, Float, Integer, Numeric, Currency
-<b>I | Integer<br>Int | Double, Float, Integer, Numeric, Currency
+<b>I | Integer<br>Int | Double, Float, Integer, Numeric, Currency 
 <b>L | Logical<br>Log<br>Bool<br>Boolean | Logical, numeric 1 (.T.) and 0 (.F.)
 <b>N | Numeric<br>Number<br>Num | Double, Float, Integer, Numeric, Currency
 <b>O | Object<br>Obj | Any JAXBase Class Object
@@ -50,7 +50,8 @@ Arrays set AS cTYPE that receive compatible data types will convert as needed, o
 In Version 1:<br>
 * <b>Y</b> and <b>B</b> types are converted to <b>N</b>.  
 * <b>I</b> type is converted to <b>N</b> with decimals fixed at 0.
-  * All numbers are stored as 64-bit double values, but Integers are returned as 32-bit values.<br>
+  * All numbers are stored as 64-bit double values, but Integers are returned as 32-bit values<br>
+  * Integer values outside the range -2,147,483,648 to 2,147,483,647 will cause an error.<br>
   * Version 2 will support the <b>Long</b> type.
 
 An array that is not set AS cType can hold any data type in each array element.<br>
