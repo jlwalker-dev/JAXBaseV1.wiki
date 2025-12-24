@@ -13,7 +13,17 @@ Most classes have the new AError array with each element containing an object li
 
 * When reset to its blank state, the LineNo, Message, and Procedure properties are set to False (.F.)<br>
 
-When a class method or event is executed, the AError array is reset to its blank state which has a single row and ErrorNo is zero (0).  When control is returned from the class, checking the AError[1].ErrorNo value will tell you if an error occurred by checking if the value is greater than zero.<br>
+When a class method or event is executed, the AError array is reset to its blank state which has a single row and ErrorNo is zero (0).  When control is returned from the class, checking the AError[1].ErrorNo value will tell you if an error occurred by checking if the value is greater than zero.  It's important to note that if a class property is set outside of the class, such as in the following example, an error is thrown in JAXBase.
+
+	* Program: Test.prg
+	try
+		aa=CREATEOBJECT("FORM")
+		aa.Caption=1  && causes the CATCH to execute
+	catch to loerr
+		? loerr.ErrorNo  && error 11
+		? aa.AError[1,1] && error 11
+	endtry
+
 
 When the ERROR event in a class is left blank, errors in class execution are silently recorded to the AError array for post-mortem use.  When the execution returns to your code, you have the option to interrogate the AError array to see if any errors occurred.  Adding code to the ERROR event will allow you to catch and manage errors, giving you opportunities to correct and retry the action.<br>
 
