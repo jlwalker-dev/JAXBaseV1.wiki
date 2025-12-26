@@ -1,4 +1,18 @@
-# December 4, 2025
+# Current status – December 15, 2025
+- Currently working on getting Version 0.5 mapped out.
+- The wiki is in the process of surpassing the most recent PDF.
+- the GitHub issues section is now live and will be added to as time permits.
+- PDF documentation updates are paused until Version 1.0 is released.  Use the Wiki for current information.
+- The rest of the year will be spent adding to the documentation and planning out next steps
+- Version 0.6 is the first open-source version and will be dependent on getting the following done:
+  * All visual classes and most other non-web related classes must be unit tested
+  * Must be able to display a barcode on a form
+  * Must be able to play a sound clip
+  * Must have a basic table editor written in JAXCode
+  * Must have a basic form editor written in JAXCode
+  * The TCP class must be unit tested
+
+## December 4, 2025
 The wiki is pretty much equivalent to the most recent PDF, and I've dropped PDF documentation updates.  The wiki is just too flexible and doesn't lag like Word does after I crossed over the 500-page mark.  I'll eventually make the wiki available in an off-line format.  The rest of the year will be spent adding to the documentation and planning out next steps.  While I hope to see Version 0.6 out by the end of March, I'm not going to rush it.  Version 6 must have the following:
   * All visual classes and most non-web classes must be unit tested
   * Must be able to display a barcode on a form
