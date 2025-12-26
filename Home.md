@@ -9,7 +9,7 @@
 - Currently working on getting Version 0.5 mapped out.
 - The wiki is in the process of surpassing the most recent PDF.
 - the GitHub issues section is now live and will be added to as time permits.
-- PDF documentation updates are paused until Version 1.0 is released.
+- PDF documentation updates are paused until Version 1.0 is released.  Use the Wiki for current information.
 - The rest of the year will be spent adding to the documentation and planning out next steps
 - Version 0.6 is the first open-source version and will be dependent on getting the following done:
   * All visual classes and most other non-web related classes must be unit tested
