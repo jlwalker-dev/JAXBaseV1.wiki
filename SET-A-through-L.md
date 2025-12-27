@@ -42,6 +42,7 @@
 &nbsp;&nbsp;&nbsp;[[SET HELP]]<br>
 &nbsp;&nbsp;&nbsp;[[SET HOURS]]<br>
 &nbsp;&nbsp;&nbsp;[[SET ID]]<br>
+&nbsp;&nbsp;&nbsp;[[SET INCLUDESOURCE]]<br>
 &nbsp;&nbsp;&nbsp;[[SET INDEX]]<br>
 &nbsp;&nbsp;&nbsp;[[SET KBMINPUT]]<br>
 &nbsp;&nbsp;&nbsp;[[SET LOCK]]<br>
