@@ -1,5 +1,5 @@
 ### THIS
-THIS refers to the current object.  Use THIS when in an object's method or event to reference that object directly.<br><br>
+THIS refers to the current object.  Use THIS when in an object's method or event to reference that object directly.  Using THIS when not in an object can raise an error, as it will be set to null (.NULL.).<br><br>
 
 **Example**<br>
 
@@ -14,7 +14,7 @@ THIS refers to the current object.  Use THIS when in an object's method or event
 <br>
 
 ### THISFORM
-THISFORM refers to the parent form of a control when in a control's method or event.  If used in the form's method or event, it is equivalent to using THIS.<br><br>
+THISFORM refers to the parent form of a control when in a control's method or event.  If used in the form's method or event, it is equivalent to using THIS.  Using THISFORM when there is no underlying form can raise an error, as it will be set to null (.NULL.).<br><br>
 
 	* Define the Test FORM class
 	DEFINE CLASS Test AS FORM
@@ -40,7 +40,7 @@ THISFORM refers to the parent form of a control when in a control's method or ev
 <br>
 
 ### THISFORMSET
-THISFORMSET refers to the FORMSET object that binds multiple forms together.  You can access all forms (and their objects) that are linked to the THISFORMSET as shown in the example.<br><br>
+THISFORMSET refers to the FORMSET object that binds multiple forms together.  You can access all forms (and their objects) that are linked to the THISFORMSET as shown in the example.  Using THISFORMSET when there is no underlying formset object can raise an error, as it will be set to null (.NULL.).<br><br>
 
 **Example**
 
