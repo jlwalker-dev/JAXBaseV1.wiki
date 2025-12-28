@@ -1,1 +1,1 @@
-This will remain blank until the Linux version is released
+This will remain blank until development of the Linux version begins.
