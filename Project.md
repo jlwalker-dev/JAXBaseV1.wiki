@@ -1,4 +1,16 @@
-# Current status – December 15, 2025
+## Current Status - December 28
+- Debugger form shows and shows the current line being executed
+  * Visual issues appear to be fixed
+  * F6 (Step) and F8 (Step into) simply call the next line of code
+  * Variables are not yet being displayed
+  * Watch variables are not yet being displayed
+- Pass by reference has been figured out and moving forward with implementation
+- Have started the bootstrap form editor which will make SCX files and compile them
+  * Formset, pageframe, container, sound, video, and several other classes have to wait for the official form editor
+  * Cannot put non-visual classes on the form until the official form editor is released
+- Strong typing has been added (e.g. _PUBLIC gFormNumber as Integer_)
+
+## December 15, 2025
 - Currently working on getting Version 0.5 mapped out.
 - the GitHub issues section is now live and will be added to as time permits.
 - PDF documentation updates are paused until Version 1.0 is released.  Use the Wiki for current information.
