@@ -35,7 +35,9 @@ Code | Accepted | Compatible   Value Types
 
 
 ### Note
-Some xBase languages use the LOCAL command as a flag setting and can have wildcards in the variable name so that if a matching variable is created, it is marked as local.  JAXBase expects you to specify the exact variable name.<br>
+Some xBase languages use the PRIVATE command as a flag setting and can have wildcards in the variable name so that if a matching variable is created, it is marked as local.  JAXBase expects you to specify the exact variable name and creates it if it is not already a variable in the current scope.<br>
+
+You cannot declare an array (example: PRIVATE aTest[4]) but you can declare a private variable and follow up with a dimension statement to create a private array variable.<br>
 
 If the variable was created in the current scope before being set private, an error will be thrown.<br>
 
