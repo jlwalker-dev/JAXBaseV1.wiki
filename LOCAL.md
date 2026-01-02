@@ -8,7 +8,7 @@ The LOCAL command creates a local variable or array whose scope is the currently
 **var1 [,var2 [,var3...]]**<br>
 Variable list containing variables or array declarations.<br><br>
 
-**AS cType** - Slated for Version 1.0<br>
+**AS cType**<br>
 You may specify that all elements of an array to be of a type. The allowed data types are as follows.<br>
 
 Code | Accepted | Compatible   Value Types
