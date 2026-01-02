@@ -35,11 +35,11 @@ Code | Accepted | Compatible   Value Types
 
 
 ### Note
-Some xBase languages use the PUBLIC command as a flag setting and can have wildcards in the variable name so that if a matching variable is created, it is marked as local.  JAXBase expects you to specify the exact variable name and creates it if it is not already a variable in the current scope.<br>
+JAXBase expects you to specify the exact variable name and creates a public variable if it is not already a variable in the current scope.<br>
 
 You cannot declare an array (example: PUBLIC aTest[4]) but you can declare a public variable and follow up with a dimension statement to create a public array variable.<br>
 
-If the variable is a private variable that was created in the current scope, an error will be thrown.<br><br>
+If the variable is already defined as a private or local variable in the current scope, an error will be raised.<br><br>
 
 ### See Also
 [[LOCAL]] Command<br>
