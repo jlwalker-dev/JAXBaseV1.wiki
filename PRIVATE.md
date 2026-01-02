@@ -8,7 +8,7 @@ The PRIVATE command creates a variable or array whose scope is the currently exe
 **var1, var2, var3...**<br>
 Variable list containing variables or array declarations.<br><br>
 
-**AS cType** - Slated for Version 1.0<br>
+**AS cType**<br>
 You may specify that a variable or all elements of an array to be of a type. The allowed data types are as follows.<br>
 
 Code | Accepted | Compatible   Value Types
@@ -35,11 +35,11 @@ Code | Accepted | Compatible   Value Types
 
 
 ### Note
-Some xBase languages use the PRIVATE command as a flag setting and can have wildcards in the variable name so that if a matching variable is created, it is marked as local.  JAXBase expects you to specify the exact variable name and creates it if it is not already a variable in the current scope.<br>
+JAXBase expects you to specify the exact variable name and creates it if it is not already a local variable in the current scope.<br>
 
 You cannot declare an array (example: PRIVATE aTest[4]) but you can declare a private variable and follow up with a dimension statement to create a private array variable.<br>
 
-If the variable was created in the current scope before being set private, an error will be thrown.<br>
+If the variable was declared as a local variable in the current scope before being set private, an error will be raised.<br>
 
 ### See Also
 [[LOCAL]] Command<br>
