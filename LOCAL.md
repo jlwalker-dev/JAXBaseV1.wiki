@@ -34,13 +34,11 @@ Code | Accepted | Compatible   Value Types
 
 
 ### Note
-Some xBase languages use the LOCAL command as a flag setting and can have wildcards in the variable name so that if a matching variable is created, it is marked as local.  JAXBase expects you to specify the exact variable name as it creates the local variable and assigns the default value of False (.F.).<br>
-
- and creates it if it is not already a variable in the current scope.
+JAXBase expects you to specify the exact variable name to create as a local variable and assigns the default value of False (.F.) in the current scope.<br>
 
 You cannot declare an array (example: LOCAL aTest[4]) but you can declare a local variable and follow up with a dimension statement to create a local array variable.
 
-If the variable is a private variable that was created in the current scope, an error will be thrown.<br><br>
+If the variable is a private variable that was created in the current scope, an error will be raised.<br><br>
 
 ### See Also
 [[PRIVATE]]<br>
