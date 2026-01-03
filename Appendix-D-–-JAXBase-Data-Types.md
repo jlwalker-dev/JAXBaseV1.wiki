@@ -20,7 +20,3 @@ Logical (or boolean) data types have either a true (.T.) or false (.F.) value.
 
 ### Numeric
 Numeric data types are numbers.  Numbers can be any valid number, but may turn to a scientific notation outside the range -549,755,813,999.9999 to 549,755,813,999.9999 for floating point and -72,057,594,037,927,936 to 72,057,594,037,927,936 for integer.  Exactly where a numeric value converts to scientific notation depends on various factors, which include the operating system.
-
-
-### Zone Time
-Zone time is the same as a DateTime data type, except it's set for a specific time zone (default is GMT).  Use SET ZONETIME to change the default. When a value is assigned, the value is altered to match the zone time of the variable.
