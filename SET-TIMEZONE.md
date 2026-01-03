@@ -22,10 +22,14 @@ _Etc/Zulu_<br>
 _Europe/Belfast_<br>
 _Europe/Dublin_<br>
 
-You can use the full name (case insensitive) or a partial, such as _Greenwich_ or _Dublin_, however, if you use GRE (short for Greenwich), you will actually selectr the _America/Grenada (-04:00)_ timezone.  Additionally, some zones, such as _America/Los_Angeles_, have an underscore in the name instead of a space.  If you use **SET TIMEZONE OF gLATime TO LOS ANGELES**, it will still select the _America/Los_Angeles_ timezone.
+You can use the full name (case insensitive) or a partial, such as _Greenwich_ or _Dublin_, however, if you use GRE (short for Greenwich), you will actually selectr the _America/Grenada (-04:00)_ timezone.  Additionally, some zones, such as _America/Los_Angeles_, have an underscore in the name instead of a space.  If you use **SET TIMEZONE OF gLATime TO LOS ANGELES**, it will still set the gLATime variable to the _America/Los_Angeles_ timezone.<br><br>
 
 ### Notes
 When defined, a ZTIME variable is set with an offset of 0, which evaluates to GMT or Greenwich time.  Using SET TIMEZONE allows you to set the timezone of a variable to a specific time.  Once set, the variable's zone is protected unless another SET TIMEZONE command is executed against it.<br>
+
+GETTZ() returns a string indicating which timezone was selected while GETOFFSET() returns the time offset string (example: "-07:00") for the designated DateTime.<br>
+
+Note: The GETTZ() offset may change based on the date if the time zone has a daylight savings & standard time setting.<br><br>
 
 ### See Also
 [[NODA()]] Function<br>
