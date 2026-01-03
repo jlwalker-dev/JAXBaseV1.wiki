@@ -1,7 +1,7 @@
 TIMEZONE([nExpr])
 
 ### Remarks
-The TIMEZONE() function returns information on the workstation's current timezone settings based on the NODA API.<br><br>
+The TIMEZONE() function returns information on the workstation's current timezone settings based on the [NODA .Net API](https://nodatime.org/).<br><br>
 
 ### Parameters
 **nExpr**<br>
