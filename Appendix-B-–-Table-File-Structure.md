@@ -22,7 +22,7 @@ n+2 to n+264 | If a VFP   table, it may contain a backlink to a database contain
 Byte Offset | Description
 -- | --
 0 - 10 | Field name padded with 0x00
-11 | Field type:<br>    W - Blob<br>    C – Character / Character binary<br>    Y – Currency<br>    B – Double<br>    D – Date<br>    T – DateTime<br>    F – Float<br>    G – General<br>    I – Integer<br>    L – Logical<br>    M – Memo / Memo binary<br>   N – Numeric<br>    P – Picture<br>    Q - Varbinary<br>    V - Varchar / Varchar binary<br>   0 – System Field<br>   1 – Null Tracking field
+11 | Field type:<br>    W - Blob<br>    C – Character / Character binary<br>    Y – Currency<br>    B – Double<br>    D – Date<br>    T – DateTime<br>    F – Float<br>    G – General<br>    I – Integer<br>    L – Logical<br>    M – Memo / Memo binary<br>   N – Numeric<br>    P – Picture<br>    Q - Varbinary<br>    V - Varchar / Varchar binary<br>   Z - Zone Time Field<br>   0 – System Field<br>   1 – Null Tracking field
 12 - 15 | Displacement of field in record
 16 | Length of field in bytes
 17 | Number of decimal places
