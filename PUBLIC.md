@@ -25,7 +25,6 @@ Code | Accepted | Compatible   Value Types
 <b>T | T<br>DateTime<br>DTTM | Date or DateTime
 <b>V | V<br>VarChar<br>VarC | Character, VarChar, VarBinary, Memo, General, Blob
 <b>Y | Y<br>Currency<br>Curr | Double, Float, Integer, Numeric, Currency
-<b>Z | Z<br>ZTime | Date, DateTime
 
 <br>
 
