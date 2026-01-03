@@ -12,6 +12,7 @@
 [[MONTH()]]<br>
 [[NAMING()]]<br>
 [[NDX()]]<br>
+[[NODA()]]<br>
 NORMALIZE() (Ver 2)<br>
 [[NUMLOCK()]]<br>
 [[NVL()]]<br>
