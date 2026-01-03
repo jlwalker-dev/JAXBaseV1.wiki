@@ -44,7 +44,6 @@
 [[SQL]]<br>
 [[TCP]]<br>
 [[TEXTBOX]]<br>
-[[TIMEZONE]]<br>
 [[TIMER]]<br>
 [[TOOLSTRIP]]<br>
 [[UDP]]<br>
