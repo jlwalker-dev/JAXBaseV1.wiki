@@ -22,4 +22,4 @@
 <b><i>Z | DateTimeZone* | Holds a date time value along with Time Zone
 
 
-<br>* Not available before Version 1.0
+<br>* Not available before Version 2.0
