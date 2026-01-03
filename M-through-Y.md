@@ -82,6 +82,7 @@ TARGET() (Ver 2)<br>
 [[TEXTMERGE()]]<br>
 [[TEXTPOS()]]<br>
 [[TIME()]]<br>
+[[TIMEZONE()]]<br>
 [[TRANSFORM()]]<br>
 [[TRIM()]]<br>
 [[TTOC()]]<br>
