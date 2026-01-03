@@ -1,7 +1,7 @@
 NODA(nExpr)<br>
 
 ### Remakars
-Returns the indicated NODA timezone in the format _Zone Name_ | _Offset_ <br>
+Returns the indicated NODA timezone in the format _Zone Name_ | _Offset_ (example: "America/Los_Angeles|-08:00")<br>
 
 ### Parameters
 **nExpr**<br>
