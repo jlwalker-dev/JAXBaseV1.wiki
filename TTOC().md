@@ -33,6 +33,12 @@ Value | Description
 	? TTOC(DATETIME(),1)
 	? TTOC(DATETIME(),2)
 	? TTOC(DATETIME(),3)
+	
+	* Display the current time in NY City
+	LOCAL gNYTime AS ZTIME
+	SET TIMEZONE OF gNYTime AS NEW_YORK
+	? TTOC(gNYTIME,4)
+	? TTOC(gNYTIME,5)
 
 ### Return Value
 Character<br><br>
@@ -45,13 +51,17 @@ TTOC() will also accept a Date value, but the time is allays returned as midnigh
 ### See Also
 [[DATE()]] Function<br>
 [[DATETIME()]] Function<br>
+[[GETTZ()]] Function<br>
+[[GETOFFSET()]] Function<br>
 [[HOUR()]] Function<br>
 [[MINUTE()]] Function<br>
+[[NODA()]] Function<br>
 [[SEC()]] Function<br>
 [[SECOND()]] Function<br>
 [[SET HOURS]] Command<br>
 [[SET DATE]] Command<br>
 [[SET SECONDS]] Command<br>
+[[SET TIMEZONE]] Command<br>
 [[TIME()]] Function<br>
 [[TOSEC()]] Function<br>
 [[TTOD()]] Function<br>
