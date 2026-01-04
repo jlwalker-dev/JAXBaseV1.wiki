@@ -1,11 +1,10 @@
-### Math Basics 
+## Math Basics 
 Or skip to _Advanced Math_ below<br><br>
 
 <br><br>
-### Advanced Math Topics
-<br>
+## Advanced Math Topics
 
-**Object Comparison**<br>
+### Object Comparison
 JAXBase adds to object comparison as follows:
 
   * The = operator will return true (.T.) if both objects point to the same instance or if the properties of both objects are exactly the same (except for the properties AError and ClassID)
@@ -16,9 +15,9 @@ JAXBase adds to object comparison as follows:
 
   * All other operands (>=, <=, $, +, etc.) will raise an error if used with objects.<br><br>
 
-**Date and DateTime Comparison**
+### Date and DateTime Comparison
 JAXBase stores Date and DateTime values as a DateTime string so you can directly compare a Date with a DateTime value and get the correct return value based on the fact that a Date value has the time component set to midnight (00:00:00).<br><br>
 
 
-**String Comparison**
+### String Comparison
 You can compare a Character type with any other type, since JAXBase will convert the other value to a string before comparison.<br><br>
