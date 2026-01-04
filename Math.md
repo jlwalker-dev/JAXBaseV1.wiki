@@ -3,7 +3,7 @@ Or skip to _Advanced Math_ below<br><br>
 
 JAXBase is a programming language for working with tables, databases, and calculations. It uses math operators (also called arithmetic or comparison operators) in expressions to perform calculations or check conditions. These appear in commands, functions, or logical tests.  These operators are as follows:
 
-**Arithmetic Operators**<br>
+### Arithmetic Operators
 _+_ — Adds two numbers together.<br>
 Example: 5 + 3 gives 10.<br><br>
 _-_ — Subtracts the second number from the first.<br>
@@ -17,7 +17,9 @@ Example: 2 ^ 3 (or 2 ** 3) gives 8 (because 2 multiplied by itself 3 times).<br>
 % — Gives the remainder after dividing the first number by the second (modulus).<br>
 Example: 10 % 3 gives 1 (because 3 goes into 10 three times with 1 left over).<br><br>
 <br><br><br>
-**Comparison Operators** (for checking if things are equal, bigger, smaller, etc.)<br>
+
+### Comparison Operators
+(For checking if things are equal, bigger, smaller, etc.)<br>
 These operators compare values and return true (.T.) or false (.F.).<br>
 
 = — Checks if two values are equal. For numbers, it's straightforward. For text (strings), it can be a bit flexible depending on settings, but basically checks if they match.<br>
@@ -35,12 +37,12 @@ Example: 4 <= 4 is true.<br><br>
 _!=_ or <> — Both mean "not equal" (they work exactly the same). Checks if two values are different.<br>
 Example: 10 != 20 is true.<br>
 
-**Special Note on String Comparisons:**<br>
+### Special Note on String Comparisons
 An additional operator exists. The $ operator checks if one piece of text is contained within another (substring check).<br>
 Example: "Base" $ "JAXBase" is true (because "Base" appears inside the longer text).<br>
 Further, if the EXACT setting is set to .T. (the default) then all comparisons on strings are case-sensitive.<br><br><br>
 
-**Parentheses in Math Statements**<br>
+### Parentheses in Math Statements
 Parentheses () are used to group parts of an expression and control the order of operations. JAXBase follows the usual math rules (exponentiation first, then multiplication/division, then addition/subtraction), but parentheses force certain parts to be calculated first.<br>
 
 Without parentheses: 2 + 3 * 4 gives 14 (multiplication happens before addition).<br>
@@ -49,7 +51,16 @@ With parentheses: (2 + 3) * 4 gives 20 (the addition inside the parentheses happ
 Parentheses are very helpful for making complex calculations clear and correct, like (10 + 5) / (3 * 2) which gives 2.5.<br>
 These operators are building blocks you can combine in simple or complex ways. Start with small tests in the JAXBase command window (like **? 5 + 3**) to see them in action.<br>
 
-<br><br>
+### Macro Expansion
+The & operator provides macro expansion in an expression.  Macro expansion is where a variable contains a value and that value is "expanded" into the expression.  If the value in the variable is no a character value, it will be converted so that it can be placed into the expression string.
+
+Example: 
+
+	k="4+2"
+	? 3*(&k)
+
+The ? statement will display 18 because &k _expands_ the expression to 3*(4+2).
+<br><br><br>
 ## Advanced Math Topics
 
 ### Object Comparison
