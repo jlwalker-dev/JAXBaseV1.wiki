@@ -46,8 +46,8 @@ Parentheses () are used to group parts of an expression and control the order of
 Without parentheses: 2 + 3 * 4 gives 14 (multiplication happens before addition).<br>
 With parentheses: (2 + 3) * 4 gives 20 (the addition inside the parentheses happens first).<br>
 
-They're super helpful for making complex calculations clear and correct, like (10 + 5) / (3 * 2) which gives 2.5.<br>
-These operators are building blocks you can combine in simple or complex ways. Start with small tests in the JAXBase command window (like ? 5 + 3) to see them in action. Have fun experimenting!<br>
+Parentheses are very helpful for making complex calculations clear and correct, like (10 + 5) / (3 * 2) which gives 2.5.<br>
+These operators are building blocks you can combine in simple or complex ways. Start with small tests in the JAXBase command window (like **? 5 + 3**) to see them in action.<br>
 
 <br><br>
 ## Advanced Math Topics
