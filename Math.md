@@ -68,4 +68,5 @@ JAXBase stores Date and DateTime values as a DateTime string so you can directly
 
 
 ### String Comparison
-You can compare a Character type with any other type, since JAXBase will convert the other value to a string before comparison.<br><br>
+You can compare a Character type with any other data type, since JAXBase will convert the other value to a string before comparison.<br>
+Example: "1"=1 is true.<br>
