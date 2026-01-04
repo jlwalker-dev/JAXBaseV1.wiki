@@ -20,6 +20,7 @@
     * [[SET A through L]] 
     * [[SET M through T]] 
     * [[T]] [[U]] [[W]] [[Z]]
+    * [[Math]]
   * Function Reference
     * [[$ through E]]
     * [[F through L]]
