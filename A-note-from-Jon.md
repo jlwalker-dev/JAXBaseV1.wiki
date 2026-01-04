@@ -16,7 +16,7 @@ I firmly believe in well commented code and try to make sure it's well commented
 <br>
 I've already been asked if it will be ok to sell solutions using JAXBase and the answer is "YES!".  JAXBase is open-source and has copyleft protections, but anything that you create with it is open game.  The unmodified runtime EXE is 100% distributable, along with the documentation.  However, if you modify it, then all copyright notices must remain intact, and you can't copyright the modified JAXBase system code or documentation.<br>
 <br><br>
-**WARNING:** JAXBase Version 1 is a proof-of-concept project and is being published as a demonstration and educational tool.  Version 2.0 will be intended as a professional development system.  You are encouraged to develop applications with Version 1, but it will not meet modern security concerns.
+**WARNING:** JAXBase Version 1 is a proof-of-concept project and is being published as a demonstration and educational tool.  Version 2.0 will be intended as a professional development system.  You are encouraged to develop applications with Version 1, but it will not, like most older xBase systems, meet modern security concerns.
 <br><br>
 Finally, I love discussing ideas, so if you've got them, send them my way.<br>
 <br>
