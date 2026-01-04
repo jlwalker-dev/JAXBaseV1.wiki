@@ -14,6 +14,6 @@
 [[Reading and Writing Barcodes]]<br>
 [[Scope Clauses]]<br>
 [[Tables and Cursors]]<br>
-[[Dealing with Time Zones]]<br>
+[[Time Zones]]<br>
 [[Using One or More a SQL Database]]<br>
 [[Using the Regular Expression Object]]<br>
