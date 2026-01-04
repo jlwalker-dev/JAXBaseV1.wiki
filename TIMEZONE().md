@@ -12,5 +12,7 @@ Value | Type | Return Value Description
 0 | Character | Timezone ID - omitting the parameter is the same as 0
 1 | Numeric | Timezone offset in seconds (-43,200 to +43,200)
 
+<br>
+
 ### See Also
 [[NODA()]] Function<br>
