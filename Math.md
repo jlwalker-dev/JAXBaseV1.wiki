@@ -59,9 +59,13 @@ JAXBase adds to object comparison as follows:
 
   * The == operator will only return true (.T.) if both objects point to the same instance.
 
-  * The > operator will return true (.T.) in the case of OBJ1 > OBJ2 if OBJ1 was created after OBJ2, no matter the object types.  Likewise the < operator will return true (.T.) if OJB1 was created before OBJ2, no matter the types.
+  * The != or <> operators will return true (.T.) if the objects are different in any way (other than AError and ClassID).
 
-  * All other operands (>=, <=, $, +, etc.) will raise an error if used with objects.<br><br>
+  * The > operator will return true (.T.) in the case of OBJ1 > OBJ2 if OBJ1 was created after OBJ2, no matter the class types.  Likewise the < operator will return true (.T.) if OJB1 was created before OBJ2, no matter the class types.
+
+  * The >= operator will return true (.T.) in the case of OBJ1 >= OBJ2 if OBJ1 is the same object or a different one created after OBJ2, no matter the class types.  Likewise, the <= operator will return true (.T.) if OJB1 is the same object or a different one created before OBJ2, no matter the class types.
+
+  * All other operands ($, +, -, *, etc.) will raise an error if used with objects.<br><br>
 
 ### Date and DateTime Comparison
 JAXBase stores Date and DateTime values as a DateTime string so you can directly compare a Date with a DateTime value and get the correct return value based on the fact that a Date value has the time component set to midnight (00:00:00).<br><br>
