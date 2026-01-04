@@ -2,7 +2,7 @@ Welcome!  I'm very pleased you've taken the time to browse the JAXBase wiki.<br>
 <br>
 This page is for anyone interested in looking at the code in greater detail, as I've got a few things that need to be said in warning.<br> 
 <br>
-If you haven't already read it somewhere in this repository, let me stress it now.  _I'm not a C# developer._  I am a VFP developer who has written a number of utilities and smaller projects in C#.  This effort is by all accounts one of the largest from-scratch systems that I've written.<br>
+If you haven't already read it somewhere in this repository, let me stress it now.  _I'm not a C# developer._  I am a VFP developer who has written a number of utilities and smaller projects in C#.  This effort is by all accounts the largest C# project and one of the largest from-scratch systems that I've written.<br>
 <br>
 I've been developing software solutions for over 40 years, primarily one version or another of the Fox XBase language, starting with FoxBase+ back in the mid 80's.  While I've also professionally developed in QB4, VB6, C#, 6502 Assembler, and DBase III, about 90% of my work has been with Fox.  Typically, the other languages were used to create utilities or small projects that were better written in something other than Fox.<br>
 <br>
