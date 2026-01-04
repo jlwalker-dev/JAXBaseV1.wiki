@@ -10,5 +10,5 @@ Optional numeric expression indicating what information to return based on the f
 Value | Type | Return Value Description
  -- | -- | --
 0 | Character | Timezone ID - omitting the parameter is the same as 0
-1 | Numeric | Timezone offset in minutes (-720 to +720)
+1 | Numeric | Timezone offset in seconds (-43,200 to +43,200)
 
