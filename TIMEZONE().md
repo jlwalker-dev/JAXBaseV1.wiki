@@ -13,4 +13,4 @@ Value | Type | Return Value Description
 1 | Numeric | Timezone offset in seconds (-43,200 to +43,200)
 
 ### See Also
-[[NODA]] Function<br>
+[[NODA()]] Function<br>
