@@ -70,7 +70,7 @@ JAXBase adds to object comparison as follows:
 
   * The == operator will only return true (.T.) if both objects point to the same instance.
 
-  * The != or <> operators will return true (.T.) if the objects are different in any way (other than AError, ClassID, Name).
+  * The != or <> operators will return true (.T.) if the objects are different in any way (other than AError, ClassID, Name, and Hwnd. Top and Left are also excluded if it is the parent object).
 
   * The > operator will return true (.T.) in the case of OBJ1 > OBJ2 if OBJ1 was created after OBJ2, no matter the class types.  Likewise, the < operator will return true (.T.) if OJB1 was created before OBJ2, no matter the class types.
 
