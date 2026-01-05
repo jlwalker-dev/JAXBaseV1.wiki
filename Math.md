@@ -66,13 +66,13 @@ The ? statement will display 18 because &k _expands_ the expression to 3*(4+2).
 ### Object Comparison
 JAXBase adds to object comparison as follows:
 
-  * The = operator will return true (.T.) if both objects point to the same instance or if the properties of both objects are exactly the same (except for the properties AError and ClassID)
+  * The = operator will return true (.T.) if both objects point to the same instance or if the properties of both objects are exactly the same (except for the properties AError, ClassID, Name).
 
   * The == operator will only return true (.T.) if both objects point to the same instance.
 
-  * The != or <> operators will return true (.T.) if the objects are different in any way (other than AError and ClassID).
+  * The != or <> operators will return true (.T.) if the objects are different in any way (other than AError, ClassID, Name).
 
-  * The > operator will return true (.T.) in the case of OBJ1 > OBJ2 if OBJ1 was created after OBJ2, no matter the class types.  Likewise the < operator will return true (.T.) if OJB1 was created before OBJ2, no matter the class types.
+  * The > operator will return true (.T.) in the case of OBJ1 > OBJ2 if OBJ1 was created after OBJ2, no matter the class types.  Likewise, the < operator will return true (.T.) if OJB1 was created before OBJ2, no matter the class types.
 
   * The >= operator will return true (.T.) in the case of OBJ1 >= OBJ2 if OBJ1 is the same object or a different one created after OBJ2, no matter the class types.  Likewise, the <= operator will return true (.T.) if OJB1 is the same object or a different one created before OBJ2, no matter the class types.
 
