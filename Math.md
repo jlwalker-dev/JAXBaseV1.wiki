@@ -66,7 +66,7 @@ The ? statement will display 18 because &k _expands_ the expression to 3*(4+2).
 ### Object Comparison
 JAXBase adds to object comparison as follows:
 
-  * The = operator will return true (.T.) if both objects point to the same instance or if the properties of both objects are exactly the same (except for the properties AError, ClassID, Name).
+  * The = operator will return true (.T.) if both objects point to the same instance or if the properties of both objects are exactly the same (except for the properties AError, ClassID, Name, and Hwnd. Top and Left are also excluded if it is the parent object).
 
   * The == operator will only return true (.T.) if both objects point to the same instance.
 
