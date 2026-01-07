@@ -46,12 +46,14 @@ _!=_ or <> — Both mean "not equal" (they work exactly the same). Checks if two
 Example: 10 != 20 is true.<br>
 
 ### Special Note on String Comparisons
-The >,<,>=,<=, and <> symbols only compare up to the shortest length string.  For instance:
+The > and < symbols only compare up to the shortest length string.  For instance:
 "h">"hello" is false<br>
 "hello">"h" is false<br>
 "hello">"ha" is true<br>
 
-The != comparison compares strings similar to = where the shortest string needs to be on the right side of the symbol.<br>
+The >= and =< symbols only compare to the length of the string on the right side.<br>
+
+The <> and != symbols only compare up to the length of the string on the left side.<br>
 
 An additional operator exists. The $ operator checks if one piece of text is contained within another (substring check).<br>
 Example: "Base" $ "JAXBase" is true (because "Base" appears inside the longer text).<br>
