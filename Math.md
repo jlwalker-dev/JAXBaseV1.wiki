@@ -46,7 +46,7 @@ _!=_ or <> — Both mean "not equal" (they work exactly the same). Checks if two
 Example: 10 != 20 is true.<br>
 
 ### Special Note on String Comparisons
-The > and < symbols only compare up to the shortest length string.<br>
+The > and < symbols only compares characters up to the shortest length string.<br>
 "h">"hello" is false<br>
 "hello">"h" is false<br>
 "hello">"ha" is true<br>
