@@ -22,15 +22,16 @@ Example: 10 % 3 gives 1 (because 3 goes into 10 three times with 1 left over).<b
 (For checking if things are equal, bigger, smaller, etc.)<br>
 These operators compare values and return true (.T.) or false (.F.).<br>
 
-= — For non character values, checks if two values are equal.
-Examples: 
-&nbsp;&nbsp;&nbsp;5=5 is true<br>
-&nbsp;&nbsp;&nbsp;{01/01/2026}={01/25/2026} is true<br>
-&nbsp;&nbsp;&nbsp;.T.=.T.
-For text (strings), it can be a bit flexible depending on settings.  By default, the right side must batch part or all of the string on the left side.<br>
-Examples:
-&nbsp;&nbsp;&nbsp;"hello there"="hello" is true<br>
-&nbsp;&nbsp;&nbsp;"hello"="hello there" is false<br>
+= — For non numbers, dates, and logical values, checks if two values are equal.
+Examples:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5=5 is true<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{01/01/2026}={01/25/2026} is true<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;.T.=.T. is true<br>
+For text (strings), it can be a bit flexible depending on settings.  By default, the right side must match part or all of the string on the left side.<br>
+Examples:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"hello there"="hello" is true<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"hello"="hello there" is false<br>
+See [[SET EXACT]] for more information<br><br>
 == — Checks for an exact match, especially useful for text where every character (including spaces) must be identical.<br>
 Example: "Hello" == "Hello " is false (extra space makes it different).<br><br>
 _>_ — Checks if the left value is greater than the right.<br>
@@ -45,6 +46,13 @@ _!=_ or <> — Both mean "not equal" (they work exactly the same). Checks if two
 Example: 10 != 20 is true.<br>
 
 ### Special Note on String Comparisons
+The >,<,>=,<=, and <> symbols only compare up to the shortest length string.  For instance:
+"h">"hello" is false<br>
+"hello">"h" is false<br>
+"hello">"ha" is true<br>
+
+The != comparison compares strings similar to = where the shortest string needs to be on the right side of the symbol.<br>
+
 An additional operator exists. The $ operator checks if one piece of text is contained within another (substring check).<br>
 Example: "Base" $ "JAXBase" is true (because "Base" appears inside the longer text).<br>
 Further, if the EXACT setting is set to .T. (the default) then all comparisons on strings are case-sensitive.<br><br><br>
