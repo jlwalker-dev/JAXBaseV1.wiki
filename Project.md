@@ -1,4 +1,11 @@
-## Current Status - December 28
+## Current Status - January 7, 2026
+- Starting on Version 0.6 which will be released on GitHub.
+- Ferreting out logic errors in Array and Object handling is nearly complete.
+- Continuing to work on the Bootstrap Form Editor.
+- Cleaning up logging and console output.
+
+
+###December 28
 - Debugger form shows and shows the current line being executed
   * Visual issues appear to be fixed
   * F6 (Step) and F8 (Step into) simply call the next line of code
