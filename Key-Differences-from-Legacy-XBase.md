@@ -14,3 +14,8 @@ JAXBase is highly object-oriented, and most legacy/MS-DOS commands and last-cent
 * Only simple indexes (IDX) are available for local tables and cursors.<br><br>
 * Reports and labels are rendered using open-source office suites.<br><br>
 * JAXBase tables are not backward compatible due to the registered index feature, but JAXBase can read dBase and VFP tables.
+* VFP SYS() command is supported via SYS.prg
+* Various JAXBase classes have far fewer properties than their VFP relatives.  Some of those properties will appear in later versions, but several will likely never be supported.
+* Some expected features will not be supported until Version 2.0
+* The ? and ?? commands do not print to forms.  All output is lost unless there is an active console (text window), active alternate file, or logging is turned on.
+* There is no IDE Screen by default.  An IDE Screen object will become available after Version 1 is released.
