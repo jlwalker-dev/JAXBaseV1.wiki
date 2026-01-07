@@ -22,8 +22,15 @@ Example: 10 % 3 gives 1 (because 3 goes into 10 three times with 1 left over).<b
 (For checking if things are equal, bigger, smaller, etc.)<br>
 These operators compare values and return true (.T.) or false (.F.).<br>
 
-= — Checks if two values are equal. For numbers, it's straightforward. For text (strings), it can be a bit flexible depending on settings, but basically checks if they match.<br>
-Example: 5 = 5 is true.<br><br>
+= — For non character values, checks if two values are equal.
+Examples: 
+&nbsp;&nbsp;nbsp;5=5 is true<br>
+&nbsp;&nbsp;nbsp;{01/01/2026}={01/25/2026} is true<br>
+&nbsp;&nbsp;nbsp;.T.=.T.
+For text (strings), it can be a bit flexible depending on settings.  By default, the right side must batch part or all of the string on the left side.<br>
+Examples:
+&nbsp;&nbsp;nbsp;"hello there"="hello" is true<br>
+&nbsp;&nbsp;nbsp;"hello"="hello there" is false<br>
 == — Checks for an exact match, especially useful for text where every character (including spaces) must be identical.<br>
 Example: "Hello" == "Hello " is false (extra space makes it different).<br><br>
 _>_ — Checks if the left value is greater than the right.<br>
