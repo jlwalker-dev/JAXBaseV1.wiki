@@ -6,6 +6,7 @@ Long ago, I accepted the fact that I don't have the business acumen of the Silic
 
 As for licensing, since few of us are lawyers, I've asked GROK to provide a quick layman's outline of what GPL-2.0 license does.<br><br>
 
+One final note.  JAXBase uses some freely available libraries, but JAXBase licensing is not intended to supersede the licensing of those libraries.  The GPL-2.0 licensing is strictly intended to cover only the published JAXBase repository.
 
 ***
 
