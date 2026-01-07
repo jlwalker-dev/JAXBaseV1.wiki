@@ -9,7 +9,7 @@
   * Cannot put non-visual classes on the form until the official form editor is released
 - Strong typing has been added (e.g. _PUBLIC gFormNumber as Integer_)
 
-## December 15, 2025
+### December 15, 2025
 - Currently working on getting Version 0.5 mapped out.
 - the GitHub issues section is now live and will be added to as time permits.
 - PDF documentation updates are paused until Version 1.0 is released.  Use the Wiki for current information.
@@ -22,7 +22,7 @@
   * Must have a basic form editor written in JAXCode
   * The TCP class must be unit tested
 
-## December 4, 2025
+### December 4, 2025
 The wiki is pretty much equivalent to the most recent PDF, and I've dropped PDF documentation updates.  The wiki is just too flexible and doesn't lag like Word does after I crossed over the 500-page mark.  I'll eventually make the wiki available in an off-line format.  The rest of the year will be spent adding to the documentation and planning out next steps.  While I hope to see Version 0.6 out by the end of March, I'm not going to rush it.  Version 6 must have the following:
   * All visual classes and most non-web classes must be unit tested
   * Must be able to display a barcode on a form
@@ -32,26 +32,26 @@ The wiki is pretty much equivalent to the most recent PDF, and I've dropped PDF 
   * The TCP class must be unit tested
 
 
-## November 28, 2025
+### November 28, 2025
 Converting documentation is progressing and version 0.5 in nearing completion.  Most classes work, but are still in development, but many are ready for unit testing.  I spent some time with GROK, and I am implementing READ EVENTS and ON KEY LABEL earlier than planned.  One new feature is the ability to offer unlimited READ EVENTS.
 
 The project has been updated to .NET 9 and I've just download ZXING for barcode support.
 
-## November 22, 2025
+### November 22, 2025
 I started the wiki today, and I'll be spending a lot of time over the holiday season transferring my language Programming Guide over.  I'm going to try to keep the two synced up, but if push comes to shove, the wiki will likely win as it's just a lot easier.
 
-## November 21, 2025
+### November 21, 2025
 The classes have been upgraded to return **_int_** values where ever practical (0 for success, -1 for error).  I'm still debugging the code, but I'm down to one known bug that I'm going to wait on until after Thanksgiving.  The test form is working well, but when I hit a button, it seems to execute twice.  I expect the problem involves my changes to base class and user code execution.  I had other plans, but it makes more sense to use DODEFAULT if you want to have base class events to do execute rather than have them "also execute".
 
 Additionally, I'm finally working on altering/adding code to the class system that will allow inheritance.  Up until this point I've been concentrating on base classes and have not put any thought into inheritance, but it's time, and I'm having a hard time believing that it's less complicated than I expected.
 
-## November 7, 2025
+### November 7, 2025
 I needed a few more Grok sessions to help me figure out some finer points to subclassing in C#.  It's a bit more complex than VFP and I got frustrated the first couple of times I tried it.  Grok pointed out my confusion and it's making a lot more sense.
 
-## November 6, 2025
+### November 6, 2025
 I definitely should have done this sooner!  I've created XBase_Class parent class.  Then I subclassed XBase_Class_Visual and XBase_Class_TCPClient which are the basis for form and web controls.  That leaves a few miscellaneous classes that will likely just subclass from the parent.  I can't believe how much code I got rid of and how many classes I've gotten to the point of being ready to test.  In less than a week, I lowered the line count and have the visual and web classes within a stone's throw of unit testing.
 
-## November 1. 2025
+### November 1. 2025
 I've been making the classes as stand-alone code that fit an interface.  I knew I'd have to start figuring out sub-classing in C# at some point, but wasn't really ready until I had FORM, COMMANDBUTTON, LABEL, and TEXTBOX working.  I decided to try out Grok and in about an hour I felt like I had a grip on things.
 
 ### September 30, 2025
