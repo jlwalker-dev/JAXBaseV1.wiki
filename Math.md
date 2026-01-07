@@ -51,9 +51,11 @@ The > and < symbols only compare up to the shortest length string.<br>
 "hello">"h" is false<br>
 "hello">"ha" is true<br>
 
-The >= and =< symbols only compare to the length of the shortest string.<br>
+The <= symbol only compares the characters of the shortest string.<br>
 
-The <> and != symbols only compare up to the length of the string on the left side.<br>
+The >= symbol compares all characters to the length of the string on the right side.<br>
+
+The <> and != symbols compares characters to the length of the string on the left side.<br>
 
 An additional operator exists. The $ operator checks if one piece of text is contained within another (substring check).<br>
 Example: "Base" $ "JAXBase" is true (because the string on the left side appears in the string on the right side).<br>
