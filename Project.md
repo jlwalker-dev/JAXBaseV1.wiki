@@ -2,8 +2,7 @@
 - Debugger form shows and shows the current line being executed
   * Visual issues appear to be fixed
   * F6 (Step) and F8 (Step into) simply call the next line of code
-  * Variables are not yet being displayed
-  * Watch variables are not yet being displayed
+    * Watch variables are not yet being displayed
 - Pass by reference has been figured out and moving forward with implementation
 - Have started the bootstrap form editor which will make SCX files and compile them
   * Formset, pageframe, container, sound, video, and several other classes have to wait for the official form editor
