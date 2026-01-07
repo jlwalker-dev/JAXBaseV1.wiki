@@ -38,3 +38,6 @@ A: The short answer is, "Microsoft".  Granted, there is a good chance that nobod
 **Q: Will JAXBase work on tablets or phones?**<br>
 A: JAXBase is being designed to run on Linux and Windows desktops.  While it is possible that tablets and phones, which are predominantly Android or IOS devices, will be supported in Version 2.0, that is too far down the road to give a realistic answer.
 
+**Q: How will you be able to support JAXBase if you don't charge for it**
+A: Let me explain my thinking.  I'm terrible at business, and I'm terrible at choosing business partners.  I've owned several businesses, and I eventually ended up selling or closing each of them because I hate running a business.  Finally, I'm not doing this to make money, rather this is a project that interested me and will keep my interested for several years.  Once JAXBase Version 0.8 is released, I expect to allow other interested people to participate.  Eventually, years from now, I will step away from JAXBase, and if it has a following, I won't be needed; if it doesn't, it won't matter.
+
