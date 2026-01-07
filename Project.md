@@ -5,7 +5,7 @@
 - Cleaning up logging and console output.
 
 
-###December 28
+### December 28
 - Debugger form shows and shows the current line being executed
   * Visual issues appear to be fixed
   * F6 (Step) and F8 (Step into) simply call the next line of code
