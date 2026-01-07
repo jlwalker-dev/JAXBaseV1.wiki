@@ -56,8 +56,8 @@ The >= and =< symbols only compare to the length of the string on the right side
 The <> and != symbols only compare up to the length of the string on the left side.<br>
 
 An additional operator exists. The $ operator checks if one piece of text is contained within another (substring check).<br>
-Example: "Base" $ "JAXBase" is true (because "Base" appears inside the longer text).<br>
-All $ comparisons on strings are case-sensitive.<br><br><br>
+Example: "Base" $ "JAXBase" is true (because the string on the left side appears in the string on the right side).<br>
+All comparisons on strings are case-sensitive.<br><br><br>
 
 ### Parentheses in Math Statements
 Parentheses () are used to group parts of an expression and control the order of operations. JAXBase follows the usual math rules (exponentiation first, then multiplication/division, then addition/subtraction), but parentheses force certain parts to be calculated first.<br>
