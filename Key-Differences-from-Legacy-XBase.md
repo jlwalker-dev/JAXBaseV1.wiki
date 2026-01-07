@@ -13,3 +13,4 @@ JAXBase is highly object-oriented, and most legacy/MS-DOS commands and last-cent
 * There is no local database container support.  <br><br>
 * Only simple indexes (IDX) are available for local tables and cursors.<br><br>
 * Reports and labels are rendered using open-source office suites.<br><br>
+* JAXBase tables are not backward compatible due to the registered index feature, but JAXBase can read dBase and VFP tables.
