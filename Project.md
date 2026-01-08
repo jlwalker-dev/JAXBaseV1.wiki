@@ -1,4 +1,16 @@
-## Current Status - January 7, 2026
+## Current Status - January 8, 2026
+- My lexer was designed to shortcut some logic and simplify things.  I now realize it won't handle certain expressions in certain commands, and there is no way around this except to create a proper lexer.  Further, I realized I've got all of my keywords set up as optional, so the following code will pass the compile stage.
+
+`IF`<br>
+`SCAN FOR`<br>
+`ENDSCAN`<br>
+`FOR I=`<br>
+`ENDFOR`<br>
+
+Some commands require certain keywords to show up.  Further, if a keyword is found, then any expression that is associated with it must be there.  I expect to have these issues resolved by 1/14.
+
+
+### January 7, 2026
 - Starting on Version 0.6 which will be released on GitHub.
 - Ferreting out logic errors in Array and Object handling is nearly complete.
 - Continuing to work on the Bootstrap Form Editor.
