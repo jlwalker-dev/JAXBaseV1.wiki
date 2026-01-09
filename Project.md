@@ -1,5 +1,5 @@
 ## Current Status - January 8, 2026
-- My lexer was designed to shortcut some logic and simplify things.  I now realize it won't handle certain expressions in certain commands, and there is no way around this except to create a proper lexer.  Further, I realized I've got all of my keywords set up as optional, so the following code will pass the compile stage.
+My lexer was designed to shortcut some logic and simplify things.  I now realize it won't handle certain expressions in certain commands, and there is no way around this except to create a proper lexer.  Further, I realized I've got all of my keywords set up as optional, so the following code will pass the compile stage.
 
 `IF`<br>
 `    SCAN FOR`<br>
@@ -8,7 +8,10 @@
 `    ENDFOR`<br>
 `ENDIF`<br>
 
-Some commands require certain keywords to show up.  Further, if a keyword is found, then any expression that is associated with it must be there.  I expect to have these issues resolved by 1/14.
+Some commands require certain keywords to show up.  Further, if a keyword is found, then any expression that is associated with it must be there.<br>
+
+**Update January 9, 2026**<br>
+I've got a good start on the new Lexer but realized with a small tweak I could get my current code compiled correctly using the old one.  I'm still working on the new Lexer, but I'm not in a rush unless I hit a roadblock.  Likely have the new Lexer done in a couple of weeks.<br>
 
 
 ### January 7, 2026
