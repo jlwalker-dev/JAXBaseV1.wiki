@@ -1,4 +1,5 @@
 [[Arrays, Variables, and Objects]]<br>
+[[Building Time Zone Aware Applications]]<br>
 [[Code Page Support]]<br>
 [[Data Sessions and Work Areas]]<br>
 [[Dates]]<br>
