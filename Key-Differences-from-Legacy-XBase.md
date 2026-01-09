@@ -19,3 +19,4 @@ JAXBase is highly object-oriented, and most legacy/MS-DOS commands and last-cent
 * Some expected features will not be supported until Version 2.0
 * The ? and ?? commands do not print to forms.  All output is lost unless there is an active console (text window), active alternate file, or logging is turned on.
 * There is no IDE Screen by default.  An IDE Screen object will become available after Version 1 is released.
+* Entering a numeric expression as a command in a program assumes a GOTO.  In JAXBase, if a JAX or UDF function is in the expression, it will be executed, but the results returned by expression are discarded.
