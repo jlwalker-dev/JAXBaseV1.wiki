@@ -17,6 +17,6 @@ JAXBase is highly object-oriented, and most legacy/MS-DOS commands and last-cent
 * VFP SYS() command is supported via SYS.prg<br><br>
 * Various JAXBase classes have far fewer properties than their VFP relatives.  Some of those properties will appear in later versions, but several will likely never be supported.<br><br>
 * Some expected features will not be supported until Version 2.0<br><br>
-* The ? and ?? commands do not print to forms.  All output is lost unless there is an active console (text window), active alternate file, or logging is turned on.<br><br>
+* The ? and ?? commands do not print to forms.  All output is lost unless there is an active console (text window), active alternate device, or logging is turned on.<br><br>
 * There is no IDE Screen by default.  An IDE Screen object will become available after Version 1 is released.<br><br>
 * Entering a numeric expression as a command in a program assumes a GOTO.  In JAXBase, if a JAX or UDF function is in the expression, it will be executed, but the results returned by expression are discarded.<br><br>
