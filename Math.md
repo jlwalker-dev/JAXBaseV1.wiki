@@ -103,4 +103,27 @@ JAXBase stores Date and DateTime values as a DateTime string so you can directly
 
 ### String Comparison
 You can compare a Character type with any other data type, since JAXBase will convert the other value to a string before comparison.<br>
-Example: "1"=1 is true.<br>
+Example: "1"=1 is true.<br><br>
+
+
+### Tables vs Variables and Objects
+XBase uses the letters A - J to refer to work areas 1 through 10.  Further, differentiating between table fields and variables are accomplished by putting "m." to the front of a variable.  For the following examples, assume you have opened a table named CUSTOMER which contains one field called NAME.<br>
+
+Create the memory variable name and assign a value<br>
+`name="hello"`<br>
+
+However, the following command prints out the field NAME from the CUSTOMER table<br>
+`? name`<br>
+
+Use the following to print out the variable _name_<br>
+`? m.name`
+
+Now create an object called Customer<br>
+`Customer=CREATEOBJECT("form")`<br>
+
+The following commands all display properties from the Customer object except for the first one, which comes from the CUSTOMER table<br>
+`? Customer.Name`<br>
+`? Customer.Class`<br>
+`? Customer.Top`<br>
+
+When there is ambiguity between a table and a memory object or variable, the table takes precedence.<br>
