@@ -9,7 +9,7 @@ JAXBase is highly object-oriented, and most legacy/MS-DOS commands and last-cent
 * When the XBase language was introduced, micro-computers had one floppy disk capable of holding under three hundred Kbytes which meant that every byte was precious and thus abbreviated commands were allowed.  Today, clarity is much more important and JAXBase is fairly limited in what it will allow for abbreviations.   If the command can be abbreviated, there will be a section header called Abbreviation which details accepted abbreviations for the command.<br><br>
 * Proper spacing with commands is required.  An example of required spacing (where ^ = space)<br><br>
   INSERT^INTO^Table^(field1,field2)^VALUES^(expr1,expr2)<br><br>
-* Expressions have fewer requirements for proper spacing and require spacing to differntiate objects and varaibles as in _A=B OR C=D_ while _(1+a)*result-pi()_ requires no spaces.<br><br>
+* Expressions have fewer requirements for proper spacing and require spacing to differntiate objects, varaibles, and operands like AND/OR/NOT from each other.  Spaces are required for _A=B OR C=D_ unlike _(1+a)*result-pi()_.<br><br>
 * There is no local database container support.  <br><br>
 * Only simple indexes (IDX) are available for local tables and cursors.<br><br>
 * Reports and labels are rendered using open-source office suites.<br><br>
