@@ -1,0 +1,1 @@
+Code Page Support is reserved for Version 2.0
