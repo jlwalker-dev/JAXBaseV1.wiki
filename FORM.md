@@ -41,7 +41,6 @@ LockScreen | Logical |   | .F. | .T. changes to   the form are hidden until set
 MaxButton | Logical |   | .T. | .T. means the   maximize button is visible and enabled
 MaxHeight | Numeric |   | -1 | Maximum allowed   height of form
 MaxWdith | Numeric |   | -1 | Maximum allowed   width of form
-MDIForm | Logical | | .F. | Indicates if the form is a (MDI) multiple-document interface compliant form
 MinButton | Logical |   | .T. | .T. means the   minimize button is visible and enabled
 MinHeight | Numeric |   | -1 | Minimum allowed   height of form
 MinWidth | Numeric |   | -1 | Minimum allowed   width of form
