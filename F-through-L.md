@@ -29,6 +29,7 @@ GETFONT() (Ver 2)<br>
 [[GETFORMOBJECT()]]<br>
 GETNEXTMODIFIED() (Ver 2)<br>
 [[GETJSON()]]<br>
+[[GETOBJECT()]]<br>
 [[GETPICT()]]<br>
 [[GETPRINTER()]]<br>
 [[GETWORDCOUNT()]]<br>
