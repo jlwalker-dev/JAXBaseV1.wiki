@@ -43,7 +43,7 @@ Code | Accepted | Compatible   Value Types
 
  
 ### Note
-JAXBase departs from standard XBase with array definitions requiring subscripts to be surrounded by brackets (Example: Dimension aTest[40], bTest[10,2]).  JAXBase sees aTest[x] as an array and aTest(x) as a funciton call.  This provides clarity to your code.<br>
+JAXBase departs from standard XBase with array definitions requiring subscripts to be surrounded by brackets (Example: Dimension aTest[40], bTest[10,2]).  JAXBase sees aTest[x] as an array and aTest(x) as a funciton call.  This requirement provides clarity to your code.<br>
 
 All array elements are initialized to false(.F.) unless AS cType is used, in which case the empty value for that type is created.<br>
 
