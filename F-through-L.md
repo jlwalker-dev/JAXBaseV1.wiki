@@ -48,6 +48,7 @@ IDXCOLLATE() (Ver 2)<br>
 [[IMAGE()]]<br>
 [[INDEXSEEK()]]<br>
 [[INLIST()]]<br>
+[[INLISTC()]]<br>
 [[INKEY()]]<br>
 [[INPUTBOX()]]<br>
 [[INSMODE()]]<br>
