@@ -30,7 +30,9 @@ Logical<br><br>
 ### Note
 Returns true (.T.) if the first expression matches one of included list elements.<br>
 
-All expressions must be of the same type.<br>
+All expressions must be of the same type (Character, Numeric, Logical, Date or DateTime).<br>
+
+Date and DateTime values are stored the same in JAXBase, but the Date values have their time set at midnight (00:00:00), so they can appear together in the INLIST() function.<br>
 
 If the null (.NULL.) value is one of the entries, the expression returns .NULL.<br><br>
 
