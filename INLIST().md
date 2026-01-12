@@ -34,7 +34,7 @@ All expressions must be of the same type (Character, Numeric, Logical, Date or D
 
 Date and DateTime values are stored the same in JAXBase, but the Date values have their time set at midnight (00:00:00), so they can appear together in the INLIST() function.<br>
 
-If the null (.NULL.) value is one of the entries, the expression returns .NULL.<br><br>
+If the null (.NULL.) value is one of the entries, the expression returns the null (.NULL.) value<br><br>
 
 ### See Also
 [[$]] Operator<br>
