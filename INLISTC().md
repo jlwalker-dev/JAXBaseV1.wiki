@@ -31,7 +31,7 @@ Returns true (.T.) if the first expression matches one of the list of character 
 
 All expressions must be character strings.<br>
 
-If the null (.NULL.) value is one of the list elements, the expression returns .NULL.<br><br>
+If the null (.NULL.) value is one of the entries, the expression returns .NULL.<br><br>
 
 ### See Also
 [[$]] Operator<br>
