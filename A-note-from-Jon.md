@@ -4,7 +4,9 @@ This page is for anyone interested in looking at the code in greater detail, as 
 <br>
 If you haven't already read it somewhere in this repository, let me stress it now.  _I'm not a C# developer._  I am a VFP developer who has written a number of utilities and smaller projects in C#.  This effort is by all accounts the largest C# project and one of the largest from-scratch systems that I've written.<br>
 <br>
-I've been developing software solutions for over 40 years, primarily one version or another of the Fox XBase language, starting with FoxBase+ back in the mid 80's.  While I've also professionally developed in QB4, VB6, C#, 6502 Assembler, and DBase III, about 90% of my work has been with Fox.  Typically, the other languages were used to create utilities or small projects that were better written in something other than Fox.<br>
+Next, the last time I tried to write a full language, there weren't many books on the subject and no internet to research the subject.  I could have spent a year learning all about writing a computer language and discovering the joys of Lex, Yacc and other fascinating subjects, but I decided to jump in and enjoy figuring things out for myself.  Version 2.0 will require a more measured approach, and reading up on the right way to create a computer language will be an important topic.<br>
+<br>
+I've been developing software solutions for over 40 years, primarily one version or another of the Fox XBase language back in the mid 80's.  While I've also professionally developed in QB4, VB6, C#, 6502 Assembler, and DBase III, about 90% of my work has been with Fox.  Typically, the other languages were used to create utilities or small projects that were written to spec.<br>
 <br>
 I'm not going to make any excuses or apologies.  I'm old school when it comes to development, and I firmly agree with the adage:<br>
 
