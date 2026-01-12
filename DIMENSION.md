@@ -1,4 +1,4 @@
-DIMENSION ArrayName1(nRows1 [,nColumns1]) [AS cType] [,ArrayName2(nRows1 [,nColumns1])[As cType]...]<br>
+**DIMENSION ArrayName1[** nRows1 [,nColumns1] **]** [AS cType] [, **ArrayName2[** nRows1 [,nColumns1] **]** [As cType]...]<br>
 
 
 ### Remarks
@@ -8,7 +8,7 @@ Create one or more arrays with optional type protection.<br><br>
 DIM<br><br>
 
 ### Parameters
-**ArrayName1(nRows1 [, nColumns1])**<br>
+**ArrayName1[nRows1 [, nColumns1]]**<br>
 Numeric expressions that define how many rows and columns with which to initialize the array.<br>
 
 **AS cType** - Slated for Version 1.0<br>
@@ -43,6 +43,8 @@ Code | Accepted | Compatible   Value Types
 
  
 ### Note
+JAXBase departs from standard XBase with array definitions requiring subscripts to be surrounded by brackets (Example: Dimension aTest[40], bTest[10,2]).  JAXBase sees aTest[x] as an array and aTest(x) as a funciton call.  This provides clarity to your code.<br>
+
 All array elements are initialized to false(.F.) unless AS cType is used, in which case the empty value for that type is created.<br>
 
 Arrays set AS cTYPE that receive compatible data types will convert as needed, otherwise an error will be generated.<br>
