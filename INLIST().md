@@ -32,7 +32,7 @@ Returns true (.T.) if the first expression matches one of included list elements
 
 All expressions must be of the same type.<br>
 
-INLIST() is case sensitive.<br><br>
+If the null (.NULL.) value is one of the entries, the expression returns .NULL.<br><br>
 
 ### See Also
 [[$]] Operator<br>
