@@ -37,3 +37,4 @@
 &nbsp;&nbsp;&nbsp;[[SET TOPICID]]<br>
 &nbsp;&nbsp;&nbsp;[[SET TRBETWEEN]]<br>
 &nbsp;&nbsp;&nbsp;[[SET TYPEAHEAD]]<br>
+&nbsp;&nbsp;&nbsp;[[SET TYPECONVERT]]<br>
