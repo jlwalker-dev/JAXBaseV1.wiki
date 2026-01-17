@@ -140,7 +140,7 @@ Valid | Executed before    the control loses focus
 <br><br>
 
 ### Notes
-ErrorText is used by the ErrorMessage event to display a validation error message near the control.  If there is nothing in the ErrorText property, the message will display "Validataion Error".  You can prevent the ErrorMessage event from displaying the standard error message box by putting NODEFAULT into its event code.
+ErrorText is used by the ErrorMessage event to display a validation error message near the control.  If there is nothing in the ErrorText property, the message will display "Validataion Error".  You can override or prevent the ErrorMessage event from displaying the standard error message box by putting any code, including NODEFAULT, into the event.
 
 <br><br>
 
