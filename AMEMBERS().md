@@ -17,7 +17,7 @@ Specifies what to place into the array based on the following table.<br>
 Value | Description
 -- | --
 0 | Place just the property names into the array. Omitting   this parameter is the same as 0.
-1 | Place the names of all properties, methods, and child objects.  The array will be two-dimensional with the first column holding the name.  The second column will hold "Property", "Event", "Method", or "Object".
+1 | Place the names of all properties and methods.  The array will be two-dimensional with the first column holding the name.  The second column will hold "P", "E", or "M" (Property, Event, or Method).
 2 | Returns a two-dimensional array with the name of all child objects in column one, the class name in column two, and base class name in column three.
 
 **cFlags**<br>
