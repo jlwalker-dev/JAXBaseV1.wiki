@@ -25,7 +25,7 @@ Modifies what is returned in the array based on the following flags.  When a fla
 
 Flag | Description
 -- | --
-F | Add an extra column that lists the following attributes for each entry:<br>   P – Protected<br>   H – Hidden<br>   G – Public<br>   N – Native to the object<br>   U – User defined<br>   C – Changed since INIT<br>   I – Inherited<br>    R – Read Only
+F | P – Protected<br>   H – Hidden<br>   G – Public<br>   N – Native to the object<br>   U – User defined<br>   C – Changed since INIT<br>   I – Inherited<br>    R – Read Only
 
 ### Example
 >`CLEAR ALL`<br>
