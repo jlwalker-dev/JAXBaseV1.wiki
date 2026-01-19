@@ -21,11 +21,11 @@ Value | Description
 2 | Returns a two-dimensional array with the name of all child objects in column one, the class name in column two, and base class name in column three.
 
 **cFlags** - Slated for Version 1.2<br>
-Modifies what is returned in the array based on the following flags.  When a flag is present, an extra column is added to the array.<br>
+Character expression that modifies what is returned in the array based on the following flags.  When a flag is present, an extra column is added to the array.<br>
 
 Flag | Description
 -- | --
-F | P – Protected<br>   H – Hidden<br>   G – Public<br>   N – Native to the object<br>   U – User defined<br>   C – Changed since INIT<br>   I – Inherited<br>    R – Read Only
+F | P – Protected<br>   H – Hidden<br>   G – Public (not hidden)<br>   N – Native to the object<br>   U – User defined<br>   C – Changed since INIT<br>   I – Inherited<br>
 
 ### Example
 >`CLEAR ALL`<br>
