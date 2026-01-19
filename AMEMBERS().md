@@ -21,7 +21,7 @@ Value | Description
 2 | Returns a two-dimensional array with the name of all child objects in column one, the class name in column two, and base class name in column three.
 
 **cFlags**<br>
-Modifies what is returned in the array based on the following flags.<br>
+Modifies what is returned in the array based on the following flags.  When a flag is present, an extra column is added to the array.<br>
 
 Flag | Description
 -- | --
