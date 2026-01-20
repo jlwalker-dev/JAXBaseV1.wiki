@@ -1,6 +1,5 @@
 ZAP [TABLE [database!]tableName] [IN nWorkArea | cAlias [SESSION nSessionID]]<br>
 
-
 ### Remarks
 Removes all records from a table and causes all open indexes to be reindexed.<br><br>
 
@@ -15,7 +14,7 @@ Indicates which work area or alias to use.  0 is the current work area.<br>
 Indicates in which session the work area or alias is located.<br><br>
 
 ### Note
-When using IN [database!table], it is best to include the database name to make JAXBase aware that you wish to truncate a SQL table.  If the database is not included, JAXBase will first look in the currently selected, active database.  If there is no matching table, it will attempt to find an open alias with that name.
+When using **IN [database!table]**, it is best to include the database name to make JAXBase aware that you wish to only truncate a SQL table.  If the database is not included, JAXBase will first look in the currently selected, active database.  If there is no matching table, it will attempt to find an open alias with that name.
 
 ZAP is the same thing as DELETE ALL followed by PACK, but ZAP is faster.<br>
 
