@@ -1,4 +1,10 @@
-## Current Status - January 8, 2026
+## Current Status - January 20, 2026
+I've begun working on grids.  Unfortunately, the grid is going to be different from other legacy systems at the column level due to .Net incompatibilities.  There are no "textbox" or "header" objects.
+
+However, the direction I'm taking should be fairly easily implemented for Version 2, and I think easier to make the grid work in code.  JAXBase has a _RecordSourceType 5 - Array_ setting, and I'm working very hard to simplify support a data source.  My plan is that the datasource information does not update the grid until you send a value to RecordSourceType.  Further, a RecordSourceType of -1 means _No Data_ and safely disconnects the data source and clears the grid.
+
+
+### January 8, 2026
 My lexer was designed to shortcut some logic and simplify things.  I now realize it won't handle certain expressions in certain commands, and there is no way around this except to create a proper lexer.  Further, I realized I've got all of my keywords set up as optional, so the following code will pass the compile stage.
 
 `IF`<br>
