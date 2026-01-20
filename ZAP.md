@@ -29,3 +29,4 @@ Any open or registered indexes will be recreated.<br><br>
 ### See Also
 [[DELETE]] Command<br>
 [[PACK]] Command<br>
+[[TRUNCATE]] Command<br>
