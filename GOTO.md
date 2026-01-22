@@ -39,11 +39,7 @@ Numeric expression indicating which data session to use.<br><br>
 ### Note
 If nExpression is less than 1 or greater than the number of records in the table, an error is generated.<br>
 
-Issuing TOP moves the record pointer to the top of the table.  <br>
-
-Issuing BOTTOM moves the record pointer to the bottom of the table.<br>
-
-If there is an active index, TOP and BOTTOM move to the respective top and bottom of the sorted table.<br>
+Issuing TOP moves the record pointer to the top of the table while issuing BOTTOM moves the record pointer to the bottom of the table.  If there is an active index, TOP and BOTTOM move to the respective top and bottom of the sorted table.<br>
 
 If there is no table open in the indicated work area or the alias is not found, an error is generated.<br>
 
