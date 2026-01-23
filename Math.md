@@ -1,9 +1,32 @@
 ## Math Basics 
 Or skip to _Advanced Math_ below<br><br>
 
-JAXBase is a programming language for working with tables, databases, and calculations. It uses math operators (also called arithmetic or comparison operators) in expressions to perform calculations or check conditions. These appear in commands, functions, or logical tests.  These operators are as follows:
+### Variable vs Table references
+There are a number of ways to get into trouble when dealing with tables.  First, the letters A through J are also shortcuts to the first 10 work areas.  Further, you can give any legal name as an alias when you open a table.  Thus, a table or alias name of _ABBOT_ can cause problems when working with a variable named **abbot** (variable, table, and field names are case-insensitive).  The simplest way to prevent such things from happening in the XBase world is to use the **xyVAR** nomenclature for variable names.
+
+_**xyVAR nomenclature**_
+x = L for local, P for private, and G for public (global) variables
+y = L for logical, C for character, N for numeric, D for Date, T for DateTime, and O for object variables.
+VAR is the variable name you wish to use.
+
+**Example:**
+
+	LOCAL lni
+	PRIVATE pcInfo
+	
+	FOR lni=1 TO 10
+		pcInfo=alias(lni)
+		pcSuccess=CheckWorkarea()
+	ENDFOR
+
+In the above example, **lni** is a local variable, while **pcInfo** and **pcSuccess** are private variables.  **pcSuccess** is a private variable because if a variable is not defined as LOCAL or PUBLIC then it is automatically set up as PRIVATE when created.
+
+Using normal names and alias names for tables while using this nomenclature for variable naming will help prevent unintentional table/variable collisions.<br><br>
+
 
 ### Arithmetic Operators
+JAXBase is a programming language for working with tables, databases, and calculations. It uses math operators (also called arithmetic or comparison operators) in expressions to perform calculations or check conditions. These appear in commands, functions, or logical tests.  These operators are as follows:
+
 _+_ — Adds two numbers together.<br>
 Example: 5 + 3 gives 10.<br><br>
 _-_ — Subtracts the second number from the first.<br>
