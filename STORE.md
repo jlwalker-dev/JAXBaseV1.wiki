@@ -37,7 +37,7 @@ If you assign an object to a variable, and then assign that variable to another 
 	btst.Caption="Good Bye!"
 	? btst.Caption, atst.Caption
 
-It is important to remember that A through J are shortcuts to the first 10 workareas.  In the above example, if there is an open table in the first workarea (A) and there is a field called caption, an error would be raised for trying to assign a value to a field rather than using REPLACE.  However, if there is no field named Caption, then the object in variable A would be referenced.<br><br>
+It is important to remember that A through J are shortcuts to the first 10 workareas.  In the above example, if there is an open table in the first workarea (A) and there is a field called caption, an error would be raised for trying to assign a value to a field rather than using REPLACE.  However, if there is no field named Caption, then the object in variable A would be referenced. Best practice is to not use the variables A through J to store an object reference.<br><br>
 
 <br>
 
