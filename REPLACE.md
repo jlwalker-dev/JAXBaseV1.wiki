@@ -1,6 +1,6 @@
 REPLACE cField1 with eExpression1[, cField2 with eExpression2...] <br>
 &nbsp;&nbsp;&nbsp;&nbsp;[SCOPE] [FOR lExpression1] [WHILE lExpression2]<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[IN nWorkArea | cAlias]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[IN nWorkArea | cAlias] [SESSION nSession]<br>
 
 
 ### Remarks
