@@ -1,6 +1,6 @@
 REPLACE cField1 with eExpression1[, cField2 with eExpression2...] <br>
 &nbsp;&nbsp;&nbsp;&nbsp;[SCOPE] [FOR lExpression1] [WHILE lExpression2]<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[IN nWorkArea | cAlias] [SESSION nSession]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[IN nWorkArea | cAlias] [SESSION nSessionID]<br>
 
 
 ### Remarks
@@ -25,7 +25,7 @@ Logical expression limiting the records used in AVERAGE while the expression is 
 **IN nWorkArea | cAlias**<br>
 Specifies the work area or table alias the REPLACE statement affects<br>
 
-**SESSION nSessiionID**<br>
+**SESSION nSessionID**<br>
 Data session in which the work area or alias is to be found.<br>
 
 ### Example
