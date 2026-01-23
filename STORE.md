@@ -31,11 +31,13 @@ If you assign a value to an array instead of an array element, then that value i
 
 If you assign an object to a variable, and then assign that variable to another variable, changes you make to the second variable are reflected in the first. The following example will demonstrate this.<br>
 
-	atst=CREATEOBJECT("FORM")
-	atst.Caption="HELLO"
-	btst=atst
+	a=CREATEOBJECT("FORM")
+	a.Caption="HELLO"
+	btst=a
 	btst.Caption="Good Bye!"
 	? btst.Caption, atst.Caption
+
+It is important to remember that A through J are shortcuts to the first 10 workareas.  In the above example, if there is an open table in the first workarea (A) and there is a field called caption, an error would be raised for trying to assign a value to a field rather than using REPLACE.  However, if there is no field named Caption, then the object in variable A would be referenced.<br><br>
 
 <br>
 
