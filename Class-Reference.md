@@ -3,6 +3,7 @@
 [[_EDIT]]<br>
 [[_ERROR]]<br>
 [[BARCODE]]<br>
+[[BROWSER]]<br>
 [[CHECKBOX]]<br>
 [[COLLECTION]]<br>
 [[COMBOBOX]]<br>
