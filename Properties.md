@@ -32,7 +32,6 @@
 [[Height]]<br>
 [[Hwnd]]<br>
 [[Icon]]<br>
-[[Image]]<br>
 [[KeyPreview]]<br>
 [[Left]]<br>
 [[LockScreen]]<br>
