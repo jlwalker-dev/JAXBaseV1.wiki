@@ -1,5 +1,16 @@
 BROWSE [FIELDS FieldList] [TITLE cTitleText] [NAME cName] [Scope] [FOR lExpr] [NOSHOW] [NOWAIT] [NOAPPEND] [NODELETE]
 
+**NOTE:** Since .NET WinForm grids are difficult and lacking in many ways, BROWSE has some limitations as follows:
+* JAXBase must load all records into memory, which limits how large of a table or cursor you can view without causing unacceptable delays or using large amounts of memory.
+
+* Only basic editing and validation are available before version 1.
+
+* Without scroll bars, WinForm grids will not allow you to see all columns if they extend past the viewing area.
+
+
+
+
+<br><br><br>
 
 ### Status
 Slated for Version 1<br>
