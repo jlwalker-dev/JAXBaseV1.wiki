@@ -54,6 +54,7 @@ Refresh | REFRESH<br>Repaints the control and updates any values
 
 Event | Description
 -- | --
+AfterRowColChange | Executes after focus is set to a cell in a dfferent row or column.
 Click | Executed when the user clicks on the control
 Destroy | Executed before a control is released from memory
 Error | Executed if an unhandled error occurs
