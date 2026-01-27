@@ -14,6 +14,7 @@ Caption | Character |   | BUTTONx | Hold the text that is displayed by this con
 Class | Character | P | LABEL | Name of the class control is based upon
 ClassID | Character | P |   | JAXBase object ID assigned at initialization
 ClassLibrary | Character | P |   | Indicates if the class is part of a class library
+ColumnCount | Numeric | | | Lists number of columns.  If altered higher or lower, adds or removes columns.  When adding, it adds column type 0 (text box).
 Enabled | Logical |   | .T. | Indicates if the control can respond to user events
 FontBold | Logical |   | .F. | .T. sets the control's font as bold
 FontItalic | Logical |   | .F. | .T. sets the control's font as italics
