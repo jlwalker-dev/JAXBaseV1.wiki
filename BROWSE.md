@@ -7,7 +7,7 @@ BROWSE [FIELDS FieldList] [TITLE cTitleText] [NAME cName] [Scope] [FOR lExpr] [N
 
 * Without scroll bars, WinForm grids will not allow you to see all columns if they extend past the viewing area.
 
-
+* Browse will not pick up a change in the table after it is loaded
 
 
 <br><br><br>
