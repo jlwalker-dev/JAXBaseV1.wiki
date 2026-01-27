@@ -65,3 +65,5 @@
 [[Width]]<br>
 [[WindowState]]<br>
 [[WindowType]]<br>
+<br><br>
+[[Class Reference]]
