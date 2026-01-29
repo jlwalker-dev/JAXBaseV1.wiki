@@ -29,3 +29,6 @@ When you SET NAMING, omitting the parameter ALL will set folder references back 
 
 While Windows is not case specific with file names and paths, Linux and other operating systems are.  Using the SET NAMING can make it easier to move between operating systems as it allows you to avoid case mistakes on folders, files, and tables that are created by the application.<br>
 
+
+### See Also
+[[SET M through T]]<br>
