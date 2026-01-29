@@ -22,4 +22,4 @@ When a registered index is set as primary, it is simply the last index opened an
 [[INDEX]] Command<br>
 [[SET INDEX]] Command<br>
 [[PRIMARY()]] Function<br>
-
+[[SET M through T]]<br>
