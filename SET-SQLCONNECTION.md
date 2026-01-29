@@ -50,3 +50,4 @@ If a SQL Connection String is provided, it is parsed by JAXBase and used to crea
 [[OBJTOJSON()]] Function<br>
 [[GETJSONFIELD()]] Function<br>
 [[PUTJSONFIELD()]] Function<br>
+[[SET M through T]]<br>
