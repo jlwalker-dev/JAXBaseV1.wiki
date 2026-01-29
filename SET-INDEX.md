@@ -14,15 +14,15 @@ Work area number or alias name to select.<br>
 Session ID to use.<br><br>
 
 ### Notes
-If the SESSION is not specified, the current one is used<br>
+If the SESSION is not specified or zero (0), the current session will be used.br>
 
-If the work area is not specified, the current work area is used.<br>
+If the work area is not specified or zero (0), the current work area is used.<br>
 
 If the specified index is not open, an attempt will be made to open it.  If the index fails to open or does not exist, an error will be raiased.<br>
 
 If the specified index is open, it will be selected.<br>
 
-If the TO clause is not included or empty, all non-registered indexes will be closed.<br><br>
+If the TO clause is not included or empty, the table will revert to its natural order without a controlling index.<<br><br>
 
 ### See Also
 [[INDEX]] Command<br>
