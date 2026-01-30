@@ -20,12 +20,22 @@ Value | Description
 1 | Place the names of all properties and methods.  The array will be two-dimensional with the first column holding the name.  The second column will hold "P", "E", or "M" (Property, Event, or Method).
 2 | Returns a two-dimensional array with the name of all child objects in column one, the class name in column two, and base class name in column three.
 
+<br>
+
 **cFlags**<br>
 Character expression that filters what is returned in the array based on the following flags.<br>
 
 Flag | Description
 -- | --
-F | P – Protected<br>   H – Hidden<br>   G – Public (not hidden)<br>   N – Native to the object<br>   U – User defined<br>   C – Changed since INIT<br>   I – Inherited<br>
+P | Protected
+H | Hidden
+G | Public (not hidden)
+N | Native to the object
+U | User defined
+C | Changed since INIT
+I | Inherited
+
+<br>
 
 ### Example
 >`CLEAR ALL`<br>
