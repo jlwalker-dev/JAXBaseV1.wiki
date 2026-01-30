@@ -1,9 +1,9 @@
 IF lExpression<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Command block]<br>
 [ELSEIF lExpression<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Command block]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Command block]<br>
 [ELSE<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Command block]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Command block]<br>
 ENDIF<br>
 
 
