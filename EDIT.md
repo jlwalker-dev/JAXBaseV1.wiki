@@ -29,15 +29,16 @@ Brings up the Edit form for the table or cursor open in the current work area.<b
 
 
 ### Example
->`* Demonstrate EDIT`<br>
->`CLEAR ALL`<br>
->`CLOSE ALL`<br>
->`SET CONSOLE ON`<br>
->`ACTIVATE CONSOLE`<br>
->`CLEAR`<br>
->
->`USE (_JAXFolder+"data\polldata")`<br>
->`EDIT`<br>
+
+	* Demonstrate EDIT`<br>
+	CLEAR ALL`<br>
+	CLOSE ALL`<br>
+	SET CONSOLE ON`<br>
+	ACTIVATE CONSOLE`<br>
+	CLEAR`<br>
+	
+	USE (_JAXFolder+"data\polldata")`<br>
+	EDIT`<br>
 
 
 ### Note
