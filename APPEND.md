@@ -29,17 +29,18 @@ Displays the append screen allowing you to directly apply data to the end of the
 
 
 ### Example
->`* Demonstrate APPEND`<br>
->`CLEAR ALL`<br>
->`CLOSE ALL`<br>
->`SET CONSOLE ON`<br>
->`ACTIVATE CONSOLE`<br>
->`CLEAR`<br>
->
->`CREATE TABLE TEST (Name C(30))`<br>
->`APPEND`<br>
->`? RECCOUNT()`<br>
->`USE`<br><br>
+
+	* Demonstrate APPEND
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	CREATE TABLE TEST (Name C(30))
+	APPEND
+	? RECCOUNT()
+	USE
 
 
 ### See Also
