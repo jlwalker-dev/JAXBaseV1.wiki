@@ -1,18 +1,32 @@
-EDIT [TO oVar] [NOSHOW]<br>
+EDIT [FIELDS fieldlist] [Scope] [FOR lExpression] [WHILE lExpression]
+&nbsp;&nbsp;&nbsp;&nbsp;[NAME name] [APPEND] [NODELETE] [NOMODIFY] 
+&nbsp;&nbsp;&nbsp;&nbsp;[TIMEOUT nSeconds] [TITLE cText]
 
-
-### Status
-Slated for after Version 1.0<br><br>
 
 ### Remarks
 Brings up the Edit form for the table or cursor open in the current work area.<br><br>
 
-### Parameters
-**TO oVar**<br>
-You can assign the edit form to a variable name to open more than one edit form.<br>
+### Properties
+**FIELDS fieldlist**<br>
 
-**NOSHOW**<br>
-Creates the edit form but does not show it.<br><br>
+**Scope**<br>
+
+**FOR lExpression**<br>
+
+**WHILE lExpression**<br>
+
+**NAME name**<br>
+
+**NOAPPEND**<br>
+
+**NODELETE**<br>
+
+**NOMODIFY**<br>
+
+**TIMEOUT**<br>
+
+**TITLE cTitle**<br>
+
 
 ### Example
 >`* Demonstrate EDIT`<br>
