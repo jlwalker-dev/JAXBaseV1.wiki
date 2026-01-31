@@ -1,6 +1,6 @@
-APPEND [FIELDS fieldlist] [Scope] [FOR lExpression] [WHILE lExpression]
-&nbsp;&nbsp;&nbsp;&nbsp;[NAME name] [NOAPPEND] [NODELETE] [NOMODIFY]
-[TITLE cTitle]
+APPEND [FIELDS fieldlist] [Scope] [FOR lExpression] [WHILE lExpression]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[NAME name] [NOAPPEND] [NODELETE] [NOMODIFY]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[TITLE cTitle]<br><br>
 
 ### Remarks
 Displays the append screen allowing you to directly apply data to the end of the currently open table or cursor in the work area, if it is not read-only.  If no table or workarea is open, it will generate an error.<br><br>
