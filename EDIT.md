@@ -1,7 +1,4 @@
-EDIT [FIELDS fieldlist] [Scope] [FOR lExpression] [WHILE lExpression]<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[NAME name] [APPEND] [NODELETE] [NOMODIFY]<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[TIMEOUT nSeconds] [TITLE cText]<br><br>
-
+EDIT [FIELDS fieldlist] [Scope] [NAME name] [APPEND] [NODELETE] [NOMODIFY] [TIMEOUT nSeconds] [TITLE cText]<br><br>
 
 ### Remarks
 Brings up the Edit form for the table or cursor open in the current work area.<br><br>
