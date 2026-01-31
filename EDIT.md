@@ -1,6 +1,6 @@
-EDIT [FIELDS fieldlist] [Scope] [FOR lExpression] [WHILE lExpression]
-&nbsp;&nbsp;&nbsp;&nbsp;[NAME name] [APPEND] [NODELETE] [NOMODIFY] 
-&nbsp;&nbsp;&nbsp;&nbsp;[TIMEOUT nSeconds] [TITLE cText]
+EDIT [FIELDS fieldlist] [Scope] [FOR lExpression] [WHILE lExpression]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[NAME name] [APPEND] [NODELETE] [NOMODIFY]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[TIMEOUT nSeconds] [TITLE cText]<br><br>
 
 
 ### Remarks
