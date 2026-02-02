@@ -10,12 +10,15 @@ Anchor | Numeric |   | 0 | Defines how the edges of the control are bound to th
 Autosize | Logical |   | .T. | Specifies if the control can automatically resize to fit the buttons into the container.
 BackColor | Numeric |   | 240,240,240 | Integer value representing the RBG background color
 BaseClass | Character | P | LABEL | JAXBase class this control inherits from
+Buttonlayout | Numeric | | 1 | 0=Vertical<br>1=Horizontal
 Captions | Character |   | bgroupx | Semi-colon delimited list of captions for each button in the group
 Class | Character | P | LABEL | Name of the class control is based upon
 ClassID | Character | P |   | JAXBase object ID assigned at initialization
 ClassLibrary | Character | P |   | Indicates if the class is part of a class library
 ControlCount | Numeric | | | | Number of buttons in group
 Enabled | Logical |   | .T. | Indicates if the control can respond to user events
+&nbsp; | | | | &nbsp;
+&nbsp; | | | | **The font properties pass through to all buttons**
 FontBold | Logical |   | .F. | .T. sets the control's font as bold
 FontItalic | Logical |   | .F. | .T. sets the control's font as italics
 FontName | Character |   | Ariel | Name of font in use
@@ -23,13 +26,15 @@ FontSize | Numeric |   | 10 | Size of font
 FontStrikeThrough | Logical |   | .F. | .T. sets the control's font as strikethrough
 FontUnderline | Logical |   | .F. | .T. sets the control's font as underline
 ForeColor | Numeric |   | 0,0,0 | Integer value    representing the RBG foreground color
+&nbsp; | | | | &nbsp;
+&nbsp; | | | | &nbsp;
 Height | Numeric |   | 150 | Height, in pixels
 Left | Numeric |   | 0 | Leftmost    position of control in the parent
 Name | Character | C | CGROUPx | Name of object
 Parent | Object | R |   | Object to which    the form is attached
 ParentClass | Character | P |   | Class of parent    object
 RightToLeft | Logical |   | .F. | Displays text in    right to left order
-StackOrder | Numeric | | 1 | 0=Free form<br>1=Horizontal<br>2=Vertical
+Spacing | Numeric | | | Number of pixels used to pad the buttons in the group
 TabIndex | Numeric |   | 0 | This controls    position in the tab order of controls
 TabStop | Numeric |   | .T. | Indicates if    this control can be reached via the TAB key
 Top | Numeric |   | 0 | Topmost position    of control in the parent
