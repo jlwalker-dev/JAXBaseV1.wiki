@@ -36,7 +36,10 @@ Character<br><br>
 ### Note
 STRFORMAT() uses codes similar to other popular languages where each {code} token accepts a value from the eExpression list.  If there are 7 {code} tokens in the string, 7 eExpressions are expected.  If there are not enough, the remaining code positions will be filled in with a blank value.  If there are too many expressions, the extras will be lost.<br>
 
+When processing a numeric value, if the value is a whole number (1.00, 2, etc), then the number is displayed without any decimal precision.  Otherwise the current SET DECIMALS value is use.<br><br>
+
 ### See Also
+[[SET DECIMALS]] Command<br>
 [[STR()]] Function<br>
 [[TOSTRING()]] Function<br>
 [[TRANSFORM()]] Function<br>
