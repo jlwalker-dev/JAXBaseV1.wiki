@@ -10,7 +10,7 @@ Anchor | Numeric |   | 0 | Defines how the edges of the control are bound to th
 Autosize | Logical |   | .T. | Specifies if the control will automatically trigger the resize event to fit around the position of the buttons.<br>Useful when adjusting _spacing_ or _buttonlayout_.<br>Manual button adjustments will not trigger the resize event.
 BackColor | Numeric |   | 240,240,240 | Integer value representing the RBG background color
 BaseClass | Character | P | LABEL | JAXBase class this control inherits from
-Buttonlayout | Numeric | | 1 | 0=Vertical<br>1=Horizontal
+Buttonlayout | Numeric | | 1 | 0=Vertical<br>1=Horizontal<br>2=Freeform
 Captions | Character |   | bgroupx | Semi-colon delimited list of captions for each button in the group
 Class | Character | P | LABEL | Name of the class control is based upon
 ClassID | Character | P |   | JAXBase object ID assigned at initialization
@@ -68,6 +68,7 @@ Init | Executed when an control is created
 LostFocus | Executed when a control loses focus
 MouseEnter | Executed when the user moves the mouse into the control
 MouseLeave | Executed when the user moves the mouse out of the control
+Resize | Resize actions depend on the _buttonlayout_ property<br>0 - Align all buttons vertically, adjusting their size and position within the border of the command group<br>1 - Align all buttons horizontally, adjusting their size and position within the border of the command group.<br>2 - Adjust the border of the command group to fit around the buttons.
 Valid | Executed when a button is pressed
 
 ### Example
