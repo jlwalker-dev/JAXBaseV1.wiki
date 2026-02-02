@@ -41,5 +41,4 @@ When processing a numeric value, if the value is a whole number (1.00, 2, etc), 
 ### See Also
 [[SET DECIMALS]] Command<br>
 [[STR()]] Function<br>
-[[TOSTRING()]] Function<br>
 [[TRANSFORM()]] Function<br>
