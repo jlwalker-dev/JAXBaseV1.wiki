@@ -3,32 +3,32 @@ A command button group creates a block of related command buttons.
 
 ### Properties
 
-Property | Data Type | Attributes |   | Description
+Property | Data Type | Attributes | Default  | Description
 -- | -- | -- | -- | --
 AError | Array | P |   | Array of _ERROR class for errors captured by the ERROR event, if active.
 Anchor | Numeric |   | 0 | Defines how the edges of the control are bound to the edges of the container
 Autosize | Logical |   | .T. | Specifies if the control will automatically trigger the resize event to fit around the position of the buttons.<br>Useful when adjusting _spacing_ or _buttonlayout_.<br>Manual button adjustments will not trigger the resize event.
-BackColor | Numeric |   | 240,240,240 | Integer value representing the RBG background color
-BaseClass | Character | P | LABEL | JAXBase class this control inherits from
+BackColor | Numeric<br>or String |   | 240,240,240 | Integer value representing the RBG background color.  String must be in r,g,b format.
+BaseClass | Character | P | CommandGroup | JAXBase class this control inherits from
 Buttonlayout | Numeric | | 1 | 0=Vertical<br>1=Horizontal<br>2=Freeform
-Captions | Character |   | bgroupx | Semi-colon delimited list of captions for each button in the group
-Class | Character | P | LABEL | Name of the class control is based upon
+Captions | Character |   | | Semi-colon delimited list of captions for each button in the group
+Class | Character | P | commandgroup | Name of the class control is based upon
 ClassID | Character | P |   | JAXBase object ID assigned at initialization
 ClassLibrary | Character | P |   | Indicates if the class is part of a class library
-ControlCount | Numeric | | | | Number of buttons in group
+ControlCount | Numeric | | | 2 | Number of buttons in group
 Enabled | Logical |   | .T. | Indicates if the control can respond to user events
-Height | Numeric |   | 150 | Height, in pixels
+Height | Numeric |   | 40 | Height, in pixels
 Left | Numeric |   | 0 | Leftmost    position of control in the parent
-Name | Character | C | CGROUPx | Name of object
+Name | Character | C | CmdGroup | Name of object
 Parent | Object | R |   | Object to which    the form is attached
 ParentClass | Character | P |   | Class of parent    object
 RightToLeft | Logical |   | .F. | Displays text in    right to left order
-Spacing | Numeric | | | Number of pixels used to pad the buttons in the group. Alteringg this value affects the positioning of all buttons.
+Spacing | Numeric | | 6 | Number of pixels used to pad the buttons in the group. Alteringg this value affects the positioning of all buttons.
 TabIndex | Numeric |   | 0 | This controls    position in the tab order of controls
 TabStop | Numeric |   | .T. | Indicates if    this control can be reached via the TAB key
 Top | Numeric |   | 0 | Topmost position    of control in the parent
 Visible | Logical |   | .T. | If .F. then this    control is invisible
-Width | Numeric |   | 150 | Width of control
+Width | Numeric |   | 174 | Width of control
 
 <br>
 
@@ -41,7 +41,7 @@ FontName | Character |   | Ariel | Name of font in use
 FontSize | Numeric |   | 10 | Size of font
 FontStrikeThrough | Logical |   | .F. | .T. sets the control's font as strikethrough
 FontUnderline | Logical |   | .F. | .T. sets the control's font as underline
-ForeColor | Numeric |   | 0,0,0 | Integer value    representing the RBG foreground color
+ForeColor | Numeric<br>or String |   | 0,0,0 | Integer value representing the RBG background color.  String must be in r,g,b format.
 
 <br><br>
 
