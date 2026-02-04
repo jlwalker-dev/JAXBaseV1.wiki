@@ -1,4 +1,4 @@
-[[Activecontrol]]<br>
+[[ActiveControl]]<br>
 [[ActiveForm]]<br>
 [[AError]]<br>
 [[AlwaysOnTop]]<br>
