@@ -32,7 +32,7 @@ Width | Numeric |   | 174 | Width of control
 
 <br>
 
-### Properties that pass through to buttons
+### Properties that pass through and update all buttons
 Property | Data Type | Attributes |   | Description
 -- | -- | -- | -- | --
 FontBold | Logical |   | .F. | .T. sets the control's font as bold
