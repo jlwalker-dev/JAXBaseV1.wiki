@@ -2,11 +2,14 @@
 [[ActiveForm]]<br>
 [[AError]]<br>
 [[AlwaysOnTop]]<br>
+[[Anchor]]<br>
 [[AutoCenter]]<br>
 [[BackColor]]<br>
 [[BaseClass]]<br>
 [[BindControls]]<br>
+[[BorderColor]]<br>
 [[BorderStyle]]<br>
+[[BorderWidth]]<br>
 [[CalCheckSum]]<br>
 [[Caption]]<br>
 [[CheckSum]]<br>
@@ -21,7 +24,8 @@
 [[DataSessionID]]<br>
 [[DPI]]<br>
 [[Enabled]]<br>
-[[ErrorNo]]<br>
+[[FillColor]]
+[[FillStyle]]
 [[FontBold]]<br>
 [[FontItalic]]<br>
 [[FontName]]<br>
@@ -50,6 +54,7 @@
 [[PlainText]]<br>
 [[RecordSource]]<br>
 [[RecordSourceType]]<br>
+[[Rotation]]<br>
 [[Scale]]<br>
 [[ScaleFactor]]<br>
 [[ScrollBars]]<br>
@@ -60,6 +65,8 @@
 [[TabStop]]<br>
 [[Tag]]<br>
 [[Text]]<br>
+[[TextAlignment]]<br>
+[[TextPlacement]]<br>
 [[Top]]<br>
 [[Visible]]<br>
 [[Width]]<br>
