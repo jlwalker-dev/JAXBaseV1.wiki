@@ -24,8 +24,8 @@
 [[DataSessionID]]<br>
 [[DPI]]<br>
 [[Enabled]]<br>
-[[FillColor]]
-[[FillStyle]]
+[[FillColor]]<br>
+[[FillStyle]]<br>
 [[FontBold]]<br>
 [[FontItalic]]<br>
 [[FontName]]<br>
