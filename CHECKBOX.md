@@ -32,7 +32,7 @@ Selected | Logical | | .F. | Set to true if this control has been selected
 TabIndex | Numeric |   | 0 | This controls position in the tab order of controls
 TabStop | Numeric |   | .T. | Indicates if this control can be reached via the TAB key
 Top | Numeric |   | 0 | Topmost position of control in the parent
-Value | Numeric | | 0 | Returns 1 if selected, 0 if not.  If set as a logical value, returns same value as _selected_.
+Value | Numeric | | 0 | Returns 1 if selected, 0 if not.  If set as a logical value, returns same value as _selected_.<br>When setting numeric value, any number between -0.01 and 0.01 (non-inclusive) is converted zero (0) while all others are converted to 1.
 Visible | Logical |   | .T. | If .F. then this control is invisible
 Width | Numeric |   | 150 | Width of control
 
