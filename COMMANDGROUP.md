@@ -30,19 +30,6 @@ Top | Numeric |   | 0 | Topmost position    of control in the parent
 Visible | Logical |   | .T. | If .F. then this    control is invisible
 Width | Numeric |   | 174 | Width of control
 
-<br>
-
-### Properties that pass through and update all buttons
-Property | Data Type | Attributes |   | Description
--- | -- | -- | -- | --
-FontBold | Logical |   | .F. | .T. sets the control's font as bold
-FontItalic | Logical |   | .F. | .T. sets the control's font as italics
-FontName | Character |   | Ariel | Name of font in use
-FontSize | Numeric |   | 10 | Size of font
-FontStrikeThrough | Logical |   | .F. | .T. sets the control's font as strikethrough
-FontUnderline | Logical |   | .F. | .T. sets the control's font as underline
-ForeColor | Numeric<br>or String |   | 0,0,0 | Integer value representing the RBG background color.  String must be in r,g,b format.
-
 <br><br>
 
 ### Methods
@@ -55,6 +42,10 @@ AddProperty | Adds a property to an object
 MEUpdate | Allows you to insert new code into most methods or events before initialization.  Methods or events that contain code after initialization cannot be updated.
 Refresh | Repaints the control and updates any values
 RemoveControl | Removes a button from the Objects array by name or index.
+[[SetAll]] | Set a property to a value for all objects of specified class or base class
+
+
+<br>
 
 ### Events
 
@@ -95,4 +86,6 @@ Captions provides a way to quickly add buttons to the control by specifying a se
 ### See Also
 [[CommandButton]]<br>
 [[Form]]<br>
+[[Properties]]<br>
+[[Methods and Events]]<br>
 [[Class Reference]]<br>
