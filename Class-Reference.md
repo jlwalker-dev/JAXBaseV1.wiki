@@ -51,5 +51,4 @@
 [[VIDEO]]<br>
 <br><br>
 [[Properties]]<br>
-[[Methods]]<br>
-[[Events]]<br>
+[[Methods and Events]]<br>
