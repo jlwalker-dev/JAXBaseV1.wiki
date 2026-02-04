@@ -42,7 +42,7 @@ AddProperty | Adds a property to an object
 MEUpdate | Allows you to insert new code into most methods or events before initialization.  Methods or events that contain code after initialization cannot be updated.
 Refresh | Repaints the control and updates any values
 RemoveControl | Removes a button from the Objects array by name or index.
-[[SetAll]] | Set a property to a value for all objects of specified class or base class
+SetAll | Set a property to a value for all objects of specified class or base class
 
 
 <br>
