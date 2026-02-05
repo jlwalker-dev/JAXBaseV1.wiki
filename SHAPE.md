@@ -10,29 +10,29 @@ Anchor |   |   |   |  
 Autosize |   |   |   |  
 BackColor | Color |   | 240,240,240 | Integer representing the RBG color of the background or a string in "r,g,b" format.
 BackStyle |   |   |   |  
-BaseClass | Character |   | LABEL | JAXBase class    this control inherits from
+BaseClass | Character |   | LABEL | JAXBase class this control inherits from
 BorderColor | Color  |   |   |  240,240,240 | Integer representing the RBG color of the polygon border or a string in "r,g,b" format.
 BorderStyle | Numeric |   | 3 | Border style:    0 – None, 1 – Solid,    2 – Dotted, 3 – Dashed
 BorderWidth |   |   |   |  
-Class | Character |   | LABEL | Name of the    class control is based upon
+Class | Character |   | Shape | Name of the class control is based upon
 ClassID | Character |   |   | JAXBase object    ID assigned at initialization
-ClassLibrary | Character |   |   | Indicates if the    class is part of a class library
+ClassLibrary | Character |   |   | Indicates if the class is part of a class library
 Curvature |   |   |   |  
 Enabled | Logical |   | .T. | Indicates if the    form can respond to user events
 FillColor | Color  |   | 240,240,240 | Integer representing the RBG fill color or a string in "r,g,b" format.
 FillStyle | Numeric  |   | 1 |  0 - Solid<br>1 - Transparent<br>2 - Horizontal line<br>3 - Vertical line<br>4 - Upward diagonal<br>5 - Downward diagonal<br><br> Invalid values are ignored.
-Height | Numeric |   | 150 | Height of shape area in pixels
-Left | Numeric |   | 0 | Leftmost position of shape area
-Name | Character |   | FORMx | Name of form
-Parent | Object |   |   | Object to which the form is attached
+Height | Numeric |   | 150 | Height of drawing area in pixels
+Left | Numeric |   | 0 | Leftmost position of drawing area
+Name | Character |   | FORMx | Name of control
+Parent | Object |   |   | Object to which the control is attached
 ParentClass | Character |   |   | Class of parent object
 RightToLeft | Logical |   | .F. | 
-Rotation | Numeric |   | 0 |  Sets the rotation fo the polygon in degrees (0.000 to 360.000)<br><br> Invalid values are ignored.
-Scale | Numeric | | 0 | Sets the size of the polygon to a percentage of height/width.<br>Valid values are 0.000 to 100.000<br><br> Invalid values are ignored.
+Rotation | Numeric |   | 0 |  Sets the rotation for the shape in degrees (0.000 to 360.000)<br><br> Invalid values are ignored.
+Scale | Numeric | | 0 | Sets the size of the shape to a percentage of height/width.<br>Valid values are 0.000 to 100.000<br><br> Invalid values are ignored.
 Tag |   |   |   |  
-Top | Numeric |   | 0 | Topmost position of shape area
+Top | Numeric |   | 0 | Topmost position of drawing area
 Visible | Logical |   | .T. |  
-Width | Numeric |   | 150 | Width in pixels of the shape area
+Width | Numeric |   | 150 | Width in pixels of the drawing area
 
 
 ### Methods
