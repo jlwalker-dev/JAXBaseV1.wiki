@@ -78,5 +78,6 @@ Example: A square with a scale=100 at with rotation=0 has different length sides
 
 ### See Also
 [[Picture]]<br>
+[[Line]]<br>
 [[Class Reference]]<br>
 
