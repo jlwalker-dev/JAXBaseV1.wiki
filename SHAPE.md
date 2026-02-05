@@ -34,6 +34,7 @@ Top | Numeric |   | 0 | Topmost position of drawing area
 Visible | Logical |   | .T. |  
 Width | Numeric |   | 150 | Width in pixels of the drawing area
 
+<br>
 
 ### Methods
 
@@ -45,7 +46,7 @@ CreateGraphic | Returns a    graphic image based on parameters which can be plac
 MEUpdate | Allows you to    insert new code into any method or event before initialization and any user    defined method and event after initialization.
 Refresh | Repaints the    control and updates any values
 
-
+<br>
 
 ### Events
 
@@ -61,7 +62,8 @@ MouseEnter | Executed when    the user moves the mouse into the control
 MouseLeave | Executed when    the user moves the mouse out of the control
 Valid | Executed before    the control loses focus
 
-
+<br>
+<br>
 
 ### Note
 A line is a shape with 2 points.<br>
