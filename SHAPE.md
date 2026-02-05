@@ -8,10 +8,10 @@ Property | Data Type | Attributes |   | Description
 AError | Array |   |   | Array of _ERROR    class
 Anchor |   |   |   |  
 Autosize |   |   |   |  
-BackColor | Numeric |   | 240,240,240 | Integer    representing the RBG color of the background
+BackColor | Color |   | 240,240,240 | Integer representing the RBG color of the background or a string in "r,g,b" format.
 BackStyle |   |   |   |  
 BaseClass | Character |   | LABEL | JAXBase class    this control inherits from
-BorderColor |   |   |   |  
+BorderColor | Color  |   |   |  240,240,240 | Integer representing the RBG color of the polygon border or a string in "r,g,b" format.
 BorderStyle | Numeric |   | 3 | Border style:    0 – None, 1 – Solid,    2 – Dotted, 3 – Dashed
 BorderWidth |   |   |   |  
 Class | Character |   | LABEL | Name of the    class control is based upon
@@ -19,32 +19,20 @@ ClassID | Character |   |   | JAXBase object    ID assigned at initialization
 ClassLibrary | Character |   |   | Indicates if the    class is part of a class library
 Curvature |   |   |   |  
 Enabled | Logical |   | .T. | Indicates if the    form can respond to user events
-FillColor |   |   |   |  
-FillStyle |   |   |   |  
-FontBold | Logical |   | .F. | .T. sets the    controls font as bold
-FontItalic | Logical |   | .F. | .T. sets the    controls font as italics
-FontName | Character |   | Ariel | Name of font to    use
-FontSize | Numeric |   | 10 | Size of font
-FontStrikeThrough | Logical |   | .F. | .T. sets the    controls font as strikethrough
-FontUnderline | Logical |   | .F. | .T. sets the    controls font as underline
-ForeColor | Numeric |   | 0,0,0 | Color of font
-Height | Numeric |   | 150 | Height in pixels
-Left | Numeric |   | 0 | Leftmost    position of shape
+FillColor | Color  |   |   | 240,240,240 | Integer representing the RBG fill color or a string in "r,g,b" format.
+FillStyle | Numeric  |   | 1 |  0 - Solid<br>1 - Transparent<br>2 - Horizontal line<br>3 - Vertical line<br>4 - Upward diagonal<br>5 - Downward diagonal<br><br> Invalid values are ignored.
+Height | Numeric |   | 150 | Height of shape area in pixels
+Left | Numeric |   | 0 | Leftmost position of shape area
 Name | Character |   | FORMx | Name of form
-Parent | Object |   |   | Object to which    the form is attached
-ParentClass | Character |   |   | Class of parent    object
-RightToLeft | Logical |   | .F. | Scale Factor    between Text and Graphic user interfaces
-Rotation | Numeric |   | 0 |  
-SpecialEffect |   |   |   |  
+Parent | Object |   |   | Object to which the form is attached
+ParentClass | Character |   |   | Class of parent object
+RightToLeft | Logical |   | .F. | 
+Rotation | Numeric |   | 0 |  Sets the rotation fo the polygon in degrees (0.000 to 360.000)<br><br> Invalid values are ignored.
+Scale | Numeric | | 0 | Sets the size of the polygon to a percentage of height/width.<br>Valid values are 0.000 to 100.000<br><br> Invalid values are ignored.
 Tag |   |   |   |  
-Text |   |   |   | Text to place    with the shape
-TextAlignment |   |   |   | 0 – Right, 1 -    Center, 2 - Left
-TextPlacement |   |   |   | 0 – Above, 1 –    Inside, 2 - Below
-Top | Numeric |   | 0 | Topmost position    of shape in display area
+Top | Numeric |   | 0 | Topmost position of shape area
 Visible | Logical |   | .T. |  
-Width | Numeric |   | 150 | Width in pixels
-
-
+Width | Numeric |   | 150 | Width in pixels of the shape area
 
 
 ### Methods
@@ -76,7 +64,9 @@ Valid | Executed before    the control loses focus
 
 
 ### Note
-A shape can have text added to it, allowing the creation of flow charts, circuit diagrams, labels, and other forms or documents in a rapid manner.  See the program FLOW.PRG in the Examples folder.<br><br>
+The shape area and the shape size, by default, are the same and can cause a size inconsistency when rotation is applied.  However, the scale value can be used to change that.<br>
+
+Example: A square with a scale=100 at with rotation=0 has different length sides than one at rotation=45.  Setting the scale at 80 makes it possible to have a rotating square with the sides the same length as it rotates.
 
 
 
