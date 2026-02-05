@@ -19,7 +19,7 @@ ClassID | Character |   |   | JAXBase object    ID assigned at initialization
 ClassLibrary | Character |   |   | Indicates if the    class is part of a class library
 Curvature |   |   |   |  
 Enabled | Logical |   | .T. | Indicates if the    form can respond to user events
-FillColor | Color  |   |   | 240,240,240 | Integer representing the RBG fill color or a string in "r,g,b" format.
+FillColor | Color  |   | 240,240,240 | Integer representing the RBG fill color or a string in "r,g,b" format.
 FillStyle | Numeric  |   | 1 |  0 - Solid<br>1 - Transparent<br>2 - Horizontal line<br>3 - Vertical line<br>4 - Upward diagonal<br>5 - Downward diagonal<br><br> Invalid values are ignored.
 Height | Numeric |   | 150 | Height of shape area in pixels
 Left | Numeric |   | 0 | Leftmost position of shape area
