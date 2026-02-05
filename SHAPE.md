@@ -64,9 +64,13 @@ Valid | Executed before    the control loses focus
 
 
 ### Note
+Shapes have true transparency because they use a picturebox to hold the shape.  However, the click and other events are active in the entire area of the picture box and not just the shape's area.<br>
+
+If you want to put a shape around a control, the control should be added after the shape or use the zorder method to bring the control to the front or send the picture box to the back.<br>
+
 The shape area and the shape size, by default, are the same and can cause a size inconsistency when rotation is applied.  However, the scale value can be used to change that.<br>
 
-Example: A square with a scale=100 at with rotation=0 has different length sides than one at rotation=45.  Setting the scale at 80 makes it possible to have a rotating square with the sides the same length as it rotates.
+Example: A square with a scale=100 at with rotation=0 has different length sides than one at rotation=45.  Setting the scale at 80 makes it possible to have a rotating square with the sides the same length as it rotates.<br><br>
 
 
 
