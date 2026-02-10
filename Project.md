@@ -18,7 +18,7 @@ I'm in the very early stages of planning out Version 2.0 using C++ and the QT fr
 
 I say _maybe_ on the Apple products because, as I've read so far, it would likely require additional Apple-only properties added to the controls.  I'm really against that requirement.  If I'm wrong, please, someone speak up and correct me.<br>
 
-Final note: the new lexor is on hold as I've got things working pretty well.  I'll likely wait until V2 before I worry about it.<br><br>
+Final note: the new lexer is on hold as I've got things working pretty well.  I'll likely wait until V2 before I worry about it.<br><br>
 
 
 ### January 20, 2026
