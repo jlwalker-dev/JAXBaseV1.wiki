@@ -12,7 +12,7 @@ However, I'm still in the "it's my project" mindset (sorry).  I expect to be ove
 Oh, and only if someone takes the time to teach me the finer points of creating an open-source GitHub repository and dealing with multiple developers.  You see, I've been a one-man-band for almost my entire career and never really had to learn how to play with others.<br>
 
 I would love to hear from Linux C#.net developers; for advice if nothing else (don't all rush in at once 🤣).<br>
-Post V1.0 release: I want to create a text-only system for Linux so that it works for non-GUI systems.<br>
+Post V1.0 release: I want to create a text-only branch for Linux so that it works for non-GUI systems.<br>
 
 I'm in the very early stages of planning out Version 2.0 using C++ and the QT framework.  It will be aimed at Windows, Linux, and maybe Mac for development. There will likely be a runtime-only creation tool for Android (and maybe iOS).<br>
 
