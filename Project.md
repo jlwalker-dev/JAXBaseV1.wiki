@@ -16,7 +16,7 @@ Post V1.0 release: I want to create a text-only branch for Linux so that it work
 
 I'm in the very early stages of planning out Version 2.0 using C++ and the QT framework.  It will be aimed at Windows, Linux, and maybe Mac for development. There will likely be a runtime-only creation tool for Android (and maybe iOS).<br>
 
-I say maybe on the Apple products because, as I've read so far, it would likely require additional Apple-only properties added to the controls.  I'm really against that requirement.  If I'm wrong, please, someone speak up and correct me.<br>
+I say _maybe_ on the Apple products because, as I've read so far, it would likely require additional Apple-only properties added to the controls.  I'm really against that requirement.  If I'm wrong, please, someone speak up and correct me.<br>
 
 Final note: the new lexor is on hold as I've got things working pretty well.  I'll likely wait until V2 before I worry about it.<br><br>
 
