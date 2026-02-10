@@ -33,7 +33,6 @@ FontStrikeThrough | Logical |   | .F. | .T. sets the   controls font as striket
 FontUnderline | Logical |   | .F. | .T. sets the   controls font as underline
 ForeColor | Numeric |   | 0,0,0 | Color of font
 Height | Numeric |   | 150 | Height, in pixels
-Hwnd | Numeric | R | 0 | OS Handle of the   form
 Icon | Character |   |   | File name of icon   placed in upper left corner
 KeyPreview | Logical |   | .F. | Indicates if   keystrokes are sent to the KeyPress event
 Left | Numeric |   | 0 | Leftmost position   of form in the display area
