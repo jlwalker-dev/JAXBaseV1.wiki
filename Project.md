@@ -9,7 +9,7 @@ Once Version 0.6 drops, I plan on beginning a small social media campaign to att
 If you want to be part of this project, I will absolutely consider it once V0.6 drops.<br>
 However, I'm still in the "it's my project" mindset (sorry).  I expect to be over that once I've got it converted for testing on Linux.<br>
 
-Oh, and only if someone takes the time to teach the finer points of an open-source GitHub repository with multiple developers.  You see, I've been a one-man-band for almost my entire career and never really had to learn how to play with others.<br>
+Oh, and only if someone takes the time to teach me the finer points of creating an open-source GitHub repository and dealing with multiple developers.  You see, I've been a one-man-band for almost my entire career and never really had to learn how to play with others.<br>
 
 I would love to hear from Linux C#.net developers; for advice if nothing else (don't all rush in at once 🤣).<br>
 Post V1.0 release: I want to create a text-only system for Linux so that it works for non-GUI systems.<br>
