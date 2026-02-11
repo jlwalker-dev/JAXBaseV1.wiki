@@ -1,6 +1,6 @@
 ## Current Status - February 10, 2026
 I plan on dropping Version 0.6 in the March 31 to April 15 timeframe, with caveats.
-  * It is not even close to Linux compatible - that's going to occur in V0.8
+  * It is not even close to Linux compatible - that's going to be attempted in Version 0.8
   * A lot of control properties are not yet tied in beyond the basics needed to make them work - slated for V1.0
   * V0.8 will be moving to a cross-platform UI.  At this time, Avalonia is the expected target UI.
 
