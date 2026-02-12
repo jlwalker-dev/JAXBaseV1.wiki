@@ -26,7 +26,9 @@ Name of the array variable to place parameters passed from the calling program.<
 >`RETURN`<br><br>
 
 ### Note
-If APAMETERS is used in the main program, then any parameters passed to it from outside the program, such as from a command prompt, are placed into the array by value.<br><br>
+If APAMETERS is used in the main program, then any parameters passed to it from outside the program, such as from a command prompt, are placed into the array by value.<br>
+
+ByRef variables sent (such as arrray or objects sent in a DO/WITH statment) will be converted to ByValue<br><br>
 
 ### See Also
 [[ALEN()]] Function<br>
