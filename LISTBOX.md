@@ -105,8 +105,7 @@ RightClick |
 Valid | Executed before the control loses focus
 VisibleChanged |
 
-
-### Events
+<br>
 
 ### See Also
 [[Class Reference]]<br>
