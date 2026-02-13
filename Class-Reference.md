@@ -46,6 +46,7 @@
 [[TCP]]<br>
 [[TEXTBOX]]<br>
 [[TIMER]]<br>
+[[TOOLBUTTON]]<br>
 [[TOOLSTRIP]]<br>
 [[UDP]]<br>
 [[VIDEO]]<br>
