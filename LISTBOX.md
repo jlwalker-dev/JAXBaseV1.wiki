@@ -2,59 +2,60 @@
 
 ### Properties
 
-Property | Data Type | Attributes |   | Description
--- | -- | -- | -- | --
-AError | Array | P |   | Array of _ERROR    class for errors captured by the ERROR event, if active.
-Anchor | Numeric |   | 0 | Defines how the    edges of the control are bound to the edges of the container
+Property | Data Type | Attributes | Description
+-- | -- | -- | --
+AError | Array | P | Array of _ERROR class for errors captured by the ERROR event, if active.
+Anchor | Numeric |   | Defines how the edges of the control are bound to the edges of the container
+  |   |   |  
+BackColor | Numeric |   | Integer value representing the RBG background color
+BaseClass | Character | | JAXBase class this control inherits from
   |   |   |   |  
-BackColor | Numeric |   | 240,240,240 | Integer value    representing the RBG background color
-BaseClass | Character | P | LABEL | JAXBase class    this control inherits from
-  |   |   |   |  
-BorderColor  |   |   |   |  Reserved for future use
-BorderWidth  |   |   |   |  Reserved for future use
-Class | Character | P | LABEL | Name of the    class control is based upon
-ClassID | Character | P |   | JAXBase object    ID assigned at initialization
-ClassLibrary | Character | P |   | Indicates if the    class is part of a class library
-Comment  |   |   |   |  
-ControlSource  |   |   |   |  
-  |   |   |   |  
-DisabledBackColor | Color | | | Reserved for future use
-DisabledForeColor | Color | | | Reserved for future use
-DisabledItemBackColor | Color | | | Reserved for future use
-DisabledItemForeColor | Color | | | Reserved for future use
-DisplayValue  |   |   |   |  
-Enabled | Logical |   | .T. | Indicates if the    control can respond to user events
+BorderColor  |   |   |  Reserved for future use
+BorderWidth  |   |   |  Reserved for future use
+Class | Character | P | | Name of the class control is based upon
+ClassID | Character | P | JAXBase object ID assigned at initialization
+ClassLibrary | Character | P | Indicates if the class is part of a class library
+Comment  |   |   |   
+ControlSource  |   |   | 
+  |   |   | 
+DisabledBackColor | Color | | Reserved for future use
+DisabledForeColor | Color | | Reserved for future use
+DisabledItemBackColor | Color | | Reserved for future use
+DisabledItemForeColor | Color | | Reserved for future use
+DisplayValue  |   |   |   
+Enabled | Logical |   | Indicates if the control can respond to user events
 FirstElement  |   |   |   |  
-FontBold | Logical |   | .F. | .T. sets the    control's font as bold
-FontItalic | Logical |   | .F. | .T. sets the    control's font as italics
-FontName | Character |   | Ariel | Name of font in    use
-FontSize | Numeric |   | 10 | Size of font
-FontStrikeThrough | Logical |   | .F. | .T. sets the    control's font as strikethrough
-FontUnderline | Logical |   | .F. | .T. sets the    control's font as underline
-ForeColor | Numeric |   | 0,0,0 | Integer value    representing the RBG foreground color
-Height | Numeric |   | 150 | Height, in    pixels
-Left | Numeric |   | 0 | Leftmost    position of control in the parent
-  |   |   |   |  
-  |   |   |   |  
-MultiSelect  | Logical  |   |   |  .T. means more than one item can be selected
-Name | Character | C | FORMx | Name of object
-Parent | Object | R |   | Object to which    the form is attached
-ParentClass | Character | P |   | Class of parent object
-RightToLeft | Logical |   | .F. | Displays text in right to left order
-RowSource  |   |   |   |  
-RowSourceType  |   |   |   |  
-Selected  |   |   |   |  
-SelectedItemBackColor | Color | | | Reserved for future use
-SelectedItemForeColor | Color | | | Reserved for future use
-Sorted  |   |   |   | When set to true (.T.), the list is sorted in case-sensitive alphabetic order
-TabIndex | Numeric |   | 0 | This controls    position in the tab order of controls
-TabStop | Numeric |   | .T. | Indicates if    this control can be reached via the TAB key
-Tag  |   |   |   |  
-Top | Numeric |   | 0 | Topmost position    of control in the parent
-ToolTipText  |   |   |   |  
-Value  |   |   |   |  
-Visible | Logical |   | .T. | If .F. then this    control is invisible
-Width | Numeric |   | 150 | Width of control
+FontBold | Logical |  | .T. sets the control's font as bold
+FontItalic | Logical |  | .T. sets the control's font as italics
+FontName | Character |  | Name of font in use
+FontSize | Numeric |   | Size of font
+FontStrikeThrough | Logical |   | .T. sets the control's font as strikethrough
+FontUnderline | Logical |   | .T. sets the control's font as underline
+ForeColor | Numeric |   | Integer value representing the RBG foreground color
+Height | Numeric |   | Height, in    pixels
+Left | Numeric |   | Leftmost    position of control in the parent
+  |   |   | 
+  |   |   | 
+MultiSelect  | Logical  |   | .T. means more than one item can be selected
+Name | Character | C | Name of object
+Parent | Object | R | Object to which the form is attached
+ParentClass | Character | P | Class of parent object
+RightToLeft | Logical |   | Displays text in right to left order
+RowSource  |   |   | 
+RowSourceType  |   |   | 
+Selected  |   |   | 
+SelectedItemBackColor | Color | | Reserved for future use
+SelectedItemForeColor | Color | | Reserved for future use
+Sorted  | Logical  |   | When set to true (.T.), the list is sorted in case-sensitive alphabetic order
+SortType | Numeric | | 0 - No Sort<br>1 - Ascending case-sensitive<br>2 - Descending case-sensitive<br>3 - Ascending case-insensitive<br>4 - Descending case-insensitive
+TabIndex | Numeric |   | This controls position in the tab order of controls
+TabStop | Numeric |   | Indicates if this control can be reached via the TAB key
+Tag  |   |   | 
+Top | Numeric |   | Topmost position of control in the parent
+ToolTipText  |   |   | 
+Value  |   |   | 
+Visible | Logical |   | If .F. then this control is invisible
+Width | Numeric |   | Width of control
 
 
 
