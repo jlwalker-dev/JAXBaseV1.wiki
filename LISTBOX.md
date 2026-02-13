@@ -46,7 +46,7 @@ RowSourceType  |   |   |   |  
 Selected  |   |   |   |  
 SelectedItemBackColor | Color | | | Reserved for future use
 SelectedItemForeColor | Color | | | Reserved for future use
-Sorted  |   |   |   |  
+Sorted  |   |   |   | When set to true (.T.), the list is sorted in case-sensitive alphabetic order
 TabIndex | Numeric |   | 0 | This controls    position in the tab order of controls
 TabStop | Numeric |   | .T. | Indicates if    this control can be reached via the TAB key
 Tag  |   |   |   |  
