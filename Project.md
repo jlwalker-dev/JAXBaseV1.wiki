@@ -1,24 +1,7 @@
-## Current Status - February 10, 2026
-I plan on dropping Version 0.6 in the March 31 to April 15 timeframe, with caveats.
-  * It is not even close to Linux compatible - that's going to be attempted in Version 0.8
-  * A lot of control properties are not yet tied in beyond the basics needed to make them work - slated for V1.0
-  * V0.8 will be moving to a cross-platform UI.  At this time, Avalonia is the expected target UI.
+## Current Status - February 11, 2026
+I had planned on dropping Version 0.6 in the March 31 to April 15 timeframe, but I've decided that it's best to drop an attempt at a cross-platform project rather than dropping a WinForm project and update later.  I've decided on Avalonia and will be converting all visual classes and components before dropping the code to GitHub.  I'll leave another update here once I've got a new timeline figured out.<br>
 
-Once Version 0.6 drops, I plan on beginning a small social media campaign to attract interest.<br>
-
-If you want to be part of this project, I will absolutely consider it once V0.6 drops.<br>
-However, I'm still in the "it's my project" mindset (sorry).  I expect to be over that once I've got it converted for testing on Linux.<br>
-
-Oh, and only if someone takes the time to teach me the finer points of creating an open-source GitHub repository and dealing with multiple developers.  You see, I've been a one-man-band for almost my entire career and never really had to learn how to play with others.<br>
-
-I would love to hear from Linux C#.net developers; for advice if nothing else (don't all rush in at once 🤣).<br>
-Post V1.0 release: I want to create a text-only branch for Linux so that it works for non-GUI systems.<br>
-
-I'm in the very early stages of planning out Version 2.0 using C++ and the QT framework.  It will be aimed at Windows, Linux, and maybe Mac for development. There will likely be a runtime-only creation tool for Android (and maybe iOS).<br>
-
-I say _maybe_ on the Apple products because, as I've read so far, it would likely require additional Apple-only properties added to the controls.  I'm really against that requirement.  If I'm wrong, please, someone speak up and correct me.<br>
-
-Final note: the new lexer is on hold as I've got things working pretty well.  I'll likely wait until V2 before I worry about it.<br><br>
+One note: the new lexer is on hold, as I've got things working pretty well with the old one.  I'll likely wait until V2 before I worry about it.<br><br>
 
 
 ### January 20, 2026
