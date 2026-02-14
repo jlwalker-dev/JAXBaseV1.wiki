@@ -1,4 +1,12 @@
-## Current Status - February 11, 2026
+## Current Status - February 14, 2026
+Purchased Grok Pro subscription and now need to learn how to talk to Grok about converting code.  I'm getting an idea, but Grok has been having memory lapses, and I'm not sure if I'm giving incomplete instructions or that Super Grok isn't so super.  Also, while Grok seems to have far fewer hallucinations than a few other AIs, when it hits, it's usually in a bad place that takes some time to untangle.  I'm hoping Grok won't force me to try out Claude.<br>
+
+The first task we undertook was replacing the command window.  I went with the dark them but will eventually want to give people the choice on themes.  I'd like to include that in 1.0 but if not, then 2.0 will.  The command window project took about 3 hours longer than it should, partly because I had no clue about the Avalonia framework and was constantly asking the wrong questions.  Once I stopped and had Grok explain a little bit of what is and isn't, I was able to complete it fairly quickly.<br>
+
+My next task is to talk to Grok about the objections of the flat layout of my project.  I expect there's a lot I don't understand about modern C# development, and really haven't wanted to assume anything.  Once that's straightened out, I'll likely move forward with Form, TextBox, and Label class conversion.<br><br>
+
+
+### February 11, 2026
 I had planned on dropping Version 0.6 in the March 31 to April 15 timeframe, but I've decided that it's best to drop an attempt at a cross-platform project rather than dropping a WinForm project and update later.  I've decided on Avalonia and will be converting all visual classes and components before dropping the code to GitHub.  I'll leave another update here once I've got a new timeline figured out.<br>
 
 One note: the new lexer is on hold, as I've got things working pretty well with the old one.  I'll likely wait until V2 before I worry about it.<br><br>
