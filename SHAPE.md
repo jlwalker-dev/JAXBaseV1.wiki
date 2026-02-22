@@ -85,17 +85,17 @@ The _polypoints_ property is a string that comes in two forms:
 
 
 **Markup Language Basics**  References: [here](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/graphics-multimedia/path-markup-syntax) and [here](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/d#path_commands)<br>
-F – FillRule (must be first): F0 = EvenOdd, F1 = NonZero<br>
-M / m – MoveTo (starts a new figure)<br>
-L / l – LineTo (straight line)<br>
-H / h – HorizontalLineTo (horizontal only)<br>
-V / v – VerticalLineTo (vertical only)<br>
-C / c – CubicBezierCurve (two control points + end point)<br>
-S / s – SmoothCubicBezierCurve (smooth, reflects previous control point)<br>
-Q / q – QuadraticBezierCurve (one control point + end point)<br>
-T / t – SmoothQuadraticBezierCurve (smooth quadratic)<br>
-A / a – Arc (elliptical arc: size, rotation, large-arc flag, sweep flag, end point)<br>
-Z / z – ClosePath (closes current figure)<br><br>
+**F** – FillRule (must be first): F0 = EvenOdd, F1 = NonZero<br>
+**M / m** – MoveTo (starts a new figure)<br>
+**L / l** – LineTo (straight line)<br>
+**H / h** – HorizontalLineTo (horizontal only)<br>
+**V / v** – VerticalLineTo (vertical only)<br>
+**C / c** – CubicBezierCurve (two control points + end point)<br>
+**S / s** – SmoothCubicBezierCurve (smooth, reflects previous control point)<br>
+**Q / q** – QuadraticBezierCurve (one control point + end point)<br>
+**T / t** – SmoothQuadraticBezierCurve (smooth quadratic)<br>
+**A / a** – Arc (elliptical arc: size, rotation, large-arc flag, sweep flag, end point)<br>
+**Z / z** – ClosePath (closes current figure)<br><br>
 
 Shapes have true transparency because they use a picturebox to hold the shape.  However, the click and other events are active in the entire area of the picture box and not just the shape's area.<br>
 
