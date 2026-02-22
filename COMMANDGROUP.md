@@ -10,7 +10,9 @@ Anchor | Numeric |   | 0 | Defines how the edges of the control are bound to th
 Autosize | Logical |   | .T. | Specifies if the control will automatically trigger the resize event to fit around the position of the buttons.<br>Useful when adjusting _spacing_ or _buttonlayout_.<br>Manual button adjustments will not trigger the resize event.
 BackColor | Numeric<br>or String |   | 240,240,240 | Integer value representing the RBG background color.  String must be in r,g,b format.
 BaseClass | Character | P | CommandGroup | JAXBase class this control inherits from
+ButtonCaptions | Character | | Allows you to quickly set up the number of buttons and what captions they should have with a delimited string
 Buttonlayout | Numeric | | 1 | 0=Vertical<br>1=Horizontal<br>2=Freeform
+ButtonNames | Character | | Allows you to quickly set up the names of the buttons with a delimited string
 Captions | Character |   | | Semi-colon delimited list of captions for each button in the group
 Class | Character | P | commandgroup | Name of the class control is based upon
 ClassID | Character | P |   | JAXBase object ID assigned at initialization
@@ -79,9 +81,19 @@ Valid | Executed when a button is pressed
 	frmText.SHOW()
 
 ### Notes
-AddControl allows you to add a button to a control as a parameter.  If no parameter is passed, a blank button is created.
+AddControl allows you to add a button to a control as a parameter.  If no parameter is passed, a blank button is created.<br>
 
-Captions provides a way to quickly add buttons to the control by specifying a semicolon delimited list.  The width of the buttons will be determined by the captions, and the width of the widest button will be used to set the other buttons to that same width.  Each time you update the _Captions_ property, all existing buttons are removed, and new buttons are created.
+_ButtonCaptions_ provides a way to quickly add buttons by specifying a comma or semicolon delimited list.
+* The width of the buttons will be determined by the captions if the button's AutoSize is set to true(.T.)
+* Captions that are empty will not change the associated button
+* Captions equal to an asterisk "*" will make the button invisible and disable it, otherwise the button will be made visible and enabled.
+* The width of the widest button will be used to set the other buttons to that same width.
+* _ButtonCaptions_ is destructive.  If you specify fewer captions than existing buttons, the excess buttons are removed.
+
+_ButtonNames_ provides a way to quickly name buttons by specifying a comma or semicolon delimited list.
+* A blank name entry will not rename an associated button
+* _ButtonNames_ is not destructive, as it only renames the buttons.
+
 
 ### See Also
 [[CommandButton]]<br>
