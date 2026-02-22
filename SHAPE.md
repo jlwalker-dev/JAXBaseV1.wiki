@@ -26,6 +26,7 @@ Left | Numeric |   | 0 | Leftmost position of drawing area
 Name | Character |   | FORMx | Name of control
 Parent | Object |   |   | Object to which the control is attached
 ParentClass | Character |   |   | Class of parent object
+PolyPoints | Character | | | String containing the name of a 2D array or a Markup Path
 RightToLeft | Logical |   | .F. | 
 Rotation | Numeric |   | 0 |  Sets the rotation for the shape in degrees (0.000 to 360.000)<br><br> Invalid values are ignored.
 Scale | Numeric | | 0 | Sets the size of the shape to a percentage of height/width.<br>Valid values are 0.000 to 100.000<br><br> Invalid values are ignored.
@@ -66,7 +67,35 @@ Valid | Executed before    the control loses focus
 <br>
 
 ### Note
-A line is a shape with 2 points.<br>
+The _polypoints_ property is a string that comes in two forms:
+1. The name of a two-dimensional array that holds points
+	
+	* Create and array for a vertical line 100 pixels long
+	* Any extra columns in the array are ignored
+	* Values in columns 1 and 2 must be numeric data
+	Dimension aLine(2,2)
+	aLine=0
+	aLine[2,2]=100
+	myShape.PolyPoints="aline"
+
+2. A markup path as described at 
+
+	* Create a markup string for a vertical 100 pixel line
+	myShape.PolyPoints="M 0 0 L 0 100"
+
+
+**Markup Language Basics**  References: [here](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/graphics-multimedia/path-markup-syntax) and [here](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/d#path_commands)<br>
+F – FillRule (must be first): F0 = EvenOdd, F1 = NonZero<br>
+M / m – MoveTo (starts a new figure)<br>
+L / l – LineTo (straight line)<br>
+H / h – HorizontalLineTo (horizontal only)<br>
+V / v – VerticalLineTo (vertical only)<br>
+C / c – CubicBezierCurve (two control points + end point)<br>
+S / s – SmoothCubicBezierCurve (smooth, reflects previous control point)<br>
+Q / q – QuadraticBezierCurve (one control point + end point)<br>
+T / t – SmoothQuadraticBezierCurve (smooth quadratic)<br>
+A / a – Arc (elliptical arc: size, rotation, large-arc flag, sweep flag, end point)<br>
+Z / z – ClosePath (closes current figure)<br><br>
 
 Shapes have true transparency because they use a picturebox to hold the shape.  However, the click and other events are active in the entire area of the picture box and not just the shape's area.<br>
 
