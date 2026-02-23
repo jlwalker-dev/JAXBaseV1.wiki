@@ -75,7 +75,7 @@ Valid | Executed when a button is selected and calls the Click event. If a false
 		.ButtonNames="btnPrev;btnNext;btnAdd;btnEdit"   && Create 4 buttons
 		.Top=160
 		.Left=25
-		.SetAll("buttons","bordercolor",RGB(0,0,0))  && Set all button borders to black
+		.SetAll("buttons","bordercolor",RGB(0,0,255))  && Set all button borders to bright blue
 	endwith
 	
 	frmTest=CREATEOBJECT("form")
