@@ -11,12 +11,13 @@ Autosize | Logical |   | Specifies if the control will automatically trigger th
 BackColor | Numeric<br>or String |   | Integer value representing the RBG background color.  If a string, must be in r,g,b format.
 BaseClass | Character | P |  JAXBase class this control inherits from
 ButtonCaptions | Character | | Sets up captions for buttons using a delimited string
+ButtonCount | Numeric ||  Number of buttons in the group (minimum allowed is 2).<br>You must enter a valid value into _buttoncount_ or _buttonnames_ when setting up the command group.
 Buttonlayout | Numeric | |  0=Vertical<br>1=Horizontal (default)<br>2=Freeform
 ButtonNames | Character | | Allows you to quickly set up the number of buttons and give them names using a delimited string
 Class | Character | P |  Name of the class control is based upon
 ClassID | Character | P | JAXBase object ID assigned at initialization
 ClassLibrary | Character | P | Indicates if the class is part of a class library
-ControlCount | Numeric | |  Number of buttons in group
+ControlCount | Numeric | |  Number of objects in the group.
 Enabled | Logical |   | Indicates if the control can respond to user events
 Height | Numeric |   | Height, in pixels
 Left | Numeric |   | Leftmost position of control in the parent
@@ -95,6 +96,7 @@ _ButtonNames_ provides a way to quickly name buttons by specifying a comma or se
 * A blank name entry will not rename the associated button
 * _ButtonNames_ is destructive.  If you specify fewer names that buttons already there, it will remove the excess.
 
+Unlike most controls, the Valid event fires when a button is selected, then the Click event fires.  This design is because the buttons are providing a value to the command group.  If you wish to prevent this, you can overwrite the button's click method.
 
 ### See Also
 [[CommandButton]]<br>
