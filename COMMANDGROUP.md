@@ -16,7 +16,7 @@ ButtonNames | Character | | Allows you to quickly set up the number of buttons a
 Class | Character | P |  Name of the class control is based upon
 ClassID | Character | P | JAXBase object ID assigned at initialization
 ClassLibrary | Character | P | Indicates if the class is part of a class library
-ControlCount | Numeric | | | Number of buttons in group
+ControlCount | Numeric | |  Number of buttons in group
 Enabled | Logical |   | Indicates if the control can respond to user events
 Height | Numeric |   | Height, in pixels
 Left | Numeric |   | Leftmost position of control in the parent
