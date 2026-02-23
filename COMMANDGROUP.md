@@ -3,33 +3,33 @@ A command button group creates a block of related command buttons.
 
 ### Properties
 
-Property | Data Type | Attributes | Default  | Description
--- | -- | -- | -- | --
-AError | Array | P |   | Array of _ERROR class for errors captured by the ERROR event, if active.
-Anchor | Numeric |   | 0 | Defines how the edges of the control are bound to the edges of the container
-Autosize | Logical |   | .T. | Specifies if the control will automatically trigger the resize event to fit around the position of the buttons.<br>Useful when adjusting _spacing_ or _buttonlayout_.<br>Manual button adjustments will not trigger the resize event.
-BackColor | Numeric<br>or String |   | 240,240,240 | Integer value representing the RBG background color.  String must be in r,g,b format.
-BaseClass | Character | P | CommandGroup | JAXBase class this control inherits from
-ButtonCaptions | Character | | | Sets up captions for buttons using a delimited string
-Buttonlayout | Numeric | | 1 | 0=Vertical<br>1=Horizontal<br>2=Freeform
+Property | Data Type | Attributes | Description
+-- | -- | -- | -- 
+AError | Array | P | Array of _ERROR class for errors captured by the ERROR event, if active.
+Anchor | Numeric |   | Defines how the edges of the control are bound to the edges of the container
+Autosize | Logical |   | Specifies if the control will automatically trigger the resize event to fit around the position of the buttons.<br>Useful when adjusting _spacing_ or _buttonlayout_.<br>Manual button adjustments will not trigger the resize event.
+BackColor | Numeric<br>or String |   | Integer value representing the RBG background color.  If a string, must be in r,g,b format.
+BaseClass | Character | P |  JAXBase class this control inherits from
+ButtonCaptions | Character | | Sets up captions for buttons using a delimited string
+Buttonlayout | Numeric | |  0=Vertical<br>1=Horizontal<br>2=Freeform
 ButtonNames | Character | | Allows you to quickly set up the number of buttons and give them names using a delimited string
-Class | Character | P | commandgroup | Name of the class control is based upon
-ClassID | Character | P |   | JAXBase object ID assigned at initialization
-ClassLibrary | Character | P |   | Indicates if the class is part of a class library
-ControlCount | Numeric | | | 2 | Number of buttons in group
-Enabled | Logical |   | .T. | Indicates if the control can respond to user events
-Height | Numeric |   | 40 | Height, in pixels
-Left | Numeric |   | 0 | Leftmost    position of control in the parent
-Name | Character | C | CmdGroup | Name of object
-Parent | Object | R |   | Object to which    the form is attached
-ParentClass | Character | P |   | Class of parent    object
-RightToLeft | Logical |   | .F. | Displays text in    right to left order
-Spacing | Numeric | | 6 | Number of pixels used to pad the buttons in the group. Alteringg this value affects the positioning of all buttons.
-TabIndex | Numeric |   | 0 | This controls    position in the tab order of controls
-TabStop | Numeric |   | .T. | Indicates if    this control can be reached via the TAB key
-Top | Numeric |   | 0 | Topmost position    of control in the parent
-Visible | Logical |   | .T. | If .F. then this    control is invisible
-Width | Numeric |   | 174 | Width of control
+Class | Character | P |  Name of the class control is based upon
+ClassID | Character | P | JAXBase object ID assigned at initialization
+ClassLibrary | Character | P | Indicates if the class is part of a class library
+ControlCount | Numeric | | | Number of buttons in group
+Enabled | Logical |   | Indicates if the control can respond to user events
+Height | Numeric |   | Height, in pixels
+Left | Numeric |   | Leftmost position of control in the parent
+Name | Character | C | Name of object
+Parent | Object | R | Object to which the form is attached
+ParentClass | Character | P | Class of parent    object
+RightToLeft | Logical |   | Displays text in right to left order if true (.T.)
+Spacing | Numeric | | Number of pixels used to pad the buttons in the group. Altering this value affects the positioning and size of all buttons.
+TabIndex | Numeric |   | This controls position in the tab order of controls
+TabStop | Numeric |   | Indicates if this control can be reached via the TAB key
+Top | Numeric |   | Topmost position of control in the parent
+Visible | Logical |   | If .F. then this control is invisible
+Width | Numeric |   | Width of control
 
 <br><br>
 
