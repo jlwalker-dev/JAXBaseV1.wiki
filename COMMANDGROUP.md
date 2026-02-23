@@ -60,7 +60,7 @@ Init | Executed when an control is created
 LostFocus | Executed when a control loses focus
 MouseEnter | Executed when the user moves the mouse into the control
 MouseLeave | Executed when the user moves the mouse out of the control
-Resize | Resize actions depend on the _buttonlayout_ property<br>0 - Align all buttons vertically, adjusting their size and position within the border of the command group<br>1 - Align all buttons horizontally, adjusting their size and position within the border of the command group.<br>2 - Adjust the border of the command group to fit around the buttons.
+Resize | Resize actions depend on the _buttonlayout_ property<br>0 - Align all buttons vertically, adjusting their size and position within the command group<br>1 - Align all buttons horizontally, adjusting their size and position within the command group.<br>2 - Adjust the size of the command group to fit around the buttons.
 Valid | Executed when a button is pressed
 
 ### Example
