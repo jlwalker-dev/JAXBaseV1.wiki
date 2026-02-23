@@ -25,7 +25,7 @@ Parent | Object | R | Object to which the form is attached
 ParentClass | Character | P | Class of parent    object
 RightToLeft | Logical |   | Displays text in right to left order if true (.T.)
 Spacing | Numeric | | Number of pixels used to pad the buttons in the group. Altering this value affects the positioning and size of all buttons.
-TabIndex | Numeric |   | This controls position in the tab order of controls
+TabIndex | Numeric |   | This controls the tab order of controls
 TabStop | Numeric |   | Indicates if this control can be reached via the TAB key
 Top | Numeric |   | Topmost position of control in the parent
 Visible | Logical |   | If .F. then this control is invisible
