@@ -95,7 +95,7 @@ _ButtonCaptions_ provides a way to quickly add captions to the buttons by specif
 _ButtonNames_ provides a way to quickly name buttons by specifying a comma or semicolon delimited list.
 * By default, a button in a command group is named CommandX where x is the order it was created.
 * A blank name entry will not rename the associated button
-* _ButtonNames_ is destructive.  If you specify fewer names that buttons already there, it will remove the excess.
+* _ButtonNames_ is destructive.  If you specify fewer names that buttons already there, it will remove the extra.
 
 Unlike most controls, the Valid event fires when a button is selected, then the Click event fires.  This design is because the buttons are providing a value to the command group.  If you wish to prevent this, you can overwrite the button's click method.
 
