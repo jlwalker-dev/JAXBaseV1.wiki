@@ -11,7 +11,7 @@ Autosize | Logical |   | Specifies if the control will automatically trigger th
 BackColor | Numeric<br>or String |   | Integer value representing the RBG background color.  If a string, must be in r,g,b format.
 BaseClass | Character | P |  JAXBase class this control inherits from
 ButtonCaptions | Character | | Sets up captions for buttons using a delimited string
-Buttonlayout | Numeric | |  0=Vertical<br>1=Horizontal<br>2=Freeform
+Buttonlayout | Numeric | |  0=Vertical<br>1=Horizontal (default)<br>2=Freeform
 ButtonNames | Character | | Allows you to quickly set up the number of buttons and give them names using a delimited string
 Class | Character | P |  Name of the class control is based upon
 ClassID | Character | P | JAXBase object ID assigned at initialization
@@ -69,9 +69,9 @@ Valid | Executed when a button is pressed
 	cGrp1=CREATEOBJECT("commandgroup")
 	with cGrp1
 	    .AutoSize=.T.
-	    .StackOrder=1 				&& Horizontal group
-	    .Captions="btnPrev;btnNext;btnAdd;btnEdit"	&& Create 4 buttons
-	    .Captions="Prev;Next;Add;Edit"		&& Put captions in the 4 buttons
+	    .StackOrder=1    && Horizontal group
+	    .ButtonCaptions="Prev;Next;Add;Edit"   && Set captions
+	    .ButtonNames="btnPrev;btnNext;btnAdd;btnEdit"   && Create 4 buttons
 	    .Top=160
 	    .Left=25
 	endwith
