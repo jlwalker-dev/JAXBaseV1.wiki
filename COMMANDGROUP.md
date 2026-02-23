@@ -21,7 +21,7 @@ ControlCount | Numeric | Y |  Number of objects in the group.
 Enabled | Logical |   | Indicates if the control can respond to user events
 Height | Numeric |   | Height, in pixels
 Left | Numeric |   | Leftmost position of control in the parent
-Name | Character | C | Name of object
+Name | Character |  | Name of object
 Parent | Object | Y | Object to which the control is attached
 ParentClass | Character | Y | Class of parent object
 RightToLeft | Logical |   | Displays text in right to left order if true (.T.)
