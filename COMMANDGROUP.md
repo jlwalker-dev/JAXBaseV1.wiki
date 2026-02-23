@@ -52,16 +52,16 @@ SetAll | Set a property to a value for all objects of specified class or base cl
 
 Event | Description
 -- | --
-Click | Executed when the user clicks on the control
+Click | Executed when the user clicks a button in the command group
 Destroy | Executed before a control is released from memory
 Error | Executed if an unhandled error occurs
 GotFocus | Executed when a control receives focus
-Init | Executed when an control is created
+Init | Executed when a control is created
 LostFocus | Executed when a control loses focus
 MouseEnter | Executed when the user moves the mouse into the control
 MouseLeave | Executed when the user moves the mouse out of the control
 Resize | Resize actions depend on the _buttonlayout_ property<br>0 - Align all buttons vertically, adjusting their size and position within the command group<br>1 - Align all buttons horizontally, adjusting their size and position within the command group.<br>2 - Adjust the size of the command group to fit around the buttons.
-Valid | Executed when a button is pressed
+Valid | Executed when a button is selected and calls the Click event. If a false (.F.) value is returned, the Click event will not fire.
 
 ### Example
 
