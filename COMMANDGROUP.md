@@ -10,10 +10,9 @@ Anchor | Numeric |   | 0 | Defines how the edges of the control are bound to th
 Autosize | Logical |   | .T. | Specifies if the control will automatically trigger the resize event to fit around the position of the buttons.<br>Useful when adjusting _spacing_ or _buttonlayout_.<br>Manual button adjustments will not trigger the resize event.
 BackColor | Numeric<br>or String |   | 240,240,240 | Integer value representing the RBG background color.  String must be in r,g,b format.
 BaseClass | Character | P | CommandGroup | JAXBase class this control inherits from
-ButtonCaptions | Character | | Allows you to quickly set up the number of buttons and what captions they should have with a delimited string
+ButtonCaptions | Character | | | Sets up captions for buttons using a delimited string
 Buttonlayout | Numeric | | 1 | 0=Vertical<br>1=Horizontal<br>2=Freeform
-ButtonNames | Character | | Allows you to quickly set up the names of the buttons with a delimited string
-Captions | Character |   | | Semi-colon delimited list of captions for each button in the group
+ButtonNames | Character | | Allows you to quickly set up the number of buttons and give them names using a delimited string
 Class | Character | P | commandgroup | Name of the class control is based upon
 ClassID | Character | P |   | JAXBase object ID assigned at initialization
 ClassLibrary | Character | P |   | Indicates if the class is part of a class library
@@ -68,11 +67,14 @@ Valid | Executed when a button is pressed
 
 	* Demonstrate CommandGroup class
 	cGrp1=CREATEOBJECT("commandgroup")
-	cGrp1.AutoSize=.T.
-	cGrp1.StackOrder=1 			&& Horizontal group
-	cGrp1.Captions="Prev;Next;Add;Edit"	&& Create 4 buttons
-	cGrp1.Top=160
-	cGrp1.Left=25
+	with cGrp1
+	    .AutoSize=.T.
+	    .StackOrder=1 				&& Horizontal group
+	    .Captions="btnPrev;btnNext;btnAdd;btnEdit"	&& Create 4 buttons
+	    .Captions="Prev;Next;Add;Edit"		&& Put captions in the 4 buttons
+	    .Top=160
+	    .Left=25
+	endwith
 	
 	frmTest=CREATEOBJECT("form")
 	frmText.Height=200
@@ -83,16 +85,15 @@ Valid | Executed when a button is pressed
 ### Notes
 AddControl allows you to add a button to a control as a parameter.  If no parameter is passed, a blank button is created.<br>
 
-_ButtonCaptions_ provides a way to quickly add buttons by specifying a comma or semicolon delimited list.
-* The width of the buttons will be determined by the captions if the button's AutoSize is set to true(.T.)
+_ButtonCaptions_ provides a way to quickly add captions to the buttons by specifying a comma or semicolon delimited list.
 * Captions that are empty will not change the associated button
 * Captions equal to an asterisk "*" will make the button invisible and disable it, otherwise the button will be made visible and enabled.
-* The width of the widest button will be used to set the other buttons to that same width.
-* _ButtonCaptions_ is destructive.  If you specify fewer captions than existing buttons, the excess buttons are removed.
+* _ButtonCaptions_ is not destructive, meaning you can specify new button captions at any time.
 
 _ButtonNames_ provides a way to quickly name buttons by specifying a comma or semicolon delimited list.
-* A blank name entry will not rename an associated button
-* _ButtonNames_ is not destructive, as it only renames the buttons.
+* By default, a button in a command group is named CommandX where x is the order it was created.
+* A blank name entry will not rename the associated button
+* _ButtonNames_ is destructive.  If you specify fewer names that buttons already there, it will remove the excess.
 
 
 ### See Also
