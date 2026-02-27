@@ -1,4 +1,4 @@
-# # Under consideration
+# Under consideration
 Further investigation must be done in order to decide if the AI class will be sufficient or if it would be better to have separate classes, such as AI_Grok, AI_OpenAI, AI_Gemini, etc.<br><br>
 
 ### Remarks
