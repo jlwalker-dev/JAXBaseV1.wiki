@@ -3,7 +3,7 @@
 **_Conversion Status_**<br>
 The conversion is going better than I expected.  I have converted most of the visual classes, that were already working in WinForms, to Avalonia and am now working on Menus, Toolbars, and Grid.  The grid class will be very light on functionality in V0.6 as there is a lot of things I have to learn about databinding and UI manipulation.  For V0.6, the grid will be able to accept an array as RecordSourceType 5 and be read only.<br>
 
-Barcode, Video, Sound, Container, and PageFrame classes will not make make their first appearances in V0.7, while the non-visual classes will have to wait for V0.8, or later.<br>
+Barcode, Video, Sound, Container, and PageFrame classes will make make their first appearances in V0.7, while the non-visual classes will have to wait for V0.8, or later.<br>
 
 **_New AI Commands_**<br>
 I've decided I'm going to read up on AI APIs and create basic documentation for new JAXBase commands to allow JAXBase to be used to write agents.  These commands will begin to appear in V0.8 and be fully fleshed out for the Version 1.0 release.<br>
