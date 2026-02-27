@@ -4,18 +4,20 @@ Used to create a connection and interact with an AI, such as GROK, OPENAI, Gemin
 
 ### Properties
 
-Property | Data Type | Attributes |   | Description
--- | -- | -- | -- | --
-AError | Array | P |   | Array of _ERROR class for errors captured by the ERROR event, if active.
-Class | Character | P | LABEL | Name of the class control is based upon
-ClassID | Character | P |   | JAXBase object ID assigned at initialization
-ClassLibrary | Character | P |   | Indicates if the class is part of a class library
-Enabled | Logical |   | .T. | Indicates if the control can respond to user events
-Left | Numeric |   | 0 | Leftmost position of control in the parent
-Name | Character | C | FORMx | Name of object
-Parent | Object | R |   | Object to which the form is attached
-ParentClass | Character | P |   | Class of parent object
-Top | Numeric |   | 0 | Topmost position of control in the parent
+Property | Data Type | Read Only  | Description
+-- | -- | -- | -- 
+AError | Array | Y  | Array of _ERROR class for errors captured by the ERROR event, if active.
+AI | Character | |
+Class | Character | Y | Name of the class control is based upon
+ClassID | Character | Y | JAXBase object ID assigned at initialization
+ClassLibrary | Character | Y | Indicates if the class is part of a class library
+ConnectionString | Charcter |  |
+Enabled | Logical |  | Indicates if the control can respond to user events
+Left | Numeric |   | Leftmost position of control in the parent
+Name | Character | FORMx | Name of object
+Parent | Object |  Y  | Object to which the form is attached
+ParentClass | Character | Y | Class of parent object
+Top | Numeric |   | Topmost position of control in the parent
 
 
 ### Methods
