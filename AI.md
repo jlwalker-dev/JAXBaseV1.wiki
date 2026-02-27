@@ -49,6 +49,9 @@ Init | Executed when a control is created
 
 ### Notes
 
+The AI class is a non-visual class.  While it can be positioned onto a control in the form editor using the Left/Right properties, it will not be seen when the form is rendered.<br>
+
+The AI class does not support adding child objects directly to the control.  You can assign an object to user defined properties that are of type _object_ or not assigned a type.
 
 
 <br>
