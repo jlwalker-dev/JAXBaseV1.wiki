@@ -1,5 +1,8 @@
+# # Under consideration
+Further investigation must be done in order to decide if the AI class will be sufficient or if it would be better to have separate classes, such as AI_Grok, AI_OpenAI, AI_Gemini, etc.<br><br>
+
 ### Remarks
-Used to create a connection and interact with an AI, such as GROK, OPENAI, Gemini, or any other supported AI.<br>
+Used to create a connection and interact with an AI, such as GROK, OPENAI, Gemini, or any other supported AI.<br><br>
 
 
 ### Properties
@@ -19,6 +22,7 @@ Parent | Object |  Y  | Object to which the form is attached
 ParentClass | Character | Y | Class of parent object
 Top | Numeric |   | Topmost position of control in the parent
 
+<br>
 
 ### Methods
 
@@ -30,6 +34,7 @@ Connect | Connects to the requested API
 Disconnect | Closes the active connection, if there it exists
 Request |
 
+<br>
 
 ### Events
 
@@ -40,10 +45,13 @@ Error | Executed if an unhandled error occurs
 Response | Executed when a control receives a response from the API
 Init | Executed when a control is created
 
+<br>
 
 ### Notes
 
 
+
+<br>
 
 ### See Also
 [[Class Reference]]<br>
