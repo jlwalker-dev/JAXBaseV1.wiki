@@ -1,5 +1,5 @@
 # Under consideration
-Further investigation must be done in order to decide if the AI class will be sufficient or if it would be better to have separate classes, such as AI_Grok, AI_OpenAI, AI_Gemini, etc.<br><br>
+Further investigation must be done in order to decide if the AI class will be sufficient or if it would be better to have separate classes, such as AI_Grok, AI_OpenAI, AI_Gemini, etc.  The desired scenario is to make an AI class that is then subclassed to create a vendor specific version.<br><br>
 
 ### Remarks
 Used to create a connection and interact with an AI, such as GROK, OPENAI, Gemini, or any other supported AI.<br><br>
