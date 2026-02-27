@@ -1,4 +1,22 @@
-## Current Status - February 20, 2026
+## Current Status - February 27, 2026
+
+**_Conversion Status_**<br>
+The conversion is going better than I expected.  I have converted most of the visual classes, that were already working in WinForms, to Avalonia and am now working on Menus, Toolbars, and Grid.  The grid class will be very light on functionality in V0.6 as there is a lot of things I have to learn about databinding and UI manipulation.  For V0.6, the grid will be able to accept an array as RecordSourceType 5 and be read only.<br>
+
+Barcode, Video, Sound, Container, and PageFrame classes will not make make their first appearances in V0.7, while the non-visual classes will have to wait for V0.8, or later.<br>
+
+**_New AI Commands_**<br>
+I've decided I'm going to read up on AI APIs and create basic documentation for new JAXBase commands to allow JAXBase to be used to write agents.  These commands will begin to appear in V0.8 and be fully fleshed out for the Version 1.0 release.<br>
+
+There will be some added safety features which will tell the API things like if a file can be created, updated, etc.  The API will allow the AI to read the local folder and its contents by default, and you will have to explicitly define access for anything else.  The will be a command **SET AIAPI** will need to to be set **_ON_** in order to let the API commands work.  That command will also place the limits on the AI's ability to access/alter data by affecting data related commands such as DIR, CREATE, USE, REPLACE, DELETE, ZAP, EXPORT, etc.<br>
+
+JAXBase agent capabilities will be to create a connection and provide a gateways for the AI.  A very basic agent example will be included in Version 1.0, but the extra commands will be along the line of communicating with the AI and doomg the JSON conversions between the AI and your code.   You will have to provide the code to manipulate data and files for the AI requests.<br>
+
+**_Text Version_**<br>
+I've dug up the information on how to convert Avalonia output to a Text User Interface (TUI) using Consolonia framework, which uses the exact same commands as Avalonia.  That means I'll likely have to learn some more about projects, creating libraries, and other such things.  The Text UI will be primarily targeting Linux Servers.<br>  In the GUI version, you will have he ability to open up a console window which can be used to view the Avalonia form in the TUI.<br><br>
+
+
+### February 20, 2026
 I'm on day 5 of converting WinForms to Avalonia and while progress from the outside would appear meager, I'm excited.  I've got the Form class squared away for SHOWWINDOW=2 so that a proper window is created.  I also have label and textbox classes converted to the point of looking like they work.<br>
 
 However, I decided to ask Super Grok about making a window in a window and ended up with creating a desktop IDE with command box (There's Grok story there). Today, the basic IDE is ready to tie into the system and seems to act like a VFP user would expect.  And on top of all that, the windows can now accept freeform text output from the ? and ?? commands.  Technically, that means the @ commands could go back into the language, but they are so last century!<br>
