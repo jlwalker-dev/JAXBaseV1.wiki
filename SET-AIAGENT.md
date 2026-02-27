@@ -14,6 +14,4 @@ Allows the JAXBase AI commands to work.<br><br>
 Any attempt to use an AI class, command, or component while AIAGENT is OFF will raise an error.<br><br>
 
 ### See Also
-[[DATE()]] Function<br>
-[[DATETIME()]] Function<br>
-[[YEAR()]] Function<br>
+[[AI]]<br>
