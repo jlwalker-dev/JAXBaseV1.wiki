@@ -17,7 +17,7 @@ ClassLibrary | Character | Y | Indicates if the class is part of a class library
 ConnectionString | Charcter |  |
 Enabled | Logical |  | Indicates if the control can respond to user events
 Left | Numeric |   | Leftmost position of control in the parent
-Name | Character | FORMx | Name of object
+Name | Character |  | Name of object
 Parent | Object |  Y  | Object to which the form is attached
 ParentClass | Character | Y | Class of parent object
 Top | Numeric |   | Topmost position of control in the parent
