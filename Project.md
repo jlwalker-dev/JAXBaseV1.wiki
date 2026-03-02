@@ -17,7 +17,7 @@ Barcode, Video, Sound, Container, and PageFrame classes will make make their fir
 **_New AI Commands_**<br>
 I've decided I'm going to read up on AI APIs and create basic documentation for a new JAXBase class to be used to write agents.  This class will begin to appear in V0.8 and be fully fleshed out for the Version 1.0 release.<br>
 
-There will be some added safety features which will place limits on any AI command.  By default, the AI can read the local folder and its contents, and you will have to explicitly define access for anything beyond that.  The command **SET AIAPI** will need to to be set **_ON_** in order for API commands to work.  That command is the flag to place the limits on commands that access/alter data by affecting the data related commands (Such as DIR, CREATE, USE, REPLACE, DELETE, ZAP, EXPORT, etc.)<br>
+There will be some added safety features which will place limits on any AI command.  By default, the AI can read the local folder and its contents, and you will have to explicitly define access for anything beyond that.  The command **SET AIAGENT** will need to to be set **_ON_** in order for API commands to work.  That command is the flag to place the limits on commands that access/alter data by affecting the data related commands (Such as DIR, CREATE, USE, REPLACE, DELETE, ZAP, EXPORT, etc.)<br>
 
 The JAXBase AI class will do little more than create a connection and provide the ability to communicte with an AI that supports the OpenAI API (Such as Grok, ChatGPT, etc).  A very basic agent example will be included in the Version 1.0 Examples folder.<br>
 
