@@ -13,7 +13,7 @@ There will be some added safety features which will place limits on any AI comma
 The JAXBase AI class will do little more than create a connection and provide the ability to communicte with an AI that supports the OpenAI API (Such as Grok, ChatGPT, etc).  A very basic agent example will be included in the Version 1.0 Examples folder.<br>
 
 **_Text Version_**<br>
-I've dug up the information on how to convert Avalonia output to a Text User Interface (TUI) using Consolonia framework, which uses the exact same commands as Avalonia.  That means I'll likely have to learn some more about projects, creating libraries, and other such things.  The Text UI will be primarily targeting Linux Servers.<br>  In the GUI version, you will have he ability to open up a console window which can be used to view the Avalonia form in the TUI.<br><br>
+I've dug up the information on how to convert Avalonia output to a Text User Interface (TUI) using Consolonia framework, which uses the exact same commands as Avalonia.  That means I'll likely have to learn some more C# concepts about projects, creating libraries, and other such things.  The Text UI will be primarily targeting Linux installs without a GUI.<br>  In the GUI version, you will have he ability to open up a console window which can be used to view the Avalonia form in a TUI.<br><br>
 
 
 ### February 20, 2026
