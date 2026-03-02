@@ -1,7 +1,7 @@
 ## Current Status - March 02, 2026
 Toolbars and Menus are working well enough to let me start working on Grids.  Once I have a minimally functional grid, I'll get into OptionGroup and OptionButton classes.  My plan is to have the SQL, Sound, and Video classes also working in V0.6, but that largely depends on how long it takes to get the Grid class up to minimal functinality.<br>
 
-Once V0.6 is released, I'll be working on V0.7 which will be based on getting a project manager application written in JAXBase completed.  You'll also be able to compile the project into an APP file which can be run from the JAXBase IDE or using the asociated JAXGRT.exe (JAXBase GUI Run Time) program.  Of course, the JAXBase APP file will not be compaible with any other XBase version.<br>
+Once V0.6 is released, I'll be working on V0.7 which will be based on getting a working project manager application written in JAXBase with the ability to compile the project into an APP.  The App will run the JAXBase IDE or by using the asociated JAXGRT.exe (JAXBase GUI Run Time) program.  Of course, the JAXBase APP file will not be compaible with any other XBase version.<br>
 
 Version 0.7 will probably be ready around the September, and Version 0.8 in Q1 of 2027.  However, Version 1.0 is not expected before Q2 of 2028 if I'm still working on it by myself.  I've been numbering the versions based on my perceived "percent doneness", and as always, the last 20% takes a lot more effort thatn the first 80%.  I'd really like V1.0 to be a fairly polished and complete release, but Version 0.8 should do quite well for testing and development.<br><br>
 
