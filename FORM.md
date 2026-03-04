@@ -72,11 +72,11 @@ R – Read Only<br>
 
 Method | Description
 -- | --
-AddProperty | Adds a property    to an object
-AddMethod | Adds a user    defined method to an object
-AddObject | Adds an object to an object.  AddObject takes two forms:<br>AddObject(cName,cClass) to add a new named class to the form<br>AddObject(oObject) to add an existing object to the form.
-MEUpdate | Allows you to    insert new code into any method or event before initialization and any user    defined method and event after initialization.
-Refresh | Repaints the    control and updates any values
+AddProperty | Adds a property to an object
+AddMethod | Adds a user defined method to an object
+AddObject | Adds an object to an object.  AddObject takes two forms:<br>_AddObject(cName,cClass)_ to add a new named class to the form<br>_AddObject(oObject)_ to add an existing object to the form.
+MEUpdate | Allows you to insert new code into any method or event before initialization and any user    defined method and event after initialization.
+Refresh | Repaints the control and updates any values
 
 ### Events
 
