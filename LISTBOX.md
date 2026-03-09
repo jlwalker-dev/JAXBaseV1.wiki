@@ -63,22 +63,18 @@ Width | Numeric |   | Width of control
 
 Method | Description
 -- | --
-AddProperty | Adds a property to an object
-AddItem | Adds one or more items to the current listbox
-AddListItem | Adds one or more items to the current listbox
-AddMethod | Adds a user defined method to an object
-Clear | Clears all items from the listbox
-MEUpdate | Allows you to insert new code into most methods or events before initialization.  Methods or events that contain code after    initialization cannot be updated.
-Refresh | Repaints the    control and updates any values
-RemoveItem | Removes one or more items from the listbox
-RemoveListItem | Removes one or more items from the listbox
-
-<br>
-
-**Notes**<br>
-AddItem and AddListItem are identical in use.  If a value is sent, it is converted to character data and added to the list.  If an array is sent, the values in the first column are converted to character data before being added to the list.<br>
-
-RemoveItem and RemoveListItem are identical in use.  Typically, a string value is sent that matches an item to be removed.  However, if a numeric value is sent, whether as a value or as an element in the first column of an array, and it is within the range of 1 to the number of list items, then the list item at that position is removed.  Otherwise, the numeric value is converted into a string and an attempt is made to find and remove a matching item.<br><br>
+AddProperty | Adds a property to the control.
+Move | Moves the control to a new position.
+ReadExpression | Reads an expression.
+ReadMethod | Reads a method.
+Refresh | Repaints the control and updates any values.
+ResetToDefault | Resets properties to default values.
+SaveAsClass | Saves the object as a class.
+SetToOriginalValue | Sets to the original value.
+SetFocus | Sets focus to the control.
+WriteExpression | Writes an expression.
+WriteMethod | Writes a method to the control.
+ZOrder | Sets the z-order of the control.
 
 <br>
 
@@ -86,25 +82,38 @@ RemoveItem and RemoveListItem are identical in use.  Typically, a string value i
 
 Event | Description
 -- | --
-Click | Executed when the user clicks on the control
-DblClick |
-Destroy | Executed before a control is released from memory
-Error | Executed if an unhandled error occurs
-GotFocus | Executed when a control receives focus
-Init | Executed when a control is created
-Load | First event to be executed after the control's properties are initialized
-LostFocus | Executed when a control loses focus
-MiddleClick |
-MouseDown |
-MouseEnter | Executed when the user moves the mouse into the control
-MouseHover |
-MouseLeave | Executed when the user moves the mouse out of the control
-MouseMove |
-MouseUp |
-MouseWheel |
-RightClick |
-Valid | Executed before the control loses focus
-VisibleChanged |
+Click | Executed when the user clicks on the control.
+DblClick | Executed when the user double-clicks on the control.
+Destroy | Executed before a control is released from memory.
+Error | Executed if an unhandled error occurs.
+GotFocus | Executed when a control receives focus.
+Init | Executed when a control is created.
+InteractiveChange | Executed when the control is changed by the user.
+KeyPress | Executed when a key is pressed.
+LostFocus | Executed when a control loses focus.
+MiddleClick | Executed on middle mouse click.
+MouseDown | Executed when a mouse button is pressed.
+MouseEnter | Executed when the user moves the mouse into the control.
+MouseHover | Executed when the mouse hovers over the control.
+MouseLeave | Executed when the user moves the mouse out of the control.
+MouseMove | Executed when the mouse moves over the control.
+MouseUp | Executed when a mouse button is released.
+MouseWheel | Executed when the mouse wheel is scrolled.
+ProgrammaticChange | Executed when the control is changed by code.
+RangeHigh | Executed for range high.
+RangeLow | Executed for range low.
+RightClick | Executed on right mouse click.
+UIEnable | Executed when UI is enabled.
+Valid | Executed when changed interactively.
+VisibleChanged | Executed when visibility changes.
+When | Executed to determine if the control can receive focus.
+
+<br>
+
+**Notes**<br>
+AddItem and AddListItem are identical in use.  If a value is sent, it is converted to character data and added to the list.  If an array is sent, the values in the first column are converted to character data before being added to the list.<br>
+
+RemoveItem and RemoveListItem are identical in use.  Typically, a string value is sent that matches an item to be removed.  However, if a numeric value is sent, whether as a value or as an element in the first column of an array, and it is within the range of 1 to the number of list items, then the list item at that position is removed.  Otherwise, the numeric value is converted into a string and an attempt is made to find and remove a matching item.<br><br>
 
 <br>
 
