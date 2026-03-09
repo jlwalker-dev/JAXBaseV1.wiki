@@ -43,27 +43,50 @@ Width | Numeric |   | Width of control
 
 Method | Description
 -- | --
-AddColumnn | ADDCOLUMN(nType)<br>Adds a column to the grid based on the numeric parameter passed and increases the columncount by 1.<br><br>**nType**<br>0 - Normal textbox<br>1 - Checkbox<br>2- Combobox<br>3 - Button<br>4 - Image<br>5 - Link
-AddProperty | ADDPROPERTY(cName, eValue)<br>Adds a property using character expression _cName_ with the value contained in _eValue_ expression
-AddMethod | ADDMETHOD(cName)<br>Adds a user defined method to an object
-MEUpdate | MEUPDATE(cName,cCode)<br>Allows you to insert new source code into most methods or events.<br>_Note:_ Changing code during execution of the class has the potential to cause unpredictable results.
-Refresh | REFRESH<br>Repaints the control and updates any values
+AddProperty | Adds a property to the control.
+Move | Moves the control to a new position.
+ReadExpression | Reads an expression.
+ReadMethod | Reads a method.
+Refresh | Repaints the control and updates any values.
+ResetToDefault | Resets properties to default values.
+SaveAsClass | Saves the object as a class.
+SetToOriginalValue | Sets to the original value.
+SetFocus | Sets focus to the control.
+WriteExpression | Writes an expression.
+WriteMethod | Writes a method to the control.
+ZOrder | Sets the z-order of the control.
 
+<br>
 
 ### Events
 
 Event | Description
 -- | --
-AfterRowColChange | Executes after focus is set to a cell in a dfferent row or column.
-Click | Executed when the user clicks on the control
-Destroy | Executed before a control is released from memory
-Error | Executed if an unhandled error occurs
-GotFocus | Executed when a control receives focus
-Init | Executed when a control is created
-RowColChange| Executed when the row or column changes
-LostFocus | Executed when a control loses focus
-MouseEnter | Executed when the user moves the mouse into the control
-MouseLeave | Executed when the user moves the mouse out of the control
+Click | Executed when the user clicks on the control.
+DblClick | Executed when the user double-clicks on the control.
+Destroy | Executed before a control is released from memory.
+Error | Executed if an unhandled error occurs.
+GotFocus | Executed when a control receives focus.
+Init | Executed when a control is created.
+InteractiveChange | Executed when the control is changed by the user.
+KeyPress | Executed when a key is pressed.
+LostFocus | Executed when a control loses focus.
+MiddleClick | Executed on middle mouse click.
+MouseDown | Executed when a mouse button is pressed.
+MouseEnter | Executed when the user moves the mouse into the control.
+MouseHover | Executed when the mouse hovers over the control.
+MouseLeave | Executed when the user moves the mouse out of the control.
+MouseMove | Executed when the mouse moves over the control.
+MouseUp | Executed when a mouse button is released.
+MouseWheel | Executed when the mouse wheel is scrolled.
+ProgrammaticChange | Executed when the control is changed by code.
+RangeHigh | Executed for range high.
+RangeLow | Executed for range low.
+RightClick | Executed on right mouse click.
+UIEnable | Executed when UI is enabled.
+Valid | Executed when changed interactively.
+VisibleChanged | Executed when visibility changes.
+When | Executed to determine if the control can receive focus.
 
 
 ### Notes
