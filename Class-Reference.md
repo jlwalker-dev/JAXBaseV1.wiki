@@ -7,6 +7,7 @@
 [[BROWSER]]<br>
 [[CHECKBOX]]<br>
 [[COLLECTION]]<br>
+[[COLUMN]]<br>
 [[COMBOBOX]]<br>
 [[COMMANDBUTTON]]<br>
 [[COMMANDGROUP]]<br>
@@ -19,7 +20,6 @@
 [[FORMSET]]<br>
 [[FTP]]<br>
 [[GRID]]<br>
-[[HEADER]]<br>
 [[HTTP]]<br>
 [[IMAGE]]<br>
 [[IPC]]<br>
