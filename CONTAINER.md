@@ -12,7 +12,7 @@ BackColor | Color |  |
 BaseClass | Character |  | JAXBase class this control inherits from
 BackStyle | Numeric | |
 BorderColor | Color | |
-BorderWidth | Numeric | | 
+BorderWidth | Numeric | | Size of the border in pixels
 BorderStyle | Numeric |  | Creates a stylized border<br>0 = Transparent<br>1 = Solid<br>2 = dash<br>3 = dotted<br>4 = dash dot<br>5 = dash dot dot
 Class | Character | Y | Name of the class control is based upon
 ClassID | Character | Y | JAXBase object ID assigned at initialization
@@ -90,6 +90,7 @@ When | Executed to determine if the control can receive focus.
 
 
 ### Notes
+The higher the value of _BorderThickness_, the less area is available for controls.  If you place a control at position 5,5 in the container and begin making the border thicker, the control will move down and to the left 1 pixel for each pixel of thickness.  A container with of 10x10 with a border thickness of 1 has a client area of 8x8.<br>
 
 
 ### See Also
