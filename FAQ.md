@@ -31,14 +31,14 @@ A: Great question!  The report system was originally developed under MS-DOS and 
 A: Barcodes are used extensively in industry and commerce, and the lack of direct support in the xBase language is a stark reminder of its age and lack of advanced thinking by those who brought it into the new century.  JAXBase will support reading and writing barcode images using ZXING and/or other open-source solutions.<br>
 
 **Q: What happened to the ON ERROR command?**<br>
-A: Again, sloppy programming leads to sloppy results.  It is time to learn about the TRY/CATCH command to capture errors, or use the AError array and Error method if dealing with a class.  Ad-hock error handling is so last century.
+A: Again, sloppy programming leads to sloppy results.  It is time to learn about the TRY/CATCH command to capture errors, or use the AError array and Error method if dealing with a class.  Ad-hoc error handling is so last century.
 
 **Q: Why did you get rid of the SYS() Functions?**<br>
 A: The short answer is, "Microsoft".  Granted, there is a good chance that nobody at Microsoft will ever speak the word "JAXBase", let alone care about what is happening in the XBase world.  However, going out of the way to make sure there is no valid reason for the nice Microsoft Lawyers to start writing letters was considered prudent.  Besides, the SYS() functions always seemed more like a kludge and less like a solution.
 
 **Q: Will JAXBase work on tablets or phones?**<br>
-A: JAXBase is being designed to run on Linux and Windows desktops.  While it is possible that tablets and phones, which are predominantly Android or IOS devices, will be supported in Version 2.0, that is too far down the road to give a realistic answer.
+A: JAXBase is being designed to run on Linux and Windows desktops.  While it is possible that tablets and phones, which are predominantly Android or IOS devices, will be supported in Version 2.0, that is too far down the road to give a realistic answer.  All I know is that C++ and QT seem to be fine tools for creating even broader cross-platform support.
 
 **Q: How will you be able to support JAXBase if you don't charge for it**<br>
-A: Let me explain my thinking.  I'm terrible at business, and I'm terrible at choosing business partners.  I've owned several businesses, and I eventually ended up selling or closing each of them because I hate running a business.  Finally, I'm not doing this to make money, rather this is a project that interested me and will keep my interested for several years.  Once JAXBase Version 0.8 is released, I expect to allow other interested people to participate.  Eventually, years from now, I will step away from JAXBase, and if it has a following, I won't be needed; if it doesn't, it won't matter.
+A: Let me explain my thinking.  I'm terrible at business, and I'm terrible at choosing business partners.  I've owned several businesses, and I eventually ended up selling or closing each of them because I hate running a business.  Finally, I'm not doing this to make money, rather this is a project that interested me and will keep my interested for several years.  Once JAXBase Version 0.6 is released, I expect to allow other interested people to participate.  Eventually, years from now, I will step away from JAXBase, and if it has a following, I won't be needed; if it doesn't, it won't matter.
 
