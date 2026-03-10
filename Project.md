@@ -1,4 +1,15 @@
-## Current Status - March 02, 2026
+## Current Status - March 10, 2026
+Conversion to Avalonia has gone much faster than expected, thanks to Grok.<br>
+
+However, the grid class has become a problem and while it renders nicely, you can't see or edit data in the cells.  Further, there is a problem in the system that I call the Black Screen Of Confusion (BSOC) where the main window renders, but the size is wrong and the client area is black.  This happens with certain types of properties in a couple of different classes.  One of those settings is used to bind data to the grid, so for now, the grid is on hold while I work on the other classes I want to get into the next version.<br>
+
+I have the beginnings of a process that will allow the creation of APP files that will hold all programs, images, etc.  Since the grid is not working correctly, I can't continue my work on the project manager, which is written in JAXCode.<br>
+
+I've developed an image resource library to make handling images easier.  The Line, Shape, Picture, Container, and PageFrame classes appear to be minimually functional.  I will be working on sound and video next.  After that will be the cleanup of MS SQL support.  I don't have a MySQL server right now so I won't try to get that ready until Version 0.8 is ready to be released.<br>
+
+<br>
+
+### March 02, 2026
 Toolbars and Menus are working well enough to let me start working on Grids.  Once I have a minimally functional grid, I'll get into OptionGroup and OptionButton classes.  My plan is to have the SQL (SQL Server support), Sound, and Video classes also working in V0.6, but that largely depends on how long it takes to get the Grid class up to minimal functinality.<br>
 
 Once V0.6 is released, I'll be working on V0.7 which will be based on getting the IDE fully working and creating a project manager application written in JAXBase with the ability to compile the project into an APP.  The App will run in the JAXBase IDE or by using the asociated JAXGRT.exe (JAXBase GUI Run Time) program.  Of course, the JAXBase APP file will not be compaible with any other XBase version.<br>
