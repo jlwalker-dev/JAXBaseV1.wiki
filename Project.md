@@ -1,7 +1,9 @@
 ## Current Status - March 10, 2026
 Conversion to Avalonia has gone much faster than expected, thanks to Grok.<br>
 
-However, the grid class has become a problem and while it renders nicely, you can't see or edit data in the cells.  Further, there is a problem in the system that I call the Black Screen Of Confusion (BSOC) where the main window renders, but the size is wrong and the client area is black.  This happens with certain types of properties in a couple of different classes.  One of those settings is used to bind data to the grid, so for now, the grid is on hold while I work on the other classes I want to get into the next version.<br>
+The IDE shows promise and I can't believe how nice it works under Avalonia.  Windows to not yet render in the IDE because I haven't taken the time to do it, but I've got the basic code that will make it possible to visually render windows within windows.  For those not familiar with Avalonia, rendering a window inside a window appears to be verboten.  You can, however, set up a canvas to look and act like a window (which is similar to a VFP container), which will then render just fine in a real window (like the IDE).<br>
+
+The grid class has become a problem and while it renders nicely, you can't see or edit data in the cells.  Further, there is a problem in the system that I call the Black Screen Of Confusion (BSOC) where the main window renders, but the size is wrong and the client area is black.  This happens when certain types of properties are set in a couple of different classes. Up to this point, it was a "so what?" as I was easily able to work around any of the conflicts.  Howevr, tryng to alter the data bindings after initialization seems to be a problem.  For now, the grid is on hold while I work on the other classes I want to get into the next version.<br>
 
 I have the beginnings of a process that will allow the creation of APP files that will hold all programs, images, etc.  Since the grid is not working correctly, I can't continue my work on the project manager, which is written in JAXCode.<br>
 
