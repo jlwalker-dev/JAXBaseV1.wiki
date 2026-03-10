@@ -90,7 +90,7 @@ When | Executed to determine if the control can receive focus.
 
 
 ### Notes
-The higher the value of _BorderThickness_, the less area is available for controls.  If you place a control at position 5,5 in the container and begin making the border thicker, the control will move down and to the left 1 pixel for each pixel of thickness.  A container with of 10x10 with a border thickness of 1 has a client area of 8x8.<br>
+The higher the value of _BorderThickness_, the less area is available for controls.  If you place a control at position 5,5 in the container and begin making the border thicker, the control will move down and to the right 1 pixel for each pixel of thickness.  A container with of 10x10 with a border thickness of 1 has a client area of 8x8.<br>
 
 
 ### See Also
