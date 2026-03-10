@@ -3,39 +3,40 @@ The Container class is a minimal class, similar to the Custom class, but is a vi
 
 ### Properties
 
-Property | Data Type | Attributes | Default Value | Description
--- | -- | -- | -- | --
-AError | Array | P |   | Array of _ERROR class for errors captured by the ERROR event, if active.
-ActiveControl | Object | | | Direct access to current active control (null if none)
-Anchor | Numeric | | 
-BackColor | Color | | 
-BaseClass | Character | P | CONTAINER| JAXBase class this control inherits from
+Property | Data Type | Read Only|  Description
+-- | -- | -- | -- 
+AError | Array | Y |    Array of _ERROR class for errors captured by the ERROR event, if active.
+ActiveControl | Object | |  Direct access to current active control (null if none)
+Anchor | Numeric | |  
+BackColor | Color |  |
+BaseClass | Character |  CONTAINER| JAXBase class this control inherits from
 BackStyle | Numeric | |
 BorderColor | Color | |
-BorderWidth | Numeric | |
-Class | Character | P | CONTAINER | Name of the class control is based upon
-ClassID | Character | P |   | JAXBase object ID assigned at initialization
-ClassLibrary | Character | P |   | Indicates if the class is part of a class library
-Comment | Character | | 
+BorderWidth | Numeric | | 
+BorderStyle | Numeric |  | Creates a stylized border<br>0 = Transparent<br>1 = Solid<br>2 = dash<br>3 = dotted<br>4 = dash dot<br>5 = dash dot dot
+Class | Character | Y | Name of the class control is based upon
+ClassID | Character | Y | JAXBase object ID assigned at initialization
+ClassLibrary | Character | Y | Indicates if the class is part of a class library
+Comment | Character | 
 ControlCount | | 
-Dock | Numeric | | | Set docking of the container to the form.<br>**0** - None<br>**1** - Left<br>**2** - Right<br>**3** - Top<br>**4** - Bottom<br>**5** - Fill
-DotSpacing | Numeric | | | Set up a grid of dots in the container with spacing between 0 (off) and 128
-Enabled | Logical |   | .T. | Indicates if the control can respond to user events
-ForeColor | Numeric | | |
-Height | Numeric | | | Height of panel
-KeyPreview | Logical |   | .F. | .T. means the form will intercept keystrokes and send them to the KeyPress event
-Left | Numeric |   | 0 | Leftmost position of form in the display area
-Name | Character | D | CONTAINERx | Name of control
-Objects | Object[] | P |   | Array of child objects attached to form
-Parent | Object | R |   | Object to which the control is attached
-ParentClass | Character | P |   | Class of parent object
-Picture | Character | | | Name of image from image library, or FQFN of image to use
-Tag | Character | P |   |
-TabIndex | Numeric |   | 0 | 
-TabStop | Logical | | |
-Top | Numeric |   | 0 | 
-Visible | Logical | | |
-Width | Numeric |   | 0 | 
+Dock | Numeric | | Set docking of the container to the form.<br>**0** - None<br>**1** - Left<br>**2** - Right<br>**3** - Top<br>**4** - Bottom<br>**5** - Fill
+DotSpacing | Numeric | | Set up a grid of dots in the container with spacing between 0 (off) and 128
+Enabled | Logical |   | Indicates if the control can respond to user events
+ForeColor | Numeric | |
+Height | Numeric | | Height of panel
+KeyPreview | Logical |   |  .T. means the form will intercept keystrokes and send them to the KeyPress event
+Left | Numeric |   |  Leftmost position of form in the display area
+Name | Character |  | Name of control
+Objects | Object[] | | Array of child objects attached to form
+Parent | Object | Y |  Object to which the control is attached
+ParentClass | Character | Y | Class of parent object
+Picture | Character | | Name of image from image library, or FQFN of image to use
+Tag | Character |  |
+TabIndex | Numeric |   |
+TabStop | Logical | | 
+Top | Numeric |   | 
+Visible | Logical | |
+Width | Numeric |   |
 
 
 ### Methods
