@@ -9,7 +9,7 @@ AError | Array | Y |    Array of _ERROR class for errors captured by the ERROR 
 ActiveControl | Object | |  Direct access to current active control (null if none)
 Anchor | Numeric | |  
 BackColor | Color |  |
-BaseClass | Character |  CONTAINER| JAXBase class this control inherits from
+BaseClass | Character |  | JAXBase class this control inherits from
 BackStyle | Numeric | |
 BorderColor | Color | |
 BorderWidth | Numeric | | 
