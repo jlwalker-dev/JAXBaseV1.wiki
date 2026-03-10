@@ -15,7 +15,8 @@ A: Most of the commands removed lent themselves to poor programming practices an
 
 **Q: Why don't you support structural indexes and database containers?**<br>
 A: I would say, "see the last question", but it is a bit more complicated than that.  The database container and structural index in Visual FoxPro, for instance, are incredibly powerful and have features that most SQL backends do not directly support.  Further, the local database container was a band-aid to the larger problem of blown indexes and corrupted tables.  Finally, DBF tables have a limit of 2-gigabytes and JAXBase is being designed to consider 2GB of data as a "good start".<br><br>
-Since JAXBase supports both SQL Server and MySQL, and in the future will support PostgreSQL and other database back ends, it was decided to keep local DBF tables for applications that do not use large data sets.
+Since JAXBase supports both SQL Server and MySQL, and in the future will support PostgreSQL and other database back ends, it was decided to keep local DBF tables for applications that do not use large data sets.<br><br>
+If JAXBase adds structural indexes and database containers, it will likely be in Version 2.
 
 **Q: How am I supposed to convert my VFP project into JAXBase?**<br>
 A: No promises, but JAXBase is being designed to be able to read a VFP project and convert it and various components using a set of conversion tools, all written in JAXBase.  Unfortunately, those tools will not be fully developed until after Version 1.0 is released.
