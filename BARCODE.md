@@ -37,10 +37,11 @@ Write |  Create a graphic representation of the barcode in the image area
 
 Event | Description
 -- | --
-AfterRead | Called after a    barcode image is decoded with no errors
-AfterWrite | Called after a    barcode image is created with no errors
-INIT | Sets the    properties from the parameters passed in
-ERROR | If an error    occurs, the error is written to the log, if it is enabled, and a JAXBase    error will be generated.
+AfterRead | Called after a barcode image is decoded with no errors
+AfterWrite | Called after a barcode image is created with no errors
+Destroy | Called before the class is released from memory
+Init| Sets the properties from the parameters passed in
+Error | If an error occurs, the error is written to the log, if it is enabled, and a JAXBase    error will be generated.
 
 <br>
 
