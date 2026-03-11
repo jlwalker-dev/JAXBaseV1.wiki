@@ -5,14 +5,14 @@
 
 Property | Data Type | Read Only | Description
 -- | -- | -- | -- 
-AError | Array | Y | Array of _ERROR    class for errors captured by the ERROR event, if active.
-BaseClass | Character | Y | JAXBase class    this control inherits from
-Class | Character | Y | Name of the    class control is based upon
-ClassID | Character | Y | JAXBase object    ID assigned at initialization
-ClassLibrary | Character | Y | Indicates if the    class is part of a class library
-Comment | Character | | 
-Sound | Character |   | Name of sound    file
-Tag | Character |   |   
+[[AError]] | Array | Y | Array of _ERROR    class for errors captured by the ERROR event, if active.
+[[BaseClass]] | Character | Y | JAXBase class    this control inherits from
+[[Class]] | Character | Y | Name of the    class control is based upon
+[[ClassID]] | Character | Y | JAXBase object    ID assigned at initialization
+[[ClassLibrary]] | Character | Y | Indicates if the    class is part of a class library
+[[Comment]] | Character | | 
+[[Sound]] | Character |   | Name of sound    file
+[[Tag]] | Character |   |   
 
 
 
