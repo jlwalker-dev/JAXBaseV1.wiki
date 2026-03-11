@@ -5,16 +5,17 @@
 
 Property | Data Type | Attributes | Description
 -- | -- | -- | -- 
-[[BaseClass]] | Character | Y | JAXBase class    this control inherits from
-[[Class]] | Character | Y | Name of the    class control is based upon
-[[ClassID]] | Character | Y | JAXBase object    ID assigned at initialization
-[[ClassLibrary]] | Character | Y | Indicates if the    class is part of a class library
+[[BaseClass]] | Character | Y | JAXBase class this control inherits from
+[[BitRate]] | Numeric | Y | Audio bit rate of loaded media
+[[Class]] | Character | Y | Name of the class control is based upon
+[[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
+[[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
 [[Comment]] | Character |   |    
-[[Duration]] | Numeric |   | Duration in    seconds
-[[FrameRate]] | Numeric |   | Number of frames    per second
-[[Height]] | Numeric |   | Name of sound    file
+[[Duration]] | Numeric |   | Duration in seconds
+[[FrameRate]] | Numeric | Y  | Loaded media's number of frames per second
+[[Height]] | Numeric |   | Name of sound file
 [[Tag]] | Character |   | 
-[[Video]] | Character |   | Name of video    file
+[[Video]] | Character |   | Name of video file
 [[Width]] | Numeric |   |     
 
 
