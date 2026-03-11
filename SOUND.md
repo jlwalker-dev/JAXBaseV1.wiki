@@ -3,17 +3,16 @@
 
 ### Proerties
 
-Property | Data Type | Attributes | Default Value | Description
--- | -- | -- | -- | --
-AError | Array | P |   | Array of _ERROR    class for errors captured by the ERROR event, if active.
-BaseClass | Character | P | CUSTOM | JAXBase class    this control inherits from
-Class | Character | P | CUSTOM | Name of the    class control is based upon
-ClassID | Character | P |   | JAXBase object    ID assigned at initialization
-ClassLibrary | Character | P |   | Indicates if the    class is part of a class library
-BitRate | Numeric |   |   | Gets or sets bit    rate
-Channels | Numeric |   |   | Gets or sets    number of channels 1 – mono, 2 – stereo
-Sound | Character |   |   | Name of sound    file
-Tag | Character |   |   |  
+Property | Data Type | Read Only | Description
+-- | -- | -- | -- 
+AError | Array | Y | Array of _ERROR    class for errors captured by the ERROR event, if active.
+BaseClass | Character | Y | JAXBase class    this control inherits from
+Class | Character | Y | Name of the    class control is based upon
+ClassID | Character | Y | JAXBase object    ID assigned at initialization
+ClassLibrary | Character | Y | Indicates if the    class is part of a class library
+Comment | Character | | 
+Sound | Character |   | Name of sound    file
+Tag | Character |   |   
 
 
 
