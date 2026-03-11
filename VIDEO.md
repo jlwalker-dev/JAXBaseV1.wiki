@@ -9,7 +9,7 @@ BaseClass | Character | Y | JAXBase class    this control inherits from
 Class | Character | Y | Name of the    class control is based upon
 ClassID | Character | Y | JAXBase object    ID assigned at initialization
 ClassLibrary | Character | Y | Indicates if the    class is part of a class library
-Codec | Character |   |    
+Coment | Character |   |    
 Duration | Numeric |   | Duration in    seconds
 FrameRate | Numeric |   | Number of frames    per second
 Height | Numeric |   | Name of sound    file
