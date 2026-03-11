@@ -3,19 +3,19 @@
 
 ## Properties
 
-Property | Data Type | Attributes | Default Value | Description
--- | -- | -- | -- | --
-BaseClass | Character | P | VIDEO | JAXBase class    this control inherits from
-Class | Character | P | VIDEO | Name of the    class control is based upon
-ClassID | Character | P |   | JAXBase object    ID assigned at initialization
-ClassLibrary | Character | P |   | Indicates if the    class is part of a class library
-Codec | Character |   |   |  
-Duration | Numeric |   |   | Duration in    seconds
-FrameRate | Numeric |   |   | Number of frames    per second
-Height | Numeric |   |   | Name of sound    file
-Tag | Character |   |   |  
-Video | Character |   |   | Name of video    file
-Width | Numeric |   |   |  
+Property | Data Type | Attributes | Description
+-- | -- | -- | -- 
+BaseClass | Character | Y | JAXBase class    this control inherits from
+Class | Character | Y | Name of the    class control is based upon
+ClassID | Character | Y | JAXBase object    ID assigned at initialization
+ClassLibrary | Character | Y | Indicates if the    class is part of a class library
+Codec | Character |   |    
+Duration | Numeric |   | Duration in    seconds
+FrameRate | Numeric |   | Number of frames    per second
+Height | Numeric |   | Name of sound    file
+Tag | Character |   | 
+Video | Character |   | Name of video    file
+Width | Numeric |   |     
 
 
 
@@ -49,7 +49,6 @@ Error | Executed if an unhandled error occurs.
 GotFocus | Executed when a control receives focus.
 Init | Executed when a control is created.
 InteractiveChange | Executed when the control is changed by the user.
-KeyPress | Executed when a key is pressed.
 LostFocus | Executed when a control loses focus.
 MiddleClick | Executed on middle mouse click.
 MouseDown | Executed when a mouse button is pressed.
@@ -60,10 +59,7 @@ MouseMove | Executed when the mouse moves over the control.
 MouseUp | Executed when a mouse button is released.
 MouseWheel | Executed when the mouse wheel is scrolled.
 ProgrammaticChange | Executed when the control is changed by code.
-RangeHigh | Executed for range high.
-RangeLow | Executed for range low.
 RightClick | Executed on right mouse click.
-UIEnable | Executed when UI is enabled.
 Valid | Executed when changed interactively.
 VisibleChanged | Executed when visibility changes.
 When | Executed to determine if the control can receive focus.
