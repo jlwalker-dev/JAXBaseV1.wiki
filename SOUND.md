@@ -20,13 +20,13 @@ Tag | Character |   |   
 
 Method | Description
 -- | --
-AddProperty | Adds a property    to an object
-AddMethod | Adds a user    defined method to an object
-AddObject | Adds an object    to an object
-MEUpdate | Allows you to    insert new code into any method or event before initialization and any user    defined method and event after initialization.
-Play | Plays the sound    file
-Refresh | Repaints the    control and updates any values
-Stream | Allows a sound    to be played from a memory variable
+AddProperty | Adds a property to an object
+AddMethod | Adds a user defined method to an object
+AddObject | Adds an object to an object
+Play | Plays the sound file
+Refresh | Repaints the control and updates any values
+Stream | Allows a sound to be played from a memory variable
+WriteMethod | Allows you to insert new code into any method or event before initialization and any user    defined method and event after initialization.
 
 
 
@@ -34,10 +34,10 @@ Stream | Allows a sound    to be played from a memory variable
 
 Event | Description
 -- | --
-Destroy | Executed before    a control is released from memory
-Error | Executed if an    unhandled error occurs
-Init | Executed when a    control is created
-Loaded | Executed when    after a sound file is loaded
+Destroy | Executed before a control is released from memory
+Error | Executed if an unhandled error occurs
+Init | Executed when a control is created
+Loaded | Executed when after a sound file is loaded
 
 
 
