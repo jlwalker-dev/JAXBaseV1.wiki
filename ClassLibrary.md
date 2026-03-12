@@ -1,3 +1,3 @@
-Property | Type | ReadOnly | Description
- -- | -- | -- | --
-ClassLibrary | Character |  | A user defined library holds the name of the VCX or DEF file holding the definition of this class.
+When a user defined library is loaded, the _classlibrary_ property holds the name of the class library from where it was loaded.
+
+[[Class Reference]]
