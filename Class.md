@@ -1,3 +1,3 @@
-Property | Type | ReadOnly | Description
- -- | -- | -- | --
-Class | Character |  | The name of the class which identifies this class, whether a base class or a user defined class.
+The _class_ property holds the name of the class which identifies the control.
+
+[[Class Reference]]
