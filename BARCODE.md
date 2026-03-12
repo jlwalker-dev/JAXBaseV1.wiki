@@ -12,14 +12,14 @@ Property | Data Type | Read Only| Description
 [[ClassID]] | Character | Y | JAXBase object    ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
 [[ErrorNo]] | Numeric | Y | JAXBase Error Number
-[[Height]] | Numeric |   | Height, in pixels.
+[[Height]] | Numeric |   | Height, in [[vpixels]]
 [[Left]] | Numeric |   | Leftmost position of control in the parent.
 [[Picture]] | Character |   | Encoded image file read by the Read method or created by the Write method.
 [[Symbology]] | Numeric |   | See [[Reading and Writing Barcodes]]
 [[Tag]] | Character |   | Used to store extra information needed for the program.
 [[Top]] | Numeric |   | Topmost position of control in the parent.
 [[Value]] | Character |   | Barcode text to encode or decoded from image
-[[Width]] | Numeric |   | 150 | Width of form
+[[Width]] | Numeric |   | Width of control in [[vpixels]]
 
 <br>
 
