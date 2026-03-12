@@ -47,6 +47,8 @@ When the _value_ property is written to, or the _symbology_ property changes and
 
 If the _value_ property contains characters that are invalid for the symbology (such as special characters), an error is added to the _aerror_ array.<br>
 
+You can set the picture property with a file or registered image name and the associated image will be loaded, triggering an attempt to decode the barcode image.  If it fails, an error will be recorded to _aerror_, and if it succeeds the decoded text will be written to the _value_ property.<br>
+
 <br>
 
 ### See Also
