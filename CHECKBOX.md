@@ -52,6 +52,7 @@ Top | Numeric |   | Topmost position of control in the parent.
 ToolTipText | Character |   | Text for the tooltip.
 UncheckedPicture | Character |   | Picture to display when unchecked.
 Value | Numeric |   | Returns 1 if selected, 0 if not. If set as a logical value, returns same value as selected. When setting numeric value, any number between -0.01 and 0.01 (non-inclusive) is converted to zero (0) while all others are converted to one (1).
+Width | Numeric |   | 150 | Width of form
 
 <br>
 
