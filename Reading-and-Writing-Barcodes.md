@@ -6,3 +6,4 @@ Value | Barcode
 2 | Code 128
 
 
+[[Class Reference]]
