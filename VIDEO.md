@@ -3,7 +3,7 @@
 
 ## Properties
 
-Property | Data Type | Attributes | Description
+Property | Data Type | Read Only | Description
 -- | -- | -- | -- 
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
 [[BitRate]] | Numeric | Y | Audio bit rate of loaded media
@@ -15,7 +15,7 @@ Property | Data Type | Attributes | Description
 [[FrameRate]] | Numeric | Y  | Loaded media's number of frames per second
 [[Height]] | Numeric |   | Name of sound file
 [[Tag]] | Character |   | 
-[[PlayRate]] | Numeric | Speed at which the video is played.  Range is -4 to 4 with negative numbers playing the video in reverse.
+[[PlayRate]] | Numeric | | Speed at which the video is played.  Range is -4 to 4 with negative numbers playing the video in reverse.
 [[Video]] | Character |   | Name of video file
 [[Width]] | Numeric |   |     
 
