@@ -11,7 +11,7 @@ Property | Data Type | Read Only| Description
 [[Class]] | Character | Y | Name of the    class control is based upon
 [[ClassID]] | Character | Y | JAXBase object    ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
-[[ErrorNo]] | Numeric | Y | JAXBase Error Number (Default is 1525)
+[[ErrorNo]] | Numeric | Y | JAXBase Error Number
 [[Height]] | Numeric |   | Height, in pixels.
 [[Left]] | Numeric |   | Leftmost position of control in the parent.
 [[Picture]] | Character |   | Encoded image file read by the Read method or created by the Write method.
