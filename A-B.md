@@ -1,5 +1,4 @@
-[[?]]<br>
-[[??]]<br>
+[[Legacy Commands]]<br>
 [[Macro substitution]]<br>
 [[Remarks]]<br>
 [[Scope Operator]]<br>
