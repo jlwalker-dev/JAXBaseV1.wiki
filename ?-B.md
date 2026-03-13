@@ -1,8 +1,8 @@
 [[?]]<br>
 [[??]]<br>
 [[& (macro substitution)]]<br>
-[[&& *]]<br>
-[[:: Scope Operator]]<br>
+[[Remarks]]<br>
+[[Scope Operator]]<br>
 [[ACTIVATE]]<br>
 [[ADD Commands]]<br>
 &nbsp;&nbsp;&nbsp;[[ADD CLASS]]<br>
