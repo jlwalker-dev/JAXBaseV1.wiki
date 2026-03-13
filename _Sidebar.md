@@ -31,6 +31,7 @@
   * [[Errors List]]
   * [[Advanced Topics]]
   * [[Appendix]]
+  * [[Code Examples]]
 * [[Technical Documentation]]
   * [[A note from Jon]]
   * [[Suggested Hardware]]
