@@ -50,4 +50,7 @@ VisibleChanged | Executed when visibility changes.
 When | Executed to determine if the control can receive focus.
 
 ### See Also
+[[EditBox]]<br>
+[[Label]]<br>
+[[TextBox]]<br>
 [[Class Reference]]<br>
