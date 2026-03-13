@@ -1,6 +1,6 @@
 [[?]]<br>
 [[??]]<br>
-[[& (macro substitution)]]<br>
+[[Macro substitution]]<br>
 [[Remarks]]<br>
 [[Scope Operator]]<br>
 [[ACTIVATE]]<br>
