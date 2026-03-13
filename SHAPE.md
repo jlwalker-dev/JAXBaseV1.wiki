@@ -120,7 +120,7 @@ The shape area and the shape size, by default, are the same and can cause a size
 Example: A square with a scale=100 at with rotation=0 has different length sides than one at rotation=45.  Setting the scale at 80 makes it possible to have a rotating square with the sides the same length as it rotates.<br><br>
 
 ### See Also
-[[Picture]]<br>
+[[Image]]<br>
 [[Line]]<br>
 [[Class Reference]]<br>
 
