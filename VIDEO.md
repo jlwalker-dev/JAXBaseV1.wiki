@@ -30,11 +30,9 @@ Move | Moves the control to a new position.
 ReadExpression | Reads an expression.
 ReadMethod | Reads a method.
 Refresh | Repaints the control and updates any values.
-ResetToDefault | Resets properties to default values.
 SaveAsClass | Saves the object as a class.
 SaveAudio | Copies audio track as an MP3
 SaveVideo | Copies video and audio track as an MP4
-SetToOriginalValue | Sets to the original value.
 SetFocus | Sets focus to the control.
 WriteExpression | Writes an expression.
 WriteMethod | Writes a method to the control.
@@ -52,7 +50,6 @@ Destroy | Executed before a control is released from memory.
 Error | Executed if an unhandled error occurs.
 GotFocus | Executed when a control receives focus.
 Init | Executed when a control is created.
-InteractiveChange | Executed when the control is changed by the user.
 LostFocus | Executed when a control loses focus.
 MiddleClick | Executed on middle mouse click.
 MouseDown | Executed when a mouse button is pressed.
@@ -62,7 +59,6 @@ MouseLeave | Executed when the user moves the mouse out of the control.
 MouseMove | Executed when the mouse moves over the control.
 MouseUp | Executed when a mouse button is released.
 MouseWheel | Executed when the mouse wheel is scrolled.
-ProgrammaticChange | Executed when the control is changed by code.
 RightClick | Executed on right mouse click.
 Valid | Executed when changed interactively.
 VisibleChanged | Executed when visibility changes.
