@@ -22,7 +22,7 @@
     * [[T]] [[U]] [[W]] [[Z]]
     * [[Math]]
   * Function Reference
-    * [[$ through E]]
+    * [[A through E]]
     * [[F through L]]
     * [[M through Y]]
   * [[Envrionment Variables]]
