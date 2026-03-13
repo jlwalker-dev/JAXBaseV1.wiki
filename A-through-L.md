@@ -1,4 +1,4 @@
-Functions $ through L<br>
+Functions A through L<br>
 [[$]]<br>
 [[%]]<br>
 [[ABS()]]<br>
