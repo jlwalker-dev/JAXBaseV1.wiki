@@ -10,13 +10,13 @@ Anchor |   |   |
 Autosize |   |   |  
 BackColor | Color |   | Integer representing the RBG color of the background or a string in "r,g,b" format.
 BackStyle |   |   |   |  
-BaseClass | Character |   |  JAXBase class this control inherits from
+BaseClass | Character |  Y |  JAXBase class this control inherits from
 BorderColor | Color  |   |   Integer representing the RBG color of the polygon border or a string in "r,g,b" format.
 BorderStyle | Numeric |   | Border style:    0 – None, 1 – Solid,    2 – Dotted, 3 – Dashed
 BorderWidth |   |   |   
-Class | Character |   | Name of the class control is based upon
-ClassID | Character |   | JAXBase object    ID assigned at initialization
-ClassLibrary | Character |   | Indicates if the class is part of a class library
+Class | Character | Y  | Name of the class control is based upon
+ClassID | Character |  Y | JAXBase object    ID assigned at initialization
+ClassLibrary | Character | Y  | Indicates if the class is part of a class library
 Curvature |   |   | 
 Enabled | Logical |   | Indicates if the    form can respond to user events
 FillColor | Color  |   | Integer representing the RBG fill color or a string in "r,g,b" format.
@@ -24,8 +24,8 @@ FillStyle | Numeric  |   | 0 - Solid<br>1 - Transparent<br>2 - Horizontal lin
 Height | Numeric |   | Height of drawing area in pixels
 Left | Numeric |   | Leftmost position of drawing area
 Name | Character |   | Name of control
-Parent | Object |   | Object to which the control is attached
-ParentClass | Character |   | Class of parent object
+Parent | Object | Y  | Object to which the control is attached
+ParentClass | Character |  Y | Class of parent object
 PolyPoints | Character | | String containing the name of a 2D array or a Markup Path
 RightToLeft | Logical |   | 
 Rotation | Numeric |   | Sets the rotation for the shape in degrees (0.000 to 360.000)<br><br> Invalid values are ignored.
