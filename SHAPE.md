@@ -64,9 +64,7 @@ Click | Executed when the user clicks on the control.
 DblClick | Executed when the user double-clicks on the control.
 Destroy | Executed before a control is released from memory.
 Error | Executed if an unhandled error occurs.
-GotFocus | Executed when a control receives focus.
 Init | Executed when a control is created.
-LostFocus | Executed when a control loses focus.
 MiddleClick | Executed on middle mouse click.
 MouseDown | Executed when a mouse button is pressed.
 MouseEnter | Executed when the user moves the mouse into the control.
@@ -76,7 +74,6 @@ MouseMove | Executed when the mouse moves over the control.
 MouseUp | Executed when a mouse button is released.
 MouseWheel | Executed when the mouse wheel is scrolled.
 RightClick | Executed on right mouse click.
-Valid | Executed when changed interactively.
 VisibleChanged | Executed when visibility changes.
 When | Executed to determine if the control can receive focus.
 
@@ -95,7 +92,7 @@ The _polypoints_ property is a string that comes in two forms:
 	aLine[2,2]=100
 	myShape.PolyPoints="aline"
 
-2. A markup path as described at 
+2. A markup path describing the shape
 
 	* Create a markup string for a vertical 100 pixel line
 	myShape.PolyPoints="M 0 0 L 0 100"
