@@ -5,41 +5,41 @@ The TEXTBOX is one of the primary ways of allowing the user to enter information
 
 ### Properties
 
-Property | Data Type | Attributes |   | Description
--- | -- | -- | -- | --
-AError | Array | P |   | Array of _ERROR    class for errors captured by the ERROR event, if active.
-Anchor |   | C |   |  
-BackColor | Numeric |   | 240,240,240 | Integer representing the RBG color of the background
-BaseClass | Character | P | LABEL | JAXBase class this control inherits from
-BorderStyle | Numeric |   | 3 | Border style:<br>0 – None<br>1 – Fixed Single<br>2 – Fixed Dialog<br>3 – Sizable (Default)
-Class | Character | P | LABEL | Name of the class control is based upon
-ClassID | Character | P |   | JAXBase object ID assigned at initialization
-ClassLibrary | Character | P |   | Indicates if the class is part of a class library
-Enabled | Logical |   | .T. | Indicates if the form can respond to user events
-ErrorText | Character |   |   | Used by the ErrorMessage    event
-FontBold | Logical |   | .F. | .T. sets the    controls font as bold
-FontItalic | Logical |   | .F. | .T. sets the    controls font as italics
-FontName | Character |   | Ariel | Name of font to use
-FontSize | Numeric |   | 10 | Size of font
-FontStrikeThrough | Logical |   | .F. | .T. sets the controls font as strikethrough
-FontUnderline | Logical |   | .F. | .T. sets the controls font as underline
-ForeColor | Numeric |   | 0,0,0 | Color of font
-Format | Character | | | Format code indicating the type of value (see table below).
-Height | Numeric |   | 150 | Height, in pixels
-Left | Numeric |   | 0 | Leftmost position of form in the display area
-Mask | Character | | | Characters describing how to format input (see table below).<br> Example: 999-99-999 or yyyyMMdd HH:mm:ss
-Name | Character | C | FORMx | Name of form
-Parent | Object | P |   | Object to which the form is attached
-ParentClass | Character | P |   | Class of parent object
-PasswordChar | Character |   |   | Mask character to obfuscate the display of the text
-ReadOnly | Logical |   | .F. | When .T., the user cannot modify its contents
-RightToLeft | Logical |   | .F. | Scale Factor between Text and Graphic user interfaces
-TabIndex | Numeric |   | 0 |  
-TabStop | Numeric |   | .T. |  
-Text |   |   |   |  
-Top | Numeric |   | 0 | Topmost position    of form in display area
-Visible | Logical |   | .T. |  
-Width | Numeric |   | 150 | Wdith of form
+Property | Data Type | Read Only | Description
+-- | -- | -- | -- 
+[[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
+[[Anchor]] | Numeric  |  |    
+[[BackColor]] | Numeric |   | Integer representing the RBG color of the background or string in format 255|255|255
+[[BaseClass]] | Character | Y | JAXBase class this control inherits from
+[[BorderStyle]] | Numeric |   | Border style:<br>0 – None<br>1 – Fixed Single<br>2 – Fixed Dialog<br>3 – Sizable (Default)
+[[Class]] | Character | Y |  Name of the class control is based upon
+[[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
+[[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
+[[Enabled]] | Logical |   | Indicates if the form can respond to user events
+[[ErrorText]] | Character | | Used by the ErrorMessage event
+[[FontBold]] | Logical |   | .T. sets the control's font as bold
+[[FontItalic]] | Logical |   | .T. sets the control's font as italics
+[[FontName]] | Character |   | Name of font to use
+[[FontSize]] | Numeric |   | Size of font
+[[FontStrikeThrough]] | Logical |  | .T. sets the control's font as strikethrough
+[[FontUnderline]] | Logical |   | .T. sets the control's font as underline
+[[ForeColor]] | Numeric |   | Color of font
+[[Format]] | Character | | Format code indicating the type of value (see table below).
+[[Height]] | Numeric |   | Height in [[vpixels]]
+[[Left]] | Numeric |   | Leftmost position of control in the display area
+[[Mask]] | Character | | Characters describing how to format input (see table below).<br> Example: 999-99-999 or yyyyMMdd HH:mm:ss
+[[Name]] | Character |  | Name of control
+[[Parent]] | Object | Y | Object to which the control is attached
+[[ParentClass]] | Character | Y | Class of parent object
+[[PasswordChar]] | Character | | Mask character to obfuscate the display of the text
+[[ReadOnly]] | Logical |   | When .T., the user cannot modify its contents
+[[RightToLeft]] | Logical |  | Scale Factor between Text and Graphic user interfaces
+[[TabIndex]] | Numeric |   |   
+[[TabStop]] | Numeric |   |   
+[[Text]] |   |   |     
+[[Top]] | Numeric |   | Topmost position of control in display area
+[[Visible]] | Logical |   | 
+[[Width]] | Numeric |   | Width of control
 
 **Attributes**<br>
 C – Read/Write before initialization, read only once initialized<br>
@@ -146,10 +146,7 @@ MouseMove | Executed when the mouse moves over the control.
 MouseUp | Executed when a mouse button is released.
 MouseWheel | Executed when the mouse wheel is scrolled.
 ProgrammaticChange | Executed when the control is changed by code.
-RangeHigh | Executed for range high.
-RangeLow | Executed for range low.
 RightClick | Executed on right mouse click.
-UIEnable | Executed when UI is enabled.
 Valid | Executed when changed interactively.
 VisibleChanged | Executed when visibility changes.
 When | Executed to determine if the control can receive focus.
@@ -162,7 +159,9 @@ ErrorText is used by the ErrorMessage event to display a validation error messag
 <br><br>
 
 ### See Also
-
+[[EditBox]]<br>
+[[Label]]<br>
+[[Spinner]]<br>
 [[Class Reference]]
 
 
