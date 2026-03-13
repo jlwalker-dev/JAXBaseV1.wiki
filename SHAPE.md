@@ -3,37 +3,37 @@ The SHAPE class is used to draw lines, circles, and polygons with optional text.
 
 ### Properties
 
-Property | Data Type | Attributes |   | Description
--- | -- | -- | -- | --
-AError | Array |   |   | Array of _ERROR    class
-Anchor |   |   |   |  
-Autosize |   |   |   |  
-BackColor | Color |   | 240,240,240 | Integer representing the RBG color of the background or a string in "r,g,b" format.
+Property | Data Type | Read Only | Description
+-- | -- | -- | -- 
+AError | Array |   | Array of _ERROR    class
+Anchor |   |   | 
+Autosize |   |   |  
+BackColor | Color |   | Integer representing the RBG color of the background or a string in "r,g,b" format.
 BackStyle |   |   |   |  
-BaseClass | Character |   | LABEL | JAXBase class this control inherits from
-BorderColor | Color  |   |   |  240,240,240 | Integer representing the RBG color of the polygon border or a string in "r,g,b" format.
-BorderStyle | Numeric |   | 3 | Border style:    0 – None, 1 – Solid,    2 – Dotted, 3 – Dashed
-BorderWidth |   |   |   |  
-Class | Character |   | Shape | Name of the class control is based upon
-ClassID | Character |   |   | JAXBase object    ID assigned at initialization
-ClassLibrary | Character |   |   | Indicates if the class is part of a class library
-Curvature |   |   |   |  
-Enabled | Logical |   | .T. | Indicates if the    form can respond to user events
-FillColor | Color  |   | 240,240,240 | Integer representing the RBG fill color or a string in "r,g,b" format.
-FillStyle | Numeric  |   | 1 |  0 - Solid<br>1 - Transparent<br>2 - Horizontal line<br>3 - Vertical line<br>4 - Upward diagonal<br>5 - Downward diagonal<br><br> Invalid values are ignored.
-Height | Numeric |   | 150 | Height of drawing area in pixels
-Left | Numeric |   | 0 | Leftmost position of drawing area
-Name | Character |   | FORMx | Name of control
-Parent | Object |   |   | Object to which the control is attached
-ParentClass | Character |   |   | Class of parent object
-PolyPoints | Character | | | String containing the name of a 2D array or a Markup Path
-RightToLeft | Logical |   | .F. | 
-Rotation | Numeric |   | 0 |  Sets the rotation for the shape in degrees (0.000 to 360.000)<br><br> Invalid values are ignored.
-Scale | Numeric | | 0 | Sets the size of the shape to a percentage of height/width.<br>Valid values are 0.000 to 100.000<br><br> Invalid values are ignored.
-Tag |   |   |   |  
-Top | Numeric |   | 0 | Topmost position of drawing area
-Visible | Logical |   | .T. |  
-Width | Numeric |   | 150 | Width in pixels of the drawing area
+BaseClass | Character |   |  JAXBase class this control inherits from
+BorderColor | Color  |   |   Integer representing the RBG color of the polygon border or a string in "r,g,b" format.
+BorderStyle | Numeric |   | Border style:    0 – None, 1 – Solid,    2 – Dotted, 3 – Dashed
+BorderWidth |   |   |   
+Class | Character |   | Name of the class control is based upon
+ClassID | Character |   | JAXBase object    ID assigned at initialization
+ClassLibrary | Character |   | Indicates if the class is part of a class library
+Curvature |   |   | 
+Enabled | Logical |   | Indicates if the    form can respond to user events
+FillColor | Color  |   | Integer representing the RBG fill color or a string in "r,g,b" format.
+FillStyle | Numeric  |   | 0 - Solid<br>1 - Transparent<br>2 - Horizontal line<br>3 - Vertical line<br>4 - Upward diagonal<br>5 - Downward diagonal<br><br> Invalid values are ignored.
+Height | Numeric |   | Height of drawing area in pixels
+Left | Numeric |   | Leftmost position of drawing area
+Name | Character |   | Name of control
+Parent | Object |   | Object to which the control is attached
+ParentClass | Character |   | Class of parent object
+PolyPoints | Character | | String containing the name of a 2D array or a Markup Path
+RightToLeft | Logical |   | 
+Rotation | Numeric |   | Sets the rotation for the shape in degrees (0.000 to 360.000)<br><br> Invalid values are ignored.
+Scale | Numeric | | Sets the size of the shape to a percentage of height/width.<br>Valid values are 0.000 to 100.000<br><br> Invalid values are ignored.
+Tag |   |   | 
+Top | Numeric |   | Topmost position of drawing area
+Visible | Logical |   |  
+Width | Numeric |   | Width in pixels of the drawing area
 
 <br>
 
@@ -66,8 +66,6 @@ Destroy | Executed before a control is released from memory.
 Error | Executed if an unhandled error occurs.
 GotFocus | Executed when a control receives focus.
 Init | Executed when a control is created.
-InteractiveChange | Executed when the control is changed by the user.
-KeyPress | Executed when a key is pressed.
 LostFocus | Executed when a control loses focus.
 MiddleClick | Executed on middle mouse click.
 MouseDown | Executed when a mouse button is pressed.
@@ -77,11 +75,7 @@ MouseLeave | Executed when the user moves the mouse out of the control.
 MouseMove | Executed when the mouse moves over the control.
 MouseUp | Executed when a mouse button is released.
 MouseWheel | Executed when the mouse wheel is scrolled.
-ProgrammaticChange | Executed when the control is changed by code.
-RangeHigh | Executed for range high.
-RangeLow | Executed for range low.
 RightClick | Executed on right mouse click.
-UIEnable | Executed when UI is enabled.
 Valid | Executed when changed interactively.
 VisibleChanged | Executed when visibility changes.
 When | Executed to determine if the control can receive focus.
