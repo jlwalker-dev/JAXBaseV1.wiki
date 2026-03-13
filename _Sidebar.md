@@ -25,7 +25,7 @@
     * [[A through E]]
     * [[F through L]]
     * [[M through Y]]
-  * [[Envrionment Variables]]
+  * [[Environment Variables]]
   * [[Environment Objects and Arrays]]
   * [[Class Reference]]
   * [[Errors List]]
