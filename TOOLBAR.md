@@ -42,10 +42,13 @@ MouseMove | Executed when the mouse moves over the control.
 MouseUp | Executed when a mouse button is released.
 MouseWheel | Executed when the mouse wheel is scrolled.
 ProgrammaticChange | Executed when the control is changed by code.
-RangeHigh | Executed for range high.
-RangeLow | Executed for range low.
 RightClick | Executed on right mouse click.
-UIEnable | Executed when UI is enabled.
 Valid | Executed when changed interactively.
 VisibleChanged | Executed when visibility changes.
 When | Executed to determine if the control can receive focus.
+
+
+
+### See Also
+[[Toolbutton]]<br>
+[[Class Reference]]
