@@ -13,6 +13,7 @@ Property | Data Type | Read Only| Description
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
 [[ErrorNo]] | Numeric | Y | JAXBase Error Number
 [[Height]] | Numeric |   | Height, in [[vpixels]]
+[[ImageWidth]] | Numeric | | The number of pixels wide the image will be rendered when saved to a file.
 [[Left]] | Numeric |   | Leftmost position of control in the parent.
 [[Picture]] | Character |   | Encoded image file read by the Read method or created by the Write method.
 [[Symbology]] | Numeric |   | See [[Reading and Writing Barcodes]]
@@ -48,6 +49,8 @@ When the _value_ property is written to, or the _symbology_ property changes and
 If the _value_ property contains characters that are invalid for the symbology (such as special characters), an error is added to the _aerror_ array.<br>
 
 You can set the picture property with a file or registered image name and the associated image will be loaded, triggering an attempt to decode the barcode image.  If it fails, an error will be recorded to _aerror_, and if it succeeds the decoded text will be written to the _value_ property.<br>
+
+1D barcodes are rendered as the _ImageWidth_ wide and one quarter ImageWidth high.  Setting ImageWidth to 600 will create a 1D barcode 150 pixels tall and a 2D barcode will be 600x600 pixels.
 
 <br>
 
