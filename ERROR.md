@@ -1,2 +1,2 @@
-[[Error]] Command<br>
-[[Error]] Method<br>
+[[ERROR Command]]<br>
+[[ERROR Method]]<br>
