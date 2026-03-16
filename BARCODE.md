@@ -85,7 +85,7 @@ If the _value_ property contains characters that are invalid for the symbology (
 
 You can set the picture property with a file or registered image name and the associated image will be loaded, triggering an attempt to decode the barcode image.  If it fails, an error will be recorded to _aerror_, and if it succeeds the decoded text will be written to the _value_ property.<br>
 
-1D barcodes are rendered as the _ImageWidth_ wide and one quarter ImageWidth high.  Setting ImageWidth to 600 will create a 1D barcode 150 pixels tall and a 2D barcode will be 600x600 pixels.
+1D barcodes are rendered as the _ImageWidth_ wide and one quarter ImageWidth high.  Setting ImageWidth to 600 will create a 1D barcode 150 pixels tall, while a 2D barcode will be 600x600 pixels.
 
 <br>
 
