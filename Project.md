@@ -1,4 +1,16 @@
-## Current Status - March 10, 2026
+## Current Status - March 16, 2026
+I discovered a very hard truth on on the 13th.  Avalonia is very async centric and the only way I can use dialogs is by converting the project to use **async Task<>** where needed.  I spent the next three days updating about 60% of the code, modifying calls and logic because you can not have an OUT or REF in an asyc call.  Some of the code is kind of ugly, but it works!  I'll get to cleaning it up this week.<br>
+
+There is a small chance that I will not need to delay release to the end of April.  I'm not sure that means end of March, but I think it's going to be close.  I'm behind schedule and I absolutely do not want to release V0.6 until I have the docs in better shape and a couple of example PRGs that actually do something.  I'm hoping that the async update will help resolve (or at least point out what's wrong) with the Black Screen of Confusion, mentioned below.<br>
+
+I'll give grids and text decorations on last shot before tabling them for later.<br>
+
+I was gong to take a stab at getting the basic AI class for V0.6, but I realized there is just too much that needs to happen with that.  I'm going to build gaurdrails into the language so that if the AI API is in use, limits are automatically set on what can happen.  For instance, when there are no modifications to the setup, the code will only be able to access the specified default folder and have read-only priviages.  You will have to set up acccess to anything and everything beyond that.  The theory is, if the code has strict guardrails, then an error in logic should help prevent unintended access.
+
+
+<br>
+
+### March 10, 2026
 Conversion to Avalonia has gone much faster than expected, thanks to Grok.<br>
 
 The IDE shows promise and I can't believe how nice it works under Avalonia.  Windows do not yet render in the IDE because I haven't taken the time to do it, but I've got the basic code that will make it possible to visually render windows within windows (the command box being my proof).  For those not familiar with Avalonia, rendering a window inside a window appears to be verboten.  You can, however, set up a canvas to look and act like a window (a canvas is analogous to a VFP container), which will then render just fine in a real window (like the IDE).<br>
