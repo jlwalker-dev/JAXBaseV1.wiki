@@ -7,19 +7,30 @@
 Property | Data Type | Read Only| Description
 -- | -- | -- | --
 [[AError]] | Array | Y | Array of _ERROR    class for errors captured by the ERROR event, if active.
-[[BaseClass]] | Character | Y | JAXBase class    this control inherits from
-[[Class]] | Character | Y | Name of the    class control is based upon
-[[ClassID]] | Character | Y | JAXBase object    ID assigned at initialization
+[[Anchor]] | Numeric | | Specifies which edges of the control are bound when the parent resizes
+[[Backcolor]] | Color | | Specifies the color integer or string to use for the background color.  Default is white 255,255,255
+[[BaseClass]] | Character | Y | JAXBase class this control inherits from
+[[BorderColor]] | Color | | Specifies the color of the border.  Default is 255,255,255
+[[BorderWidth]] | Numeric | | Specifies the width of the border to place around the barcode image.
+[[Class]] | Character | Y | Name of the control's class
+[[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
+[[Comment]] | Character | Y | Unused by JAXBase, but useful for placing string information into the class object.
 [[ErrorNo]] | Numeric | Y | JAXBase Error Number
+[[Forecolor]] | Color |  | Color used to draw the barcode.  Default is black 0,0,0
 [[Height]] | Numeric |   | Height, in [[vpixels]]
-[[ImageWidth]] | Numeric | | The number of pixels wide the image will be rendered when saved to a file.
+[[ImageWidth]] | Numeric | | The number of pixels wide the image will be rendered when saved to a file.  Image height is determined by type of barcode.  A 2D barcode has a height identical to the width, while a 1D barcode is 1/4 the height.  A 600 pixel wide 1D barcode therefore has a 150 pixel height.
 [[Left]] | Numeric |   | Leftmost position of control in the parent.
+[[Name]] | Character | | Name of the control
+[[Parent]] | Object | | Object reference of the class to which the control is attached.  Null if not attached.
+[[ParentClass]] | Character | | Name of the parent control's class
 [[Picture]] | Character |   | Encoded image file read by the Read method or created by the Write method.
-[[Symbology]] | Numeric |   | See [[Reading and Writing Barcodes]]
-[[Tag]] | Character |   | Used to store extra information needed for the program.
+[[Symbology]] | Numeric |   | Code indicating the type of barcode. See [[Reading and Writing Barcodes]]
+[[Tag]] | Character |   | Unused by JAXBase, but useful for placing string information into the class object.
 [[Top]] | Numeric |   | Topmost position of control in the parent.
+[[ToolTipText]] | Character | | Text displayed when the mouse hovers over the control
 [[Value]] | Character |   | Barcode text to encode or decoded from image
+[[Visible]] | Logical | | A false value (.F.) prevents the control from being displayed
 [[Width]] | Numeric |   | Width of control in [[vpixels]]
 
 <br>
@@ -28,17 +39,42 @@ Property | Data Type | Read Only| Description
 
 Method | Description
 -- | --
-Read |  Returns the barcode information read from the image area
-Write |  Create a graphic representation of the barcode in the image area
+[[AddProperty]] | Adds a property to the control.
+[[Move]] | Moves the control to a new position.
+[[ReadExpression]] | Used to read an expression as shown on the property sheet of an editor.
+[[ReadMethod]] | Used to read the source code of a method. Typically, used an editor application.
+[[Refresh]] | Repaints the control and updates any values.
+[[ResetToDefault]] | Resets properties to default value of the control.
+[[SaveAsClass]] | Saves the object as a class definition to a class library
+[[SetToOriginalValue]] | Sets to the original value.
+[[WriteExpression]] | Used to write an expression to the property sheet.
+[[WriteMethod]] | Used to overwrite a method of the control by placing in new source code.
+[[ZOrder]] | Sets the z-order of the control. A ZOrder of 1 makes it the topmost control.
 
 <br>
 
 ### Events
+
 Event | Description
 -- | --
-Destroy | Called before the class is released from memory
-Error | If an error occurs, the error is written to the log, if it is enabled, and a JAXBase error will be generated.
-Init| Called after the class has instantiated
+[[Click]] | Executed when the user clicks on the control.
+[[DblClick]] | Executed when the user double-clicks on the control.
+[[Destroy]] | Executed before a control is released from memory.
+[[Error]] | Executed if an unhandled error occurs.
+[[GotFocus]] | Executed when a control receives focus.
+[[Init]] | Executed after the control has been initialized.
+[[Load]] | Executed before a control is created.  Useful for setting environment for the control.
+[[MiddleClick]] | Executed on middle mouse click.
+[[MouseDown]] | Executed when a mouse button is pressed.
+[[MouseEnter]] | Executed when the user moves the mouse into the control.
+[[MouseHover]] | Executed when the mouse hovers over the control.
+[[MouseLeave]] | Executed when the user moves the mouse out of the control.
+[[MouseMove]] | Executed when the mouse moves over the control.
+[[MouseUp]] | Executed when a mouse button is released.
+[[MouseWheel]] | Executed when the mouse wheel is scrolled.
+[[RightClick]] | Executed on right mouse click.
+[[VisibleChanged]] | Executed when the value of the Visible control changes.
+
 
 <br>
 
