@@ -60,7 +60,6 @@ Event | Description
 [[DblClick]] | Executed when the user double-clicks on the control.
 [[Destroy]] | Executed before a control is released from memory.
 [[Error]] | Executed if an unhandled error occurs.
-[[GotFocus]] | Executed when a control receives focus.
 [[Init]] | Executed after the control has been initialized.
 [[Load]] | Executed before a control is created.  Useful for setting environment for the control.
 [[MiddleClick]] | Executed on middle mouse click.
