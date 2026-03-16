@@ -5,5 +5,5 @@ The most common use is to close any tables that were opened or created in the [[
 Nearly every class in the JAXBase system has a destroy event.<br>
 
 ### See Also
-[[Class Refernce]]
+[[Class Reference]]
 
