@@ -3,7 +3,7 @@ The BorderColor property is used to set the color of the border.  Colors are des
 <br>
 
 Classes that support BorderColor include:<br>
-[[Barcode]], [[Checkbox]], [[Column]], [[ComboBox]], [[CommandButton]], [[CommandGroup]], [[Container]], [[EditBox]], [[Image]], [[Label]], [[ListBox]], [[OptionButton]], [[Spinner]], [[TextBox]], [[ToolBar]], [[ToolButton]], [[Video]]<br>
+[[Barcode]], [[Checkbox]], [[ComboBox]], [[CommandButton]], [[CommandGroup]], [[Container]], [[EditBox]], [[Image]], [[Label]], [[ListBox]], [[OptionButton]], [[Spinner]], [[TextBox]], [[ToolBar]], [[ToolButton]], [[Video]]<br>
 
 ### See Also
 [[Class Reference]]
