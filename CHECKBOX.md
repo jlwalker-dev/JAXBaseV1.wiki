@@ -32,7 +32,7 @@ Property | Data Type | Read Only| Description
 [[Height]] | Numeric |   | Height, in pixels.
 [[Left]] | Numeric |   | Leftmost position of control in the parent.
 [[Name]] | Character |   | Name of object.
-[[OriginalValue]] | Y  |   | Original value of the control.
+[[OriginalValue]] |   | Y  | Original value of the control.
 [[Parent]] | Object | Y | Object to which the control is attached.
 [[ParentClass]] | Character | Y | Class of parent object.
 [[Picture]] | Character |   | Picture to display.
