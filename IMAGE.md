@@ -57,8 +57,8 @@ Event | Description
 [[Destroy]] | Executed before a control is released from memory.
 [[Error]] | Executed if an unhandled error occurs.
 [[GotFocus]] |
-[[KeyPress]] |
 [[Init]] | Executed after the control has been initialized.
+[[KeyPress]] |
 [[Load]] | Executed before a control is created.  Useful for setting environment for the control.
 [[LostFocus]] |
 [[MiddleClick]] | Executed on middle mouse click.
