@@ -1,4 +1,6 @@
-The Symbology property is a numeric value that indicates the type of barcode that should be created.  The known values are:<br>
+The Symbology property is a numeric value that indicates the type of barcode that should be created.<br><br>
+
+The accepted values are:<br>
 
 Value | Barcode Symbology to Create | Example
  -- | -- | --
