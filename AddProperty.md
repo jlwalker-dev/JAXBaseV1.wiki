@@ -1,4 +1,11 @@
-The AddProperty method is used to add a new property to a class object.  All JAXBase classes support the AddProperty method.
+The AddProperty method is used to add a new property to a class object.  All JAXBase classes support the AddProperty method.<br>
+
+Adding a new property named UserAge to the oForm object:<br>
+	
+	oForm.AddProperty("UserAge",0)
+	
+
+<br>
 
 Visual Classes supporting the AddProperty event include:<br>
 [[Barcode]], [[Checkbox]], [[Column]], [[ComboBox]], [[CommandButton]], [[Container]], [[EditBox]], [[Form]], [[Grid]], [[Image]], [[Label]], [[Line]], [[ListBox]], [[MenuItem]], [[OptionButton]], [[Page]], [[Shape]], [[Spinner]], [[TextBox]], [[ToolButton]], [[Video]]<br><br>
