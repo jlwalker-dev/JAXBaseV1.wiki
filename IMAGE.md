@@ -42,6 +42,7 @@ Method | Description
 [[ReadMethod]] | Used to read the source code of a method. Typically, used an editor application.
 [[Refresh]] | Repaints the control and updates any values.
 [[SaveAsClass]] | Saves the object as a class definition to a class library
+[[SetFocus]] | Used to move focus to a control
 [[WriteExpression]] | Used to write an expression to the property sheet.
 [[WriteMethod]] | Used to overwrite a method of the control by placing in new source code.
 [[ZOrder]] | Sets the z-order of the control. A ZOrder of 1 makes it the topmost control.
