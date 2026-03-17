@@ -21,7 +21,7 @@
 **[[FTP]]<br>**
 **[[GRID]]<br>**
 **[[HTTP]]<br>**
-**[[IMAGE]]<br>**
+[[IMAGE]]<br>
 **[[IPC]]<br>**
 **[[IRC]]<br>**
 **[[LABEL]]<br>**
