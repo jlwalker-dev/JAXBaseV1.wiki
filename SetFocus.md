@@ -5,7 +5,7 @@ You can use the SetFocus event to do things like start or modify a process, chan
 In some languages, a SetFocus event will cause a cascade effect rippling up through the parent list.  In JAXBase, like many XBase languages, only the control that is clicked executes the event.<br>
 
 Classes supporting the SetFocus event include:<br>
-[[Barcode]], [[Checkbox]], [[Column]], [[ComboBox]], [[CommandButton]], [[CommandGroup]], [[Container]], [[EditBox]], [[Form]], [[Grid]], [[Image]], [[ListBox]],  [[OptionButton]], [[OptionGroup], [[Page]], [[Spinner]], [[TextBox]], [[ToolBar]], [[ToolButton]]<br>
+[[Barcode]], [[Checkbox]], [[Column]], [[ComboBox]], [[CommandButton]], [[CommandGroup]], [[Container]], [[EditBox]], [[Form]], [[Grid]], [[Image]], [[ListBox]],  [[OptionButton]], [[OptionGroup]], [[Page]], [[Spinner]], [[TextBox]], [[ToolBar]], [[ToolButton]]<br>
 
 
 ### See Also
