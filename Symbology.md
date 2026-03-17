@@ -2,7 +2,7 @@ The Symbology property is a numeric value that indicates the type of barcode tha
 
 Value | Barcode Symbology to Create | Example
  -- | -- | --
-0 | Code 3 of 9 | ![* 123 *](https://github.com/jlwalker-dev/JAXBaseV1/blob/main/raw/main/docs/wiki/test123.png)
+0 | Code 3 of 9 | 
 1 | Code 93 | 
 2 | Code 128 | 
 3 | ITF | 
