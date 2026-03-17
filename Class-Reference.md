@@ -3,7 +3,7 @@
 **[[_EDIT]]<br>**
 **[[_ERROR]]<br>**
 **[[AI]]<br>**
-**[[BARCODE]]<br>**
+[[BARCODE]]<br>
 **[[BROWSER]]<br>**
 **[[CHECKBOX]]<br>**
 **[[COLLECTION]]<br>**
