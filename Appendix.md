@@ -7,3 +7,4 @@
 [[Appendix G – DEF Files]]<br>
 [[Appendix H – Collation Sequences]]<br>
 [[Appendix I – SYS() Function Support]]<br>
+[[Appendix J - Registering Images in JAXBase]]
