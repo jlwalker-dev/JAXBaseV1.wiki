@@ -56,11 +56,11 @@ Event | Description
 [[DblClick]] | Executed when the user double-clicks on the control.
 [[Destroy]] | Executed before a control is released from memory.
 [[Error]] | Executed if an unhandled error occurs.
-[[GotFocus]] |
+[[GotFocus]] | Executes when a control receives focus
 [[Init]] | Executed after the control has been initialized.
-[[KeyPress]] |
+[[KeyPress]] | Executes when a key is pressed
 [[Load]] | Executed before a control is created.  Useful for setting environment for the control.
-[[LostFocus]] |
+[[LostFocus]] | Executes when the control loses focus
 [[MiddleClick]] | Executed on middle mouse click.
 [[MouseDown]] | Executed when a mouse button is pressed.
 [[MouseEnter]] | Executed when the user moves the mouse into the control.
@@ -71,7 +71,7 @@ Event | Description
 [[MouseWheel]] | Executed when the mouse wheel is scrolled.
 [[RightClick]] | Executed on right mouse click.
 [[VisibleChanged]] | Executed when the value of the Visible control changes.
-[[When]] | 
+[[When]] | Executed before the GotFocus event fires providing the option to refuse focus
 
 <br>
 
