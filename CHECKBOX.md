@@ -12,7 +12,7 @@ Property | Data Type | Read Only| Description
 [[BorderColor]] | Numeric | | Integer value representing the RGB border color.
 [[BorderWidth]] | Numeric | | Width of the border around the control.
 [[Caption]] | Character |   | Holds the text that is displayed by this control.
-[[Centered]] | Logical |   | Centers the caption text.
+[[Centered]] | Logical |   | If true (.T.) the control is centered in the bondaries.
 [[Class]] | Character | Y | Name of the class control is based upon.
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library.
 [[Comment]] | Character |   | User-defined comment for the control.
