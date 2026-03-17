@@ -3,56 +3,54 @@ A checkbox provides a way to create one or more items to select.<br><br>
 
 Property | Data Type | Read Only| Description
 -- | -- | -- | -- 
-Alignment | Numeric | | Specifies the alignment of the caption text.
-Anchor | Numeric | | Defines how the edges of the control are bound to the edges of the container.
-Autosize | Logical | | Specifies if the control can automatically resize to fit the text in the caption.
-BackColor | Numeric | | Integer value representing the RGB background color.
-BackStyle | Numeric | | Determines if the background is opaque (1) or transparent (0).
-BaseClass | Character | Y | JAXBase class this control inherits from.
-BorderColor | Numeric | | Integer value representing the RGB border color.
-BorderWidth | Numeric | | Width of the border around the control.
-Caption | Character |   | Holds the text that is displayed by this control.
-Centered | Logical |   | Centers the caption text.
-Class | Character | Y | Name of the class control is based upon.
-ClassLibrary | Character | Y | Indicates if the class is part of a class library.
-Comment | Character |   | User-defined comment for the control.
-ControlSource | Character |   | Binds the control to a data source.
-CheckedPicture | Character |  | Picture to display when checked.
-DisabledBackColor | Numeric | Y | Background color when disabled.
-DisabledForeColor | Numeric | Y | Foreground color when disabled.
-DisabledPicture | Character |   | Picture to display when disabled.
-DownPicture | Character |   | Picture to display when pressed.
-Enabled | Logical |   | Indicates if the control can respond to user events.
-FontBold | Logical |   | .T. sets the control's font as bold.
-FontCharSet | Numeric | | Character set for the font.
-FontCondense | Logical |  | Condenses the font.
-FontItalic | Logical |   | .T. sets the control's font as italics.
-FontName | Character |   | Name of font in use.
-FontSize | Numeric |   | Size of font.
-FontStrikeThrough | Logical |   | .T. sets the control's font as strikethrough.
-FontUnderline | Logical |   | .T. sets the control's font as underline.
-Height | Numeric |   | Height, in pixels.
-Left | Numeric |   | Leftmost position of control in the parent.
-Name | Character |   | Name of object.
-OriginalValue |   |   | Original value of the control.
-Parent | Object | Y | Object to which the control is attached.
-ParentClass | Character | Y | Class of parent object.
-Picture | Character |   | Picture to display.
-PicturePosition | Numeric |   | Position of the picture relative to the caption.
-ReadOnly | Logical |   | Prevents user interaction if .T.
-RightToLeft | Logical |   | Displays text in right to left order.
-SelectOnEntry | Logical |  | Selects text on entry.
-SelectedBackColor | Numeric | | Background color when selected.
-SelectedForeColor | Numeric | | Foreground color when selected.
-SetOriginalWhen | Numeric | | When to set the original value.
-TabIndex | Numeric |   | This control's position in the tab order of controls.
-TabStop | Logical |   | Indicates if this control can be reached via the TAB key.
-Tag | Character |   | User-defined tag.
-Top | Numeric |   | Topmost position of control in the parent.
-ToolTipText | Character |   | Text for the tooltip.
-UncheckedPicture | Character |   | Picture to display when unchecked.
-Value | Numeric |   | Returns 1 if selected, 0 if not. If set as a logical value, returns same value as selected. When setting numeric value, any number between -0.01 and 0.01 (non-inclusive) is converted to zero (0) while all others are converted to one (1).
-Width | Numeric |   | 150 | Width of form
+[[Alignment]] | Numeric | | Specifies the alignment of the caption text.
+[[Anchor]] | Numeric | | Defines how the edges of the control are bound to the edges of the container.
+[[Autosize]] | Logical | | Specifies if the control can automatically resize to fit the text in the caption.
+[[BackColor]] | Numeric | | Integer value representing the RGB background color.
+[[BackStyle]] | Numeric | | Determines if the background is opaque (1) or transparent (0).
+[[BaseClass]] | Character | Y | JAXBase class this control inherits from.
+[[BorderColor]] | Numeric | | Integer value representing the RGB border color.
+[[BorderWidth]] | Numeric | | Width of the border around the control.
+[[Caption]] | Character |   | Holds the text that is displayed by this control.
+[[Centered]] | Logical |   | Centers the caption text.
+[[Class]] | Character | Y | Name of the class control is based upon.
+[[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library.
+[[Comment]] | Character |   | User-defined comment for the control.
+[[ControlSource]] | Character |   | Binds the control to a data source.
+[[CheckedPicture]] | Character |  | Picture to display when checked.
+[[DisabledBackColor]] | Numeric | Y | Background color when disabled.
+[[DisabledForeColor]] | Numeric | Y | Foreground color when disabled.
+[[DisabledPicture]] | Character |   | Picture to display when disabled.
+[[DownPicture]] | Character |   | Picture to display when pressed.
+[[Enabled]] | Logical |   | Indicates if the control can respond to user events.
+[[FontBold]] | Logical |   | .T. sets the control's font as bold.
+[[FontCharSet]] | Numeric | | Character set for the font.
+[[FontCondense]] | Logical |  | Condenses the font.
+[[FontItalic]] | Logical |   | .T. sets the control's font as italics.
+[[FontName]] | Character |   | Name of font in use.
+[[FontSize]] | Numeric |   | Size of font.
+[[Height]] | Numeric |   | Height, in pixels.
+[[Left]] | Numeric |   | Leftmost position of control in the parent.
+[[Name]] | Character |   | Name of object.
+[[OriginalValue]] | Y  |   | Original value of the control.
+[[Parent]] | Object | Y | Object to which the control is attached.
+[[ParentClass]] | Character | Y | Class of parent object.
+[[Picture]] | Character |   | Picture to display.
+[[PicturePosition]] | Numeric |   | Position of the picture relative to the caption.
+[[ReadOnly]] | Logical |   | Prevents user interaction if .T.
+[[RightToLeft]] | Logical |   | Displays text in right to left order.
+[[SelectOnEntry]] | Logical |  | Selects text on entry.
+[[SelectedBackColor]] | Numeric | | Background color when selected.
+[[SelectedForeColor]] | Numeric | | Foreground color when selected.
+[[SetOriginalWhen]] | Numeric | | When to set the original value.
+[[TabIndex]] | Numeric |   | This control's position in the tab order of controls.
+[[TabStop]] | Logical |   | Indicates if this control can be reached via the TAB key.
+[[Tag]] | Character |   | User-defined tag.
+[[Top]] | Numeric |   | Topmost position of control in the parent.
+[[ToolTipText]] | Character |   | Text for the tooltip.
+[[UncheckedPicture]] | Character |   | Picture to display when unchecked.
+[[Value]] | Numeric |   | Returns 1 if selected, 0 if not. If set as a logical value, returns same value as selected. When setting numeric value, any number between -0.01 and 0.01 (non-inclusive) is converted to zero (0) while all others are converted to one (1).
+[[Width]] | Numeric |   | 150 | Width of form
 
 <br>
 
