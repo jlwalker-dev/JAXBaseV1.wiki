@@ -1,4 +1,4 @@
-The ReadOnly property is used to set the control as read only when true (.T.), preventing the user from altering the control.<br>
+The ReadOnly property is used to set the control as read only when true (.T.), preventing the user from altering the contents of the control.<br>
 
 <br>
 
