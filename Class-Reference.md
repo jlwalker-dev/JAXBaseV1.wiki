@@ -46,7 +46,7 @@
 **[[SQL]]<br>**
 **[[TCP]]<br>**
 **[[TEXTBOX]]<br>**
-[[TIMER]]<br>
+**[[TIMER]]<br>**
 **[[TOOLBAR]]<br>**
 **[[TOOLBUTTON]]<br>**
 **[[UDP]]<br>**
