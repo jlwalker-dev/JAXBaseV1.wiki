@@ -9,8 +9,8 @@
 [[COLLECTION]]<br>
 **[[COLUMN]]<br>**
 **[[COMBOBOX]]<br>**
-**[[COMMANDBUTTON]]<br>**
-**[[COMMANDGROUP]]<br>**
+[[COMMANDBUTTON]]<br>
+[[COMMANDGROUP]]<br>
 **[[CONTAINER]]<br>**
 **[[CUSTOM]]<br>**
 **[[EDITBOX]]<br>**
