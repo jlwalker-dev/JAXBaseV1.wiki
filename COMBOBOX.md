@@ -5,37 +5,29 @@
 
 Property | Data Type | Attributes |   | Description
 -- | -- | -- | -- | --
-[[AError]] | Array | P |   | Array of _ERROR    class for errors captured by the ERROR event, if active.
-[[Anchor]] | Numeric |   | 0 | Defines how the    edges of the control are bound to the edges of the container
-  |   |   |   |  
-[[BackColor]] | Numeric |   | 240,240,240 | Integer value    representing the RBG background color
-[[BaseClass]] | Character | P | LABEL | JAXBase class    this control inherits from
-  |   |   |   |  
-[[Class]] | Character | P | LABEL | Name of the    class control is based upon
-[[ClassID]] | Character | P |   | JAXBase object    ID assigned at initialization
-[[ClassLibrary]] | Character | P |   | Indicates if the    class is part of a class library
-  |   |   |   |  
-  |   |   |   |  
-  |   |   |   |  
-[[Enabled]] | Logical |   | .T. | Indicates if the    control can respond to user events
-[[FontBold]] | Logical |   | .F. | .T. sets the    control's font as bold
-[[FontItalic]] | Logical |   | .F. | .T. sets the    control's font as italics
-[[FontName]] | Character |   | Ariel | Name of font in    use
+[[AError]] | Array | P |   | Array of _ERROR class for errors captured by the ERROR event, if active.
+[[Anchor]] | Numeric |   | 0 | Defines how the edges of the control are bound to the edges of the container
+[[BackColor]] | Numeric |   | 240,240,240 | Integer value representing the RBG background color
+[[BaseClass]] | Character | P | LABEL | JAXBase class this control inherits from
+[[Class]] | Character | P | LABEL | Name of the class control is based upon
+[[ClassID]] | Character | P |   | JAXBase object ID assigned at initialization
+[[ClassLibrary]] | Character | P |   | Indicates if the class is part of a class library
+[[Enabled]] | Logical |   | .T. | Indicates if the control can respond to user events
+[[FontBold]] | Logical |   | .F. | .T. sets the control's font as bold
+[[FontItalic]] | Logical |   | .F. | .T. sets the control's font as italics
+[[FontName]] | Character |   | Ariel | Name of font in use
 [[FontSize]] | Numeric |   | 10 | Size of font
-[[ForeColor]] | Numeric |   | 0,0,0 | Integer value    representing the RBG foreground color
-[[Height]] | Numeric |   | 150 | Height, in    pixels
-[[Left]] | Numeric |   | 0 | Leftmost    position of control in the parent
-  |   |   |   |  
-  |   |   |   |  
-[[MaxItems]] | Numeric |   | 1 – 100 | Number of items    to display without forcing user to scroll
+[[ForeColor]] | Numeric |   | 0,0,0 | Integer value representing the RBG foreground color
+[[Height]] | Numeric |   | 150 | Height, in pixels
+[[Left]] | Numeric |   | 0 | Leftmost position of control in the parent
+[[MaxHeight]] | Numeric |   | Maximum height when dropdown is displayed.
 [[Name]] | Character | C | FORMx | Name of object
-[[Parent]] | Object | R |   | Object to which    the form is attached
-[[ParentClass]] | Character | P |   | Class of parent    object
-[[RightToLeft]] | Logical |   | .F. | Displays text in    right to left order
-[[TabIndex]] | Numeric |   | 0 | This controls    position in the tab order of controls
-[[TabStop]] | Numeric |   | .T. | Indicates if    this control can be reached via the TAB key
-[[Top]] | Numeric |   | 0 | Topmost position    of control in the parent
-  |   |   |   |  
+[[Parent]] | Object | R |   | Object to which the form is attached
+[[ParentClass]] | Character | P |   | Class of parent object
+[[RightToLeft]] | Logical |   | .F. | Displays text in right to left order
+[[TabIndex]] | Numeric |   | 0 | This controls position in the tab order of controls
+[[TabStop]] | Numeric |   | .T. | Indicates if this control can be reached via the TAB key
+[[Top]] | Numeric |   | 0 | Topmost position of control in the parent
 [[Visible]] | Logical |   | .T. | If .F. then this    control is invisible
 [[Width]] | Numeric |   | 150 | Width of control
 
