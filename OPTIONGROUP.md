@@ -23,7 +23,6 @@ ClassLibrary | Character | P |   | Indicates if the class is part of a class li
 Comment | | | |
 ControlCount | Numeric | | | | Number of _optionbutton_ objects in the Objects array
 ControlSource | | | |
-default | | | |
 DisabledBackColor | | | |
 DisabledForeColor | | | |
 Enabled | Logical |   | .T. | Indicates if the control can respond to user events
