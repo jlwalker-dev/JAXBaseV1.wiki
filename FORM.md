@@ -3,97 +3,108 @@ All objects that are visible in JAXBase must be attached to a form class.  A for
 
 ### Properties
 
-Property | Data Type | Attributes | Default Value | Description
--- | -- | -- | -- | --
-Activecontrol | Object | R |   | Direct reference   to the current active control
-ActiveForm | Numeric | | 0 | 
-AError | Array | R |   | Array of _ERROR   class for errors captured by the ERROR event, if active.
-AlwaysOnTop | Logical |   | .F. | Indicates if the   form is always on top
-AutoCenter | Logical |   | .F. | Is form centered   on the viewing area when initialized
-BackColor | Numeric |   | 240,240,240 | Integer   representing the RBG color of the background
-BaseClass |   |   | FORM | JAXBase Class   this control inherits from
-BindControls | Logical | | .T. | 
-BorderStyle | Numeric |   | 3 | Border style: 0 –   None, 1 – Fixed Single,    2 – Fixed Dialog,   3 – Sizable (Default)
-Caption | Character |   | FORMx | Form's caption
-Class | Character | R | FORM | Name of the class   control is based upon
-ClassID | Character | R |   | JAXBase object ID   assigned at initialization
-ClassLibrary | Character | R |   | Indicates if the   class is part of a class library
-Closable | Logical |   | .T. | If .T. then the   close icon is visible and active
-Comment | Character | | |
-ControlBox | Logical | | .T. |
-ControlCount | Numeric |  | 0 | Number of objects   on the form.
-DataSession | Numeric | D | 1 | Data session ID:   1 – Default, 2 – Private data session
-DataSessionID | Numeric | R | 1 | Data session to which this form is attached
-Enabled | Logical |   | .T. | Indicates if the   form can respond to user events
-FontBold | Logical |   | .F. | .T. sets the   controls font as bold
-FontItalic | Logical |   | .F. | .T. sets the   controls font as italics
-FontName | Character |   | Ariel | Name of font to   use
-FontSize | Numeric |   | 10 | Size of font
-FontStrikeThrough | Logical |   | .F. | .T. sets the   controls font as strikethrough
-FontUnderline | Logical |   | .F. | .T. sets the   controls font as underline
-ForeColor | Numeric |   | 0,0,0 | Color of font
-Height | Numeric |   | 150 | Height, in pixels
-Icon | Character |   |   | File name of icon   placed in upper left corner
-KeyPreview | Logical |   | .F. | Indicates if   keystrokes are sent to the KeyPress event
-Left | Numeric |   | 0 | Leftmost position   of form in the display area
-LockScreen | Logical |   | .F. | .T. changes to   the form are hidden until set back to .F.
-MaxButton | Logical |   | .T. | .T. means the   maximize button is visible and enabled
-MaxHeight | Numeric |   | -1 | Maximum allowed   height of form
-MaxWdith | Numeric |   | -1 | Maximum allowed   width of form
-MinButton | Logical |   | .T. | .T. means the   minimize button is visible and enabled
-MinHeight | Numeric |   | -1 | Minimum allowed   height of form
-MinWidth | Numeric |   | -1 | Minimum allowed   width of form
-Moveable | Logical | | .T. | 
-Name | Character | D | FORMx | Name of form
-Objects | Object[] | R |   | Array of child   objects attached to form
-Parent | Object | R |   | Object to which   the form is attached
-ParentClass | Character | R |   | Class of parent   object
-Picture | Character | | | Name of picture file used as the background image
-ScaleFactor | Numeric | D | 0 | Scale Factor   between Text and Graphic user interfaces
-ScrollBars | Numeric |   | 0 | Type of scroll   bars displayed on the form   0 – None   (default), 1 – Horizontal, 2 – Vertical, 3 – Both
-ShowInTaskBar | Logical | | .T. | 
-ShowWindow | Numeric |   | 0 | 0 - In Screen<br>1 - In Top Level Form<br>2 - As Top Level Form
-TabIndex | Numeric | | 1 | Position this control is in the Tab List
-TabStop | Logical | | .F. | Indicates if this control can be selected using the tab key
-Top | Numeric |   | 0 | Topmost position   of form in display area
-Visible | Logical |   | .T. | Indicates if   control is visible
-Width | Numeric |   | 150 | Wdith of form
-WindowState | Numeric | | 0 | 0 - Normal<br>1 - Minimized<br>2 - Maximized
-WindowType | Numeric | | 0 | 0 - Modeless<br>1 - Modal
+Property | Data Type | Read Only | Description
+-- | -- | -- | -- 
+Activecontrol | Object | Y |   | Direct reference   to the current active control
+ActiveForm | Numeric | | 
+[[AError]] | Array | Y | Array containing errors captured by the ERROR event.
+[[AlwaysOnTop]] | Logical |   | Indicates if the   form is always on top
+[[AutoCenter]] | Logical |   | Is form centered   on the viewing area when initialized
+[[BackColor]] | Numeric | | Integer value representing the RGB background color.
+[[BaseClass]] | Character | Y | JAXBase class this control inherits from.
+[[BindControls]] | Logical | | 
+[[BorderStyle]] | Numeric |   | Border style: 0 –   None, 1 – Fixed Single,    2 – Fixed Dialog,   3 – Sizable (Default)
+[[Caption]] | Character |   | Holds the text that is displayed by this control.
+[[Class]] | Character | Y | Name of the class control is based upon.
+[[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library.
+[[Closable]] | Logical |   | If .T. then the   close icon is visible and active
+[[Comment]] | Character |   | User-defined comment for the control.
+[[ControlBox]] | Logical | | 
+[[ControlCount]] | Numeric |   | Number of objects attached to this control.
+[[DataSession]] | Numeric | Y  | Data session ID:   1 – Default, 2 – Private data session<br>Read only once form.SHOW executes
+[[DataSessionID]] | Numeric | Y | Data session to which this form is attached
+[[Enabled]] | Logical |   | Indicates if the control can respond to user events.
+[[FontBold]] | Logical |   | .T. sets the control's font as bold.
+[[FontItalic]] | Logical |   | .T. sets the control's font as italics.
+[[FontName]] | Character |   | Name of font in use.
+[[FontSize]] | Numeric |   | Size of font.
+[[Height]] | Numeric |   | Height, in pixels.
+[[Icon]] | Character |   | File name of icon placed in upper left corner
+[[KeyPreview]] | Logical |   | Indicates if keystrokes are sent to the KeyPress event
+[[Left]] | Numeric |   | Leftmost position of control in the parent.
+[[LockScreen]] | Logical |  | .T. changes to the form are hidden until set back to .F.
+[[MaxButton]] | Logical |    | .T. means the maximize button is visible and enabled
+[[MaxHeight]] | Numeric |   | Maximum allowed height of form
+[[MaxWidth]] | Numeric |   | Maximum allowed width of form
+[[MinButton]] | Logical |   | .T. means the minimize button is visible and enabled
+[[MinHeight]] | Numeric |   | Minimum allowed height of form
+[[MinWidth]] | Numeric |   | Minimum allowed width of form
+[[Moveable]] | Logical | | .T. | 
+[[Name]] | Character |   | Name of object.
+[[Objects]] | Object[] | Y | Array of child   objects attached to form
+[[Parent]] | Object | Y | Object to which the control is attached.
+[[ParentClass]] | Character | Y | Class of parent object.
+[[Picture]] | Character |   | Picture to display.
+[[ScaleFactor]] | Numeric | Y | Scale Factor between Text and Graphic user interfaces<br>Read only once Form.Show is executed.
+[[ScrollBars]] | Numeric |   | Type of scroll   bars displayed on the form   0 – None   (default), 1 – Horizontal, 2 – Vertical, 3 – Both
+[[ShowInTaskBar | Logical | | 
+[[ShowWindow | Numeric |   | 0 - In Screen<br>1 - In Top Level Form<br>2 - As Top Level Form
+[[TabIndex]] | Numeric |   | This control's position in the tab order of controls.
+[[TabStop]] | Logical |   | Indicates if this control can be reached via the TAB key.
+[[Tag]] | Character |   | User-defined tag.
+[[Top]] | Numeric |   | Topmost position of control in the parent.
+[[ToolTipText]] | Character |   | Text for the tooltip.
+[[Visible]] | Logical | | .F. hides the control
+[[Width]] | Numeric |   | Width of control
+[[WindowState]] | Numeric | | 0 - Normal<br>1 - Minimized<br>2 - Maximized
+[[WindowType]] | Numeric | | 0 - Modeless<br>1 - Modal
 
-D – Read/Write at design time, read only at runtime<br>
-R – Read Only<br>
-
-
-1 – The data session is read/write before initialization, read only once initialized.  Once initialized, the value in DataSession is the actual data session ID.<br>
-2 – Scale factors (Under Consideration)<br><br>
 
 ### Methods
 
 Method | Description
 -- | --
-AddProperty | Adds a property to an object
-AddMethod | Adds a user defined method to an object
-AddObject | Adds an object to an object.<br><br>AddObject takes two forms:<br>_AddObject(cName,cClass)_ to add a new named class to the control<br>_AddObject(oObject)_ to add an existing object to the control.
-MEUpdate | Allows you to insert new code into any method or event before initialization and any user    defined method and event after initialization.
-Refresh | Repaints the control and updates any values
+[[AddProperty]] | Adds a property to the control.
+[[Move]] | Moves the control to a new position.
+[[ReadExpression]] | Reads an expression.
+[[ReadMethod]] | Reads a method.
+[[Refresh]] | Repaints the control and updates any values.
+[[SaveAsClass]] | Saves the object as a class.
+[[SetFocus]] | Sets focus to the control.
+[[WriteExpression]] | Writes an expression.
+[[WriteMethod]] | Writes a method to the control.
+[[ZOrder]] | Sets the z-order of the control.
 
 ### Events
 
 Event | Description
 -- | --
-Click | Executed when    the user clicks on the control
-Destroy | Executed before    a control is released from memory
-Error | Executed if an    unhandled error occurs
-GotFocus | Executed when a    control receives focus
-Init | Executed when an    control is created
-LostFocus | Executed when a    control loses focus
-MouseEnter | Executed when    the user moves the mouse into the control
-MouseLeave | Executed when    the user moves the mouse out of the control
-Valid | Executed before    the control loses focus
+[[Click]] | Executed when the user clicks on the control.
+[[DblClick]] | Executed when the user double-clicks on the control.
+[[Destroy]] | Executed before a control is released from memory.
+[[Error]] | Executed if an unhandled error occurs.
+[[GotFocus]] | Executed when a control receives focus.
+[[Init]] | Executed when a control is created.
+[[KeyPress]] | Executed when a key is pressed.
+[[LostFocus]] | Executed when a control loses focus.
+[[MiddleClick]] | Executed on middle mouse click.
+[[MouseDown]] | Executed when a mouse button is pressed.
+[[MouseEnter]] | Executed when the user moves the mouse into the control.
+[[MouseHover]] | Executed when the mouse hovers over the control.
+[[MouseLeave]] | Executed when the user moves the mouse out of the control.
+[[MouseMove]] | Executed when the mouse moves over the control.
+[[MouseUp]] | Executed when a mouse button is released.
+[[MouseWheel]] | Executed when the mouse wheel is scrolled.
+[[RightClick]] | Executed on right mouse click.
+[[VisibleChanged]] | Executed when visibility changes.
+[[When]] | Executed to determine if the control can receive focus.
 
 
 ### Notes
+The data session is read/write before initialization, read only once initialized.  Once initialized, the value in DataSession is the actual data session ID.<br>
+
+Scale factors (Under Consideration)<br><br>
+
 While the _Objects_ collection cannot be modified directly, you can modify the properties of elements.<br>
 
 When DataSession is set to 2, a private data session is set up for the form and will remain open until the form is released from memory.  The CLOSE DATASESSION command will not close a Form's private data session.<br>
