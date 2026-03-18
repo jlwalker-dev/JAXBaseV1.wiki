@@ -18,7 +18,7 @@ Altering this property will initiate an update to the group.<br>
 	oBgp.ButtonLayout=1 && Create a horizontal button group
 	oBgp.ButtonCount=5  && This causes the buttons to be displayed
 
-ButtonCount is found in the following classes: [[CommandGroup]], [[ToolBar]]
+ButtonCount is found in the following classes: [[CommandGroup]], [[OptionGroup]], [[ToolBar]]
 
 ### See Also
 [[Class Reference]]
