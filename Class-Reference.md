@@ -16,7 +16,7 @@
 [[EDITBOX]]<br>
 [[EMPTY]]<br>
 **[[FILE]]<br>**
-**[[FORM]]<br>**
+[[FORM]]<br>
 [[FORMSET]]<br>
 **[[FTP]]<br>**
 **[[GRID]]<br>**
