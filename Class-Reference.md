@@ -11,9 +11,9 @@
 **[[COMBOBOX]]<br>**
 [[COMMANDBUTTON]]<br>
 [[COMMANDGROUP]]<br>
-**[[CONTAINER]]<br>**
-**[[CUSTOM]]<br>**
-**[[EDITBOX]]<br>**
+[[CONTAINER]]<br>
+[[CUSTOM]]<br>
+[[EDITBOX]]<br>
 [[EMPTY]]<br>
 **[[FILE]]<br>**
 **[[FORM]]<br>**
