@@ -8,6 +8,8 @@ ButtonCount is destructive and will add or delete buttons as needed.<br>
 	* Create a command group with 5 buttons, set their captions
 	* and names, then disable buttons 3 - 5
 	oBgp=CREATEOBJECT("CommandGroup")
+	oBgp.Width = 200
+	oBgp.Height = 40
 	oBgp.Captions="Prev;Next;Add;Edit;Del"
 	oBgp.ButtonNames="btnPrev;btnNext;btnAdd;btnEdit;btnDel"
 	oBgp.Captions=";;*;*;*"
