@@ -9,8 +9,8 @@ Add object works in two ways:
 	oForm=AddObject(oText)      && Add the actual object
 	
 
-The classes that support the Objects array include:<br>
+The classes that support the AddObject method include:<br>
 [[CommandGroup]], [[Container]], [[Form]], [[Menu]], [[MenuItem]], [[OptionGroup]], [[PageFrame]], [[Page]], [[ToolBar]]<br>
 
 ### See Also
-[[Class Refernces]]
+[[Class Refernece]]
