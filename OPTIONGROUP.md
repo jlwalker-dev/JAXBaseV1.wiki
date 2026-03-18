@@ -13,10 +13,10 @@ BackStyle | | | |
 BaseClass | Character | P | LABEL | JAXBase class this control inherits from
 BorderColor  | | | |
 BorderWidth  | | | |
-ButtonCount | | | |
-ButtonLayout | | | |
-ButtonCaptions | | | |
-ButtonNames | | | |
+[[ButtonCaptions]] | Character | | Sets up captions for buttons using a delimited string
+[[ButtonCount]] | Numeric | | Number of buttons in the group (minimum allowed is 2).<br>You must enter a valid value into _buttoncount_ or _buttonnames_ when setting up the command group.
+[[Buttonlayout]] | Numeric | |  0=Vertical<br>1=Horizontal (default)<br>2=Freeform
+[[ButtonNames]] | Character | | Allows you to quickly set up the number of buttons and give them names using a delimited string
 Class | Character | P | LABEL | Name of the class control is based upon
 ClassID | Character | P |   | JAXBase object ID assigned at initialization
 ClassLibrary | Character | P |   | Indicates if the class is part of a class library
@@ -25,23 +25,23 @@ ControlCount | Numeric | | | | Number of _optionbutton_ objects in the Objects a
 ControlSource | | | |
 DisabledBackColor | | | |
 DisabledForeColor | | | |
-Enabled | Logical |   | .T. | Indicates if the control can respond to user events
-Height | Numeric |   | 150 | Height, in pixels
-Left | Numeric |   | 0 | Leftmost position of control in the parent
+Enabled | Logical | | .T. | Indicates if the control can respond to user events
+Height | Numeric | | 150 | Height, in pixels
+Left | Numeric | | 0 | Leftmost position of control in the parent
 Name | Character | C | CGROUPx | Name of object
-Objects | | | |
+[[Objects]] | Object[] | Y | Collection of objects attached to the control
 OriginalValue | | | |
-Parent | Object | R |   | Object to which the form is attached
-ParentClass | Character | P |   | Class of parent object
-Spacing | | | |
-TabIndex | Numeric |   | 0 | This controls position in the tab order of controls
-TabStop | Numeric |   | .T. | Indicates if this control can be reached via the TAB key
+Parent | Object | R |  | Object to which the form is attached
+ParentClass | Character | P |  | Class of parent object
+[[Spacing]] | Numeric | | Number of pixels used to pad the buttons in the group. Altering this value affects the positioning and size of all buttons.
+TabIndex | Numeric | | 0 | This controls position in the tab order of controls
+TabStop | Numeric |  | .T. | Indicates if this control can be reached via the TAB key
 Tag | | | |
-Top | Numeric |   | 0 | Topmost position of control in the parent
-ToolTipText | | | |
+Top | Numeric | | 0 | Topmost position of control in the parent
+[[ToolTipText]] | Character | | Allows you to quickly add short tooltip captions.
 Value | Numeric | | 0 | Holds the Objects array index position of the selected control. If none are selected, 0 is returned.
-Visible | Logical |   | .T. | If .F. then this control is invisible
-Width | Numeric |   | 150 | Width of control
+Visible | Logical |  | .T. | If .F. then this control is invisible
+Width | Numeric |  | 150 | Width of control
 
 <br><br>
 
@@ -49,18 +49,18 @@ Width | Numeric |   | 150 | Width of control
 
 Method | Description
 -- | --
-AddProperty | Adds a property to the control.
-Move | Moves the control to a new position.
-ReadExpression | Reads an expression.
-ReadMethod | Reads a method.
-Refresh | Repaints the control and updates any values.
-ResetToDefault | Resets properties to default values.
-SaveAsClass | Saves the object as a class.
-SetToOriginalValue | Sets to the original value.
-SetFocus | Sets focus to the control.
-WriteExpression | Writes an expression.
-WriteMethod | Writes a method to the control.
-ZOrder | Sets the z-order of the control.
+[[AddProperty]] | Adds a property to the control.
+[[Move]] | Moves the control to a new position.
+[[ReadExpression]] | Reads an expression.
+[[ReadMethod]] | Reads a method.
+[[Refresh]] | Repaints the control and updates any values.
+[[ResetToDefault]] | Resets properties to default values.
+[[SaveAsClass]] | Saves the object as a class.
+[[SetToOriginalValue]] | Sets to the original value.
+[[SetFocus]] | Sets focus to the control.
+[[WriteExpression]] | Writes an expression.
+[[WriteMethod]] | Writes a method to the control.
+[[ZOrder]] | Sets the z-order of the control.
 
 <br>
 
@@ -68,27 +68,31 @@ ZOrder | Sets the z-order of the control.
 
 Event | Description
 -- | --
-Click | Executed when the user clicks on the control.
-DblClick | Executed when the user double-clicks on the control.
-Destroy | Executed before a control is released from memory.
-Error | Executed if an unhandled error occurs.
-GotFocus | Executed when a control receives focus.
-Init | Executed when a control is created.
-KeyPress | Executed when a key is pressed.
-LostFocus | Executed when a control loses focus.
-MiddleClick | Executed on middle mouse click.
-MouseDown | Executed when a mouse button is pressed.
-MouseEnter | Executed when the user moves the mouse into the control.
-MouseHover | Executed when the mouse hovers over the control.
-MouseLeave | Executed when the user moves the mouse out of the control.
-MouseMove | Executed when the mouse moves over the control.
-MouseUp | Executed when a mouse button is released.
-MouseWheel | Executed when the mouse wheel is scrolled.
-RightClick | Executed on right mouse click.
-UIEnable | Executed when UI is enabled.
-Valid | Executed when changed interactively.
-VisibleChanged | Executed when visibility changes.
-When | Executed to determine if the control can receive focus.
+[[Click]] | Executed when the user clicks on the control.
+[[DblClick]] | Executed when the user double-clicks on the control.
+[[Destroy]] | Executed before a control is released from memory.
+[[Error]] | Executed if an unhandled error occurs.
+[[GotFocus]] | Executed when a control receives focus.
+[[Init]] | Executed when a control is created.
+[[InteractiveChange]] | Executed when the control is changed by the user.
+[[KeyPress]] | Executed when a key is pressed.
+[[LostFocus]] | Executed when a control loses focus.
+[[MiddleClick | Executed on middle mouse click.
+[[MouseDown]] | Executed when a mouse button is pressed.
+[[MouseEnter]] | Executed when the user moves the mouse into the control.
+[[MouseHover]] | Executed when the mouse hovers over the control.
+[[MouseLeave]] | Executed when the user moves the mouse out of the control.
+[[MouseMove]] | Executed when the mouse moves over the control.
+[[MouseUp]] | Executed when a mouse button is released.
+[[MouseWheel]] | Executed when the mouse wheel is scrolled.
+[[ProgrammaticChange]] | Executed when the control is changed by code.
+[[RangeHigh]] | Executed for range high.
+[[RangeLow]] | Executed for range low.
+[[RightClick]] | Executed on right mouse click.
+[[Valid]] | Executed when changed interactively.
+[[VisibleChanged]] | Executed when visibility changes.
+[[When]] | Executed to determine if the control can receive focus.
+
 
 <br><br>
 
@@ -98,7 +102,7 @@ When | Executed to determine if the control can receive focus.
 	oGrp1=CREATEOBJECT("optiongroup")
 	oGrp1.AutoSize=.T.
 	oGrp1.StackOrder=1 		&& Vertical group
-	oGrp1.Captions="Rock;Paper;Scissors;Lizard;Spock"	&& Create 5 oprions
+	oGrp1.Captions="Rock;Paper;Scissors;Lizard;Spock"	&& Create 5 options
 	oGrp1.Top=30
 	oGrp1.Left=25
 	
