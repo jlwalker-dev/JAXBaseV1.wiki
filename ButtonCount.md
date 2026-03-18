@@ -2,6 +2,7 @@ The ButtonCount property allows you to set the number of buttons in a CommandGro
 
 ButtonCount is destructive and will add or delete buttons as needed.<br>
 
+Altering this property will initiate an update to the group.<br>
 
 ### Example
 
