@@ -10,6 +10,7 @@ If there are too many captions in the string, the remaining captions are ignored
 
 To set the number of buttons, use the [[ButtonCount]] property.
 
+Altering this property will initiate an update to the group.<br>
 
 ### Example
 
@@ -25,7 +26,7 @@ To set the number of buttons, use the [[ButtonCount]] property.
 	oBgp.ButtonLayout=1 && Create a horizontal button group
 	oBgp.ButtonCount=5  && This causes the buttons to be displayed
 
-ButtonCaptions is found in the following classes: [[CommandGroup]], [[ToolBar]]
+ButtonCaptions is found in the following classes: [[CommandGroup]]
 
 ### See Also
 [[Class Reference]]
