@@ -5,18 +5,18 @@ The Custom class is a minimal class that has the following properties, events, a
 
 Property | Data Type | Read Only | Description
 -- | -- | -- | -- 
-AError | Array | Y | Array of _ERROR   class for errors captured by the ERROR event, if active.
-BaseClass | Character | Y | JAXBase class   this control inherits from
-Class | Character | Y | Name of the class   control is based upon
-ClassID | Character | Y | JAXBase object ID   assigned at initialization
-ClassLibrary | Character | Y | Indicates if the   class is part of a class library
-Enabled | Logical |   | Indicates if the   form can respond to user events
-KeyPreview | Logical |   | .T. means the   form will intercept keystrokes and send them to the KeyPress event
-Left | Numeric |   | Leftmost position   of form in the display area
-Name | Character |  | Name of form
-Objects | Object[] | Y | Array of child   objects attached to form
-Parent | Object | Y | Object to which   the form is attached
-ParentClass | Character | Y | Class of parent   object
+[[AError]] | Array | Y | Array of _ERROR   class for errors captured by the ERROR event, if active.
+[[BaseClass]] | Character | Y | JAXBase class   this control inherits from
+[[Class]] | Character | Y | Name of the class   control is based upon
+[[ClassID]] | Character | Y | JAXBase object ID   assigned at initialization
+[[ClassLibrary]] | Character | Y | Indicates if the   class is part of a class library
+[[Enabled]] | Logical |   | Indicates if the   form can respond to user events
+[[KeyPreview]] | Logical |   | .T. means the   form will intercept keystrokes and send them to the KeyPress event
+[[Left]] | Numeric |   | Leftmost position   of form in the display area
+[[Name]] | Character |  | Name of form
+[[Objects]] | Object[] | Y | Array of child   objects attached to form
+[[Parent]] | Object | Y | Object to which   the form is attached
+[[ParentClass]] | Character | Y | Class of parent   object
 
 
 ### Methods
