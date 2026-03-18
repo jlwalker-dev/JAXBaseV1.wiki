@@ -29,8 +29,8 @@
 **[[LISTBOX]]<br>**
 **[[MENU]]<br>**
 **[[MENUITEM]]<br>**
-**[[OPTIONBUTTON]]<br>**
-**[[OPTIONGROUP]]<br>**
+[[OPTIONBUTTON]]<br>
+[[OPTIONGROUP]]<br>
 **[[PAGE]]<br>**
 **[[PAGEFRAME]]<br>**
 **[[PGP]]<br>**
