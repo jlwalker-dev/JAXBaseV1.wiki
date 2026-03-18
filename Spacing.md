@@ -1,5 +1,7 @@
 The Spacing property is numeric specifies how many pixels of space must be around each button.  Therefore, the number of pixels between buttons is twice the Spacing property.<br>
 
+Altering this property will initiate an update to the group.<br>
+
 ### Example
 
 	* Create a command group with 5 buttons, set their captions
