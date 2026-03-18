@@ -72,7 +72,7 @@ Event | Description
 [[InteractiveChange]] | Executed when the control is changed by the user.
 [[KeyPress]] | Executed when a key is pressed.
 [[LostFocus]] | Executed when a control loses focus.
-[[MiddleClick | Executed on middle mouse click.
+[[MiddleClick]] | Executed on middle mouse click.
 [[MouseDown]] | Executed when a mouse button is pressed.
 [[MouseEnter]] | Executed when the user moves the mouse into the control.
 [[MouseHover]] | Executed when the mouse hovers over the control.
