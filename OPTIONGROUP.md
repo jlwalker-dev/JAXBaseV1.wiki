@@ -5,43 +5,44 @@ An _optiongroup_ holds a block of related _optionbutton_ objects.
 
 Property | Data Type | Attributes |   | Description
 -- | -- | -- | -- | --
-AError | Array | P |   | Array of _ERROR class for errors captured by the ERROR event, if active.
-Anchor | Numeric |   | 0 | Defines how the edges of the control are bound to the edges of the container
-Autosize | Logical |   | .T. | Specifies if the control can automatically resize to fit the buttons into the container.
-BackColor | Numeric |   | 240,240,240 | Integer value representing the RBG background color
+[[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
+[[Anchor]] | Numeric |   | Defines how the edges of the control are bound to the edges of the container
+[[Autosize ]]| Logical |   | Specifies if the control will automatically trigger the resize event to fit around the position of the buttons.<br>Useful when adjusting _spacing_ or _buttonlayout_.<br>Manual button adjustments will not trigger the resize event.
+[[BackColor]] | Numeric<br>or String |   | Integer value representing the RBG background color.  If a string, must be in r,g,b format.
 BackStyle | | | |
-BaseClass | Character | P | LABEL | JAXBase class this control inherits from
+[[BaseClass]] | Character | Y |  JAXBase class this control inherits from
 BorderColor  | | | |
 BorderWidth  | | | |
 [[ButtonCaptions]] | Character | | Sets up captions for buttons using a delimited string
 [[ButtonCount]] | Numeric | | Number of buttons in the group (minimum allowed is 2).<br>You must enter a valid value into _buttoncount_ or _buttonnames_ when setting up the command group.
+[[ButtonCaptions]] | Character | | Sets up captions for buttons using a delimited string
+[[ButtonCount]] | Numeric | | Number of buttons in the group (minimum allowed is 2).<br>You must enter a valid value into _buttoncount_ or _buttonnames_ when setting up the command group.
 [[Buttonlayout]] | Numeric | |  0=Vertical<br>1=Horizontal (default)<br>2=Freeform
 [[ButtonNames]] | Character | | Allows you to quickly set up the number of buttons and give them names using a delimited string
-Class | Character | P | LABEL | Name of the class control is based upon
-ClassID | Character | P |   | JAXBase object ID assigned at initialization
-ClassLibrary | Character | P |   | Indicates if the class is part of a class library
-Comment | | | |
-ControlCount | Numeric | | | | Number of _optionbutton_ objects in the Objects array
+[[Class]] | Character | Y |  Name of the class control is based upon
+[[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
+[[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
+[[ControlCount]] | Numeric | Y |  Number of objects in the group.
 ControlSource | | | |
 DisabledBackColor | | | |
 DisabledForeColor | | | |
-Enabled | Logical | | .T. | Indicates if the control can respond to user events
-Height | Numeric | | 150 | Height, in pixels
-Left | Numeric | | 0 | Leftmost position of control in the parent
-Name | Character | C | CGROUPx | Name of object
+[[Enabled]] | Logical |   | Indicates if the control can respond to user events
+[[Height]] | Numeric |   | Height, in pixels
+[[Left]] | Numeric |   | Leftmost position of control in the parent
+[[Name]] | Character |  | Name of object
 [[Objects]] | Object[] | Y | Collection of objects attached to the control
 OriginalValue | | | |
-Parent | Object | R |  | Object to which the form is attached
-ParentClass | Character | P |  | Class of parent object
+[[Parent]] | Object | Y | Object to which the control is attached
+[[ParentClass]] | Character | Y | Class of parent object
 [[Spacing]] | Numeric | | Number of pixels used to pad the buttons in the group. Altering this value affects the positioning and size of all buttons.
-TabIndex | Numeric | | 0 | This controls position in the tab order of controls
-TabStop | Numeric |  | .T. | Indicates if this control can be reached via the TAB key
-Tag | | | |
-Top | Numeric | | 0 | Topmost position of control in the parent
+[[TabIndex]] | Numeric |  | This controls the tab order of controls
+[[TabStop]] | Logical |  | Indicates if this control can be reached via the TAB key
+[[Tag]] | Character | | 
+[[Top]] | Numeric |  | Topmost position of control in the parent
 [[ToolTipText]] | Character | | Allows you to quickly add short tooltip captions.
 Value | Numeric | | 0 | Holds the Objects array index position of the selected control. If none are selected, 0 is returned.
-Visible | Logical |  | .T. | If .F. then this control is invisible
-Width | Numeric |  | 150 | Width of control
+[[Visible]] | Logical |  | If .F. then this control is invisible
+[[Width]] | Numeric |  | Width of control
 
 <br><br>
 
