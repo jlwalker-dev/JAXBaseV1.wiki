@@ -3,6 +3,7 @@ A checkbox provides a way to create one or more items to select.<br><br>
 
 Property | Data Type | Read Only| Description
 -- | -- | -- | -- 
+[[AError]] | Array | Y | Array containing errors captured by the ERROR event.
 [[Alignment]] | Numeric | | Specifies the alignment of the caption text.
 [[Anchor]] | Numeric | | Defines how the edges of the control are bound to the edges of the container.
 [[Autosize]] | Logical | | Specifies if the control can automatically resize to fit the text in the caption.
@@ -48,7 +49,8 @@ Property | Data Type | Read Only| Description
 [[ToolTipText]] | Character |   | Text for the tooltip.
 [[UncheckedPicture]] | Character |   | Picture to display when unchecked.
 [[Value]] | Numeric |   | Returns 1 if selected, 0 if not. If set as a logical value, returns same value as selected. When setting numeric value, any number between -0.01 and 0.01 (non-inclusive) is converted to zero (0) while all others are converted to one (1).
-[[Width]] | Numeric |   | 150 | Width of form
+[[Visible]] | Logical | | .F. hides the control
+[[Width]] | Numeric |   | Width of control
 
 <br>
 
