@@ -3,8 +3,8 @@ An _optiongroup_ holds a block of related _optionbutton_ objects.
 
 ### Properties
 
-Property | Data Type | Attributes |   | Description
--- | -- | -- | -- | --
+Property | Data Type | Read Only | Description
+-- | -- | -- | -- 
 [[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
 [[Anchor]] | Numeric |   | Defines how the edges of the control are bound to the edges of the container
 [[Autosize ]]| Logical |   | Specifies if the control will automatically trigger the resize event to fit around the position of the buttons.<br>Useful when adjusting _spacing_ or _buttonlayout_.<br>Manual button adjustments will not trigger the resize event.
