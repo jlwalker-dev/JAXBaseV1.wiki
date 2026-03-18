@@ -6,4 +6,4 @@ The classes that support the ReniveObject method include:<br>
 [[CommandGroup]], [[Container]], [[Form]], [[Menu]], [[MenuItem]], [[OptionGroup]], [[PageFrame]], [[Page]], [[ToolBar]]<br>
 
 ### See Also
-[[Class Refernce]]
+[[Class Reference]]
