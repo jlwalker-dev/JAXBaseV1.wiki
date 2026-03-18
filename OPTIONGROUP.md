@@ -40,7 +40,7 @@ OriginalValue | | | |
 [[Tag]] | Character | | 
 [[Top]] | Numeric |  | Topmost position of control in the parent
 [[ToolTipText]] | Character | | Allows you to quickly add short tooltip captions.
-Value | Numeric | | 0 | Holds the Objects array index position of the selected control. If none are selected, 0 is returned.
+Value | Numeric | | Holds the Objects array index position of the selected control. If none are selected, 0 is returned.
 [[Visible]] | Logical |  | If .F. then this control is invisible
 [[Width]] | Numeric |  | Width of control
 
@@ -78,7 +78,7 @@ Event | Description
 [[InteractiveChange]] | Executed when the control is changed by the user.
 [[KeyPress]] | Executed when a key is pressed.
 [[LostFocus]] | Executed when a control loses focus.
-[[MiddleClick | Executed on middle mouse click.
+[[MiddleClick]] | Executed on middle mouse click.
 [[MouseDown]] | Executed when a mouse button is pressed.
 [[MouseEnter]] | Executed when the user moves the mouse into the control.
 [[MouseHover]] | Executed when the mouse hovers over the control.
