@@ -24,7 +24,6 @@ Property | Data Type | Read Only| Description
 [[DownPicture]] | Character |   | Picture to display when pressed.
 [[Enabled]] | Logical |   | Indicates if the control can respond to user events.
 [[FontBold]] | Logical |   | .T. sets the control's font as bold.
-[[FontCondense]] | Logical |  | Condenses the font.
 [[FontItalic]] | Logical |   | .T. sets the control's font as italics.
 [[FontName]] | Character |   | Name of font in use.
 [[FontSize]] | Numeric |   | Size of font.
