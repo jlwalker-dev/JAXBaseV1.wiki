@@ -1,38 +1,42 @@
 ### Remarks
-A command button provides a way to initiate an event by the user.  When clicked, the CLICK event is executed.<br>
+A command button provides a way to initiate an event by the user to perform an action like moving to a different record, closing a form, or saving data.  When clicked, the CLICK event is executed.<br>
+
+The [[CommandGroup]] control groups a number of CommandButtons that can act as a logically related group, such as navigation or editing controls.<br>
+
+The Caption property is used to specify text that appears on the button, while the Picture property allows you to specify a picture.<br>
 
 ### Properties
 
-Property | Data Type | Attributes |   | Description
--- | -- | -- | -- | --
-[[AError]] | Array | P |   | Array of _ERROR    class for errors captured by the ERROR event, if active.
-[[Anchor]] | Numeric |   | 0 | Defines how the    edges of the control are bound to the edges of the container
-[[Autosize]] | Logical |   | .F. | Specifies if the    control can automatically resize to fit the text in the caption.
-[[BackColor]] | Numeric |   | 240,240,240 | Integer value    representing the RBG background color
-[[BaseClass]] | Character | P | LABEL | JAXBase class    this control inherits from
-[[Caption]] | Character |   | BUTTONx | Hold the text    that is displayed by this control
-[[Class]] | Character | P | LABEL | Name of the    class control is based upon
-[[ClassID]] | Character | P |   | JAXBase object    ID assigned at initialization
-[[ClassLibrary]] | Character | P |   | Indicates if the    class is part of a class library
-[[Enabled]] | Logical |   | .T. | Indicates if the    control can respond to user events
-[[FontBold]] | Logical |   | .F. | .T. sets the    control's font as bold
-[[FontItalic]] | Logical |   | .F. | .T. sets the    control's font as italics
-[[FontName]] | Character |   | Ariel | Name of font in    use
-[[FontSize]] | Numeric |   | 10 | Size of font
-[[FontStrikeThrough]] | Logical |   | .F. | .T. sets the    control's font as strikethrough
-[[FontUnderline]] | Logical |   | .F. | .T. sets the    control's font as underline
-[[ForeColor]] | Numeric |   | 0,0,0 | Integer value    representing the RBG foreground color
-[[Height]] | Numeric |   | 150 | Height, in    pixels
-[[Left]] | Numeric |   | 0 | Leftmost    position of control in the parent
-[[Name]] | Character | C | FORMx | Name of object
-[[Parent]] | Object | R |   | Object to which    the form is attached
-[[ParentClass]] | Character | P |   | Class of parent    object
-[[RightToLeft]] | Logical |   | .F. | Displays text in    right to left order
-[[TabIndex]] | Numeric |   | 0 | This controls    position in the tab order of controls
-[[TabStop]] | Numeric |   | .T. | Indicates if    this control can be reached via the TAB key
-[[Top]] | Numeric |   | 0 | Topmost position    of control in the parent
-[[Visible]] | Logical |   | .T. | If .F. then this    control is invisible
-[[Width]] | Numeric |   | 150 | Width of control
+Property | Data Type | Read Only | Description
+-- | -- | -- | -- 
+[[AError]] | Array | Y | Array of _ERROR    class for errors captured by the ERROR event, if active.
+[[Anchor]] | Numeric | | Defines how the    edges of the control are bound to the edges of the container
+[[Autosize]] | Logical |  | Specifies if the    control can automatically resize to fit the text in the caption.
+[[BackColor]] | Numeric |  | Integer value    representing the RBG background color
+[[BaseClass]] | Character | Y | JAXBase class    this control inherits from
+[[Caption]] | Character |   | Hold the text    that is displayed by this control
+[[Class]] | Character | Y | Name of the    class control is based upon
+[[ClassID]] | Character | Y |   | JAXBase object    ID assigned at initialization
+[[ClassLibrary]] | Character | Y | Indicates if the    class is part of a class library
+[[Enabled]] | Logical |   | Indicates if the    control can respond to user events
+[[FontBold]] | Logical |   | .T. sets the    control's font as bold
+[[FontItalic]] | Logical |   | .T. sets the    control's font as italics
+[[FontName]] | Character |   | Name of font in    use
+[[FontSize]] | Numeric |   | Size of font
+[[FontStrikeThrough]] | Logical |   | .T. sets the    control's font as strikethrough
+[[FontUnderline]] | Logical |   | .T. sets the    control's font as underline
+[[ForeColor]] | Numeric |   | Integer value    representing the RBG foreground color
+[[Height]] | Numeric |   | Height, in    pixels
+[[Left]] | Numeric |   | Leftmost    position of control in the parent
+[[Name]] | Character |  | Name of object
+[[Parent]] | Object | Y | Object to which    the form is attached
+[[ParentClass]] | Character | Y | Class of parent    object
+[[RightToLeft]] | Logical |   | Displays text in    right to left order
+[[TabIndex]] | Numeric |  | This controls    position in the tab order of controls
+[[TabStop]] | Numeric |   | Indicates if    this control can be reached via the TAB key
+[[Top]] | Numeric |   | Topmost position    of control in the parent
+[[Visible]] | Logical |   | If .F. then this    control is invisible
+[[Width]] | Numeric |   | Width of control
 
 
 
@@ -81,7 +85,28 @@ Event | Description
 [[When]] | Executed to determine if the control can receive focus.
 
 
-### Notes
+### Example
+
+	oForm=CREATEOBJECT("form")
+	WITH oForm
+	    .Height=200
+	    .Width=200
+	    .AutoCenter=.T.
+	ENDWITH
+
+	oBtn=CREATEOBJECT("commandbutton")
+	WITH oBtn
+	    .Left=100
+	    .Top=150
+	    .Width=50
+	    .Caption="Close"
+	    .WriteMethod("click","ThisForm.Release")
+	ENDWITH
+	
+	oForm.ADDOBJECT(oBtn)
+	oForm.Show()
+	READ EVENTS
+
 
 
 
