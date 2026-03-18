@@ -14,7 +14,7 @@
 **[[CONTAINER]]<br>**
 **[[CUSTOM]]<br>**
 **[[EDITBOX]]<br>**
-**[[EMPTY]]<br>**
+[[EMPTY]]<br>
 **[[FILE]]<br>**
 **[[FORM]]<br>**
 **[[FORMSET]]<br>**
