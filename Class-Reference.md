@@ -17,7 +17,7 @@
 [[EMPTY]]<br>
 **[[FILE]]<br>**
 **[[FORM]]<br>**
-**[[FORMSET]]<br>**
+[[FORMSET]]<br>
 **[[FTP]]<br>**
 **[[GRID]]<br>**
 **[[HTTP]]<br>**
@@ -46,7 +46,7 @@
 **[[SQL]]<br>**
 **[[TCP]]<br>**
 **[[TEXTBOX]]<br>**
-**[[TIMER]]<br>**
+[[TIMER]]<br>
 **[[TOOLBAR]]<br>**
 **[[TOOLBUTTON]]<br>**
 **[[UDP]]<br>**
