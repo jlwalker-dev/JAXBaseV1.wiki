@@ -29,6 +29,7 @@ Property | Data Type | Read Only | Description
 [[TabIndex]] | Numeric |  | This controls the tab order of controls
 [[TabStop]] | Logical |  | Indicates if this control can be reached via the TAB key
 [[Top]] | Numeric |  | Topmost position of control in the parent
+[[ToolTipText]] | Character | | Allows you to quickly add short tooltip captions.
 [[Visible]] | Logical |  | If .F. then this control is invisible
 [[Width]] | Numeric |  | Width of control
 
