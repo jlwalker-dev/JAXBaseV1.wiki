@@ -8,6 +8,7 @@ Value | Description
 
 To set the number of buttons, use the [[ButtonCount]] property.
 
+Altering this property will initiate an update to the group.<br>
 
 ### Example
 
