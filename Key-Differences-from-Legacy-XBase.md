@@ -1,8 +1,7 @@
 # JAXBase Departures from XBase
 JAXBase is highly object-oriented, and most legacy/MS-DOS commands and last-century paradigms have been removed.<br>
 * The @ commands, color pairs, and color schemes no longer exist.<br><br>
-* ON ERROR is gone.  Use TRY/CATCH/FINALLY or the Error method in classes.<br><br>
-* Menus and related components are now a class instead of commands.<br><br>
+* Menus and related components are now classes instead of commands.<br><br>
 * COLUMNS and other collections common to various classes have now been rolled up into the OBJECTS collection.<br><br>
 * Most JAXBase table commands will be able to interact with a SQL database and its tables.  Additionally, the SQL class provides you with rich features, allowing you to use the specific syntax for your preferred SQL engine.<br><br>
 * JAXBase is designed to be a true cross platform language.  Windows will be the first targeted operating system with Linux support coming in Version 1.  Operating system specific features are not part of the language, but there will be ways to communicate with the operating system using external add-on libraries.<br><br>
