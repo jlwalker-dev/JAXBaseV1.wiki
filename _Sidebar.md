@@ -21,6 +21,7 @@
     * [[SET M through T]] 
     * [[T]] [[U]] [[W]] [[Z]]
     * [[Math]]
+    * [[New Commands & Functions]]
   * Function Reference
     * [[A through E]]
     * [[F through L]]
