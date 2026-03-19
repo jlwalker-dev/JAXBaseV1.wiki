@@ -5,10 +5,7 @@ A MenuPop is equivalent to a pop-up menu in VFP<br><br>
 Property | Data Type | Read Only| Description
 -- | -- | -- | -- 
 [[AError]] | Array | Y | Array containing errors captured by the ERROR event.
-[[Alignment]] | Numeric | | Specifies the alignment of the caption text.
-[[Anchor]] | Numeric | | Defines how the edges of the control are bound to the edges of the container.
 [[BackColor]] | Numeric | | Integer value representing the RGB background color.
-[[BackStyle]] | Numeric | | Determines if the background is opaque (1) or transparent (0).
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from.
 [[BorderColor]] | Numeric | | Integer value representing the RGB border color.
 [[BorderWidth]] | Numeric | | Width of the border around the control.
