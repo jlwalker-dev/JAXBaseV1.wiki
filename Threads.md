@@ -3,7 +3,8 @@ _More information will be posted here prior to the release of Version 1.0_
 
 **Threads**<br>
 
-	* Start as a background thread (1=Stand alone)
+	* Start as a background thread (1=Foreground/Standalone thread)
+	* Background threads automatically terminate when JAXBase terminates
 	oThread1=THREAD(0)  
 	
 	oThread1.WriteMethod("Invoke","DO ThreadInvoke with this")
