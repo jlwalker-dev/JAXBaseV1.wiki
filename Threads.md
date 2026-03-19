@@ -4,17 +4,18 @@ _More information will be posted here prior to the release of Version 1.0_
 **Threads**<br>
 
 	* Start as a background thread (1=Foreground/Standalone thread)
-	* Background threads automatically terminate when JAXBase terminates
+	* Background threads automatically terminate when the running
+	* JAXBase PRG or APP, or JAXBase itself, terminates.
 	oThread1=THREAD(0)  
 	
 	oThread1.WriteMethod("Invoke","DO ThreadInvoke with this")
 	
-	DO cPrgName [WITH eParameter1 [, eParameter2 [,...]] THREAD oThread1
+	DO MyThread.prg WITH parameter1, parameter2 IN oThread1
 	
 	...
 	
 	* You can make a single thread handler or assign each
-	* INVOKE event with it's own handler
+	* INVOKE event with its own handler
 	PROCEDURE ThreadInvoke
 	LPARAMETER oThread
 	LOCAL request
