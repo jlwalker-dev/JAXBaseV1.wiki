@@ -7,14 +7,16 @@ Property | Data Type | Read Only |Description
 -- | -- | -- | -- 
 [[AError]] | Array | Y | Array containing errors captured by the ERROR event.
 [[Anchor]] | Numeric | | Defines how the edges of the control are bound to the edges of the container.
+[[Alignment]] | Numeric | | The alignment of text in the control
 [[Autosize]] | Logical | | Specifies if the control can automatically resize to fit the text in the caption.
 [[BackColor]] | Numeric | | Integer value representing the RGB background color.
 [[BackStyle]] | Numeric | | Determines if the background is opaque (1) or transparent (0).
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from.
 [[BorderColor]] | Numeric | | Integer value representing the RGB border color.
-[[BorderStyle]] | Numeric |   | 3 | Border style:    0 – None    1 – Fixed Single    2 – Fixed Dialog    3 – Sizable    (Default)
+[[BorderStyle]] | Numeric |  | Border style:    0 – None    1 – Fixed Single    2 – Fixed Dialog    3 – Sizable    (Default)
 [[BorderWidth]] | Numeric | | Width of the border around the control.
 [[Class]] | Character | Y | Name of the class control is based upon.
+[[ClassID]] | Character | Y |   | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library.
 [[Comment]] | Character |   | User-defined comment for the control.
 [[ControlSource]] | Character |   | Binds the control to a data source
