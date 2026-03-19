@@ -28,7 +28,6 @@
 [[LINE]]<br>
 **[[LISTBOX]]<br>**
 **[[MENU]]<br>**
-**[[MENUPOP]]<br>**
 **[[MENUITEM]]<br>**
 [[OPTIONBUTTON]]<br>
 [[OPTIONGROUP]]<br>
@@ -37,6 +36,7 @@
 **[[PGP]]<br>**
 **[[PIPE]]<br>**
 **[[POP3]]<br>**
+**[[POPUPMENU]]<br>**
 **[[PRINTER]]<br>**
 **[[SEPARATOR]]<br>**
 **[[SHAPE]]<br>**
