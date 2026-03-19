@@ -6,7 +6,7 @@ _More information will be posted here prior to the release of Version 1.0_
 	* Start as a background thread (1=Foreground/Standalone thread)
 	* Background threads automatically terminate when the running
 	* JAXBase PRG or APP, or JAXBase itself, terminates.
-	oThread1=THREAD(0)  
+	oThread1=THREAD()  && or THREAD(0)
 	
 	oThread1.WriteMethod("Invoke","DO ThreadInvoke with this")
 	
