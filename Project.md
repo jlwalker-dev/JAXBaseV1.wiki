@@ -1,7 +1,8 @@
 ## Current Status - March 19, 2026
-The async upgrade is done and dialogs work, now.  Further, I've been forced to face another very hard truth:<br>
+The async upgrade is done and dialogs work, now.  It was tough weekend of work, but on the bright side, the async work I've done takes the first step towards implementing threads in JAXBase, which I was under the firm impression would need to wait for Version 2.<br><br>
 
-A lot of the FoxPro and VFP code I wrote over my 40+ year career uses the ON ERROR command, and as much as it should go away, doing so will be a big blocker in adopting JAXBase.  There is just too much code out there that relies on the ON ERROR command.  Just as there is far too much code out there that relies on needless macro substitution.<br><br>
+However, I've been forced to face another very hard truth:  A lot of the FoxPro and VFP code I wrote over my 40+ year career uses the ON ERROR command, and as much as it should go away, doing so will be a big blocker in adopting JAXBase.  There is just too much code out there that relies on the ON ERROR command.  Just as there is far too much code out there that relies on needless macro substitution.<br>
+
 
 ### March 16, 2026
 I discovered a very hard truth on on the 13th.  Avalonia is very async centric and the only way I can use dialogs is by converting the project to use **async Task<>** where needed.  I spent the next three days updating about 60% of the code, modifying calls and logic because you can not have an OUT or REF in an asyc call.  Some of the code is kind of ugly, but it works!  I'll get to cleaning it up this week.<br>
