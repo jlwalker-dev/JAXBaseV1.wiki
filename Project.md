@@ -1,5 +1,5 @@
 ## Current Status - March 19, 2026
-The async upgrade is done and dialogs work, now.  It was tough weekend of work, but on the bright side, the async work I've done takes the first step towards implementing threads in JAXBase, which I was under the firm impression would need to wait for Version 2.<br><br>
+The async upgrade is done and dialogs work, now.  It was tough weekend of work, but on the bright side, the async work I've done takes the first step towards implementing threads in JAXBase, which I was under the firm impression would need to wait for Version 2.<br>
 
 However, I've been forced to face another very hard truth:  A lot of the FoxPro and VFP code I wrote over my 40+ year career uses the ON ERROR command, and as much as it should go away, doing so will be a big blocker in adopting JAXBase.  There is just too much code out there that relies on the ON ERROR command.  Just as there is far too much code out there that relies on needless macro substitution.<br>
 
