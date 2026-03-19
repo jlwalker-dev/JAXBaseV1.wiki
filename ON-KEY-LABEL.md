@@ -8,7 +8,7 @@ Executes a JAXBase Command when the designated key is pressed and released.
 
 ### Parameters
 **<key>**
-A key label as described in [Using Keyboard Commands]<br><br>
+A key label as described in [[Using Keyboard Commands]]<br><br>
 
 **Command**
 Any valid single-line JAXBase command<br><br>
