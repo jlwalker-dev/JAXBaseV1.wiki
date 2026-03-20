@@ -3,7 +3,7 @@ The async upgrade is done and dialogs work, now.  It was tough weekend of work, 
 
 However, I've been forced to face another very hard truth:  A lot of the FoxPro and VFP code I wrote over my 40+ year career uses the ON ERROR command, and as much as it should go away, doing so will be a big blocker in adopting JAXBase.  There is just too much code out there that relies on the ON ERROR command.  Just as there is far too much code out there that relies on needless macro substitution.<br>
 
-The ON KEY LABEL setup is done but I need to get the form registry up and running before I can do anything with it.  After some investigation, I'm convinced that keeping strict tabs on form creation/destruction will make it a lot easier to do certain things.<br><br>
+The ON KEY LABEL setup is done but I need to get the form registry up and running before I can do anything with it.  After some investigation, I'm convinced that keeping strict tabs on form creation/destruction will make it a lot easier to do make certain tasks act very much like you would expect them.<br><br>
 
 ### March 16, 2026
 I discovered a very hard truth on on the 13th.  Avalonia is very async centric and the only way I can use dialogs is by converting the project to use **async Task<>** where needed.  I spent the next three days updating about 60% of the code, modifying calls and logic because you can not have an OUT or REF in an asyc call.  Some of the code is kind of ugly, but it works!  I'll get to cleaning it up this week.<br>
