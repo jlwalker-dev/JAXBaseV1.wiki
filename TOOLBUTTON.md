@@ -31,7 +31,7 @@ Property | Data Type | Read Only | Description
 [[Visible]] | Logical |   | If .F. then this    control is invisible
 [[Width]] | Numeric |   | Width of control
 
-
+<br><br>
 
 ### Methods
 
