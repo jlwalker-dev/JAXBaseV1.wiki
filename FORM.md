@@ -47,8 +47,8 @@ ActiveForm | Numeric | |
 [[Picture]] | Character |   | Picture to display.
 [[ScaleFactor]] | Numeric | Y | Scale Factor between Text and Graphic user interfaces<br>Read only once Form.Show is executed.
 [[ScrollBars]] | Numeric |   | Type of scroll   bars displayed on the form   0 – None   (default), 1 – Horizontal, 2 – Vertical, 3 – Both
-[[ShowInTaskBar | Logical | | 
-[[ShowWindow | Numeric |   | 0 - In Screen<br>1 - In Top Level Form<br>2 - As Top Level Form
+[[ShowInTaskBar]] | Logical | | 
+[[ShowWindow]] | Numeric |   | 0 - In Screen<br>1 - In Top Level Form<br>2 - As Top Level Form
 [[TabIndex]] | Numeric |   | This control's position in the tab order of controls.
 [[TabStop]] | Logical |   | Indicates if this control can be reached via the TAB key.
 [[Tag]] | Character |   | User-defined tag.
