@@ -9,10 +9,10 @@ Property | Data Type | Read Only | Description
 [[Anchor]] | Numeric |   | Defines how the edges of the control are bound to the edges of the container
 [[Autosize ]]| Logical |   | Specifies if the control will automatically trigger the resize event to fit around the position of the buttons.<br>Useful when adjusting _spacing_ or _buttonlayout_.<br>Manual button adjustments will not trigger the resize event.
 [[BackColor]] | Numeric<br>or String |   | Integer value representing the RBG background color.  If a string, must be in r,g,b format.
-BackStyle | | | |
+[[BackStyle]] | | | |
 [[BaseClass]] | Character | Y |  JAXBase class this control inherits from
-BorderColor  | | | |
-BorderWidth  | | | |
+[[BorderColor]]  | | | |
+[[BorderWidth]]  | | | |
 [[ButtonCaptions]] | Character | | Sets up captions for buttons using a delimited string
 [[ButtonCount]] | Numeric | | Number of buttons in the group (minimum allowed is 2).<br>You must enter a valid value into _buttoncount_ or _buttonnames_ when setting up the command group.
 [[ButtonCaptions]] | Character | | Sets up captions for buttons using a delimited string
@@ -23,15 +23,13 @@ BorderWidth  | | | |
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
 [[ControlCount]] | Numeric | Y |  Number of objects in the group.
-ControlSource | | | |
-DisabledBackColor | | | |
-DisabledForeColor | | | |
+[[ControlSource]] | | | |
 [[Enabled]] | Logical |   | Indicates if the control can respond to user events
 [[Height]] | Numeric |   | Height, in pixels
 [[Left]] | Numeric |   | Leftmost position of control in the parent
 [[Name]] | Character |  | Name of object
 [[Objects]] | Object[] | Y | Collection of objects attached to the control
-OriginalValue | | | |
+[[OriginalValue]] | | | |
 [[Parent]] | Object | Y | Object to which the control is attached
 [[ParentClass]] | Character | Y | Class of parent object
 [[Spacing]] | Numeric | | Number of pixels used to pad the buttons in the group. Altering this value affects the positioning and size of all buttons.
@@ -40,7 +38,7 @@ OriginalValue | | | |
 [[Tag]] | Character | | 
 [[Top]] | Numeric |  | Topmost position of control in the parent
 [[ToolTipText]] | Character | | Allows you to quickly add short tooltip captions.
-Value | Numeric | | Holds the Objects array index position of the selected control. If none are selected, 0 is returned.
+[[Value]] | Numeric | | Holds the Objects array index position of the selected control. If none are selected, 0 is returned.
 [[Visible]] | Logical |  | If .F. then this control is invisible
 [[Width]] | Numeric |  | Width of control
 
