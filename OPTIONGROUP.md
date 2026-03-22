@@ -38,7 +38,7 @@ Property | Data Type | Read Only | Description
 [[Tag]] | Character | | 
 [[Top]] | Numeric |  | Topmost position of control in the parent
 [[ToolTipText]] | Character | | Allows you to quickly add short tooltip captions.
-[[Value]] | Numeric | | Holds the Objects array index position of the selected control. If none are selected, 0 is returned.
+[[Value]] | Numeric | Y | Holds the Objects array index position of the selected control. If none are selected, 0 is returned.
 [[Visible]] | Logical |  | If .F. then this control is invisible
 [[Width]] | Numeric |  | Width of control
 
