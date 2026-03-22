@@ -17,7 +17,7 @@ Property | Data Type | Read Only | Description
 [[ButtonCount]] | Numeric | | Number of buttons in the group (minimum allowed is 2).<br>You must enter a valid value into _buttoncount_ or _buttonnames_ when setting up the command group.
 [[ButtonCaptions]] | Character | | Sets up captions for buttons using a delimited string
 [[ButtonCount]] | Numeric | | Number of buttons in the group (minimum allowed is 2).<br>You must enter a valid value into _buttoncount_ or _buttonnames_ when setting up the command group.
-[[Buttonlayout]] | Numeric | |  0=Vertical<br>1=Horizontal (default)<br>2=Freeform
+[[ButtonLayout]] | Numeric | |  0=Vertical<br>1=Horizontal (default)<br>2=Freeform
 [[ButtonNames]] | Character | | Allows you to quickly set up the number of buttons and give them names using a delimited string
 [[Class]] | Character | Y |  Name of the class control is based upon
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
