@@ -1,4 +1,4 @@
-REGISTERIMAGE(cFileName [,cImageName])<br><br>
+REGISTER [IMAGE] cFileName [AS cImageName]<br><br>
 
 ### Remarks
 Registers the image into the JAXBase image library using the provided name.<br><br>
@@ -7,7 +7,7 @@ Registers the image into the JAXBase image library using the provided name.<br><
 **cFileName**<br>
 The path and name of the file to load.<br>
 
-**cImageName**<br>
+**AS cImageName**<br>
 The name the image is registered under.<br><br>
 
 ### Example
@@ -18,7 +18,7 @@ The name the image is registered under.<br><br>
 <br>
 
 ### Notes
-If no value is included for cImageName, the stem of cFileName will be used.<br>
+If the AS clause is not included or no value is given for cImageName, the stem of cFileName will be used.<br>
 
 Registered image names must be unique, otherwise an error will be raised.<br><br>
 
