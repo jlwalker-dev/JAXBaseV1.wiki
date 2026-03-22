@@ -1,6 +1,7 @@
 [[RD]]<br>
 [[READ EVENTS]]<br>
 [[RECALL]]<br>
+[[REGISTERIMAGE]]<br>
 [[REINDEX]]<br>
 [[RELEASE Commands]]<br>
 &nbsp;&nbsp;&nbsp;[[RELEASE]]<br>
