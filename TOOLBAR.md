@@ -83,6 +83,15 @@ Event | Description
 
 <br><br>
 
+### Notes
+By default, the height and width of the toolbuttons are calculated to fit into the toolbar based on the Height, Width, Spacing, and ButtonCount properties of the tool bar.<br>
+
+<br><br>
+
+### Example
+
+<br><br>
+
 ### See Also
 [[Toolbutton]]<br>
 [[Class Reference]]
