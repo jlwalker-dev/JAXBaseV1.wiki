@@ -30,6 +30,7 @@ AError | Array | Y |   | Array of _ERROR class for errors captured by the ERROR
 [[TabIndex]] | Numeric | | This controls position in the tab order of controls
 [[TabStop]] | Numeric |  | Indicates if this control can be reached via the TAB key
 [[Top]] | Numeric |   | Topmost position of control in the parent
+[[Value]] | Numeric |  | By default holds the index position in the optiongoup
 [[Visible]] | Logical | | If .F. then this control is invisible
 [[Width]] | Numeric |  | Width of control
 
