@@ -9,6 +9,8 @@ Some of these improvements will be tested in Version 1.0 while others are destin
 
 * Implement precision math routines for scientific and financial development. There are some very good solutions in both C++ and RUST. This may include new data types and/or commands that will allow the developer to prevent introducing values from imprecise sources into the calculations.<br>
 
+* Improved transaction handling for tables.<br>
+
 * 64-bit Tables, support for indexes similar to the VFP CDX index.<br>
 
 * Full JSON support to improve upon what Version 1.0 provides.<br>
@@ -22,6 +24,12 @@ Some of these improvements will be tested in Version 1.0 while others are destin
 * Ability to extend the language using plugins.<br>
 
 * Memory mapped I/O and zero-copy databases.<br>
+
+* Improved debugging and profiling.<br>
+
+* Cloud integration tools.<br>
+
+* Improved AI integration and guardrails.<br>
 
 <br><br>
 
