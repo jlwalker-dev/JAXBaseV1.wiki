@@ -4,16 +4,33 @@
 Some of these improvements will be tested in Version 1.0 while others are destined for Version 2.0 which will be written in _C++_ or _Rust_.<br><br>
 
 **Improvements**<br>
-Implement precision math routines for scientific and financial development. There are some very good solutions in both C++ and RUST. This may inclde new data types and/or commands that will allow the developer to prevent introducing values from imprecise sources into the calculations.<br>
+* Security will become a central tenant of JAXBase Version 2.0 providing native encryption and secure data handling.<br>
 
-64-bit Tables, support for indexes similar to the VFP CDX index.<br>
+* Implement precision math routines for scientific and financial development. There are some very good solutions in both C++ and RUST. This may include new data types and/or commands that will allow the developer to prevent introducing values from imprecise sources into the calculations.<br>
+
+* 64-bit Tables, support for indexes similar to the VFP CDX index.<br>
+
+* Full JSON support to improve upon what Version 1.0 provides.<br>
+
+* Full Unicode/UTF-8 handling.<br>
+
+* Multilingual support with Spanish & Russian being amongst the first supported languages.<br>
+
+* Improve REST/HTTP client and add server capabilities.<br>
+
+* Ability to extend the language using plugins.<br>
+
+* Memory mapped I/O and zero-copy databases.<br>
 
 
-
-**Commands & Functions**<br>
+**New Commands & Functions**<br>
 [[Threads]]  - Making JAXBase a safe, easy to use multithreaded language<br>
 
-[[Parallel processing]]<br>
+[[Parallel processing]] - Controlled on a granular level for optimizing and regulating its use.<br>
+
+
+
+<br>
 
 ### See Also
 [[Class Reference]]
