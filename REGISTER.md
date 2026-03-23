@@ -36,12 +36,12 @@ Sound | MP3, AAC, WAV
 Video | MP4, MKV, MOV, AVI, WMV
 
 ### See Also
-[[CommandButton]] class<br>
-[[CommandGroup]] class<br>
-[[Container]] class<br>
-[[Form]] class<br>
-[[Image]] class<br>
-[[Sound]] class<br>
-[[ToolBar]] class<br>
-[[ToolButton]] class<br>
-[[Video]] class<br>
+[[CommandButton]]<br>
+[[CommandGroup]]<br>
+[[Container]]<br>
+[[Form]]<br>
+[[Image]]<br>
+[[Sound]]<br>
+[[ToolBar]]<br>
+[[ToolButton]]<br>
+[[Video]]<br>
