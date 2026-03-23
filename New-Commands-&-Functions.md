@@ -3,7 +3,8 @@
 
 Some of these improvements will be tested in Version 1.0 while others are destined for Version 2.0 which will be written in _C++_ or _Rust_.<br><br>
 
-**Improvements**<br>
+### Improvements
+
 * Security will become a central tenant of JAXBase Version 2.0 providing native encryption and secure data handling.<br>
 
 * Implement precision math routines for scientific and financial development. There are some very good solutions in both C++ and RUST. This may include new data types and/or commands that will allow the developer to prevent introducing values from imprecise sources into the calculations.<br>
@@ -24,7 +25,7 @@ Some of these improvements will be tested in Version 1.0 while others are destin
 
 <br><br>
 
-**New Commands & Functions**<br>
+### New Commands & Functions
 [[Threads]]  - Making JAXBase a safe, easy to use multithreaded language<br>
 
 [[Parallel processing]] - Controlled on a granular level for optimizing and regulating its use.<br>
