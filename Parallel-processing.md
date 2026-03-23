@@ -10,7 +10,4 @@ Parallel processing would give JAXBase Version 2 significant performance improve
 
 <br>
 
-### See Also
-[[New Commands & Functions]]<br>
-[[Class Reference]]<br>
-[[Home]]<br>
+Back to [[New Commands & Functions]]<br>
