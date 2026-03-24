@@ -90,6 +90,75 @@ By default, the height and width of the toolbuttons are calculated to fit into t
 
 ### Example
 
+	* A form's width & height property is the size of
+	* the client area, where controls are displayed.
+	* The actual height and width are greater than
+	* the height and width property values
+	oFrm=CreateObject("form")
+	With oFrm
+	    .AutoCenter=.T.
+	    .BorderWidth=4
+	    .BorderColor="0,0,255"
+	    .Width=850
+	    .Height=600
+	    .Name="ToolTime"
+	    .Caption="Tool Bar Demo"
+	EndWith
+	
+	oLbl=CreateObject("label",[name="lblTest";caption="waiting...";left=10;top=75;width=150;height=30;backstyle=0])
+	oFrm.AddObject(oLbl)
+	
+	If OS()="WINDOWS"
+	    Set Path To ("c:\jax\graphics\icons\toolbar\controls\")
+	Else
+	    Set Path To ("/home/jax/graphics/icons/toolbar/controls")
+	EndIf
+	
+	Register "commandbutton.png" As "CBtn"
+	Register "commandgroup.png" As "CGrp"
+	Register "checkbox.png" As "ChkBx"
+	Register "combobox.png" As "CboBx"
+	Register "container.png" As "Cntr"
+	Register "editbox.png" As "EdtBx"
+	Register "form.png" As "Frm"
+	Register "grid.png" As "Grid"
+	Register "image.png" As "Img"
+	Register "label.png" As "Lbl"
+	Register "line.png" As "Line"
+	Register "listbox.png" As "LstBx"
+	Register "menu.prg" As "Mnu"
+	Register "optiongroup.png" As "OGrp"
+	Register "pageframe.png" As "PgFrm"
+	Register "pointer.png" As "Pntr"
+	Register "shape.png" As "Shp"
+	Register "spinner.png" As "Spnr"
+	Register "textbox.png" As "TxtBx"
+	Register "toolbar.png" As "TBar"
+	Register "Video.png" As "Spnr"
+	
+	oTBar=CreateObject("toolbar")
+	With oTBar
+	    .Name="tbrMain"
+	    .Backcolor="250,250,250"
+	    .BorderWidth=2
+	    .ButtonLayout=1
+	    .Height=40
+	    .Width=oFrm.Width
+	    .Left=0
+	    .Top=0
+	    .ButtonCount=20
+	    .ButtonPictures="Pntr;*;Lbl;TxtBx;EdtBx;CBtn;CGrp;OGrp;ChkBx,CboBx;LstBx;Spnr;Grid;Img;PgFrm;Line;Shp;Cntr;*;Frm"
+	    .WriteMethod("mouseenter","this.setfocus")
+	    .WriteMethod("click",[oFrm.lblTest.Caption="Button"+transform(this.Value)])
+	    .Visible=.T.
+	EndWith
+	
+	oFrm.AddObject(oTBar)
+	oFrm.Show
+	
+	Read Events
+	      
+
 <br><br>
 
 ### See Also
