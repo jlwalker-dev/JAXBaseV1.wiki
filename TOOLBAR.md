@@ -114,27 +114,24 @@ By default, the height and width of the toolbuttons are calculated to fit into t
 	    Set Path To ("/home/jax/graphics/icons/toolbar/controls")
 	EndIf
 	
-	Register "commandbutton.png" As "CBtn"
-	Register "commandgroup.png" As "CGrp"
-	Register "checkbox.png" As "ChkBx"
-	Register "combobox.png" As "CboBx"
-	Register "container.png" As "Cntr"
-	Register "editbox.png" As "EdtBx"
-	Register "form.png" As "Frm"
-	Register "grid.png" As "Grid"
-	Register "image.png" As "Img"
-	Register "label.png" As "Lbl"
-	Register "line.png" As "Line"
-	Register "listbox.png" As "LstBx"
-	Register "menu.prg" As "Mnu"
-	Register "optiongroup.png" As "OGrp"
-	Register "pageframe.png" As "PgFrm"
-	Register "pointer.png" As "Pntr"
-	Register "shape.png" As "Shp"
-	Register "spinner.png" As "Spnr"
-	Register "textbox.png" As "TxtBx"
-	Register "toolbar.png" As "TBar"
-	Register "Video.png" As "Spnr"
+	Register "pointer.png"
+	Register "label.png"
+	Register "textbox.png"
+	Register "editbox.png"
+	Register "commandbutton.png"
+	Register "commandgroup.png"
+	Register "optiongroup.png"
+	Register "checkbox.png"
+	Register "combobox.png"
+	Register "listbox.png"
+	Register "spinner.png"
+	Register "grid.png"
+	Register "image.png"
+	Register "pageframe.png"
+	Register "line.png"
+	Register "shape.png"
+	Register "container.png"
+	Register "form.png"
 	
 	oTBar=CreateObject("toolbar")
 	With oTBar
@@ -147,7 +144,9 @@ By default, the height and width of the toolbuttons are calculated to fit into t
 	    .Left=0
 	    .Top=0
 	    .ButtonCount=20
-	    .ButtonPictures="Pntr;*;Lbl;TxtBx;EdtBx;CBtn;CGrp;OGrp;ChkBx,CboBx;LstBx;Spnr;Grid;Img;PgFrm;Line;Shp;Cntr;*;Frm"
+	    .ButtonPictures="pointer;*;label;textbox;editbox;commandbutton;commandgroup;optiongroup;";
+	        +"checkbox;combobox;listbox;spinner;grid;image;pageframe;line;shape;container;*;form"
+	
 	    .WriteMethod("mouseenter","this.setfocus")
 	    .WriteMethod("click",[oFrm.lblTest.Caption="Button"+transform(this.Value)])
 	    .Visible=.T.
