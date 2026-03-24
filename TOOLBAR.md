@@ -114,6 +114,7 @@ By default, the height and width of the toolbuttons are calculated to fit into t
 	    Set Path To ("/home/jax/graphics/icons/toolbar/controls")
 	EndIf
 	
+	* Register the image and use the stem for the image name
 	Register "pointer.png"
 	Register "label.png"
 	Register "textbox.png"
