@@ -34,7 +34,7 @@
   * [[Appendix]]
   * [[Code Examples]]
 * [[Technical Documentation]]
-  * [[A note from Jon]]
+  * [[A Note from Jon]]
   * [[Suggested Hardware]]
   * [[Design Decisions]]
   * [[.NET/Cross-platform issues]]
