@@ -12,9 +12,11 @@ I'm not going to make any excuses or apologies.  I'm old school when it comes to
 
 **_Debugging code takes twice as much intelligence as writing code, so if you write code to the best of your ability, then by definition you can't debug it._**<br>
 <br> 
-You'll find that I eschew "advanced" coding whenever possible, and I try to comment the hell out of it when I can't.<br><br>
+You'll find that I eschew "advanced" coding whenever possible, and I try to comment the hell out of it when I can't.<br>
 
-I firmly believe in well commented code and try to make sure it's well commented before unit testing is over.  You'll also find that I prefer long variable names, but only when the variable means something other than a simple counter.  Additionally, I sometimes drop into VFP naming nomenclature.  Sorry, not sorry.<br>
+I firmly believe in well commented code and try to make sure it's well commented before unit testing is over.  You'll also find that I prefer long variable names, but only when the variable means something other than a simple counter.  Additionally, I sometimes drop into VFP naming nomenclature.  Sorry, not sorry.<br><br>
+
+Another thing that I firmly believe in, though at times have a hard time putting into practice, is making sure there is good documentation.  Further, if the docs say one thing, and the code does another thing, I get quite upset at myself, so I try to make sure that doesn't happen.
 <br>
 I've already been asked if it will be ok to sell solutions using JAXBase and the answer is "YES!".  JAXBase is open-source and has copyleft protections, but anything that you create with it is open game.  The unmodified runtime EXE is 100% distributable, along with the documentation.  However, if you modify it, then all copyright notices must remain intact, and you can't copyright the modified JAXBase system code or documentation.<br>
 <br><br>
