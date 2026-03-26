@@ -4,7 +4,7 @@ This page is for anyone interested in looking at the code in greater detail, as 
 <br>
 If you haven't already read it somewhere in this repository, let me stress it now.  _I'm not a C# developer._  I am a VFP developer who has written a number of utilities and smaller projects in C#.  This effort is the largest C# project (by far) and ranks in the top 10 of the largest from-scratch systems that I've written.<br>
 <br>
-Next, the last time I tried to write a full language (1980), there weren't many books on the subject and no internet to research the subject.  When I started this, I could have chosen to spend a year learning all about writing a computer language and discovering the joys of Lex, Yacc and other fascinating subjects, but I decided to jump in and enjoy figuring things out for myself.<br>
+Next, the last time I tried to write a full language (1980), there weren't many books and no internet to research the subject.  When I started this, I could have chosen to spend a year learning all about writing a computer language and discovering the joys of Lex, Yacc and other fascinating subjects, but I decided to jump in and enjoy figuring things out for myself.<br>
 <br>
 I've been developing software solutions for over 40 years, primarily using one version or another of the Fox XBase language back to FoxBase+ in the mid 80's.  While I've also professionally developed in QB4, VB6, C#, 6502 Assembler, and DBase III, over 80% of my work has been with Fox.  Typically, the other languages were used to create utilities or small projects that were written on spec.<br>
 <br>
