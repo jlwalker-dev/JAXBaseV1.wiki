@@ -16,8 +16,8 @@ You'll find that I eschew "advanced" coding whenever possible, and I try to comm
 
 I firmly believe in well commented code and try to make sure it's well commented before unit testing is over.  You'll also find that I prefer long variable names, but only when the variable means something other than a simple counter.  Additionally, I sometimes drop into VFP naming nomenclature.  Sorry, not sorry.<br><br>
 
-Another thing that I firmly believe in, though at times have a hard time putting into practice, is making sure there is good documentation.  Further, if the docs say one thing, and the code does another thing, I get quite upset at myself, so I try to make sure that doesn't happen.
-<br>
+Another thing that I firmly believe in, though at times have a hard time putting into practice, is making sure there is good documentation.  Further, if the docs say one thing, and the code does another thing, I get quite upset at myself, so I try to make sure that doesn't happen.<br><br>
+
 I've already been asked if it will be ok to sell solutions using JAXBase and the answer is "YES!".  JAXBase is open-source and has copyleft protections, but anything that you create with it is open game.  The unmodified runtime EXE is 100% distributable, along with the documentation.  However, if you modify it, then all copyright notices must remain intact, and you can't copyright the modified JAXBase system code or documentation.<br>
 <br><br>
 **WARNING:** JAXBase Version 1 is a proof-of-concept project and is being published as a demonstration and educational tool.  Version 2.0 will be intended as a professional development system.  You are encouraged to develop applications with Version 1, but like most older xBase systems, it will not meet modern security concerns.
