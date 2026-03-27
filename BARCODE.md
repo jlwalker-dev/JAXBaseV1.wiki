@@ -41,11 +41,11 @@ Method | Description
 [[AddProperty]] | Adds a property to the control.
 [[Move]] | Moves the control to a new position.
 [[ReadExpression]] | Used to read an expression as shown on the property sheet of an editor.
-[[ReadMethod]] | Used to read the source code of a method. Typically, used an editor application.
+[[ReadMethod]] | Used to read the source code of a method. Typically, used by an editor application.
 [[Refresh]] | Repaints the control and updates any values.
 [[ResetToDefault]] | Resets properties to default value of the control.
 [[SaveAsClass]] | Saves the object as a class definition to a class library
-[[SetToOriginalValue]] | Sets to the original value.
+[[SetFocus]] | Sets focus to the control.
 [[WriteExpression]] | Used to write an expression to the property sheet.
 [[WriteMethod]] | Used to overwrite a method of the control by placing in new source code.
 [[ZOrder]] | Sets the z-order of the control. A ZOrder of 1 makes it the topmost control.
@@ -60,8 +60,11 @@ Event | Description
 [[DblClick]] | Executed when the user double-clicks on the control.
 [[Destroy]] | Executed before a control is released from memory.
 [[Error]] | Executed if an unhandled error occurs.
-[[Init]] | Executed after the control has been initialized.
+[[GotFocus]] | Executed when a control receives focus.
+[[Init]] | Executed when a control is created.
+[[KeyPress]] | Executed when a key is pressed.
 [[Load]] | Executed before a control is created.  Useful for setting environment for the control.
+[[LostFocus]] | Executed when a control loses focus.
 [[MiddleClick]] | Executed on middle mouse click.
 [[MouseDown]] | Executed when a mouse button is pressed.
 [[MouseEnter]] | Executed when the user moves the mouse into the control.
