@@ -14,6 +14,7 @@ BackStyle | | | |
 [[ButtonCount]] | Numeric | | Number of buttons in the group (minimum allowed is 2).<br>You must enter a valid value into _buttoncount_ or _buttonnames_ when setting up the command group.
 [[Buttonlayout]] | Numeric | |  0=Vertical<br>1=Horizontal (default)<br>2=Freeform
 [[ButtonNames]] | Character | | Allows you to quickly set up the number of buttons and give them names using a delimited string
+[[ButtonPictures]] | Character | | Allows you to quickly set up the pictures for each button in the group
 [[ButtonToolTips]] | | |
 [[Class]] | Character | Y |  Name of the class control is based upon
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
@@ -119,11 +120,12 @@ _ButtonCaptions_ provides a way to quickly add captions to the buttons by specif
 _ButtonNames_ provides a way to quickly name buttons by specifying a comma or semicolon delimited list.
 * By default, a button in a command group is named CommandX where x is the order it was created.
 * A blank name entry will not rename the associated button
-* _ButtonNames_ is not destructive. If you do not specify enough names in the list, the remaining buttons are left unchanged.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;**Examples:**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Create 5 buttons but only name the first three: **_buttonnames_="name1;name2;name3;;;"**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Create 5 buttons with default names: **_buttonnames_=";;;;;;" or _buttoncount_=5**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Blank buttons must be terminated with a delimiter<br>
+* If you do not specify enough names in the list, the remaining buttons are left unchanged.<br>
+
+_ButtonPictures_ provides a way to quickly assign pictures by specifying a comma or semicolon delimited list.
+* _ButtonPictures_ is not destructive.  If you do not specify enough names in the list, the remaining buttons are left unchanged.
+* If the name is blank, the current picture is untouched.
+* If the name is an asterisk (*), the picture is removed and the control becomes invisible.
 
 The button's click event will send its position value to the CommandGroup value property.  You can override this behavior by overwriting the click event of each button in the command group.<br>
 
