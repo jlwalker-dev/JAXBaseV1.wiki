@@ -1,3 +1,6 @@
+### Status
+Formset development has been halted and will be completed in Version 0.7<br><br>
+
 ### Remarks
 All objects that are visible in JAXBase must be attached to a form class.  A form provides the visible pallet area for displaying information and allowing user control.<br><br>
 
@@ -17,6 +20,8 @@ Property | Data Type | Attributes | Default Value | Description
 [[Objects]] | Object[] | P |   | Array of child   objects attached to form
 [[Parent]] | Object | R |   | Object to which   the form is attached
 [[ParentClass]] | Character | P |   | Class of parent   object
+
+<br>
 
 ### Methods
 
@@ -43,9 +48,12 @@ Event | Description
 [[Error]] | Executed if an unhandled error occurs.
 [[Init]] | Executed when a control is created.
 
+<br>
+
 ### Notes
 The FormSet is simply a container for holding a collection of forms and cannot be accessed by the user interface.<br>
 
+<br>
 
 ### See Also
 [[Form]]<br>
