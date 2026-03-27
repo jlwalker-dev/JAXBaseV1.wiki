@@ -1,7 +1,6 @@
 **[[_APPEND]]<br>**
 **[[_BROWSE]]<br>**
 **[[_EDIT]]<br>**
-**[[_ERROR]]<br>**
 **[[AI]]<br>**
 [[BARCODE]]<br>
 **[[BROWSER]]<br>**
