@@ -5,8 +5,8 @@ The Container class is a minimal class, similar to the Custom class, but is a vi
 
 Property | Data Type | Read Only|  Description
 -- | -- | -- | -- 
-AError | Array | Y |    Array of _ERROR class for errors captured by the ERROR event, if active.
-ActiveControl | Object | |  Direct access to current active control (null if none)
+[[AError]] | Array | Y |    Array of _ERROR class for errors captured by the ERROR event, if active.
+[[ActiveControl]] | Object | |  Direct access to current active control (null if none)
 [[Anchor]] | Numeric | | Defines how the edges of the control are bound to the edges of the container.
 [[BackColor]] | Numeric | | Integer value representing the RGB background color.
 [[BackStyle]] | Numeric | | Determines if the background is opaque (1) or transparent (0).
