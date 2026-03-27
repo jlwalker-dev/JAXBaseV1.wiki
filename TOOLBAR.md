@@ -14,7 +14,7 @@ BackStyle | | |
 [[ButtonCount]] | Numeric | | Number of buttons in the group (minimum allowed is 2).<br>You must enter a valid value into _buttoncount_ or _buttonnames_ when setting up the command group.
 [[Buttonlayout]] | Numeric | |  0=Vertical<br>1=Horizontal (default)<br>2=Freeform
 [[ButtonNames]] | Character | | Allows you to quickly set up the number of buttons and give them names using a delimited string
-[[ButtonPictures]] | Character | | 
+[[ButtonPictures]] | Character | | Allows you to quickly set up the pictures for each button in the group
 [[ButtonToolTips]] | | |
 [[Class]] | Character | Y |  Name of the class control is based upon
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
@@ -96,6 +96,24 @@ Event | Description
 By default, the height and width of the toolbuttons are calculated to fit into the toolbar based on the Height, Width, Spacing, and ButtonCount properties of the tool bar.<br>
 
 The ADDOBJECT method will only allow you to add objects with a base class of ToolButton.<br>
+
+The button's click event will send its position value to the ToolBar value property.  You can override this behavior by overwriting the click event of each button in the command group.<br>
+
+_ButtonCaptions_ provides a way to quickly add captions to the buttons by specifying a comma or semicolon delimited list.
+* Captions that are empty will not change the associated button
+* Captions equal to an asterisk "*" will make the button invisible and disable it, otherwise the button will be made visible and enabled.
+* _ButtonCaptions_ is not destructive, meaning you can specify new button captions at any time.
+
+_ButtonNames_ provides a way to quickly name buttons by specifying a comma or semicolon delimited list.
+* By default, a button in a command group is named CommandX where x is the order it was created.
+* A blank name entry will not rename the associated button
+* If you do not specify enough names in the list, the remaining buttons are left unchanged.<br>
+
+_ButtonPictures_ provides a way to quickly assign pictures by specifying a comma or semicolon delimited list.
+* _ButtonPictures_ is not destructive.  If you do not specify enough names in the list, the remaining buttons are left unchanged.
+* If the name is blank, the current picture is untouched.
+* If the name is an asterisk (*), the picture is removed and the control becomes invisible.
+
 
 <br><br>
 
