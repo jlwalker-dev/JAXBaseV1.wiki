@@ -1,9 +1,6 @@
-**[[_APPEND]]<br>**
-**[[_BROWSE]]<br>**
-**[[_EDIT]]<br>**
 AI<br>
 [[BARCODE]]<br>
-BROWSER]]<br>
+BROWSER<br>
 [[CHECKBOX]]<br>
 [[COLLECTION]]<br>
 **[[COLUMN]]<br>**
