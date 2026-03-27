@@ -5,12 +5,13 @@
 
 Property | Data Type | Read Only | Description
 -- | -- | -- | -- 
-[[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
+[[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active
 [[Anchor]] | Numeric |   | Defines how the edges of the control are bound to the edges of the container
-[[BackColor]] | Numeric<br>or String |   | Integer value representing the RBG background color.  If a string, must be in r,g,b format.
-BackStyle | | | 
+[[BackColor]] | Numeric<br>or String |   | Integer value representing the RBG background color.  If a string, must be in r,g,b format
+[[BackStyle]] | N | | Setting the value to 0 causes the control's background to be transparent while setting to 1 makes it opaque
 [[BaseClass]] | Character | Y |  JAXBase class this control inherits from
-[[BorderWidth]] | | |
+[[BorderColor]] | Color | | Sets the color of the border (default is black 0,0,0)
+[[BorderWidth]] | Numeric | | Sets the width of the border for a control
 [[ButtonCount]] | Numeric | | Number of buttons in the group (minimum allowed is 2).<br>You must enter a valid value into _buttoncount_ or _buttonnames_ when setting up the command group
 [[Buttonlayout]] | Numeric | |  0=Vertical<br>1=Horizontal (default)<br>2=Freeform
 [[ButtonNames]] | Character | | Allows you to quickly set up the number of buttons and give them names using a delimited string
