@@ -1,5 +1,8 @@
+### Status
+Further Grid development is slated for Version 0.7<br><br>
+
 ### Remarks
-A grid provides a way to view multiple rows and columns of data.
+A grid provides a way to view multiple rows and columns of data.<br><br>
 
 ### Properties
 
@@ -37,7 +40,7 @@ Value | Numeric | | Returns 1 if selected, 0 if not.  If set as a logical value,
 Visible | Logical | | If .F. then this control is invisible
 Width | Numeric |   | Width of control
 
-
+<br>
 
 ### Methods
 
@@ -88,6 +91,7 @@ Valid | Executed when changed interactively.
 VisibleChanged | Executed when visibility changes.
 When | Executed to determine if the control can receive focus.
 
+<br>
 
 ### Notes
 Typically, the grid contains just textbox columns.  AddColumn() allows you to place a different type of column wherever you want. The following example creates a grid with 10 columns, placing a checkbox in column 1, a link in column 5, and the rest being text box columns.
@@ -98,8 +102,7 @@ Typically, the grid contains just textbox columns.  AddColumn() allows you to pl
 	grd.AddColumn(5)
 	grd.ColumnCount=10
 
-
-
+<br>
 
 ### See Also
 [[Form]]<br>
