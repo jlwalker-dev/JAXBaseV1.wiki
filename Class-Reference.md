@@ -48,8 +48,8 @@
 **[[TCP]]<br>**
 **[[TEXTBOX]]<br>**
 **[[TIMER]]<br>**
-**[[TOOLBAR]]<br>**
-**[[TOOLBUTTON]]<br>**
+[[TOOLBAR]]<br>
+[[TOOLBUTTON]]<br>
 **[[UDP]]<br>**
 [[VIDEO]]<br>
 <br><br>
