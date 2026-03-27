@@ -1,4 +1,19 @@
-## Current Status - March 19, 2026
+## Current Status - March 27, 2026
+I decided that it's time to push the code to GitHub and I'll be starting my campaign to raise awareness.<br>
+<br>
+However, my main push is to get the documentation up to speed as I believe that the documentation should direct development and not the other way around.  When I have the Class Reference page updated for most of the visual controls, I'll officially announce version 0.6 for JAXBase.  At that time, I'll also consider adding collaborators to the project.<br>
+<br>
+When I get a chance, I'll debug the inline properties for the CreateObject() function.<br>
+
+	* This label won't show up at the specified location
+	olbl = CREATEOBJECT("label",[Name="lblTest";Width=75;Height=19;Caption="Testing...";Left=10;Top=100])
+
+<br>
+After that's fixed, I'll start working on the ANCHOR property.<br>
+
+<br><br>
+
+### March 19, 2026
 The async upgrade is done and dialogs work, now.  It was tough weekend of work, but on the bright side, the async work I've done takes the first step towards implementing threads in JAXBase, which I was under the firm impression would need to wait for Version 2.<br>
 
 However, I've been forced to face another very hard truth:  A lot of the FoxPro and VFP code I wrote over my 40+ year career uses the ON ERROR command, and as much as it should go away, doing so will be a big blocker in adopting JAXBase.  There is just too much code out there that relies on the ON ERROR command.  Just as there is far too much code out there that relies on needless macro substitution.<br>
