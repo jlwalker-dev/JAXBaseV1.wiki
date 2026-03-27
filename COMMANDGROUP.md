@@ -8,7 +8,7 @@ Property | Data Type | Read Only | Description
 [[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
 [[Anchor]] | Numeric |   | Defines how the edges of the control are bound to the edges of the container
 [[BackColor]] | Numeric<br>or String |   | Integer value representing the RBG background color.  If a string, must be in r,g,b format.
-BackStyle | | | |
+[[BackStyle]] | N | | Setting the value to 0 causes the control's background to be transparent while setting to 1 makes it opaque
 [[BaseClass]] | Character | Y |  JAXBase class this control inherits from
 [[BorderColor]] | Color | | Sets the color of the border (default is black 0,0,0)
 [[BorderWidth]] | Numeric | | Sets the width of the border for a control
