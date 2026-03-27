@@ -16,7 +16,7 @@ Property | Data Type | Read Only | Description
 [[BaseClass]] | Character | Y | JAXBase class    this control inherits from
 [[Caption]] | Character |   | Hold the text    that is displayed by this control
 [[Class]] | Character | Y | Name of the    class control is based upon
-[[ClassID]] | Character | Y |   | JAXBase object    ID assigned at initialization
+[[ClassID]] | Character | Y | JAXBase object    ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the    class is part of a class library
 [[Enabled]] | Logical |   | Indicates if the    control can respond to user events
 [[FontBold]] | Logical |   | .T. sets the    control's font as bold
