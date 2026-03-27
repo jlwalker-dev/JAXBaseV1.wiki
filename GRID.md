@@ -1,5 +1,5 @@
 ### Status
-Further Grid development is slated for Version 0.7<br><br>
+The Grid class is not rendering correctly and further development is slated for Version 0.7<br><br>
 
 ### Remarks
 A grid provides a way to view multiple rows and columns of data.<br><br>
