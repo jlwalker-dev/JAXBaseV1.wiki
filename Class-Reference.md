@@ -16,10 +16,10 @@ FILE<br>
 [[FORMSET]]<br>
 FTP<br>
 **[[GRID]]<br>**
-HTTP]]<br>
+HTTP<br>
 [[IMAGE]]<br>
-IPC]]<br>
-IRC]]<br>
+IPC<br>
+IRC<br>
 [[LABEL]]<br>
 [[LINE]]<br>
 **[[LISTBOX]]<br>**
@@ -31,9 +31,9 @@ PAGE<br>
 PAGEFRAME<br>
 PGP<br>
 PIPE<br>
-POP3]]<br>
-POPUPMENU]]<br>
-PRINTER]]<br>
+POP3<br>
+POPUPMENU<br>
+PRINTER<br>
 **[[SEPARATOR]]<br>**
 **[[SHAPE]]<br>**
 SMS<br>
