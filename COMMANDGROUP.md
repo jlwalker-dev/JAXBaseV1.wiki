@@ -10,6 +10,8 @@ Property | Data Type | Read Only | Description
 [[BackColor]] | Numeric<br>or String |   | Integer value representing the RBG background color.  If a string, must be in r,g,b format.
 BackStyle | | | |
 [[BaseClass]] | Character | Y |  JAXBase class this control inherits from
+[[BorderColor]] | Color | | Sets the color of the border (default is black 0,0,0)
+[[BorderWidth]] | Numeric | | Sets the width of the border for a control
 [[ButtonCaptions]] | Character | | Sets up captions for buttons using a delimited string
 [[ButtonCount]] | Numeric | | Number of buttons in the group (minimum allowed is 2).<br>You must enter a valid value into _buttoncount_ or _buttonnames_ when setting up the command group.
 [[Buttonlayout]] | Numeric | |  0=Vertical<br>1=Horizontal (default)<br>2=Freeform
