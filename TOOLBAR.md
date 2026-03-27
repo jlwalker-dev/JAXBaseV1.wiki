@@ -11,11 +11,11 @@ Property | Data Type | Read Only | Description
 BackStyle | | | 
 [[BaseClass]] | Character | Y |  JAXBase class this control inherits from
 [[BorderWidth]] | | |
-[[ButtonCount]] | Numeric | | Number of buttons in the group (minimum allowed is 2).<br>You must enter a valid value into _buttoncount_ or _buttonnames_ when setting up the command group.
+[[ButtonCount]] | Numeric | | Number of buttons in the group (minimum allowed is 2).<br>You must enter a valid value into _buttoncount_ or _buttonnames_ when setting up the command group
 [[Buttonlayout]] | Numeric | |  0=Vertical<br>1=Horizontal (default)<br>2=Freeform
 [[ButtonNames]] | Character | | Allows you to quickly set up the number of buttons and give them names using a delimited string
 [[ButtonPictures]] | Character | | Allows you to quickly set up the pictures for each button in the group
-[[ButtonToolTips]] | | |
+[[ButtonToolTips]] | Character | | Quickly set up tool tip text for the buttons in the control
 [[Class]] | Character | Y |  Name of the class control is based upon
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
@@ -35,7 +35,7 @@ BackStyle | | |
 [[Tag]] | Character | | 
 [[Top]] | Numeric |  | Topmost position of control in the parent
 [[ToolTipText]] | Character | | Allows you to quickly add short tooltip captions.
-[[Value]] | | |
+[[Value]] | N | | Value indicating which button was pressed
 [[Visible]] | Logical |  | If .F. then this control is invisible
 [[Width]] | Numeric |  | Width of control
 
