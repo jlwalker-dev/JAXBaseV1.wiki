@@ -28,7 +28,7 @@ Property | Data Type | Read Only | Description
 [[Height]] | Numeric |   | Height in [[vpixels]]
 [[Left]] | Numeric |   | Leftmost position of control in the display area
 [[Mask]] | Character | | Characters describing how to format input (see table below).<br> Example: 999-99-999 or yyyyMMdd HH:mm:ss
-[[MultiSelect]  | Logical  |   | .T. means more than one item can be selected
+[[MultiSelect]]  | Logical  |   | .T. means more than one item can be selected
 [[Name]] | Character |  | Name of control
 [[Parent]] | Object | Y | Object to which the control is attached
 [[ParentClass]] | Character | Y | Class of parent object
