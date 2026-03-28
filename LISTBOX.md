@@ -1,5 +1,5 @@
 ### Remarks
-The LISTBOX is a versatile way of allowing the user to choose one or more of a related set of data.
+The LISTBOX is a versatile way of allowing the user to select one or more items of related data.
 
 <br><br>
 
