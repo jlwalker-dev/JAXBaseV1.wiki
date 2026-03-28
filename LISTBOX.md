@@ -1,80 +1,68 @@
 ### Remarks
+The LISTBOX is a versatile way of allowing the user to choose one or more of a related set of data.
+
+<br><br>
 
 ### Properties
 
-Property | Data Type | Attributes | Description
--- | -- | -- | --
-AError | Array | P | Array of _ERROR class for errors captured by the ERROR event, if active.
-Anchor | Numeric |   | Defines how the edges of the control are bound to the edges of the container
-  |   |   |  
-BackColor | Numeric |   | Integer value representing the RBG background color
-BaseClass | Character | | JAXBase class this control inherits from
-  |   |   |   |  
-BorderColor  |   |   |  Reserved for future use
-BorderWidth  |   |   |  Reserved for future use
-Class | Character | P | | Name of the class control is based upon
-ClassID | Character | P | JAXBase object ID assigned at initialization
-ClassLibrary | Character | P | Indicates if the class is part of a class library
-Comment  |   |   |   
-ControlSource  |   |   | 
-  |   |   | 
-DisabledBackColor | Color | | Reserved for future use
-DisabledForeColor | Color | | Reserved for future use
-DisabledItemBackColor | Color | | Reserved for future use
-DisabledItemForeColor | Color | | Reserved for future use
-DisplayValue  |   |   |   
-Enabled | Logical |   | Indicates if the control can respond to user events
-FirstElement  |   |   |   |  
-FontBold | Logical |  | .T. sets the control's font as bold
-FontItalic | Logical |  | .T. sets the control's font as italics
-FontName | Character |  | Name of font in use
-FontSize | Numeric |   | Size of font
-FontStrikeThrough | Logical |   | .T. sets the control's font as strikethrough
-FontUnderline | Logical |   | .T. sets the control's font as underline
-ForeColor | Numeric |   | Integer value representing the RBG foreground color
-Height | Numeric |   | Height, in    pixels
-Left | Numeric |   | Leftmost    position of control in the parent
-  |   |   | 
-  |   |   | 
-MultiSelect  | Logical  |   | .T. means more than one item can be selected
-Name | Character | C | Name of object
-Parent | Object | R | Object to which the form is attached
-ParentClass | Character | P | Class of parent object
-RightToLeft | Logical |   | Displays text in right to left order
-RowSource  |   |   | 
-RowSourceType  |   |   | 
-Selected  |   |   | 
-SelectedItemBackColor | Color | | Reserved for future use
-SelectedItemForeColor | Color | | Reserved for future use
-Sorted  | Logical  |   | When set to true (.T.), the list is sorted in case-sensitive alphabetic order
-SortType | Numeric | | 0 - No Sort<br>1 - Ascending case-sensitive<br>2 - Descending case-sensitive<br>3 - Ascending case-insensitive<br>4 - Descending case-insensitive
-TabIndex | Numeric |   | This controls position in the tab order of controls
-TabStop | Numeric |   | Indicates if this control can be reached via the TAB key
-Tag  |   |   | 
-Top | Numeric |   | Topmost position of control in the parent
-ToolTipText  |   |   | 
-Value  |   |   | 
-Visible | Logical |   | If .F. then this control is invisible
-Width | Numeric |   | Width of control
+Property | Data Type | Read Only | Description
+-- | -- | -- | -- 
+[[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
+[[Anchor]] | Numeric  |  | Numeric value indicating how the control is anchored to the parent   
+[[BackColor]] | Numeric |   | Integer representing the RBG color of the background or string in format 255|255|255
+[[BaseClass]] | Character | Y | JAXBase class this control inherits from
+[[BorderStyle]] | Numeric |   | Border style:<br>0 – None<br>1 – Fixed Single<br>2 – Fixed Dialog<br>3 – Sizable (Default)
+[[Class]] | Character | Y |  Name of the class control is based upon
+[[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
+[[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
+[[Enabled]] | Logical |   | Indicates if the form can respond to user events
+[[ErrorText]] | Character | | Used by the ErrorMessage event
+[[FontBold]] | Logical |   | .T. sets the control's font as bold
+[[FontItalic]] | Logical |   | .T. sets the control's font as italics
+[[FontName]] | Character |   | Name of font to use
+[[FontSize]] | Numeric |   | Size of font
+[[FontStrikeThrough]] | Logical |  | .T. sets the control's font as strikethrough
+[[FontUnderline]] | Logical |   | .T. sets the control's font as underline
+[[ForeColor]] | Numeric |   | Color of font
+[[Format]] | Character | | Format code indicating the type of value (see table below).
+[[Height]] | Numeric |   | Height in [[vpixels]]
+[[Left]] | Numeric |   | Leftmost position of control in the display area
+[[Mask]] | Character | | Characters describing how to format input (see table below).<br> Example: 999-99-999 or yyyyMMdd HH:mm:ss
+[[MultiSelect]  | Logical  |   | .T. means more than one item can be selected
+[[Name]] | Character |  | Name of control
+[[Parent]] | Object | Y | Object to which the control is attached
+[[ParentClass]] | Character | Y | Class of parent object
+[[PasswordChar]] | Character | | Mask character to obfuscate the display of the text
+[[ReadOnly]] | Logical |   | When .T., the user cannot modify its contents
+[[RightToLeft]] | Logical |  | Scale Factor between Text and Graphic user interfaces
+[[SelectedItemBackColor]] | Color | | Reserved for future use
+[[SelectedItemForeColor]] | Color | | Reserved for future use
+[[TabIndex]] | Numeric |   |   
+[[TabStop]] | Numeric |   |   
+[[Text]] |   |   |     
+[[Top]] | Numeric |   | Topmost position of control in display area
+[[Visible]] | Logical |   | 
+[[Width]] | Numeric |   | Width of control
 
+<br><br>
 
 
 ### Methods
 
 Method | Description
 -- | --
-AddProperty | Adds a property to the control.
-Move | Moves the control to a new position.
-ReadExpression | Reads an expression.
-ReadMethod | Reads a method.
-Refresh | Repaints the control and updates any values.
-ResetToDefault | Resets properties to default values.
-SaveAsClass | Saves the object as a class.
-SetToOriginalValue | Sets to the original value.
-SetFocus | Sets focus to the control.
-WriteExpression | Writes an expression.
-WriteMethod | Writes a method to the control.
-ZOrder | Sets the z-order of the control.
+[[AddProperty]] | Adds a property to the control.
+[[Move]] | Moves the control to a new position.
+[[ReadExpression]] | Reads an expression.
+[[ReadMethod]] | Reads a method.
+[[Refresh]] | Repaints the control and updates any values.
+[[ResetToDefault]] | Resets properties to default values.
+[[SaveAsClass]] | Saves the object as a class.
+[[SetToOriginalValue]] | Sets to the original value.
+[[SetFocus]] | Sets focus to the control.
+[[WriteExpression]] | Writes an expression.
+[[WriteMethod]] | Writes a method to the control.
+[[ZOrder]] | Sets the z-order of the control.
 
 <br>
 
@@ -82,31 +70,28 @@ ZOrder | Sets the z-order of the control.
 
 Event | Description
 -- | --
-Click | Executed when the user clicks on the control.
-DblClick | Executed when the user double-clicks on the control.
-Destroy | Executed before a control is released from memory.
-Error | Executed if an unhandled error occurs.
-GotFocus | Executed when a control receives focus.
-Init | Executed when a control is created.
-InteractiveChange | Executed when the control is changed by the user.
-KeyPress | Executed when a key is pressed.
-LostFocus | Executed when a control loses focus.
-MiddleClick | Executed on middle mouse click.
-MouseDown | Executed when a mouse button is pressed.
-MouseEnter | Executed when the user moves the mouse into the control.
-MouseHover | Executed when the mouse hovers over the control.
-MouseLeave | Executed when the user moves the mouse out of the control.
-MouseMove | Executed when the mouse moves over the control.
-MouseUp | Executed when a mouse button is released.
-MouseWheel | Executed when the mouse wheel is scrolled.
-ProgrammaticChange | Executed when the control is changed by code.
-RangeHigh | Executed for range high.
-RangeLow | Executed for range low.
-RightClick | Executed on right mouse click.
-UIEnable | Executed when UI is enabled.
-Valid | Executed when changed interactively.
-VisibleChanged | Executed when visibility changes.
-When | Executed to determine if the control can receive focus.
+[[Click]] | Executed when the user clicks on the control.
+[[DblClick]] | Executed when the user double-clicks on the control.
+[[Destroy]] | Executed before a control is released from memory.
+[[Error]] | Executed if an unhandled error occurs.
+[[GotFocus]] | Executed when a control receives focus.
+[[Init]] | Executed when a control is created.
+[[InteractiveChange]] | Executed when the control is changed by the user.
+[[KeyPress]] | Executed when a key is pressed.
+[[LostFocus]] | Executed when a control loses focus.
+[[MiddleClick]] | Executed on middle mouse click.
+[[MouseDown]] | Executed when a mouse button is pressed.
+[[MouseEnter]] | Executed when the user moves the mouse into the control.
+[[MouseHover]] | Executed when the mouse hovers over the control.
+[[MouseLeave]] | Executed when the user moves the mouse out of the control.
+[[MouseMove]] | Executed when the mouse moves over the control.
+[[MouseUp]] | Executed when a mouse button is released.
+[[MouseWheel]] | Executed when the mouse wheel is scrolled.
+[[ProgrammaticChange]] | Executed when the control is changed by code.
+[[RightClick]] | Executed on right mouse click.
+[[Valid]] | Executed when changed interactively.
+[[VisibleChanged]] | Executed when visibility changes.
+[[When]] | Executed to determine if the control can receive focus.
 
 <br>
 
