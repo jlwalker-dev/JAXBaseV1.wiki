@@ -41,11 +41,6 @@ Property | Data Type | Read Only | Description
 [[Visible]] | Logical |   | 
 [[Width]] | Numeric |   | Width of control
 
-**Attributes**<br>
-C – Read/Write before initialization, read only once initialized<br>
-R – Read Only once initialized.<br>
-P – Protected and cannot be modified<br><br>
-
 <br><br>
 
 _**Format Codes**_<br>
