@@ -1,4 +1,29 @@
-## Current Status - March 27, 2026
+## Current Status - March 28, 2026
+With a little help from Grok, I was able to quickly pinpoint the issue and the left/top properties are set again after the form has rendered.  Top seems to be the only property that's having trouble, but Grok says Left can also be a problem under certain conditions, so I added that to the helper routine.  I expect I'll need to add some recursion once I add Container and PageFrame/Pages to the testing list, but that's a minor consideration.<br>
+<br>
+I have a feeling that I've still got way more code than needed, or at the very least a lot of the work is being done too soon in the process.  It was perfect for WinForms, but Avalonia is a beast of a different color and if it turns out that I'm right, then I'll stop everything an fix it.<br>
+<br>
+However, the good news is that inline property setting works great! You can send a string that has legal property assignment statements delimited by semicolons and save a bunch of lines of code.<br>
+<br>
+I don't know about the community, but I think that one line:
+
+	olbl = CREATEOBJECT("label",[Name="lblTest";Width=75;Height=19;Caption="Testing...";Left=10;Top=100])
+
+Is way better than all of this.
+
+	olbl = CREATEOBJECT("label")
+	olbl.Name="lblTest"
+	olbl.Width=75
+	olbl.Height=19
+	olbl.Caption="Testing..."
+	olbl.Left=10
+	olbl.Top=100
+
+With that out of the way, I am spending time on the Class Reference documentation pages in the Wiki so that the documentation can be used as a guide by devs and users.<br><br>
+
+<br>
+
+### March 27, 2026
 I decided that it's time to push the code to GitHub and I'll be starting my campaign to raise awareness.<br>
 <br>
 However, my main push is to get the documentation up to speed as I believe that the documentation should direct development and not the other way around.  When I have the Class Reference page updated for most of the visual controls, I'll officially announce version 0.6 for JAXBase.  At that time, I'll also consider adding collaborators to the project.<br>
