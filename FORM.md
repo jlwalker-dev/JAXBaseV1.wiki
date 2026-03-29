@@ -1,3 +1,8 @@
+### Status
+Usable for testing but several properties, methods, and events need to be completed.
+
+<br>
+
 ### Remarks
 All objects that are visible in JAXBase must be attached to a form class.  A form provides the visible pallet area for displaying information and allowing user control.<br><br>
 
