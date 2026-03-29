@@ -7,20 +7,21 @@ Property | Data Type | Read Only| Description
 [[Alignment]] | Numeric | | Specifies the alignment of the caption text.
 [[Anchor]] | Numeric | | Defines how the edges of the control are bound to the edges of the container.
 [[Autosize]] | Logical | | Specifies if the control can automatically resize to fit the text in the caption.
-[[BackColor]] | Numeric | | Integer value representing the RGB background color.
+[[BackColor]] | Numeric<br>or Character | | Integer value representing the RGB background color.
 [[BackStyle]] | Numeric | | Determines if the background is opaque (1) or transparent (0).
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from.
-[[BorderColor]] | Numeric | | Integer value representing the RGB border color.
+[[BorderColor]] | Numeric<br>or Character | | Integer value representing the RGB border color.
+[[BorderStyle]] | Numeric | | Integer value representing border style.
 [[BorderWidth]] | Numeric | | Width of the border around the control.
 [[Caption]] | Character |   | Holds the text that is displayed by this control.
-[[Centered]] | Logical |   | If true (.T.) the control is centered in the bondaries.
+[[Centered]] | Logical |   | If true (.T.) the control is centered in the boundaries.
 [[Class]] | Character | Y | Name of the class control is based upon.
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library.
 [[Comment]] | Character |   | User-defined comment for the control.
 [[ControlSource]] | Character |   | Binds the control to a data source.
 [[CheckedPicture]] | Character |  | Picture to display when checked.
-[[DisabledBackColor]] | Numeric | Y | Background color when disabled.
-[[DisabledForeColor]] | Numeric | Y | Foreground color when disabled.
+[[DisabledBackColor]] | Numeric<br>or Character | Y | Background color when disabled.
+[[DisabledForeColor]] | Numeric<br>or Character | Y | Foreground color when disabled.
 [[DisabledPicture]] | Character |   | Picture to display when disabled.
 [[DownPicture]] | Character |   | Picture to display when pressed.
 [[Enabled]] | Logical |   | Indicates if the control can respond to user events.
@@ -28,6 +29,7 @@ Property | Data Type | Read Only| Description
 [[FontItalic]] | Logical |   | .T. sets the control's font as italics.
 [[FontName]] | Character |   | Name of font in use.
 [[FontSize]] | Numeric |   | Size of font.
+[[ForeColor]] | Numeric<br>or Character | | Color expression used to set the color of the displayed text
 [[Height]] | Numeric |   | Height, in pixels.
 [[Left]] | Numeric |   | Leftmost position of control in the parent.
 [[Name]] | Character |   | Name of object.
@@ -35,18 +37,19 @@ Property | Data Type | Read Only| Description
 [[ParentClass]] | Character | Y | Class of parent object.
 [[Picture]] | Character |   | Picture to display.
 [[PicturePosition]] | Numeric |   | Position of the picture relative to the caption.
+[[PictureSpacing]] | Numeric | | Number of pixels to set as a margin around the picture
 [[ReadOnly]] | Logical |   | Prevents user interaction if .T.
 [[RightToLeft]] | Logical |   | Displays text in right to left order.
 [[SelectOnEntry]] | Logical |  | Selects text on entry.
-[[SelectedBackColor]] | Numeric | | Background color when selected.
-[[SelectedForeColor]] | Numeric | | Foreground color when selected.
+[[SelectedBackColor]] | Numeric<br>or Character | | Background color when selected.
+[[SelectedForeColor]] | Numeric<br>or Character | | Foreground color when selected.
 [[TabIndex]] | Numeric |   | This control's position in the tab order of controls.
 [[TabStop]] | Logical |   | Indicates if this control can be reached via the TAB key.
 [[Tag]] | Character |   | User-defined tag.
+[[ToolTipText]] | Character |   | Text for the tool tip.
 [[Top]] | Numeric |   | Topmost position of control in the parent.
-[[ToolTipText]] | Character |   | Text for the tooltip.
 [[UncheckedPicture]] | Character |   | Picture to display when unchecked.
-[[Value]] | Numeric |   | Returns 1 if selected, 0 if not. If set as a logical value, returns same value as selected. When setting numeric value, any number between -0.01 and 0.01 (non-inclusive) is converted to zero (0) while all others are converted to one (1).
+[[Value]] | Numeric |   | Returns 1 if selected, 0 if not. If set as a logical value, returns true (.T.) if selected and false (.F.) if not. When setting numeric value, any number between -0.01 and 0.01 (non-inclusive) is converted to zero (0) while all others are converted to one (1).
 [[Visible]] | Logical | | .F. hides the control
 [[Width]] | Numeric |   | Width of control
 [[WordWrap]] | Logical | | .T. indicates that the text can wrap in the control while .F. indicates that text is clipped
