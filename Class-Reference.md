@@ -51,7 +51,7 @@ TIMER<br>
 _[[TOOLBAR]]_<br>
 _[[TOOLBUTTON]]_<br>
 UDP<br>
-_[[VIDEO]]_<br>
+[[VIDEO]]<br>
 <br><br>
 [[Properties]]<br>
 [[Methods and Events]]<br>
