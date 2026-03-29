@@ -11,6 +11,7 @@ Property | Data Type | Read Only | Description
 [[BackStyle]] | N | | Setting the value to 0 causes the control's background to be transparent while setting to 1 makes it opaque
 [[BaseClass]] | Character | Y |  JAXBase class this control inherits from
 [[BorderColor]] | Color | | Sets the color of the border (default is black 0,0,0)
+[[BorderStyle]] | Numeric | | Integer value representing border style.
 [[BorderWidth]] | Numeric | | Sets the width of the border for a control
 [[ButtonCaptions]] | Character | | Sets up captions for buttons using a delimited string
 [[ButtonCount]] | Numeric | | Number of buttons in the group (minimum allowed is 2).<br>You must enter a valid value into _buttoncount_ or _buttonnames_ when setting up the command group.
@@ -29,13 +30,12 @@ Property | Data Type | Read Only | Description
 [[Objects]] | Object[] | Y | Collection of objects attached to the control
 [[Parent]] | Object | Y | Object to which the control is attached
 [[ParentClass]] | Character | Y | Class of parent object
-[[RightToLeft]] | Logical |   | Displays text in right to left order if true (.T.)
 [[Spacing]] | Numeric | | Number of pixels used to pad the buttons in the group. Altering this value affects the positioning and size of all buttons.
 [[TabIndex]] | Numeric |  | This controls the tab order of controls
 [[TabStop]] | Logical |  | Indicates if this control can be reached via the TAB key
 [[Tag]] | Character | | 
-[[Top]] | Numeric |  | Topmost position of control in the parent
 [[ToolTipText]] | Character | | Allows you to quickly add short tooltip captions.
+[[Top]] | Numeric |  | Topmost position of control in the parent
 [[Value]] | N | | Value indicating which button was pressed
 [[Visible]] | Logical |  | If .F. then this control is invisible
 [[Width]] | Numeric |  | Width of control
@@ -74,6 +74,7 @@ Event | Description
 [[Destroy]] | Executed before a control is released from memory.
 [[Error]] | Executed if an unhandled error occurs.
 [[GotFocus]] | Executed when a control receives focus.
+[[InteractiveChange]] | Executed when the control is changed by the user.
 [[Init]] | Executed when a control is created.
 [[KeyPress]] | Executed when a key is pressed.
 [[Load]] | Executed before a control is created.  Useful for setting environment for the control.
@@ -86,6 +87,8 @@ Event | Description
 [[MouseMove]] | Executed when the mouse moves over the control.
 [[MouseUp]] | Executed when a mouse button is released.
 [[MouseWheel]] | Executed when the mouse wheel is scrolled.
+[[ProgrammaticChange]] | Executed when the control is changed by code.
+[[Resize]] | Executed when the control's size is altered.
 [[RightClick]] | Executed on right mouse click.
 [[Valid]] | Executed when changed interactively.
 [[VisibleChanged]] | Executed when visibility changes.
