@@ -11,6 +11,8 @@ The EMPTY class is marked internally with the given class name, base class, and 
 <br>
 
 ### Methods
+Method | Description
+-- | --
 [[AddProperty]] | Adds a property to the control.
 
 <br>
