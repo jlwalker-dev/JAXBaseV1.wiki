@@ -20,7 +20,7 @@ _[[CUSTOM]]_<br>
 [[EDITBOX]]<br>
 [[EMPTY]]<br>
 FILE<br>
-_[[FORM]]_<br>
+[[FORM]]<br>
 _[[FORMSET]]_<br>
 FTP<br>
 **[[GRID]]<br>**
