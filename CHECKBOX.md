@@ -31,7 +31,6 @@ Property | Data Type | Read Only| Description
 [[Height]] | Numeric |   | Height, in pixels.
 [[Left]] | Numeric |   | Leftmost position of control in the parent.
 [[Name]] | Character |   | Name of object.
-[[OriginalValue]] |   | Y  | Original value of the control.
 [[Parent]] | Object | Y | Object to which the control is attached.
 [[ParentClass]] | Character | Y | Class of parent object.
 [[Picture]] | Character |   | Picture to display.
@@ -41,7 +40,6 @@ Property | Data Type | Read Only| Description
 [[SelectOnEntry]] | Logical |  | Selects text on entry.
 [[SelectedBackColor]] | Numeric | | Background color when selected.
 [[SelectedForeColor]] | Numeric | | Foreground color when selected.
-[[SetOriginalWhen]] | Numeric | | When to set the original value.
 [[TabIndex]] | Numeric |   | This control's position in the tab order of controls.
 [[TabStop]] | Logical |   | Indicates if this control can be reached via the TAB key.
 [[Tag]] | Character |   | User-defined tag.
@@ -51,6 +49,7 @@ Property | Data Type | Read Only| Description
 [[Value]] | Numeric |   | Returns 1 if selected, 0 if not. If set as a logical value, returns same value as selected. When setting numeric value, any number between -0.01 and 0.01 (non-inclusive) is converted to zero (0) while all others are converted to one (1).
 [[Visible]] | Logical | | .F. hides the control
 [[Width]] | Numeric |   | Width of control
+[[WordWrap]] | Logical | | .T. indicates that the text can wrap in the control while .F. indicates that text is clipped
 
 <br>
 
@@ -65,7 +64,6 @@ Method | Description
 [[Refresh]] | Repaints the control and updates any values.
 [[ResetToDefault]] | Resets properties to default values.
 [[SaveAsClass]] | Saves the object as a class.
-[[SetToOriginalValue]] | Sets to the original value.
 [[SetFocus]] | Sets focus to the control.
 [[WriteExpression]] | Writes an expression.
 [[WriteMethod]] | Writes a method to the control.
@@ -103,7 +101,7 @@ Event | Description
 <br>
 
 ### Notes
-Checkboxes can be used independently or in groups for multiple selections.<br><br>
+Checkboxes can be used independently or in groups providing for multiple selections.<br><br>
 
 ### See Also
 [[Form]]<br>
