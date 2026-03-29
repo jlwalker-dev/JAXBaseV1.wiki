@@ -1,5 +1,7 @@
 ### Remarks
+A combo box initially displays a single item until you select the combo box.  It then displays a list of items that you can choose an item from.  You can enter information in the text box portion or select an item from the list box portion of the control.<br>
 
+<br>
 
 ### Properties
 
@@ -81,7 +83,7 @@ SelText | | |
 [[Visible]] | Logical |   | If .F. then this    control is invisible
 [[Width]] | Numeric |   | Width of control
 
-
+<br>
 
 ### Methods
 
@@ -141,9 +143,17 @@ Event | Description
 [[VisibleChanged]] | Executed when visibility changes.
 [[When]] | Executed to determine if the control can receive focus.
 
+<br>
 
 ### Notes
+The backslash ("\") is a special character when used in item expression, and the following rules apply:
+* You can disable an item in a list box or combo box by adding a single backslash to the beginning of the expression.
+* Any multiple of two backslashes used in the expression is displayed as a single backslash. For example, two backslashes used together display as one, and three or four backslashes together display as two. 
+* If the expression begins with multiple backslashes, the item is not disabled. If you want to disable an item that begins with multiple backslashes, add a backslash and a close bracket (]) to the beginning of the item. For example, the following disables the UNC path item: 
 
+	oForm.oList.AddItem("\]\\\Server\\Share\\Folder")
+
+<br>
 
 ### See Also
 [[Class Reference]]<br>
