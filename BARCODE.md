@@ -1,8 +1,14 @@
-### Remarks
+### Status
+Ready for full testing<br>
 
+<br>
+
+### Remarks
+The Barcode control provides a way to create barcode images and decode existing images.<br>
+
+<br>
 
 ### Properties
-
 
 Property | Data Type | Read Only| Description
 -- | -- | -- | --
