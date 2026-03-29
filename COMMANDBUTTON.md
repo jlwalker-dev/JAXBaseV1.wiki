@@ -1,3 +1,8 @@
+### Status
+Can be tested, but some properties, methods, and events are not yet functional.<br>
+
+<br>
+
 ### Remarks
 A command button provides a way to initiate an event by the user to perform an action like moving to a different record, closing a form, or saving data.  When clicked, the CLICK event is executed.<br>
 
