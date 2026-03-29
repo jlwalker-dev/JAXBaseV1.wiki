@@ -10,12 +10,11 @@ Property | Data Type | Read Only| Description
 [[Class]] | Character | Y | Name of the class control is based upon
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
-[[Enabled]] | Logical | | Indicates if the control can respond to user events
-[[Left]] | Numeric | 0 | Leftmost position of control in the parent
-[[Name]] | Character | | Name of control
-[[Objects]] | Object[] | | Array of child objects attached to control
+[[Count]] | Numeric | Y | Number of items in collection
+[[Item]] | Object[] | | Array of child objects in collection
 [[Parent]] | Object | Y | Object to which the control is attached
 [[ParentClass]] | Character | Y | Class of parent object
+[[Tag]] | Character | Y | User-defined tag.
 
 <br>
 
@@ -23,9 +22,15 @@ Property | Data Type | Read Only| Description
 
 Method | Description
 -- | --
+[[Add]] | Adds an item to the collection
 [[AddProperty]] | Adds a property to the class object
-[[AddObject]] | Adds an object to the class object
-[[RemoveObject]] | Removes the specified object from the class
+[[GetKey]] | 
+[[Item]] | 
+[[ReadExpression]] |
+[[Remove]] | Removes the specified object from the collection
+[[ResetToDefault]] |
+[[SaveAsClass]] | 
+[[WriteExpression]] |
 [[WriteMethod]] | Allows you to insert new code into any method or event.  If the method does not exist, it is created.
 
 <br>
