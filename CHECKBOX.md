@@ -1,3 +1,8 @@
+### Status
+Can be tested, but some properties, methods, and events are not yet functional.<br>
+
+<br>
+
 ### Remarks
 A checkbox provides a way to create one or more items to select.<br><br>
 
