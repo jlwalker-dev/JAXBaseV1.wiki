@@ -82,7 +82,7 @@ Event | Description
 [[MouseWheel]] | Executed when the mouse wheel is scrolled.
 [[RightClick]] | Executed on right mouse click.
 [[Valid]] | Executed when changed interactively.
-[[StatusChange]] | Executed when the video status changes
+[[StatusChanged]] | Executed when the video status changes
 [[VisibleChanged]] | Executed when visibility changes.
 [[When]] | Executed to determine if the control can receive focus.
 
