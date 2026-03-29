@@ -1,10 +1,14 @@
-### Remarks
-The TEXTBOX is one of the primary ways of allowing the user to enter information.  It has the ability to handle all data types and provides the ability to format input.
+### Status
+Can be tested, but mask, format, and several other properties, methods, and events need to be completed.<br>
 
-<br><br>
+<br>
+
+### Remarks
+The TEXTBOX is one of the primary ways of allowing the user to enter information.  It has the ability to handle all data types and provides the ability to format input.<br>
+
+<br>
 
 ### Properties
-
 Property | Data Type | Read Only | Description
 -- | -- | -- | -- 
 [[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
@@ -16,13 +20,10 @@ Property | Data Type | Read Only | Description
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
 [[Enabled]] | Logical |   | Indicates if the form can respond to user events
-[[ErrorText]] | Character | | Used by the ErrorMessage event
 [[FontBold]] | Logical |   | .T. sets the control's font as bold
 [[FontItalic]] | Logical |   | .T. sets the control's font as italics
 [[FontName]] | Character |   | Name of font to use
 [[FontSize]] | Numeric |   | Size of font
-[[FontStrikeThrough]] | Logical |  | .T. sets the control's font as strikethrough
-[[FontUnderline]] | Logical |   | .T. sets the control's font as underline
 [[ForeColor]] | Numeric |   | Color of font
 [[Format]] | Character | | Format code indicating the type of value (see table below).
 [[Height]] | Numeric |   | Height in [[vpixels]]
@@ -58,7 +59,7 @@ Code | Return Type | Description
 @S | Character | Formatted character input that removes all mask characters (example: 999-99-9999 returns a value in the format of 999999999)
    | Varies    | If no format is used, the value returns depends on the original value (none is character) and any mask characters.
 
-<br><br>
+<br>
 
 _**Mask Characters**_<br>
 
@@ -98,10 +99,9 @@ Type | Supported | Description
  | PP | Upper case AM/PM
  | : | Time separator
 
-<br><br>
+<br>
 
 ### Methods
-
 Method | Description
 -- | --
 [[AddProperty]] | Adds a property to the control.
@@ -146,12 +146,12 @@ Event | Description
 [[VisibleChanged]] | Executed when visibility changes.
 [[When]] | Executed to determine if the control can receive focus.
 
-<br><br>
+<br>
 
 ### Notes
-ErrorText is used by the ErrorMessage event to display a validation error message near the control.  If there is nothing in the ErrorText property, the message will display "Validataion Error".  You can override or prevent the ErrorMessage event from displaying the standard error message box by putting any code, including NODEFAULT, into the event.
+ErrorText is used by the ErrorMessage event to display a validation error message near the control.  If there is nothing in the ErrorText property, the message will display "Validataion Error".  You can override or prevent the ErrorMessage event from displaying the standard error message box by putting any code, including NODEFAULT, into the event.<br>
 
-<br><br>
+<br>
 
 ### See Also
 [[EditBox]]<br>
