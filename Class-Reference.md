@@ -1,3 +1,7 @@
+Hyperlinked pages are going to be in Version 0.6<br>
+**Bold** links are not yet defined<br>
+_Links_ in italics are in progress and nearly complete<br><br>
+
 AI<br>
 [[BARCODE]]<br>
 BROWSER<br>
@@ -12,21 +16,21 @@ _[[CUSTOM]]_<br>
 [[EDITBOX]]<br>
 [[EMPTY]]<br>
 FILE<br>
-[[FORM]]<br>
-[[FORMSET]]<br>
+_[[FORM]]_<br>
+_[[FORMSET]]_<br>
 FTP<br>
 **[[GRID]]<br>**
 HTTP<br>
-[[IMAGE]]<br>
+_[[IMAGE]]_<br>
 IPC<br>
 IRC<br>
-[[LABEL]]<br>
-[[LINE]]<br>
+_[[LABEL]]_<br>
+_[[LINE]]_<br>
 **[[LISTBOX]]<br>**
 **[[MENU]]<br>**
 **[[MENUITEM]]<br>**
-[[OPTIONBUTTON]]<br>
-[[OPTIONGROUP]]<br>
+_[[OPTIONBUTTON]]_<br>
+_[[OPTIONGROUP]]_<br>
 PAGE<br>
 PAGEFRAME<br>
 PGP<br>
@@ -34,7 +38,7 @@ PIPE<br>
 POP3<br>
 POPUPMENU<br>
 PRINTER<br>
-[[SEPARATOR]]<br>
+_[[SEPARATOR]]_<br>
 **[[SHAPE]]<br>**
 SMS<br>
 SMTP<br>
@@ -44,10 +48,10 @@ SMTP<br>
 TCP<br>
 **[[TEXTBOX]]<br>**
 TIMER<br>
-[[TOOLBAR]]<br>
-[[TOOLBUTTON]]<br>
+_[[TOOLBAR]]_<br>
+_[[TOOLBUTTON]]_<br>
 UDP<br>
-[[VIDEO]]<br>
+_[[VIDEO]]_<br>
 <br><br>
 [[Properties]]<br>
 [[Methods and Events]]<br>
