@@ -151,7 +151,7 @@ The backslash ("\") is a special character when used in item expression, and the
 * Any multiple of two backslashes used in the expression is displayed as a single backslash. For example, two backslashes used together display as one, and three or four backslashes together display as two. 
 * If the expression begins with multiple backslashes, the item is not disabled. If you want to disable an item that begins with multiple backslashes, add a backslash and a close bracket (]) to the beginning of the item. For example, the following disables the UNC path item: 
 
-	oForm.oList.AddItem("\]\\\Server\\Share\\Folder")
+`oForm.oList.AddItem("\]\\\Server\\Share\\Folder")`
 
 <br>
 
