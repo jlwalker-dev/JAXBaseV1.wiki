@@ -8,7 +8,7 @@ _[[COMBOBOX]]<br>_
 [[COMMANDBUTTON]]<br>
 [[COMMANDGROUP]]<br>
 [[CONTAINER]]<br>
-[[CUSTOM]]<br>
+_[[CUSTOM]]_<br>
 [[EDITBOX]]<br>
 [[EMPTY]]<br>
 FILE<br>
