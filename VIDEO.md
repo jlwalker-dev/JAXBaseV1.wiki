@@ -20,13 +20,14 @@ Property | Data Type | Read Only | Description
 [[FrameRate]] | Numeric | Y  | Loaded media's number of frames per second
 [[Height]] | Numeric |   | Name of sound file
 [[Left]] | Numeric |   | Leftmost position of control in the parent.
+[[Location]] | Numeric | | Current location, in seconds
 [[Loop]] | Logical | | If set to true (.T.), the video will automatically replay after it ends.
 [[Name]] | Character |   | Name of object.
 [[Parent]] | Object | Y | Object to which the control is attached.
 [[ParentClass]] | Character | Y | Class of parent object.
+[[PlayRate]] | Numeric | | Rate at which to play the video<br>-4 to -1 for reverse 4x to 1x<br>1 to 4 for forward 1x to 4x
 [[SoundLevel]] | Numeric | | Percentage of original sound level (0 - 200)
-[[Speed]] | Numeric | | Rate at which to play the video<br>-4 to -1 for reverse 4x to 1x<br>1 to 4 for forward 1x to 4x
-[[Status]] | Numeric | | Sets or returns current mode<br>0 - Stop<br>1 - Play<br>2 - Pause
+[[Status]] | Numeric | | Sets or returns the video play mode<br>0 - Stop<br>1 - Play<br>2 - Pause
 [[TabIndex]] | Numeric |   | This control's position in the tab order of controls.
 [[TabStop]] | Logical |   | Indicates if this control can be reached via the TAB key.
 [[Tag]] | Character |   | 
