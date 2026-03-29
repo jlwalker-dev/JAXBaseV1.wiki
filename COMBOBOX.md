@@ -6,28 +6,78 @@
 Property | Data Type | ReadOnly | Description
 -- | -- | -- | -- 
 [[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
+[[Alignment]] | Numeric | | Specifies the alignment of the caption text.
 [[Anchor]] | Numeric |   | Defines how the edges of the control are bound to the edges of the container
 [[BackColor]] | Numeric |   | Integer value representing the RBG background color
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
+[[BorderColor]] | Numeric | | Integer value representing the RGB border color.
+[[BorderStyle]] | Numeric | | Integer value representing border style.
+[[BorderWidth]] | Numeric | | Width of the border around the control.
+[[BoundColumn]] | Numeric | | Column to which the value is bound.
+[[BoundTo]] | Logical | | .T. binds the column to the value
 [[Class]] | Character | Y | Name of the class control is based upon
 [[ClassID]] | Character | Y |   | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
+ColumnLines | Logical | | .T. causes column lines to appear between displayed columns. (Ver 2)
+ColumnWidths | Character | | A comma-delimited list of integers specifying the width in [[vpixels]] for each column (Ver 2)
+[[Comment]] | Character |   | User-defined comment for the control.
+[[ControlSource]] | Character |   | Binds the control to a data source.
+DisabledBackColor | Color | |
+DisabledForeColor | Color | |
+DisabledItemBackColor | Color | |
+DisabledItemForColor | Color | |
+DisplayCount | Numeric | |
+DisplayValue | Character | |
 [[Enabled]] | Logical |   | Indicates if the control can respond to user events
+FirstElement | | | 
 [[FontBold]] | Logical |   | .T. sets the control's font as bold
 [[FontItalic]] | Logical |   | .T. sets the control's font as italics
 [[FontName]] | Character |   | Name of font in use
 [[FontSize]] | Numeric |   | Size of font
 [[ForeColor]] | Numeric |   | Integer value representing the RBG foreground color
+[[Format]] | | | 
 [[Height]] | Numeric |   | Height, in pixels
+HideSelection | | | 
+IncrementalSearch | | | 
+InputMask | | | 
+ItemBackColor | | | 
+ItemData | | | 
+ItemForeColor | | | 
+ItemIDData | | | 
 [[Left]] | Numeric |   | Leftmost position of control in the parent
-[[MaxHeight]] | Numeric |   | Maximum height when dropdown is displayed.
+[[MaxLength]] | Numeric |   | Maximum height when dropdown is displayed.
 [[Name]] | Character |  | Name of object
+NewIndex | | | 
+NewItemID | | | 
+NullDisplay | | | 
+[[NumberOfElements]] | | | 
 [[Parent]] | Object | Y | Object to which the form is attached
 [[ParentClass]] | Character | Y | Class of parent object
+PictureSelectionDisplay | | | 
+[[ReadOnly]] | | | 
 [[RightToLeft]] | Logical |   | Displays text in right to left order
+[[RowSource]] | | | 
+[[RowSourceType]] | | | 
+[[Selected]] | | | 
+SelectedBackColor | | | 
+SelectedForeColor | | | 
+SelectedItemForeColor | | | 
+SelectedItemBackColor | | | 
+[[SelectedID]] | | | 
+SelLength | | | 
+SelStart | | | 
+SelText | | | 
+[[Sorted]] | | | 
+[[Style]] | | | 
 [[TabIndex]] | Numeric |   | This controls position in the tab order of controls
 [[TabStop]] | Numeric |   | Indicates if this control can be reached via the TAB key
+[[Tag]] | | | 
+[[Text]] | | | 
 [[Top]] | Numeric |   | Topmost position of control in the parent
+[[TopIndex]] | | | 
+[[TopItemID]] | | | 
+[[ToolTipText]] | | | 
+[[Value]] | | | 
 [[Visible]] | Logical |   | If .F. then this    control is invisible
 [[Width]] | Numeric |   | Width of control
 
@@ -37,15 +87,23 @@ Property | Data Type | ReadOnly | Description
 
 Method | Description
 -- | --
+[[AddItem]] |
+[[AddListItem]] |
 [[AddProperty]] | Adds a property to the control.
+[[Clear]] |
+[[IndextToItemID]] |
+[[ItemIDToIndex |
 [[Move]] | Moves the control to a new position.
 [[ReadExpression]] | Reads an expression.
 [[ReadMethod]] | Reads a method.
 [[Refresh]] | Repaints the control and updates any values.
+[[RemoveItem]] |
+[[RemoveListItem]] |
+[[Requery]] |
 [[ResetToDefault]] | Resets properties to default values.
 [[SaveAsClass]] | Saves the object as a class.
-[[SetToOriginalValue]] | Sets to the original value.
 [[SetFocus]] | Sets focus to the control.
+SetViewPort |
 [[WriteExpression]] | Writes an expression.
 [[WriteMethod]] | Writes a method to the control.
 [[ZOrder]] | Sets the z-order of the control.
@@ -59,6 +117,7 @@ Event | Description
 [[Click]] | Executed when the user clicks on the control.
 [[DblClick]] | Executed when the user double-clicks on the control.
 [[Destroy]] | Executed before a control is released from memory.
+[[DownClick]] | Executed when the down arrow is pressed to navigate the list
 [[Error]] | Executed if an unhandled error occurs.
 [[GotFocus]] | Executed when a control receives focus.
 [[Init]] | Executed when a control is created.
@@ -74,7 +133,10 @@ Event | Description
 [[MouseUp]] | Executed when a mouse button is released.
 [[MouseWheel]] | Executed when the mouse wheel is scrolled.
 [[ProgrammaticChange]] | Executed when the control is changed by code.
+[[RangeHight]] |
+[[RangeLow]] | 
 [[RightClick]] | Executed on right mouse click.
+[[UpClick]] | Executed when the up arrow key is pressed to navigate the list
 [[Valid]] | Executed when changed interactively.
 [[VisibleChanged]] | Executed when visibility changes.
 [[When]] | Executed to determine if the control can receive focus.
