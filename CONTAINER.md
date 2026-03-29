@@ -18,7 +18,6 @@ Property | Data Type | Read Only|  Description
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library.
 [[Comment]] | Character |   | User-defined comment for the control.
 [[ControlCount]] | | Number of objects attached to this control
-[[Dock]] | Numeric | | Set docking of the container to the form.<br>**0** - None<br>**1** - Left<br>**2** - Right<br>**3** - Top<br>**4** - Bottom<br>**5** - Fill
 [[Enabled]] | Logical |   | Indicates if the control can respond to user events
 [[ForeColor]] | Numeric | |
 [[Height]] | Numeric |   | Height, in pixels.
