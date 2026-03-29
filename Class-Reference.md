@@ -42,7 +42,7 @@ _[[SEPARATOR]]_<br>
 **[[SHAPE]]<br>**
 SMS<br>
 SMTP<br>
-**[[SOUND]]<br>**
+[[SOUND]]<br>
 **[[SPINNER]]<br>**
 **[[SQL]]<br>**
 TCP<br>
