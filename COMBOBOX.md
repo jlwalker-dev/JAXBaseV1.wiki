@@ -18,8 +18,8 @@ Property | Data Type | ReadOnly | Description
 [[Class]] | Character | Y | Name of the class control is based upon
 [[ClassID]] | Character | Y |   | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
-ColumnLines | Logical | | .T. causes column lines to appear between displayed columns. (Ver 2)
-ColumnWidths | Character | | A comma-delimited list of integers specifying the width in [[vpixels]] for each column (Ver 2)
+ColumnLines | Logical | | .T. causes column lines to appear between displayed columns.<br>(Slated for Ver 2)
+ColumnWidths | Character | | A comma-delimited list of integers specifying the width in [[vpixels]] for each column.<br>(Slated for Ver 2)
 [[Comment]] | Character |   | User-defined comment for the control.
 [[ControlSource]] | Character |   | Binds the control to a data source.
 DisabledBackColor | Color | |
