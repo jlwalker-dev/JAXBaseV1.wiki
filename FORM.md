@@ -48,7 +48,7 @@ Property | Data Type | Read Only | Description
 [[ParentClass]] | Character | Y | Class of parent object.
 [[Picture]] | Character |   | Picture to display.
 [[RightToLeft]] | Logical |   | Displays text in right to left order.
-[[ScaleFactor]] | Numeric | Y | Scale Factor between Text and Graphic user interfaces<br>Read only once Form.Show is executed.
+[[ScaleFactor]] | Numeric | Y | Scale Factor between Text and Graphic user interfaces<br>Read only once Form is inialized.<br>(Slated for Version 1)
 [[ScrollBars]] | Numeric |   | Type of scroll   bars displayed on the form   0 – None   (default), 1 – Horizontal, 2 – Vertical, 3 – Both
 [[ShowInTaskBar]] | Logical | | 
 [[ShowWindow]] | Numeric |   | 0 - In Screen<br>1 - In Top Level Form<br>2 - As Top Level Form
