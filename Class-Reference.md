@@ -42,7 +42,7 @@ PIPE<br>
 POP3<br>
 POPUPMENU<br>
 PRINTER<br>
-_[[SEPARATOR]]_<br>
+[[SEPARATOR]]<br>
 **[[SHAPE]]<br>**
 SMS<br>
 SMTP<br>
