@@ -6,8 +6,9 @@ Can be tested, but some properties, methods, and events are not yet functional.<
 ### Remarks
 A command button group creates a block of related command buttons.
 
-### Properties
+<br>
 
+### Properties
 Property | Data Type | Read Only | Description
 -- | -- | -- | -- 
 [[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
@@ -48,7 +49,6 @@ Property | Data Type | Read Only | Description
 <br><br>
 
 ### Methods
-
 Method | Description
 -- | --
 [[AddProperty]] | Adds a property to the control.
@@ -69,7 +69,6 @@ Method | Description
 <br>
 
 ### Events
-
 Event | Description
 -- | --
 [[Click]] | Executed when the user clicks on the control.
@@ -97,6 +96,8 @@ Event | Description
 [[VisibleChanged]] | Executed when visibility changes.
 [[When]] | Executed to determine if the control can receive focus.
 
+<br>
+
 ### Example
 
 	* Demonstrate CommandGroup class
@@ -117,6 +118,8 @@ Event | Description
 	frmText.ADDOBJECT(cGrp1)
 	frmText.SHOW()
 
+<br>
+
 ### Notes
 AddProperty will only accept objects with a base class of CommandButton.<br>
 
@@ -136,6 +139,8 @@ _ButtonPictures_ provides a way to quickly assign pictures by specifying a comma
 * If the name is an asterisk (*), the picture is removed and the control becomes invisible.
 
 The button's click event will send its position value to the CommandGroup value property.  You can override this behavior by overwriting the click event of each button in the command group.<br>
+
+<br>
 
 ### See Also
 [[CommandButton]]<br>
