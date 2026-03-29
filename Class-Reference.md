@@ -2,7 +2,7 @@ AI<br>
 [[BARCODE]]<br>
 BROWSER<br>
 [[CHECKBOX]]<br>
-[[COLLECTION]]<br>
+COLLECTION<br>
 **[[COLUMN]]<br>**
 **[[COMBOBOX]]<br>**
 [[COMMANDBUTTON]]<br>
