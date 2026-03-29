@@ -1,6 +1,10 @@
-Hyperlinked pages are going to be in Version 0.6<br>
-**Bold** links are not yet defined<br>
-_Links_ in italics are in progress and nearly complete<br><br>
+### Remarks
+The following lists all the classes that are currently expected to be in Version 1 of JAXBase.<br>
+The pages will be completed before the code is fully functional.
+
+Hyperlinked pages are classes that will be in Version 0.6<br>
+**Bold** links pages that are not yet fully defined<br>
+_Links_ in italics are waiting for touch ups<br><br>
 
 AI<br>
 [[BARCODE]]<br>
