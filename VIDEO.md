@@ -34,7 +34,6 @@ Method | Description
 [[SaveAsClass]] | Saves the object as a class.
 [[SaveAudio]] | Copies audio track as an MP3
 [[SaveVideo]] | Copies video and audio track as an MP4
-[[SetToOriginalValue]] | Sets to the original value.
 [[SetFocus]] | Sets focus to the control.
 [[WriteExpression]] | Writes an expression.
 [[WriteMethod]] | Writes a method to the control.
