@@ -4,7 +4,7 @@ BROWSER<br>
 [[CHECKBOX]]<br>
 COLLECTION<br>
 **[[COLUMN]]<br>**
-**[[COMBOBOX]]<br>**
+_[[COMBOBOX]]<br>_
 [[COMMANDBUTTON]]<br>
 [[COMMANDGROUP]]<br>
 [[CONTAINER]]<br>
