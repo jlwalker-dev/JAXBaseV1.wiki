@@ -1,3 +1,8 @@
+### Status
+Can be tested, but some properties, methods, and events are not yet functional.<br>
+
+<br>
+
 ### Remarks
 A command button group creates a block of related command buttons.
 
