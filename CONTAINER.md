@@ -1,5 +1,7 @@
 ### Remarks<br>
-The Container class is a minimal class, similar to the Custom class, but is a visual element that will display on a form and can contain visual and non-visual objects.<br><br>
+The Container class is a minimal class, similar to the Custom class, but is a visual element that will display on a form and can contain visual and non-visual objects.<br>
+
+<br>
 
 ### Properties
 
@@ -36,7 +38,7 @@ Property | Data Type | Read Only|  Description
 [[Visible]] | Logical | | .F. hides the control
 [[Width]] | Numeric |   | 150 | Width of form
 
-
+<br>
 
 ### Methods
 
@@ -80,13 +82,14 @@ Event | Description
 [[VisibleChanged]] | Executed when visibility changes.
 [[When]] | Executed to determine if the control can receive focus.
 
+<br>
 
 ### Notes
 The higher the value of _BorderThickness_, the less area is available for controls.  If you place a control at position 5,5 in the container and begin making the border thicker, the control will move down and to the right 1 pixel for each pixel of thickness.  A container with of 10x10 with a border thickness of 1 has a client area of 8x8.  This design decision was made because UI design tends to require containers be a specific size that does not change except via the resize event.<br>
 
+<br>
 
 ### See Also
-
 [[Form]]<br>
 [[PageFrame]]<br>
 [[Class Reference]]<br>
