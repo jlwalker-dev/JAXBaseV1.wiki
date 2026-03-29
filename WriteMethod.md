@@ -1,4 +1,26 @@
-The WriteMethod method is used to write new source code to a method of a class.  Most JAXBase classes support WriteMethod.    Unlike some XBase systems, JAXBase allows you to overwrite a method with new source code at any point.<br>
+WRITEMETHOD(cMethodName,cSource,lCreate)
+
+<br>
+
+### Remarks
+The WriteMethod method is used to write new source code to a method of a class.<br>
+
+<br>
+
+### Properties
+**cMethodName**<br>
+Character expression of method name to write.<br>
+
+**cSource**<br>
+Character expression of source code that will be written to the method<br>
+
+**lCreate**<br>
+Logical expression.  When set to true (.T.), if the method does not exist, it will be created.  Otherwise the source is overwritten.<br>
+
+<br>
+
+### Notes
+Most JAXBase classes support WriteMethod. Unlike some XBase systems, JAXBase allows you to overwrite a method with new source code at any point.<br>
 
 **WARNING:** Overwriting a method while it is executing may cause unpredictable results.<br>
 
