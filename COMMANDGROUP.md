@@ -49,8 +49,6 @@ Property | Data Type | Read Only | Description
 
 ### Methods
 
-### Methods
-
 Method | Description
 -- | --
 [[AddProperty]] | Adds a property to the control.
