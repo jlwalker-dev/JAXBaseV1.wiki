@@ -68,14 +68,14 @@ _**Format Codes**_<br>
 Code | Return Type | Description
  -- | -- | --
 **Specifies type** | |
-D | Date      | Default mask is MM/dd/yyyy
-T | DateTime  | Default mask is MM/dd/yyyy HH:mm:ss (24 hour time)
-L | Logical   | Accepts only .T. or .F. as values and display
-B | Logical   | Accepts T,F as input and display
-Y | Logical   | Accepts Y,N as input and display
-N | Numeric   | Numeric input, including negative numbers with the default mask of 999999.99
-! | Character | Character input with characters being capitalized and allows any characters, number, or symbol
-E | Character | Simple email validation
+@D | Date      | Default mask is MM/dd/yyyy
+@T | DateTime  | Default mask is MM/dd/yyyy HH:mm:ss (24 hour time)
+@L | Logical   | Accepts only .T. or .F. as values and display
+@B | Logical   | Accepts T,F as input and display
+@Y | Logical   | Accepts Y,N as input and display
+@N | Numeric   | Numeric input, including negative numbers with the default mask of 999999.99
+@! | Character | Character input with characters being capitalized and allows any characters, number, or symbol
+@E | Character | Simple email validation
   | |
 **Action Codes** | |
 K | | Selects all text when control receives focus
