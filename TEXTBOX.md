@@ -79,10 +79,9 @@ Code | Return Type | Description
   | |
 **Action Codes** | |
 K | | Selects all text when control receives focus
-$ | | Displays currency symbol
-L | | Displays leading zero instead of spaces
+T | Character | Trim spaces
 R | Character | When the data is text or numeric, _Text_ and _Value_ properties return contents minus mask characters (comma, underscore, dash, and $)
-
+Z | Numeric or Character | If the value is a legal numeric value that resolves to 0, then replace the value with an empty string when focus is lost
 <br>
 
 _**InputMask Characters**_<br>
