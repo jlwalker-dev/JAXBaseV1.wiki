@@ -35,6 +35,9 @@ Property | Data Type | Read Only |Description
 [[ReadOnly]] | Logical |   | Prevents user interaction if .T.
 [[RightToLeft]] | Logical |   | Displays text in right to left order.
 [[ScrollBars]] | Numeric |   | 0 – None, 1 –    Horizontal, 2 – Vertical, 3 – Both
+[[SelLen]] | Numeric | |
+[[SelStart]] | Numeric | |
+[[SelText]] | Numeric | |
 [[TabIndex]] | Numeric |   | This control's position in the tab order of controls.
 [[TabStop]] | Logical |   | Indicates if this control can be reached via the TAB key.
 [[Tag]] | Character |   | User-defined tag.
