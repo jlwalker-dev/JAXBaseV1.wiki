@@ -50,7 +50,7 @@ SMTP<br>
 **[[SPINNER]]<br>**
 **[[SQL]]<br>**
 TCP<br>
-_[[TEXTBOX]]_<br>
+[[TEXTBOX]]<br>
 TIMER<br>
 _[[TOOLBAR]]_<br>
 _[[TOOLBUTTON]]_<br>
