@@ -31,7 +31,7 @@ IRC<br>
 _[[LABEL]]_<br>
 _[[LINE]]_<br>
 **[[LISTBOX]]<br>**
-**[[MENU]]<br>**
+_[[MENU]]_<br>
 **[[MENUITEM]]<br>**
 _[[OPTIONBUTTON]]_<br>
 _[[OPTIONGROUP]]_<br>
