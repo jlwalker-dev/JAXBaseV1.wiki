@@ -19,7 +19,7 @@ Property | Data Type | Attributes |   | Description
 [[Class]] | Character | Y | Name of the class control is based upon.
 [[ClassID]] | Character | P |   | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library.
-[[Comment]] | Character |   | User-defined comment for the control.AError | Array | P |   | Array of _ERROR    class for errors captured by the ERROR event, if active.
+[[Comment]] | Character |   | User-defined comment for the control.
 [[Enabled]] | Logical |   | Indicates if the control can respond to user events.
 [[FontBold]] | Logical |   | .T. sets the control's font as bold.
 [[FontItalic]] | Logical |   | .T. sets the control's font as italics.
