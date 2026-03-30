@@ -35,7 +35,7 @@ Property | Data Type | Read Only | Description
 [[ForeColor]] | Numeric |   | Color of font
 [[Format]] | Character | | Format code indicating the type of value (see table below).
 [[Height]] | Numeric |   | Height in [[vpixels]]
-[[InputMask]] | Character | | Characters describing how to format input (see table below).<br> Example: 999-99-999 or yyyyMMdd HH:mm:ss
+[[InputMask]] | Character | | Characters describing how to format input (see table below).<br> Example: 999-99-999 or yyyyMMdd HH:mm:ss<br>The input mask length must match the length of the maximum length allowed
 [[Left]] | Numeric |   | Leftmost position of control in the display area
 [[Margin]] | Numeric | | Specifies the spacing around the borders of the control
 [[MaxLength]] | Numeric | | Maximum number of characters allowed
@@ -81,7 +81,7 @@ Code | Return Type | Description
 K | | Selects all text when control receives focus
 ! | Character | Captialize all letters regardless of input mask
 T | Character | Trim spaces
-R | Character | When the data is text or numeric, _Text_ and _Value_ properties return contents minus mask characters (comma, underscore, dash, and $)
+R | Character | When the data is text, the _Value_ property returns the contents minus mask characters (comma, underscore, dash, and $)
 Z | Numeric or Character | If the value is a legal numeric value that resolves to 0, then replace the value with an empty string when focus is lost
 <br>
 
