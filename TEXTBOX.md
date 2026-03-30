@@ -35,6 +35,9 @@ Property | Data Type | Read Only | Description
 [[PasswordChar]] | Character | | Mask character to obfuscate the display of the text
 [[ReadOnly]] | Logical |   | When .T., the user cannot modify its contents
 [[RightToLeft]] | Logical |  | Scale Factor between Text and Graphic user interfaces
+[[SelLen]] | Numeric | |
+[[SelStart]] | Numeric | |
+[[SelText]] | Numeric | |
 [[TabIndex]] | Numeric |   |   
 [[TabStop]] | Numeric |   |   
 [[Text]] |   |   |     
