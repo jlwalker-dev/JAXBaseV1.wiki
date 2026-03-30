@@ -90,13 +90,15 @@ _**InputMask Characters**_<br>
 Type | Supported | Description
  -- | -- | --
  | **All Data** | |
- | ! | Captialize letters, but allow any other character
- | # | Letters only
+ | ! | Capitalize letters, but allow any other character
+ | ^ | Capitalize letters, only allow letters
+ | A | Letters only
  | 9 | Digits only
+ | # | Any displayable ASCII character allowed
  | . | Decimal point.
  | , | Comma which can take the place of decimal for numeric or act as a thousand separator
  | - | Masking character for text, date, and datetime formats like 999-99-9999, #-999, or 9999-99-99 99:99:99
- | / |
+ | / | Masking character for text, date, and datetime formats like 9999/99/99 or 9999/99/99 99:99:99
 
 <br>
 
