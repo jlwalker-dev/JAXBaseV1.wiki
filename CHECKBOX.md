@@ -45,7 +45,7 @@ Property | Data Type | Read Only| Description
 [[PictureSpacing]] | Numeric | | Number of pixels to set as a margin around the picture
 [[ReadOnly]] | Logical |   | Prevents user interaction if .T.
 [[RightToLeft]] | Logical |   | Displays text in right to left order.
-[[SelectOnEntry]] | Logical |  | Selects text on entry.
+[[SelectOnEntry]] | Logical | | Specifies if the contents of the control should be selected when the control receives focus
 [[SelectedBackColor]] | Numeric<br>or Character | | Background color when selected.
 [[SelectedForeColor]] | Numeric<br>or Character | | Foreground color when selected.
 [[TabIndex]] | Numeric |   | This control's position in the tab order of controls.
