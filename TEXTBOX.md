@@ -79,6 +79,7 @@ Code | Return Type | Description
   | |
 **Action Codes** | |
 K | | Selects all text when control receives focus
+! | Character | Captialize all letters regardless of input mask
 T | Character | Trim spaces
 R | Character | When the data is text or numeric, _Text_ and _Value_ properties return contents minus mask characters (comma, underscore, dash, and $)
 Z | Numeric or Character | If the value is a legal numeric value that resolves to 0, then replace the value with an empty string when focus is lost
