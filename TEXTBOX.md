@@ -55,10 +55,10 @@ Property | Data Type | Read Only | Description
 [[TabIndex]] | Numeric |   | This control's position in the tab order of controls.
 [[TabStop]] | Logical |   | Indicates if this control can be reached via the TAB key.
 [[Tag]] | Character |   | User-defined tag.
-[[Text]] |   |   |  Returns all text in the text-entry area of the control
+[[Text]] | Character  | Y |  Returns all text in the text-entry area of the control
 [[ToolTipText]] | Character |   | Text for the tool tip.
 [[Top]] | Numeric |   | Topmost position of control in display area
-[[Value]] | Numeric |   | Returns the value of the text, such as numeric, date, datetime, logical.
+[[Value]] | |   | Returns the value of the text, such as numeric, date, datetime, logical.
 [[Visible]] | Logical |   | 
 [[Width]] | Numeric |   | Width of control
 
