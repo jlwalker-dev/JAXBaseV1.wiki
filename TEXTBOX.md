@@ -148,6 +148,44 @@ Event | Description
 
 <br>
 
+### Example
+
+	* Simple textbox test
+	oFrm=CreateObject("form")
+	With oFrm
+	    .AutoCenter=.T.
+	    .Width=850
+	    .Height=600
+	    .Name="TextBoxDemo"
+	    .Caption="TextBox Demo"
+	EndWith
+	
+	oLbl=CreateObject("label",[name="lblFirst";caption="First Name:";left=15;top=65;width=75;height=23])
+	oFrm.AddObject(oLbl)
+	
+	oTxt=CreateObject("textbox",[name="txtFirst";left=100;top=65;width=200;height=27;format="!"])
+	oTxt.WriteMethod("valid",[? "First:", this.value])
+	oFrm.AddObject(oTxt)
+	
+	oLbl=CreateObject("label",[name="lblLast";caption="Last Name:";left=15;top=100;width=75;maxlength=30;height=23])
+	oFrm.AddObject(oLbl)    
+	
+	oTxt=CreateObject("textbox",[name="txtLast";left=100;top=100;width=200;height=27;inputmask="!AAAAAAAAAAAAAAAAAAAA"])
+	oTxt.WriteMethod("valid",[? "Last:", this.value])
+	oFrm.AddObject(oTxt)    
+	
+	oLbl=CreateObject("label",[name= "lblZip";caption="Zip Code:";left=15;top=250;width=75;height=23])
+	oFrm.AddObject(oLbl)        
+	
+	oTxt=CreateObject("textbox",[name="txtZip";left=100;top=250;width=100;height=27;inputmask="99999-9999";format="R"])
+	oTxt.WriteMethod("valid",[? "Zip:", this.value])
+	oFrm.AddObject(oTxt)    
+
+	oFrm.Show
+	Read Events 
+
+<br>
+
 ### Notes
 Date and DateTime formatted data is validated before the _Valid_ method executes, and only when the D or T code is in the _Format_ property.<br>
 
