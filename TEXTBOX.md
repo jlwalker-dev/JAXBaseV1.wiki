@@ -74,12 +74,12 @@ Code | Return Type | Description
 @B | Logical   | Accepts T,F as input and display
 @Y | Logical   | Accepts Y,N as input and display
 @N | Numeric   | Numeric input, including negative numbers with the default mask of 999999.99
-@! | Character | Character input with characters being capitalized and allows any characters, number, or symbol
 @E | Character | Simple email validation
   | |
 **Action Codes** | |
 K | | Selects all text when control receives focus
 ! | Character | Captialize all letters regardless of input mask
+P | Character | Proper case - first character of string and first character after a space are capitalized.
 T | Character | Trim spaces
 R | Character | When the data is text, the _Value_ property returns the contents minus mask characters (comma, underscore, dash, and $)
 Z | Numeric or Character | If the value is a legal numeric value that resolves to 0, then replace the value with an empty string when focus is lost
