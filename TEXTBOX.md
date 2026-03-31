@@ -14,7 +14,7 @@ Property | Data Type | Read Only | Description
 [[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
 [[Alignment]] | Numeric | | The alignment of text in the control
 [[Anchor]] | Numeric  |  |    
-[[BackColor]] | Numeric |   | Integer representing the RBG color of the background or string in format 255|255|255
+[[BackColor]] | Numeric |   | Integer representing the RBG color of the background or string in the format 255\|255\|255
 [[BackStyle]] | Numeric | | Determines if the background is opaque (1) or transparent (0).
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
 [[BorderColor]] | Numeric | | Integer value representing the RGB border color.
@@ -58,7 +58,7 @@ Property | Data Type | Read Only | Description
 [[Text]] | Character  | Y |  Returns all text in the text-entry area of the control
 [[ToolTipText]] | Character |   | Text for the tool tip.
 [[Top]] | Numeric |   | Topmost position of control in display area
-[[Value]] | |   | Returns the value of the text, such as numeric, date, datetime, logical.<br>When assigning to Value, the data type placed into it determines its return value (e.g. Numeric in Numeric out, Logical in Logical out, etc) unless overridden by a Format @ control.
+[[Value]] | |   | Returns the value of the text, such as numeric, date, datetime, logical.<br>When assigning to Value, the data type placed into it determines its return value <br>(e.g. Numeric in Numeric out, Logical in Logical out, etc) unless overridden by a Format @ control.
 [[Visible]] | Logical |   | 
 [[Width]] | Numeric |   | Width of control
 
