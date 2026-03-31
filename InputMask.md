@@ -5,18 +5,20 @@ The _inputmask_ property allows you to set up what and how input will be placed 
 
 Common Input Mask Characters
 
-Character | Description
- -- | --
-A | Letter only
-\# | Any character
-9 | Number, sign, period allowed
-! | Uppercase letters but allows any character
-^ | Uppercase letters only
-. | Decimal or period
-, | Thousands separator
-/ | Date separator (99/99/9999)
-- | Date separator (99-99-9999) and common separator (999-99-9999 or (999) 999-9999)
-: | Time separator (99:99)
+_**InputMask Characters**_<br>
+
+Type | Description
+ -- | -- 
+ | **All Data**  
+ | ! | Capitalize letters, but allow any other character
+ | ^ | Capitalize letters, only allow letters
+ | A | Letters only
+ | 9 | Digits only
+ | # | Any displayable ASCII character allowed
+ | . | Decimal point.
+ | , | Comma which can take the place of decimal for numeric or act as a thousand separator
+ | - | Masking character for text, date, and datetime formats <br>like 999-99-9999, #-999, or 9999-99-99 99:99:99
+ | / | Masking character for text, date, and datetime formats <br>like 9999/99/99 or 9999/99/99 99:99:99
 
 <br>
 
