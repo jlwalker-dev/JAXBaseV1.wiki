@@ -36,6 +36,8 @@ Property | Data Type | Read Only | Description
 [[Format]] | Character | | Format code indicating the type of value (see table below).
 [[Height]] | Numeric |   | Height in [[vpixels]]
 [[InputMask]] | Character | | Characters describing how to format input (see table below).<br> Example: 999-99-999 or yyyyMMdd HH:mm:ss<br>The input mask length must match the length of the maximum length allowed
+[[InputMaskFillChar]] | Character | | A single character that is used to left fill masked input.
+[[InputMaskSkip]] | Logical | | Indicates if the input mask characters can be skipped when you hit a dash, slash, or period.
 [[Left]] | Numeric |   | Leftmost position of control in the display area
 [[Margin]] | Numeric | | Specifies the spacing around the borders of the control
 [[MaxLength]] | Numeric | | Maximum number of characters allowed
