@@ -18,7 +18,7 @@ Property | Data Type | Read Only | Description
 [[BackStyle]] | Numeric | | Determines if the background is opaque (1) or transparent (0).
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
 [[BorderColor]] | Numeric | | Integer value representing the RGB border color.
-[[BorderStyle]] | Numeric |   | Border style:    0 – None    1 – Fixed Single    2 – Fixed Dialog    3 – Sizable    (Default)
+[[BorderStyle]] | Numeric |   | Border style:<br>0 – None<br>1 – Fixed Single<br>2 – Fixed Dialog<br>3 – Sizable (Default)
 [[BorderWidth]] | Numeric | | Width of the border around the control.
 [[Class]] | Character | Y |  Name of the class control is based upon
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
@@ -87,9 +87,9 @@ Z | Numeric or Character | If the value is a legal numeric value that resolves t
 
 _**InputMask Characters**_<br>
 
-Type | Supported | Description
- -- | -- | --
- | **All Data** | |
+Type | Description
+ -- | -- 
+ | **All Data**  
  | ! | Capitalize letters, but allow any other character
  | ^ | Capitalize letters, only allow letters
  | A | Letters only
@@ -97,8 +97,8 @@ Type | Supported | Description
  | # | Any displayable ASCII character allowed
  | . | Decimal point.
  | , | Comma which can take the place of decimal for numeric or act as a thousand separator
- | - | Masking character for text, date, and datetime formats like 999-99-9999, #-999, or 9999-99-99 99:99:99
- | / | Masking character for text, date, and datetime formats like 9999/99/99 or 9999/99/99 99:99:99
+ | - | Masking character for text, date, and datetime formats <br>like 999-99-9999, #-999, or 9999-99-99 99:99:99
+ | / | Masking character for text, date, and datetime formats <br>like 9999/99/99 or 9999/99/99 99:99:99
 
 <br>
 
