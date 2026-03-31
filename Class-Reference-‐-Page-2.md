@@ -19,4 +19,6 @@ PRINTER<br>
 <br><br>
 [[Class Reference]]<br>
 [[Class Reference ‐ Page 3]]<br>
+[[Properties]]<br>
+[[Methods and Events]]<br>
 [[Home]]
