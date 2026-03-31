@@ -115,3 +115,6 @@ DIFFERENCE() (Ver 2)<br>
 [[EVL()]]<br>
 [[EXECSCRIPT()]]<br>
 [[EXP()]]<br>
+<br><br>
+[[F through L]]
+[[M through Y]]
