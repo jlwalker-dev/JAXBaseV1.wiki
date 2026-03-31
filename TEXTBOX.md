@@ -66,44 +66,6 @@ Property | Data Type | Read Only | Description
 
 <br><br>
 
-_**Format Codes**_<br>
-Code | Return Type | Description
- -- | -- | --
-**Specifies type** | |
-@D | Date      | Default mask is MM/dd/yyyy
-@T | DateTime  | Default mask is MM/dd/yyyy HH:mm:ss (24 hour time)
-@L | Logical   | Accepts only .T. or .F. as values and display
-@B | Logical   | Accepts T,F as input and display
-@Y | Logical   | Accepts Y,N as input and display
-@N | Numeric   | Numeric input, including negative numbers with the default mask of 999999.99
-@E | Character | Simple email validation
-  | |
-**Action Codes** | |
-K | | Selects all text when control receives focus
-! | Character | Captialize all letters regardless of input mask
-P | Character | Proper case - first character of string and first character after a space are capitalized.
-T | Character | Trim spaces
-R | Character | When the data is text, the _Value_ property returns the contents minus mask characters (comma, underscore, dash, and $)
-Z | Numeric or Character | If the value is a legal numeric value that resolves to 0, then replace the value with an empty string when focus is lost
-<br>
-
-_**InputMask Characters**_<br>
-
-Type | Description
- -- | -- 
- | **All Data**  
- | ! | Capitalize letters, but allow any other character
- | ^ | Capitalize letters, only allow letters
- | A | Letters only
- | 9 | Digits only
- | # | Any displayable ASCII character allowed
- | . | Decimal point.
- | , | Comma which can take the place of decimal for numeric or act as a thousand separator
- | - | Masking character for text, date, and datetime formats <br>like 999-99-9999, #-999, or 9999-99-99 99:99:99
- | / | Masking character for text, date, and datetime formats <br>like 9999/99/99 or 9999/99/99 99:99:99
-
-<br>
-
 ### Methods
 Method | Description
 -- | --
