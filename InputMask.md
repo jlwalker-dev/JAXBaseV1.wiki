@@ -8,7 +8,7 @@ Common Input Mask Characters
 Character | Description
  -- | --
 A | Letter only
-# | Any character
+\# | Any character
 9 | Number, sign, period allowed
 ! | Uppercase letters but allows any character
 ^ | Uppercase letters only
