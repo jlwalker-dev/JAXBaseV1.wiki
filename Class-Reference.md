@@ -24,10 +24,6 @@ FILE<br>
 _[[FORMSET]]_<br>
 FTP<br>
 **[[GRID]]<br>**
-HTTP<br>
-_[[IMAGE]]_<br>
-IPC<br>
-IRC<br>
 <br><br>
 [[Class Reference - Page 2]]
 [[Properties]]<br>
