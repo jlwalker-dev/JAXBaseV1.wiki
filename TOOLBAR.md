@@ -1,5 +1,5 @@
 ### Remarks
-
+A tool bar creates a graphical menu like structure for quickly navigating an application.
 
 ### Properties
 
