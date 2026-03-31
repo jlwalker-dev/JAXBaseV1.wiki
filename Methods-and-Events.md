@@ -2,43 +2,42 @@ List of methods and events
 
 ### Standard Methods
 
-ActivateCell<br>
-AddItem<br>
-AddListItem<br>
-AddObject<br>
-AddProperty<br>
-AutoFit <br>
-Clear<br>
-CloneObject<br>
-Close<br>
-DeleteColumn<br>
-Dock<br>
-GetDockState<br>
-GetKey<br>
-Help<br>
-Hide<br>
-IndexToItemID  <br>
-Item<br>
-ItemIDToIndex<br>
-Move<br>
-MoveItem<br> 
-Quit<br>
-ReadExpression<br>
-Read<br>
-Refresh<br>
-Release<br>
-Remove<br>
-RemoveItem<br> 
-RemoveListItem<br>
-RemoveObject<br>
-Reset<br>
-ResetToDefault<br>
-SetAll<br>
-SetFocus<br>
-Show<br>
-WriteExpression <br>
-Write<br>
-ZOrder<br>
+[[ActivateCell]]<br>
+[[AddItem]]<br>
+[[AddListItem]]<br>
+[[AddObject]]<br>
+[[AddProperty]]<br>
+[[AutoFit]]<br>
+[[Clear]]<br>
+[[CloneObject]]<br>
+[[Close]]<br>
+[[DeleteColumn]]<br>
+[[GetDockState]]<br>
+[[GetKey]]<br>
+[[Help]]<br>
+[[Hide]]<br>
+[[IndexToItemID]]<br>
+[[Item]]<br>
+[[ItemIDToIndex]]<br>
+[[Move]]<br>
+[[MoveItem]]<br> 
+[[Quit]]<br>
+[[ReadExpression]]<br>
+[[Read]]<br>
+[[Refresh]]<br>
+[[Release]]<br>
+[[Remove]]<br>
+[[RemoveItem]]<br> 
+[[RemoveListItem]]<br>
+[[RemoveObject]]<br>
+[[Reset]]<br>
+[[ResetToDefault]]<br>
+[[SetAll]]<br>
+[[SetFocus]]<br>
+[[Show]]<br>
+[[WriteExpression]]<br>
+[[Write[[<br>
+[[ZOrde[[r<br>
 <br><br>
 
 ### Standard Events
