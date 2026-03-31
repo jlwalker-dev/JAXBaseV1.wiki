@@ -25,6 +25,6 @@ _[[FORMSET]]_<br>
 FTP<br>
 **[[GRID]]<br>**
 <br><br>
-[[Class Reference - Page 2]]
+[[Class Reference ‐ Page 2]]<br>
 [[Properties]]<br>
 [[Methods and Events]]<br>
