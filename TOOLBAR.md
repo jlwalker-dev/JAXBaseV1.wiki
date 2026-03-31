@@ -1,8 +1,9 @@
 ### Remarks
-A tool bar creates a graphical menu like structure for quickly navigating an application.
+A tool bar creates a graphical menu like structure for quickly selecting an option or navigating an application, bypassing the need to search through a menu.<br>
+
+<br>
 
 ### Properties
-
 Property | Data Type | Read Only | Description
 -- | -- | -- | -- 
 [[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active
@@ -43,7 +44,6 @@ Property | Data Type | Read Only | Description
 <br><br>
 
 ### Methods
-
 Method | Description
 -- | --
 [[AddProperty]] | Adds a property to the control.
@@ -65,7 +65,6 @@ Method | Description
 <br>
 
 ### Events
-
 Event | Description
 -- | --
 [[Click]] | Executed when the user clicks on the control.
