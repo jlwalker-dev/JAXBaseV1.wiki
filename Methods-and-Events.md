@@ -77,17 +77,4 @@ List of methods and events
 [[Table + Data Session Methods and Events]]<br>
 [[Web Class Methods and Events]]
 
-### Table + Data Session Methods
-
-### Table + Data Session Events
-
-
-### Web Class Methods
-
-### Web Class Events
-
-
-### Other Methods
-
-### Other Events
 
