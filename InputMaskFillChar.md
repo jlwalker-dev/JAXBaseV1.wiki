@@ -6,9 +6,10 @@ When you enter the input area will look like "   .   .   ".  If you hit the 1 ke
 
 <br>
 If the _InputMaskFillerChar_ is blank, then performing the same scenario will cause the input area to look like:
-  * Before you hit a key:      "   .   .   "
-  * Hitting 1 and then period: "1  .   .   "
-  * Hitting 2 and then period: "1  .2  .   "
+
+* Before you hit a key:      "   .   .   "
+* Hitting 1 and then period: "1  .   .   "
+* Hitting 2 and then period: "1  .2  .   "
 
 <br>
 
