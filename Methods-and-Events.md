@@ -36,8 +36,8 @@ List of methods and events
 [[SetFocus]]<br>
 [[Show]]<br>
 [[WriteExpression]]<br>
-[[Write[[<br>
-[[ZOrde[[r<br>
+[[Write]]<br>
+[[ZOrde]]r<br>
 <br><br>
 
 ### Standard Events
