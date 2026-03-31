@@ -29,5 +29,6 @@ _[[IMAGE]]_<br>
 IPC<br>
 IRC<br>
 <br><br>
+[[Class Reference - Page 2]]
 [[Properties]]<br>
 [[Methods and Events]]<br>
