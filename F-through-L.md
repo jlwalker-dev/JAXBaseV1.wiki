@@ -91,3 +91,6 @@ LIKEC() (Ver 2)<br>
 [[LOG10()]]<br>
 [[LOWER()]]<br>
 [[LTRIM()]]<br>
+<br><br>
+[[A through E]]<br>
+[[M through Y]]<br>
