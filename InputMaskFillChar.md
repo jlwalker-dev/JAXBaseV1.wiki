@@ -13,6 +13,11 @@ If the _InputMaskFillerChar_ is blank, then performing the same scenario will ca
 
 <br>
 
+### Note
+You should only use the _InputMaskFillChar__ property when there the masking characters are the same.  For instance, a datetime input mask, like "99/99/9999 : : :" will cause unpredictable results if you set _InputMaskFillChar_ to a non-empty value.
+
+<br>
+
 ### See Also
 [[Format]]<br>
 [[InputMask]]<br>
