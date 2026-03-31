@@ -100,3 +100,6 @@ UNBINDEVENTS() (Ver 2)<br>
 [[WEEK()]]<br>
 [[XMLTOCURSOR()]]<br>
 [[YEAR()]]<br>
+<br><br>
+[[A through E]]<br>
+[[F through L]]<br>
