@@ -16,20 +16,6 @@ PIPE<br>
 POP3<br>
 POPUPMENU<br>
 PRINTER<br>
-[[SEPARATOR]]<br>
-**[[SHAPE]]<br>**
-SMS<br>
-SMTP<br>
-[[SOUND]]<br>
-**[[SPINNER]]<br>**
-**[[SQL]]<br>**
-TCP<br>
-[[TEXTBOX]]<br>
-TIMER<br>
-_[[TOOLBAR]]_<br>
-_[[TOOLBUTTON]]_<br>
-UDP<br>
-[[VIDEO]]<br>
 <br><br>
 [[Class Reference]]<br>
 [[Class Reference - Page 3]]<br>
