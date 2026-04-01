@@ -151,7 +151,7 @@ Event | Description
 <br>
 
 ### Notes
-Date and DateTime formatted data is validated before the _Valid_ method executes, and only when the D or T code is in the _Format_ property.<br>
+Date and DateTime formatted data is validated before the _Valid_ method executes, and only when the @D or @T code is in the _Format_ property.<br>
 
 
 <br>
