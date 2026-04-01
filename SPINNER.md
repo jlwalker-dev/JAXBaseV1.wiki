@@ -112,6 +112,46 @@ Event | Description
 [[When]] | Executed to determine if the control can receive focus.
 
 <br>
+
+### Example
+
+	
+	*------------------------------------------
+	* Label & Spinner for number of Children
+	*------------------------------------------
+	olbl=createobject("label")
+	with olbl
+	    .name="lblChildren"
+	    .backstyle=0
+	    .top=280
+	    .left=15
+	    .height=25
+	    .width=75
+	    .caption="Children:"
+	    .visible=.T.
+	endwith
+	
+	odrp=createobject("spinner")
+	with odrp
+	    .name="spnChildren"
+	    .top=280
+	    .left=80
+	    .width=120
+	    .spinnerhighvalue=10
+	    .spinnerlowvalue=0
+	    .keyboardhighvalue=100
+	    .keyboardlowvalue=0
+	    .increment=1
+	    .value=0
+	endwith
+
+<br>
+
+### Notes
+A spinner control will only accept a numeric _Value_ but the _Text_ can display a mask for numeric values.<br>
+
+<br>
+
 ### See Also
 [[EditBox]]<br>
 [[Label]]<br>
