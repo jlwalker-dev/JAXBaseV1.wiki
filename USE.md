@@ -1,5 +1,5 @@
 **OPEN A DBF**<br>
-USE [[cDatabase!]cTable] [IN nWorkArea [SESSION nSessionID]] [ALIAS cAlias]<br>
+USE [[cDatabase!]cTable] [IN nWorkArea] [SESSION nSessionID] [ALIAS cAlias]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[INDEX cIndex [ASCENDING | DESCENDING][, cIndex...]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[AGAIN] [EXCLUSIVE|SHARED] [NOUPDATE] <br>
 
@@ -60,3 +60,8 @@ Opens the table for READONLY access.<br><br>
 >`? DBF()`<br>
 >`? RECNO()`<br>
 >`? RECCOUNT()`<br>
+
+
+### See Also
+[[CREATE]]<br>
+[[TABLEHEADER]]
