@@ -61,12 +61,12 @@ Property | Data Type | Read Only | Description
 Method | Description
 -- | --
 [[AddProperty]] | Adds a property to the control.
-[[AddObject]] | 
+[[AddObject]] | _**Not available at this time**_
 [[Move]] | Moves the control to a new position.
 [[ReadExpression]] | Reads an expression.
 [[ReadMethod]] | Reads a method.
 [[Refresh]] | Repaints the control and updates any values.
-[[RemoveObject]] | 
+[[RemoveObject]] | _**Not available at this time**_
 [[ResetToDefault]] | Resets properties to default values.
 [[SaveAsClass]] | Saves the object as a class.
 [[SetAll]] | 
@@ -109,6 +109,7 @@ Event | Description
 ### Notes
 The Column object's events will bubble up to the events of the parent Grid if there is no code or the code contains the DODEFAULT function.<br>
 
+At present, a Column will only contain two objects in its Objects property, which is done during initialization.  The first is the standard Header class and the second is the control in the column based on the [[ColumnType]] property.  Any attempt to add or remove an object after initializatio will raise an error.  Version 2 will address this shortcoming.<br>
 
 <br>
 
