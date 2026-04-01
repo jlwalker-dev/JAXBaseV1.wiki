@@ -24,4 +24,6 @@ JAXBase is highly object-oriented, and most legacy/MS-DOS commands and last-cent
 <br>
 <br>
 
+* In VFP, the Application property of an object is basically the same thing as the _VFP object.  It was decided that it would be redundant to include the Application property, instead use the global _JAX object in place of the _VFP object and Application property.
+
 * Drag and Drop will not be included in Version 1.0, though it may appear after that release in the C# system.  Version 2 will include Drag and Drop capabilities in both Windows and Linux versions.
