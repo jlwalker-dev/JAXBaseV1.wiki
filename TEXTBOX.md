@@ -134,7 +134,7 @@ Event | Description
 	oLbl=CreateObject("label",[name="lblLast";caption="Last Name:";left=15;top=100;width=75;maxlength=30;height=23])
 	oFrm.AddObject(oLbl)    
 	
-	oTxt=CreateObject("textbox",[name="txtLast";left=100;top=100;width=200;height=27;inputmask="!AAAAAAAAAAAAAAAAAAAA"])
+	oTxt=CreateObject("textbox",[name="txtLast";left=100;top=100;width=200;height=27;inputmask="!AAAAAAAAAAAAAAAAAAA"])
 	oTxt.WriteMethod("valid",[? "Last:", this.value])
 	oFrm.AddObject(oTxt)    
 	
