@@ -47,21 +47,21 @@ Property | Data Type | Read Only | Description
 [[ParentClass]] | Character | Y | Class of parent object
 [[PasswordChar]] | Character | | Mask character to obfuscate the display of the text
 [[ReadOnly]] | Logical |   | When .T., the user cannot modify its contents
-[[RightToLeft]] | Logical |  | Scale Factor between Text and Graphic user interfaces
-[[SelLength]] | Numeric | |
-[[SelStart]] | Numeric | |
-[[SelText]] | Numeric | |
+[[RightToLeft]] | Logical | | Scale Factor between Text and Graphic user interfaces
+[[SelLength]] | Numeric | | Starting position of the selected text
+[[SelStart]] | Numeric | | Length of the selected text
+[[SelText]] | Numeric | | The text that has been selected
 [[SelectOnEntry]] | Logical | | Specifies if the contents of the control should be selected when the control receives focus
 [[SelectedBackColor]] | Numeric<br>or Character | | Background color when selected.
 [[SelectedForeColor]] | Numeric<br>or Character | | Foreground color when selected.
-[[TabIndex]] | Numeric |   | This control's position in the tab order of controls.
-[[TabStop]] | Logical |   | Indicates if this control can be reached via the TAB key.
-[[Tag]] | Character |   | User-defined tag.
+[[TabIndex]] | Numeric | | This control's position in the tab order of controls.
+[[TabStop]] | Logical | | Indicates if this control can be reached via the TAB key.
+[[Tag]] | Character | | User-defined tag.
 [[Text]] | Character  | Y |  Returns all text in the text-entry area of the control
-[[ToolTipText]] | Character |   | Text for the tool tip.
-[[Top]] | Numeric |   | Topmost position of control in display area
-[[Value]] | |   | Returns the value of the text, such as numeric, date, datetime, logical.<br>When assigning to Value, the data type placed into it determines its return value <br>(e.g. Numeric in Numeric out, Logical in Logical out, etc) unless overridden by a Format @ control.
-[[Visible]] | Logical |   | 
+[[ToolTipText]] | Character | | Text for the tool tip.
+[[Top]] | Numeric | | Topmost position of control in display area
+[[Value]] | | | Returns the value of the text, such as numeric, date, datetime, logical.<br>When assigning to Value, the data type placed into it determines its return value <br>(e.g. Numeric in Numeric out, Logical in Logical out, etc) unless overridden by a Format @ control.
+[[Visible]] | Logical | | Indicates if the control is visible
 [[Width]] | Numeric |   | Width of control
 
 <br><br>
