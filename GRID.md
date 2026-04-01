@@ -5,7 +5,6 @@ The Grid class is not rendering correctly and further development is slated for 
 A grid provides a way to view multiple rows and columns of data.<br><br>
 
 ### Properties
-
 Property | Data Type | Read Only | Description
 -- | -- | -- | -- 
 [[ActiveColumn]] | Numeric | | Column number of selected cell
@@ -35,7 +34,7 @@ Property | Data Type | Read Only | Description
 [[FontSize]] | Numeric |   | Size of font
 [[ForeColor]] | Numeric |   | Integer value representing the RBG foreground color
 [[GridLineColor]] | Color | | Color of grid lines
-[[GridLineWidth]] | Numeric | | Width of grid lines
+[[GridLineWidth]] | Numeric | | Width of grid lines (ignored in Version 1)
 [[HeaderHeight]] | Numeric | | Height of header row
 [[Height]] | Numeric |   | Height, in [[vpixels]]
 [[Highlight]] | Logical | | Specifies if the cell with focus appears highlighted
@@ -128,7 +127,15 @@ Typically, the grid contains just textbox columns.  AddColumn() allows you to ad
 	grd.AddColumn(5)
 	grd.ColumnCount=10
 
-You can also quickly add columns using the [[CreateColumns]] method.<br>
+You can also quickly add columns using the [[CreateColumns]] method<br>
+
+While all listed properties exist in Version 1, they may not work until Version 2.  Which properties will work or not will be marked by the release of Version 1.0<br>
+
+Version 2 will also include Drag and Drop capabilities in most visual controls<br>
+
+
+
+
 
 <br>
 
