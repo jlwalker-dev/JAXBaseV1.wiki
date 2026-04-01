@@ -47,13 +47,13 @@ Width | Numeric |   | Width of control
 Method | Description
 -- | --
 AddProperty | Adds a property to the control.
+CreateColumns | Quickly create the columns of a grid
 Move | Moves the control to a new position.
 ReadExpression | Reads an expression.
 ReadMethod | Reads a method.
 Refresh | Repaints the control and updates any values.
 ResetToDefault | Resets properties to default values.
 SaveAsClass | Saves the object as a class.
-SetToOriginalValue | Sets to the original value.
 SetFocus | Sets focus to the control.
 WriteExpression | Writes an expression.
 WriteMethod | Writes a method to the control.
