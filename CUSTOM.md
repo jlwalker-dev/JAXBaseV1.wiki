@@ -7,7 +7,6 @@ The Custom class is a minimal class that has the following properties, events, a
 Property | Data Type | Read Only | Description
 -- | -- | -- | -- 
 [[AError]] | Array | Y | Array of errors captured by the ERROR event, if active.
-Application | | | 
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
 [[Class]] | Character | Y | Name of the class control is based upon
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
