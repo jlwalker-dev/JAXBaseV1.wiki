@@ -59,5 +59,6 @@ You can retrieve a SQL table's structure in JAXBase format or the native SQL for
 [[COPY STRUCTURE]] Command<br>
 [[CREATE CURSOR/TABLE]] Command<br>
 [[DIMENSION]] Command<br>
+[[TABLEHEADER]]<br>
 [[SQL Class]]<br>
 [[JAXBase Field Types]]<br>
