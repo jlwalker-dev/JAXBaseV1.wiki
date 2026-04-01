@@ -13,11 +13,11 @@ Property | Data Type | Read Only | Description
 -- | -- | -- | -- 
 [[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
 [[Alignment]] | Numeric | | The alignment of text in the control
-[[Anchor]] | Numeric  |  | Instructs JAXBase as to how the control is anchored to the parent control
-[[BackColor]] | Numeric |   | Integer representing the RBG color of the background or string in the format 255\|255\|255
-[[BackStyle]] | Numeric | | Determines if the background is opaque (1) or transparent (0).
+[[Anchor]] | Numeric | | Instructs JAXBase as to how the control is anchored to the parent control
+[[BackColor]] | Numeric | | Integer representing the RBG color of the background or string in the format 255\|255\|255
+[[BackStyle]] | Numeric | | Determines if the background is opaque (1) or transparent (0)
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
-[[BorderColor]] | Numeric | | Integer value representing the RGB border color.
+[[BorderColor]] | Numeric | | Integer value representing the RGB border color
 [[BorderStyle]] | Numeric |   | Value indicating the type of border
 [[BorderWidth]] | Numeric | | Width of the border around the control.
 [[Class]] | Character | Y |  Name of the class control is based upon
@@ -56,7 +56,7 @@ Property | Data Type | Read Only | Description
 [[SelectedForeColor]] | Numeric<br>or Character | | Foreground color when selected.
 [[TabIndex]] | Numeric | | This control's position in the tab order of controls.
 [[TabStop]] | Logical | | Indicates if this control can be reached via the TAB key.
-[[Tag]] | Character | | User-defined tag.
+[[Tag]] | Character | | User-defined tag
 [[Text]] | Character  | Y |  Returns all text in the text-entry area of the control
 [[ToolTipText]] | Character | | Text for the tool tip.
 [[Top]] | Numeric | | Topmost position of control in display area
