@@ -35,12 +35,13 @@ Property | Data Type | Read Only | Description
 [[ForeColor]] | Numeric |   | Color of font
 [[Format]] | Character | | Format code indicating the type of value (see table below).
 [[Height]] | Numeric |   | Height in [[vpixels]]
-[[InputMask]] | Character | | Characters describing how to format input (see table below).<br> Example: 999-99-999 or yyyyMMdd HH:mm:ss<br>The input mask length must match the length of the maximum length allowed
-[[InputMaskFillChar]] | Character | | A single character that is used to left fill masked input.
-[[InputMaskSkip]] | Logical | | Indicates if the input mask characters can be skipped when you hit a dash, slash, or period.
+[[HideSelection]] | Logical | | Indicates if selected text appears selected when a control loses focus
+[[Increment]] | Numeric | | The amount that the value changes for each up or down click
+[[InputMask]] | Character | | Characters describing how to format the input display
+[[KeyboardHightValue]] | Numeric | | The highest value allowed using keyboard input
+[[KeyboardLowvalue]] | Numeric | | The lowest value allowed using keyboard input
 [[Left]] | Numeric |   | Leftmost position of control in the display area
 [[Margin]] | Numeric | | Specifies the spacing around the borders of the control
-[[MaxLength]] | Numeric | | Maximum number of characters allowed
 [[Name]] | Character |  | Name of control
 [[NullDisplay]] | Character | | Text displayed for null values
 [[Parent]] | Object | Y | Object to which the control is attached
@@ -53,6 +54,8 @@ Property | Data Type | Read Only | Description
 [[SelectOnEntry]] | Logical | | Specifies if the contents of the control should be selected when the control receives focus
 [[SelectedBackColor]] | Numeric<br>or Character | | Background color when selected.
 [[SelectedForeColor]] | Numeric<br>or Character | | Foreground color when selected.
+[[SpinnerHightValue]] | Numeric | | The highest value allowed using up/down arrows
+[[SpinnerLowValue]] | Numeric | | The lowest value allowed using up/down arrows
 [[TabIndex]] | Numeric |   | This control's position in the tab order of controls.
 [[TabStop]] | Logical |   | Indicates if this control can be reached via the TAB key.
 [[Tag]] | Character |   | User-defined tag.
