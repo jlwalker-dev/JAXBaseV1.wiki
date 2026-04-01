@@ -14,7 +14,7 @@ Property | Data Type | Read Only | Description
 [[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
 [[Alignment]] | Numeric | | The alignment of text in the control
 [[AutoFit]] | Numeric | | 
-[[BackColor]] | Numeric | | Integer representing the RBG color of the background or string in the format 255\|255\|255
+[[BackColor]] | Numeric | | Integer representing the RBG color of the background or string in the format "255,255,255"
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
 [[Bound]] | Numeric | | 
 [[Class]] | Character | Y | Name of the class control is based upon
