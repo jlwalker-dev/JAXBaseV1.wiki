@@ -1,9 +1,9 @@
 [[SEPARATOR]]<br>
-_[[SHAPE]]<br>_
+[[SHAPE]]<br>
 SMS<br>
 SMTP<br>
 [[SOUND]]<br>
-_[[SPINNER]]<br>_
+[[SPINNER]]<br>
 **[[SQL]]<br>**
 TCP<br>
 [[TEXTBOX]]<br>
