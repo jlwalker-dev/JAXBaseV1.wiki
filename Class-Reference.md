@@ -11,7 +11,7 @@ AI<br>
 BROWSER<br>
 [[CHECKBOX]]<br>
 COLLECTION<br>
-**[[COLUMN]]<br>**
+_[[COLUMN]]<br>_
 _[[COMBOBOX]]<br>_
 [[COMMANDBUTTON]]<br>
 [[COMMANDGROUP]]<br>
@@ -23,7 +23,7 @@ FILE<br>
 [[FORM]]<br>
 _[[FORMSET]]_<br>
 FTP<br>
-**[[GRID]]<br>**
+_[[GRID]]<br>_
 <br><br>
 [[Class Reference]]<br>
 [[Class Reference ‐ Page 2]]<br>
