@@ -4,7 +4,7 @@ Can be tested, but mask, format, and several other properties, methods, and even
 <br>
 
 ### Remarks
-The TEXTBOX is one of the primary ways of allowing the user to enter information.  It has the ability to handle all data types and provides the ability to format input.<br>
+The SPINNER is a popular way to enter certain types of numeric information.  It allows for controlled adjustment via mouse or keyboard.<br>
 
 <br>
 
