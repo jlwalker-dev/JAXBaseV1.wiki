@@ -92,7 +92,7 @@ JAXBase does not convert legacy DBF files, rather it reads and writes to the bes
 ### See Also
 [[AFIELDS()]] Function<br>
 [[DISPLAY STRUCTURE]] Command<br>
-[[USE Command]]<br>
+[[USE]]<br>
 [[TABLEHEADER]]<br>
 [[Code Page Support]]<br>
 [[Supporting International Applications]]<br>
