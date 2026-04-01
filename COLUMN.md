@@ -1,5 +1,5 @@
 ### Status
-Can be tested, but mask, format, and several other properties, methods, and events need to be completed.<br>
+The Grid class is not rendering correctly, and further development is slated for Version 0.7
 
 <br>
 
