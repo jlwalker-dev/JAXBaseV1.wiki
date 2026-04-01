@@ -20,3 +20,7 @@ JAXBase is highly object-oriented, and most legacy/MS-DOS commands and last-cent
 * Legacy xBase allows you to define array subscripts using () or [], but JAXBase requires [] for defining an array subscript.  This provides clarity to your code.<br><br>
 * Entering a numeric expression in a XBase program as a command in a program assumes a GOTO command.  In JAXBase, if a JAX or UDF function is in the expression, it will be executed, but the results returned by expression are discarded.<br><br>
 * Most legacy systems won't allow you to have an object variable A through J because those are work area references.  In the case of B=A.CAPTION, if there is no open matching workarea/field, but there is an object variable named A, then the object variable is referenced.  However, if A was not an object variable, a _Field Not Found_ error is raised.
+
+<br>
+
+* Drag and Drop will not be included in Version 1.0, though it may appear after that release in the C# system.  Version 2 will include Drag and Drop capabilities in both Windows and Linux versions.
