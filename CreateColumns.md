@@ -12,7 +12,7 @@ The parameter string is made up of comma delimited values separated by semicolon
 Parameter | Description
  -- | --
 1 | Caption
-2 | Type
+2 | [[Column Type]]
 3 | Width
 4 | Tool Tip Text
 
