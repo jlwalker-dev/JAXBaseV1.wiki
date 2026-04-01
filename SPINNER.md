@@ -45,7 +45,6 @@ Property | Data Type | Read Only | Description
 [[NullDisplay]] | Character | | Text displayed for null values
 [[Parent]] | Object | Y | Object to which the control is attached
 [[ParentClass]] | Character | Y | Class of parent object
-[[PasswordChar]] | Character | | Mask character to obfuscate the display of the text
 [[ReadOnly]] | Logical |   | When .T., the user cannot modify its contents
 [[RightToLeft]] | Logical |  | Scale Factor between Text and Graphic user interfaces
 [[SelLength]] | Numeric | |
