@@ -1,2 +1,3 @@
-The _HEADER_ class provides the caption at the top of a column.<br>
+### Status
+The Grid class is not rendering correctly, and further development is slated for Version 0.7
 
