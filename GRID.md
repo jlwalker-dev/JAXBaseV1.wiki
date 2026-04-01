@@ -12,7 +12,7 @@ Property | Data Type | Read Only | Description
 [[ActiveRow]] | Numeric | | Row number of selected cell
 [[AError]] | Array | Y | Array of _ERROR    class for errors captured by the ERROR event, if active.
 [[AllowAddNew]] | Logical | | Indicates if the user can add a new row to the underlying table
-AllowAutoColumnFit | Logical | | 
+[[AllowAutoColumnFit]] | Logical | | Specifies if double-clicking the row intersection box causes the column to automatically resize
 [[AllowCellSelection]] | Logical | | Indicates if the user can enter a cell
 [[AllowHeaderSizing]] | Logical | | Indicates if the header can be changed by the user
 [[AllowRowSizing]] | Logical | | Indicates if the user can change the row heights
@@ -38,12 +38,12 @@ AllowAutoColumnFit | Logical | |
 [[GridLineWidth]] | Numeric | | Width of grid lines
 [[HeaderHeight]] | Numeric | | Height of header row
 [[Height]] | Numeric |   | Height, in [[vpixels]]
-Highlight | Logical | | 
-HighlightBackColor | Color | | 
-HighlightForeColor | Color | | 
-HighlightRow | Logical | | 
-HighlightRowLineWidth | Numeric | | 
-HighlightStyle | Numeric | | 
+[[Highlight]] | Logical | | Specifies if the cell with focus appears highlighted
+[[HighlightBackColor]] | Color | | Hightlight back color for the row with focus
+[[HighlightForeColor]] | Color | | Heightlight fore color for the row with focus
+[[HighlightRow]] | Logical | | Specifies if the selected row in the grid is outlined
+[[HighlightRowLineWidth]] | Numeric | | Specifies the line width of the selected row
+[[HighlightStyle]] | Numeric | | Specifies how the hightlighted row appears including after the grid loses focus
 [[Left]] | Numeric |   | Leftmost position of control in the parent
 [[LeftColumn]] | Numeric | Y | Indicates which column is displayed as the left most column
 [[Name]] | Character | | Name of object
@@ -60,15 +60,15 @@ HighlightStyle | Numeric | |
 [[RowColChange]] | Numeric | Y | Indicates the last grid movement
 [[RowHeight]] | Numeric | | Sets or gets row height
 [[ScrollBars]] | Numeric | | Type of scroll   bars displayed on the form   0 – None   (default), 1 – Horizontal, 2 – Vertical, 3 – Both
-SelectedItemBackColor | Color | | 
-SelectedItemForeColor | Color | | 
+[[SelectedItemBackColor]] | Color | | Back color of the cell with focus
+[[SelectedItemForeColor]] | Color | | Fore color of the text in the cell with focus
 [[TabIndex]] | Numeric | | This controls position in the tab order of controls
 [[TabStop]] | Numeric | | Indicates if this control can be reached via the TAB key
 [[Tag]] | Character | | User-defined tag.
 [[ToolTipText]] | Character | | Text for the tool tip.
 [[Top]] | Numeric | | Topmost position of control in the parent
 [[Value]] | Varies | | Holds variable value type. Used by the CommandGroup class, otherwise it is a user supplied value.
-View | Numeric | | Specifies the type of view for the grid
+[[View]] | Numeric | | Specifies the type of view for the grid
 [[Visible]] | Logical | | If .F. then this control is invisible
 [[Width]] | Numeric | | Width of control
 
