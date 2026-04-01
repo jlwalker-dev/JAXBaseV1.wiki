@@ -18,7 +18,7 @@ Property | Data Type | Read Only | Description
 [[BackStyle]] | Numeric | | Determines if the background is opaque (1) or transparent (0).
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
 [[BorderColor]] | Numeric | | Integer value representing the RGB border color.
-[[BorderStyle]] | Numeric |   | Border style:<br>0 – None<br>1 – Fixed Single<br>2 – Fixed Dialog<br>3 – Sizable (Default)
+[[BorderStyle]] | Numeric |   | Value indicating the type of border
 [[BorderWidth]] | Numeric | | Width of the border around the control.
 [[Class]] | Character | Y |  Name of the class control is based upon
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
