@@ -8,71 +8,73 @@ A grid provides a way to view multiple rows and columns of data.<br><br>
 
 Property | Data Type | Read Only | Description
 -- | -- | -- | -- 
-ActiveColumn | Numeric | | 
-ActiveRow | Numeric | |
-AError | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
-AllowAddNew | Logical | | 
+[[ActiveColumn]] | Numeric | | Column number of selected cell
+[[ActiveRow]] | Numeric | | Row number of selected cell
+[[AError]] | Array | Y | Array of _ERROR    class for errors captured by the ERROR event, if active.
+[[AllowAddNew]] | Logical | | Indicates if the user can add a new row to the underlying table
 AllowAutoColumnFit | Logical | | 
-AllowCellSelection | Logical | | 
-AllowHeaderSizing | Logical | | 
-AllowRowSizing | Logical | | 
-Anchor | Numeric |   | Defines how the edges of the control are bound to the edges of the container
-BackColor | Numeric |   |  Integer value representing the RBG background color
-BaseClass | Character | P | JAXBase class this control inherits from
-ChildOrder | Character |   | 
-Class | Character | P | Name of the class control is based upon
-ClassID | Character | P | JAXBase object ID assigned at initialization
-ClassLibrary | Character | P | Indicates if the class is part of a class library
-ColumnCount | Numeric | | Lists number of columns.  If altered higher or lower, adds or removes columns.  When adding, it adds column type 0 (text box).
-Comment | Character | | 
-DeleteMark | Logical | | 
-Enabled | Logical | | Indicates if the control can respond to user events
-FontBold | Logical | | .T. sets the control's font as bold
-FontItalic | Logical | | .T. sets the control's font as italics
-FontName | Character | | Name of font in use
-FontSize | Numeric | | Size of font
-ForeColor | Numeric | | Integer value representing the RBG foreground color
-GridLineColor | Color | |
-GridLineWidth | Numeric | | 
-HeaderHeight | Numeric | | 
-Height | Numeric | | Height, in pixels
+[[AllowCellSelection]] | Logical | | Indicates if the user can enter a cell
+[[AllowHeaderSizing]] | Logical | | Indicates if the header can be changed by the user
+[[AllowRowSizing]] | Logical | | Indicates if the user can change the row heights
+[[Anchor]] | Numeric | | Defines how the    edges of the control are bound to the edges of the container
+[[BackColor]] | Numeric | | Integer value representing the RGB background color.
+[[BaseClass]] | Character | Y | JAXBase class this control inherits from
+[[BorderColor]] | Numeric<br>or Characer | | Integer value representing the RGB border color.
+[[BorderStyle]] | Numeric | | Integer value representing border style.
+[[BorderWidth]] | Numeric | | Width of the border around the control.
+[[Class]] | Character | Y | Name of the class control is based upon
+[[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
+[[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
+[[ColumnCount]] | Numeric | | Indicates number of columns.  If altered higher or lower, adds or removes columns
+[[Comment]] | Character |   | User-defined comment for the control
+[[DeleteMark]] | Logical | | Specifies if the deletion mark is shown
+[[Enabled]] | Logical |   | Indicates if the control can respond to user events
+[[FontBold]] | Logical |   | .T. sets the control's font as bold
+[[FontItalic]] | Logical |   | .T. sets the control's font as italics
+[[FontName]] | Character |   | Name of font in use
+[[FontSize]] | Numeric |   | Size of font
+[[ForeColor]] | Numeric |   | Integer value representing the RBG foreground color
+[[GridLineColor]] | Color | | Color of grid lines
+[[GridLineWidth]] | Numeric | | Width of grid lines
+[[HeaderHeight]] | Numeric | | Height of header row
+[[Height]] | Numeric |   | Height, in [[vpixels]]
 Highlight | Logical | | 
 HighlightBackColor | Color | | 
 HighlightForeColor | Color | | 
 HighlightRow | Logical | | 
 HighlightRowLineWidth | Numeric | | 
 HighlightStyle | Numeric | | 
-Left | Numeric | | Leftmost position of control in the parent
-LeftColumn | Numeric | Y | 
-Name | Character | | Name of object
-Objects | Object[] | | 
-Parent | Object | Y | Object to which the form is attached
-ParentClass | Character | Y |Class of parent object
-ReadOnly | Logical | | 
-RecordMark | Logical | | 
-RecordSource | Character | | 
-RecordSourceType | Numeric | |
-RelativeRow | Numeric | | 
-RightToLeft | Logical | | Displays text in right to left order
-RowColChange | Numeric | | 
-RowHeight | Numeric | | 
-ScrollBars | Numeric | | 
+[[Left]] | Numeric |   | Leftmost position of control in the parent
+[[LeftColumn]] | Numeric | Y | Indicates which column is displayed as the left most column
+[[Name]] | Character | | Name of object
+[[Objects]] | Object[] | | Array of child objects attached to form
+[[Parent]] | Object | Y | Object to which the form is attached
+[[ParentClass]] | Character | Y | Class of parent object
+[[ReadOnly]] | Logical |   | Prevents user interaction if .T.
+[[RecordMark]] | Logical | | Indicates if the record mark is shown
+[[RecordSource]] | Character | | Underlying table or object bound to this control
+[[RecordSourceType]] | Numeric | | Type of object bound to this control
+[[RelativeColumn]] | Numeric | Y | Specifies the active column in the visible portion of the control
+[[RelativeRow]] | Numeric | Y | Specifies the active row in the visible portion of the control
+[[RightToLeft]] | Logical | | Displays text in right to left order
+[[RowColChange]] | Numeric | Y | Indicates the last grid movement
+[[RowHeight]] | Numeric | | Sets or gets row height
+[[ScrollBars]] | Numeric | | Type of scroll   bars displayed on the form   0 – None   (default), 1 – Horizontal, 2 – Vertical, 3 – Both
 SelectedItemBackColor | Color | | 
 SelectedItemForeColor | Color | | 
-TabIndex | Numeric | | This controls position in the tab order of controls
-TabStop | Numeric | | Indicates if this control can be reached via the TAB key
-Tag | Character | | 
-ToolTipText | Character | | 
-Top | Numeric |   | Topmost position of control in the parent
-Value | Numeric | | Returns 1 if selected, 0 if not.  If set as a logical value, returns same value as _selected_.
-View | Numeric | | 
-Visible | Logical | | If .F. then this control is invisible
-Width | Numeric |   | Width of control
+[[TabIndex]] | Numeric | | This controls position in the tab order of controls
+[[TabStop]] | Numeric | | Indicates if this control can be reached via the TAB key
+[[Tag]] | Character | | User-defined tag.
+[[ToolTipText]] | Character | | Text for the tool tip.
+[[Top]] | Numeric | | Topmost position of control in the parent
+[[Value]] | Varies | | Holds variable value type. Used by the CommandGroup class, otherwise it is a user supplied value.
+View | Numeric | | Specifies the type of view for the grid
+[[Visible]] | Logical | | If .F. then this control is invisible
+[[Width]] | Numeric | | Width of control
 
 <br>
 
 ### Methods
-
 Method | Description
 -- | --
 [[AddProperty]] | Adds a property to the control.
@@ -91,7 +93,6 @@ Method | Description
 <br>
 
 ### Events
-
 Event | Description
 -- | --
 [[Click]] | Executed when the user clicks on the control.
@@ -132,5 +133,7 @@ You can also quickly add columns using the [[CreateColumns]] method.<br>
 <br>
 
 ### See Also
+[[Column]]<br>
 [[Form]]<br>
+[[Header]]<br>
 [[Class Reference]]<br>
