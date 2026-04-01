@@ -4,7 +4,7 @@ Can be tested, but mask, format, and several other properties, methods, and even
 <br>
 
 ### Remarks
-The TEXTBOX is one of the primary ways of allowing the user to enter information.  It has the ability to handle all data types and provides the ability to format input.<br>
+The COLUMN is a key component of the GRID and has the ability to handle all data types.<br>
 
 <br>
 
@@ -21,6 +21,7 @@ Property | Data Type | Read Only | Description
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
 [[ColumnOrder]] | Numeric | | 
+[[ColumnType]] | Numeric | Y | Assigned when column is created and specifies the type of column
 [[Comment]] | Character |   | User-defined comment for the control.
 [[ControlCount]] | | | 
 [[ControlSource]] | Character |   | Binds the control to a data source
