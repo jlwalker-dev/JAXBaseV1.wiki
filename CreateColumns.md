@@ -7,7 +7,7 @@ The **CreateColumns** method provides a way to create the columns of a grid.  Cr
 
 ### Parameters
 **cParameterString**<br>
-The parameter string is made up of comma delimited values separated by semicolons indicating the parameters for each column.  The parameters for each column are listed based on the following table.
+The parameter string is made up of comma delimited values separated by semicolons.  The parameters for each column are as shown in the following table.
 
 Parameter | Description
  -- | --
@@ -17,7 +17,7 @@ Parameter | Description
 4 | Tool Tip Text
 
 ### Example
-The following **CreateColumns** command will set up 4 columns of type CheckBox, TextBox, ComboBox, and TextBox.
+The following **CreateColumns** command will set up 4 columns of type CheckBox, TextBox, ComboBox, and TextBox.  _ColumnCount_ will be set to 4.
 
 	
 	CREATECOLUMNS(["Active",1,30,"Is user active in the system";"User ID",0,150,"ID of User";"Department",3,120,"";"Email",0,250;"Email of user")
