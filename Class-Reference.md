@@ -16,7 +16,7 @@ _[[COMBOBOX]]<br>_
 [[COMMANDBUTTON]]<br>
 [[COMMANDGROUP]]<br>
 [[CONTAINER]]<br>
-_[[CUSTOM]]_<br>
+[[CUSTOM]]<br>
 [[EDITBOX]]<br>
 [[EMPTY]]<br>
 FILE<br>
