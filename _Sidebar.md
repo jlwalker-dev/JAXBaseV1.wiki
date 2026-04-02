@@ -14,10 +14,9 @@
 * [[Language Reference]]
   * Command Reference 
     * [[A-B]] [[C]] [[D]] [[E-L]] 
-    * [[M-P]] [[Q-S]]
+    * [[M-P]] [[Q-S]] [[T-Z]]
     * [[SET A through L]] 
     * [[SET M through T]] 
-    * [[T-Z]]
     * [[Math]]
     * [[New Commands & Functions]]
   * Function Reference
