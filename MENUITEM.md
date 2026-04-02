@@ -35,10 +35,9 @@ Property | Data Type | Read Only | Description
 [[ToolTipText]] | Character | | Used to add tooltip captions.
 [[Visible]] | Logical |  | If .F. then this control is invisible
 
-<br><br>
+<br>
 
 ### Methods
-
 Method | Description
 -- | --
 [[AddProperty]] | Adds a property to the control.
@@ -60,7 +59,6 @@ Method | Description
 <br>
 
 ### Events
-
 Event | Description
 -- | --
 [[Click]] | Executed when the user clicks on the control.
@@ -84,8 +82,66 @@ Event | Description
 [[VisibleChanged]] | Executed when visibility changes.
 [[When]] | Executed to determine if the control can receive focus.
 
+<br>
+
+### Example
+
+	
+	* Create a simple menu for an editor
+	
+	* Menu container
+	omenu=createobject("menu",[Name="mnuMain";Top=0;Left=0;Height=23;Width=100])
+	omenu.writemethod("mouseenter","this.setfocus")
+	
+	* Menu - File
+	omitem=createobject("menuitem",[Caption="File";Name="mni_File"])
+	
+	* New
+	octrl2=createobject("menuitem",[Caption="New";Name="mni_New"])
+	octrl2.writemethod("click","do menuclick with 'new'")
+	omitem.AddObject(octrl2)
+	
+	* Save
+	octrl2=createobject("menuitem",[Caption="Save";Name="mni_Save"])
+	octrl2.writemethod("click","do menuclick with 'save'")
+	omitem.AddObject(octrl2)
+	
+	* Save As
+	octrl2=createobject("menuitem",[Caption="Save As";Name="mni_SaveAs"])
+	octrl.writemethod("click","do menuclick with 'saveas'")
+	omitem.AddObject(octrl2)
+	
+	* Exit
+	octrl2=createobject("menuitem",[Caption="Exit";Name="mni_Exit"])
+	octrl.writemethod("click","do menuclick with 'exit'")
+	omitem.AddObject(octrl2)
+	omenu.AddObject(omitem)
+	
+	* Menu - Edit
+	omitem=createobject("menuitem",Caption="Edit";Name="mni_Edit")
+	
+	* Copy
+	octrl2=createobject("menuitem",[Caption="Copy";Name="mni_Copy"])
+	octrl2.writemethod("click","do menuclick with 'copy'")
+	omitem.AddObject(octrl2)
+	
+	* Cut
+	octrl2=createobject("menuitem",[Caption="Cut";Name="mni_Cut"])
+	octrl2.writemethod("click","do menuclick with 'cut'")
+	omitem.AddObject(octrl2)
+	
+	* Paste
+	octrl2=createobject("menuitem",[Caption="Paste";Name="mni_Paste"])
+	octrl2.writemethod("click","do menuclick with 'paste'")
+	omitem.AddObject(octrl2)
+	omenu.AddObject(omitem)
+	
+<br>
+
 ### Notes
 A menuitem can only have a menuitem or menubar as a parent.  Attempting to attach a menu item to any other object will raise an error.
+
+<br>
 
 ### See Also
 [[Menu]]<br>
