@@ -4,7 +4,7 @@ IPC<br>
 IRC<br>
 [[LABEL]]<br>
 [[LINE]]<br>
-**[[LISTBOX]]<br>**
+[[LISTBOX]]<br>
 [[MENU]]<br>
 [[MENUITEM]]<br>
 [[OPTIONBUTTON]]<br>
