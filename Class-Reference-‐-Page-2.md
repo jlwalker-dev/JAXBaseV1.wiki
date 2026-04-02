@@ -5,7 +5,7 @@ IRC<br>
 [[LABEL]]<br>
 [[LINE]]<br>
 **[[LISTBOX]]<br>**
-_[[MENU]]_<br>
+[[MENU]]<br>
 **[[MENUITEM]]<br>**
 [[OPTIONBUTTON]]<br>
 [[OPTIONGROUP]]<br>
