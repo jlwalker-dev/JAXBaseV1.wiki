@@ -24,6 +24,7 @@ Property | Data Type | Read Only | Description
 [[FillStyle]] | Numeric | | 0 - Solid<br>1 - Transparent<br>2 - Horizontal line<br>3 - Vertical line<br>4 - Upward diagonal<br>5 - Downward diagonal<br><br> Invalid values are ignored.
 [[Height]] | Numeric | | Height of drawing area in pixels
 [[Left]] | Numeric | | Leftmost position of drawing area
+[[LineWidth]] | Numeric | | Describes the thickness of the lines when drawing the shape
 [[Name]] | Character | | Name of control
 [[Parent]] | Object | Y | Object to which the control is attached
 [[ParentClass]] | Character | Y | Class of parent object
@@ -119,7 +120,7 @@ Event | Description
 	    .top=70
 	    .width=51
 	    .height=51
-	    .borderwidth=1
+	    .linewidth=1
 	    .fillcolor=rgb(255,0,0)
 	    .bordercolor=rgb(255,0,0)
 	    .polypoints="apoints"
