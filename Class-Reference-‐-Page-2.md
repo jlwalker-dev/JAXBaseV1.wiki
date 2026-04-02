@@ -2,8 +2,8 @@ HTTP<br>
 _[[IMAGE]]_<br>
 IPC<br>
 IRC<br>
-_[[LABEL]]_<br>
-_[[LINE]]_<br>
+[[LABEL]]<br>
+[[LINE]]<br>
 **[[LISTBOX]]<br>**
 _[[MENU]]_<br>
 **[[MENUITEM]]<br>**
