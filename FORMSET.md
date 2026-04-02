@@ -6,20 +6,20 @@ All objects that are visible in JAXBase must be attached to a form class.  A for
 
 ### Properties
 
-Property | Data Type | Attributes | Default Value | Description
--- | -- | -- | -- | --
-[[Activecontrol]] | Object | R |   | Direct reference to the current active form
-[[AError]] | Array | P |   | Array of _ERROR   class for errors captured by the ERROR event, if active.
-[[BaseClass]] |   |   | FORM | JAXBase Class   this control inherits from
-[[Class]] | Character | P | FORM | Name of the class   control is based upon
-[[ClassID]] | Character | P |   | JAXBase object ID   assigned at initialization
-[[ClassLibrary]] | Character | P |   | Indicates if the   class is part of a class library
-[[ControlCount]] | Numeric | R | 0 | Number of objects   on the form.
-[[Enabled]] | Logical |   | .T. | Indicates if the   form can respond to user events
-[[Name]] | Character | D | FORMx | Name of form
-[[Objects]] | Object[] | P |   | Array of child   objects attached to form
-[[Parent]] | Object | R |   | Object to which   the form is attached
-[[ParentClass]] | Character | P |   | Class of parent   object
+Property | Data Type | Read Only | Description
+-- | -- | -- | -- 
+[[Activecontrol]] | Object | Y | Direct reference to the current active form
+[[AError]] | Array | Y | Array of _ERROR   class for errors captured by the ERROR event, if active.
+[[BaseClass]] |   | Y  | JAXBase Class   this control inherits from
+[[Class]] | Character | Y | Name of the class   control is based upon
+[[ClassID]] | Character | Y | JAXBase object ID   assigned at initialization
+[[ClassLibrary]] | Character | Y | Indicates if the   class is part of a class library
+[[ControlCount]] | Numeric | Y | Number of objects   on the form.
+[[Enabled]] | Logical | | Indicates if the   form can respond to user events
+[[Name]] | Character |  | Name of form
+[[Objects]] | Object[] | Y | Array of child   objects attached to form
+[[Parent]] | Object | Y | Object to which   the form is attached
+[[ParentClass]] | Character | Y | Class of parent   object
 
 <br>
 
