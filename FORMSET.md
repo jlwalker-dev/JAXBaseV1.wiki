@@ -24,24 +24,20 @@ Property | Data Type | Read Only | Description
 <br>
 
 ### Methods
-
 Method | Description
 -- | --
 [[AddProperty]] | Adds a property to the control.
+[[AddObject]] | Adds an object to the control
 [[ReadExpression]] | Reads an expression.
 [[ReadMethod]] | Reads a method.
 [[Refresh]] | Repaints the control and updates any values.
-[[ResetToDefault]] | Resets properties to default values.
 [[SaveAsClass]] | Saves the object as a class.
-[[SetToOriginalValue]] | Sets to the original value.
-[[SetFocus]] | Sets focus to the control.
 [[WriteExpression]] | Writes an expression.
 [[WriteMethod]] | Writes a method to the control.
 
 <br>
 
 ### Events
-
 Event | Description
 -- | --
 [[Destroy]] | Executed before a control is released from memory.
@@ -52,6 +48,8 @@ Event | Description
 
 ### Notes
 The FormSet is simply a container for holding a collection of forms and cannot be accessed by the user interface.<br>
+
+Only a form can be added to a form set.<br>
 
 <br>
 
