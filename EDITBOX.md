@@ -27,7 +27,7 @@ Property | Data Type | Read Only |Description
 [[FontSize]] | Numeric |   | Size of font.
 [[Height]] | Numeric |   | Height, in pixels.
 [[Left]] | Numeric |   | Leftmost position of control in the parent.
-[[MaxLength[[ | Numeric |   | Maximum length of text allowed in the control. 0 = no limit
+[[MaxLength]] | Numeric |   | Maximum length of text allowed in the control. 0 = no limit
 [[Name]] | Character |   | Name of object.
 [[Parent]] | Object | Y | Object to which the control is attached.
 [[ParentClass]] | Character | Y | Class of parent object.
