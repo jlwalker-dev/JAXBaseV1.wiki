@@ -1,4 +1,7 @@
+# Q
 [[QUIT]]<br>
+
+# R
 [[RD]]<br>
 [[READ EVENTS]]<br>
 [[RECALL]]<br>
@@ -25,6 +28,8 @@
 &nbsp;&nbsp;&nbsp;[[RESTORE MACROS]]<br>
 [[RESUME]]<br>
 [[RETURN]]<br>
+
+# S
 [[SAVE Commands]]<br>
 &nbsp;&nbsp;&nbsp;[[SAVE MACROS]]<br>
 &nbsp;&nbsp;&nbsp;[[SAVE TO]]<br>
