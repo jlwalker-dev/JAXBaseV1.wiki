@@ -1,3 +1,6 @@
+### _JAX
+Similar to the _VFP object, provides access to certain parts of the runtime system.<br><br>
+
 ### _JAXFolder
 The system folder that contains the TOOLS, GRAPHICS, EXAMPLES, and other folders that are useful for developing solutions.  This variable is read-only and is set up during installation.  It can only be changed by running the installer again and installing the system folder to a new location.<br><br>
 
