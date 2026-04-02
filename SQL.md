@@ -27,7 +27,7 @@ Property | Data Type | Read Only | Description
 [[IsConnected]] | Logical | Y | Indicates if there is an active connection
 [[Port]] | Numeric | | Optional value indicating the port in use
 [[ResultInfo]] | Object | | Result information is stored here
-[[ResultSet]] | Character | | Name of alias to store records returned from a query
+[[ResultSet]] | Character | | Name of alias to store records returned from a query, if empty, a name is created
 [[Security]] | Numeric | | Sets type of security
 [[Server]] | Character | | Name of the connected server
 [[State]] | Numeric | Y | Indicates the state of the connection
