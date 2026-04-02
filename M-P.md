@@ -1,3 +1,4 @@
+# M
 [[MD]]<br>
 [[MODIFY Commands]]<br>
 &nbsp;&nbsp;&nbsp;[[MODIFY CLASS]]<br>
@@ -11,12 +12,18 @@
 &nbsp;&nbsp;&nbsp;[[MODIFY REPORT]]<br>
 &nbsp;&nbsp;&nbsp;[[MODIFY STRUCTURE]]<br>
 [[MOUSE]]<br>
+
+# N
 [[NODEFAULT]]<br>
+
+# O
 [[ON Commands]]<br>
 &nbsp;&nbsp;&nbsp;[[ON ERROR]]<br>
 &nbsp;&nbsp;&nbsp;[[ON KEY LABEL]]<br>
 &nbsp;&nbsp;&nbsp;[[ON SHUTDOWN]]<br>
 [[OPEN]]<br>
+
+# P
 [[PACK]]<br>
 [[PARAMETERS]]<br>
 [[PLAY]]<br>
