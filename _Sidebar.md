@@ -13,7 +13,7 @@
   * [[Linux Updates]]
 * [[Language Reference]]
   * Command Reference 
-    * [[A-B]] [[C]] [[D]] [[E]] 
+    * [[A-B]] [[C]] [[D]] [[E-G]] 
     * [[F]] [[G]] [[H]] [[I]] 
     * [[K]] [[L]] [[M]] [[N]] 
     * [[O]] [[P]] [[Q]] [[R]] [[S]]
