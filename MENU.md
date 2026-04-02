@@ -17,6 +17,9 @@ Property | Data Type | Read Only | Description
 [[BackColor]] | Numeric<br>or String |   | Integer value representing the RBG background color.  If a string, must be in r,g,b format.
 [[BackStyle]] | N | | Setting the value to 0 causes the control's background to be transparent while setting to 1 makes it opaque
 [[BaseClass]] | Character | Y |  JAXBase class this control inherits from
+[[BorderColor]] | Color | | Specifies the color of the border.  Default is 255,255,255
+[[BorderStyle]] | Numeric | | Specifies the style of line making up the border
+[[BorderWidth]] | Numeric | | Specifies the width of the border to place around the barcode image.
 [[Class]] | Character | Y |  Name of the class control is based upon
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
@@ -88,12 +91,59 @@ Event | Description
 
 ### Example
 
+	
+	* Create a simple menu for an editor
+	
+	* Menu container
+	omenu=createobject("menu",[Name="mnuMain";Top=0;Left=0;Height=23;Width=100])
+	omenu.writemethod("mouseenter","this.setfocus")
+	
+	* Menu - File
+	omitem=createobject("menuitem",[Caption="File";Name="mni_File"])
+	
+	* New
+	octrl2=createobject("menuitem",[Caption="New";Name="mni_New"])
+	octrl2.writemethod("click","do menuclick with 'new'")
+	omitem.AddObject(octrl2)
+	
+	* Save
+	octrl2=createobject("menuitem",[Caption="Save";Name="mni_Save"])
+	octrl2.writemethod("click","do menuclick with 'save'")
+	omitem.AddObject(octrl2)
+	
+	* Save As
+	octrl2=createobject("menuitem",[Caption="Save As";Name="mni_SaveAs"])
+	octrl.writemethod("click","do menuclick with 'saveas'")
+	omitem.AddObject(octrl2)
+	
+	* Exit
+	octrl2=createobject("menuitem",[Caption="Exit";Name="mni_Exit"])
+	octrl.writemethod("click","do menuclick with 'exit'")
+	omitem.AddObject(octrl2)
+	omenu.AddObject(omitem)
+	
+	* Menu - Edit
+	omitem=createobject("menuitem",Caption="Edit";Name="mni_Edit")
+	
+	* Copy
+	octrl2=createobject("menuitem",[Caption="Copy";Name="mni_Copy"])
+	octrl2.writemethod("click","do menuclick with 'copy'")
+	omitem.AddObject(octrl2)
+	
+	* Cut
+	octrl2=createobject("menuitem",[Caption="Cut";Name="mni_Cut"])
+	octrl2.writemethod("click","do menuclick with 'cut'")
+	omitem.AddObject(octrl2)
+	
+	* Paste
+	octrl2=createobject("menuitem",[Caption="Paste";Name="mni_Paste"])
+	octrl2.writemethod("click","do menuclick with 'paste'")
+	omitem.AddObject(octrl2)
+	omenu.AddObject(omitem)
+	
 
 <br>
 
-### Notes
-
-<br>
 
 ### See Also
 [[Container]]<br>
