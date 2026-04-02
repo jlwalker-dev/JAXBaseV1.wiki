@@ -141,7 +141,7 @@ Event | Description
 [[MouseUp]] | Executed when a mouse button is released.
 [[MouseWheel]] | Executed when the mouse wheel is scrolled.
 [[ProgrammaticChange]] | Executed when the control is changed by code.
-[[RangeHight]] |
+[[RangeHigh]] |
 [[RangeLow]] | 
 [[RightClick]] | Executed on right mouse click.
 [[UpClick]] | Executed when the up arrow key is pressed to navigate the list
