@@ -1,9 +1,9 @@
 ### Remarks
+Visual control to place a picture onto a form, container, or page<br>
 
+<br>
 
 ### Properties
-
-
 Property | Data Type | Read Only| Description
 -- | -- | -- | --
 [[AError]] | Array | Y | Array of _ERROR    class for errors captured by the ERROR event, if active.
@@ -34,7 +34,6 @@ Property | Data Type | Read Only| Description
 <br>
 
 ### Methods
-
 Method | Description
 -- | --
 [[AddProperty]] | Adds a property to the control.
@@ -51,7 +50,6 @@ Method | Description
 <br>
 
 ### Events
-
 Event | Description
 -- | --
 [[Click]] | Executed when the user clicks on the control.
@@ -84,5 +82,10 @@ You can set the picture property with a file or registered image name and the as
 <br>
 
 ### See Also
+[[Container]]<br>
+[[Form]]<br>
+[[Line]]<br>
+[[PageFrame]]<br>
+[[Shape]]<br>
 [[Reading and Writing Barcodes]]<br>
 [[Class Reference]]<br>
