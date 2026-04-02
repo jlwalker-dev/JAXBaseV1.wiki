@@ -18,7 +18,7 @@ Property | Data Type | ReadOnly | Description
 [[BoundColumn]] | Numeric | | Column to which the value is bound.
 [[BoundTo]] | Logical | | .T. binds the column to the value
 [[Class]] | Character | Y | Name of the class control is based upon
-[[ClassID]] | Character | Y |   | JAXBase object ID assigned at initialization
+[[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
 [[ColumnCount]] | Numeric | | 
 [[ColumnLines]] | Logical | | .T. causes column lines to appear between displayed columns.<br>(Slated for Ver 2)
