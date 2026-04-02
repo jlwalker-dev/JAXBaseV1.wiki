@@ -11,7 +11,7 @@ All objects that are visible in JAXBase must be attached to a form class.  A for
 ### Properties
 Property | Data Type | Read Only | Description
 -- | -- | -- | -- 
-[[Activecontrol | Object | Y |   | Direct reference   to the current active control
+[[Activecontrol]] | Object | Y |   | Direct reference   to the current active control
 [[AError]] | Array | Y | Array containing errors captured by the ERROR event.
 [[AlwaysOnTop]] | Logical |   | Indicates if the   form is always on top
 [[AutoCenter]] | Logical |   | Is form centered   on the viewing area when initialized
@@ -126,13 +126,13 @@ Event | Description
 <br>
 
 ### Notes
+A Form can accept any object as a child object, even non-visual class objects.<br>
+
 The data session is read/write before initialization, read only once initialized.  Once initialized, the value in DataSession is the actual data session ID.<br>
 
 _ScaleFactor_ will be defined once the text based system is investigated (Version 1)<br><br>
 
 When DataSession is set to 2, a private data session is set up for the form and will remain open until the form is released from memory.  The CLOSE DATASESSION command will not close a Form's private data session.<br>
-
-When a form with a private data session calls an external program or method, data session 1 is selected before that external program or method is executed.   When control passes back to the form, the form's private data session is selected.<br><br>
 
 <br>
 
