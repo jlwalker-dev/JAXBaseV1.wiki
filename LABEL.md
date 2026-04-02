@@ -4,8 +4,8 @@ A label is used to place text onto a form or container which does not change unl
 ### Properties
 
 
-Property | Data Type | Attributes |   | Description
--- | -- | -- | -- | --
+Property | Data Type | Read Only | Description
+-- | -- | -- | -- 
 [[AError]] | Array | Y | Array containing errors captured by the ERROR event.
 [[Anchor]] | Numeric | | Defines how the edges of the control are bound to the edges of the container.
 [[Alignment]] | Numeric | | The alignment of text in the control
@@ -17,7 +17,7 @@ Property | Data Type | Attributes |   | Description
 [[BorderStyle]] | Numeric |   | Border style:    0 – None    1 – Fixed Single    2 – Fixed Dialog    3 – Sizable    (Default)
 [[BorderWidth]] | Numeric | | Width of the border around the control.
 [[Class]] | Character | Y | Name of the class control is based upon.
-[[ClassID]] | Character | P |   | JAXBase object ID assigned at initialization
+[[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library.
 [[Comment]] | Character |   | User-defined comment for the control.
 [[Enabled]] | Logical |   | Indicates if the control can respond to user events.
@@ -84,9 +84,23 @@ Event | Description
 
 
 ### Notes
+You can assign a hotkey to a label, similar to a [[CommandButton]] or [[ToolButton]] using "\<" in the caption.  When the user executes the hotkey combination, the [[Click]] event is fired.  This is useful for tying hotkeys to other controls.<br>
 
+<br>
 
-
+### Example
+	
+	* These objects, once applied to a form, create a logical label/control construct
+	* in that the ALT+N key combination will cause the Label.Click event to set the
+	* focus to the txtName control
+	oLbl=CREATEOBJECT("label",[Name="lblName";Top=50;Left=15;Width=75,Caption="\<Name: "])
+	oLbl.WriteMethod("click","txtName.SetFocus()")
+	oTxt=CREATEOBJECT("textbox",[Name="txtName";Top=50;Left=100;Width=250])
+	
 ### See Also
+[[Combobox]]<br>
+[[Editbox]]<br>
+[[ListBox]]<br>
+[[TextBox]]<br>
 [[Class Reference]]<br>
 
