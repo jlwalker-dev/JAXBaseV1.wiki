@@ -1,3 +1,8 @@
+### Status
+Capable of basic testing, but many properties and methods are still in development.  Some properties may be added to the "wait for Version 2" list.<br>
+
+<br>
+
 ### Remarks
 A combo box initially displays a single item until you select the combo box.  It then displays a list of items that you can choose an item from.  You can enter information in the text box portion or select an item from the list box portion of the control.<br>
 
@@ -7,15 +12,15 @@ A combo box initially displays a single item until you select the combo box.  It
 
 Property | Data Type | Read Only | Description
 -- | -- | -- | -- 
-[[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
-[[Alignment]] | Numeric | | Specifies the alignment of the caption text.
+[[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active
+[[Alignment]] | Numeric | | Specifies the alignment of the caption text
 [[Anchor]] | Numeric |   | Defines how the edges of the control are bound to the edges of the container
 [[BackColor]] | Numeric |   | Integer value representing the RBG background color
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
-[[BorderColor]] | Numeric | | Integer value representing the RGB border color.
-[[BorderStyle]] | Numeric | | Integer value representing border style.
-[[BorderWidth]] | Numeric | | Width of the border around the control.
-[[BoundColumn]] | Numeric | | Column to which the value is bound.
+[[BorderColor]] | Numeric | | Integer value representing the RGB border color
+[[BorderStyle]] | Numeric | | Integer value representing border style
+[[BorderWidth]] | Numeric | | Width of the border around the control
+[[BoundColumn]] | Numeric | | Column to which the value is bound
 [[BoundTo]] | Logical | | If .F., use the _ListIndex_ while .T. means to use the numeric value column listed in _BoundColumn_
 [[Class]] | Character | Y | Name of the class control is based upon
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
@@ -23,8 +28,8 @@ Property | Data Type | Read Only | Description
 [[ColumnCount]] | Numeric | | Numer of columns in the _List_ array, 0 and 1 mean a 1D array
 [[ColumnLines]] | Logical | | .T. causes column lines to appear between displayed columns.<br>(Slated for Ver 2)
 [[ColumnWidths]] | Character | | A comma-delimited list of integers specifying the width in [[vpixels]] for each column.<br>(Slated for Ver 2)
-[[Comment]] | Character |   | User-defined comment for the control.
-[[ControlSource]] | Character |   | Binds the control to a data source.
+[[Comment]] | Character |   | User-defined comment for the control
+[[ControlSource]] | Character |   | Binds the control to a data source
 [[DisabledBackColor]] | Color | | Back color of disabled control
 [[DisabledForeColor]] | Color | | Text color of disabled control
 [[DisabledItemBackColor]] | Color | | Back color of disabled items
@@ -54,7 +59,7 @@ Property | Data Type | Read Only | Description
 [[ListItem]] | Character | Y | The current displayed item from the array
 [[ListItemID]] | Numeric | Y | The current item ID from the array
 [[Margin]] | Numeric | Y | The margin width used in the text
-[[MaxLength]] | Numeric |   | Maximum height when dropdown is displayed.
+[[MaxLength]] | Numeric |   | Maximum height when dropdown is displayed
 [[Name]] | Character |  | Name of object
 [[NewIndex]] | Numeric | Y | Index of the most recently added item
 [[NewItemID]] | Numeric | Y | Item ID of the most recently added item
@@ -98,23 +103,23 @@ Method | Description
 -- | --
 [[AddItem]] | Used to add a new row to the list based on list index
 [[AddListItem]] | Used to add a new item to the list based on item ID
-[[AddProperty]] | Adds a property to the control.
+[[AddProperty]] | Adds a property to the control
 [[Clear]] | Clears the items from the control
 [[IndextToItemID]] | Returns the index for a given item ID
 [[ItemIDToIndex | Returns the Item ID for a given index
-[[Move]] | Moves the control to a new position.
-[[ReadExpression]] | Reads an expression.
+[[Move]] | Moves the control to a new position
+[[ReadExpression]] | Reads an expression
 [[ReadMethod]] | Reads a method.
-[[Refresh]] | Repaints the control and updates any values.
+[[Refresh]] | Repaints the control and updates any values
 [[RemoveItem]] | Removes an item based on index
 [[RemoveListItem]] | Removes an item based on item ID
 [[Requery]] | Refreshes the control by reading in the row source again
 [[ResetToDefault]] | Resets the property/method to the inherited value
 [[SaveAsClass]] | Saves the object as a class.
-[[SetFocus]] | Sets focus to the control.
-[[WriteExpression]] | Writes an expression.
-[[WriteMethod]] | Writes a method to the control.
-[[ZOrder]] | Sets the z-order of the control.
+[[SetFocus]] | Sets focus to the control
+[[WriteExpression]] | Writes an expression
+[[WriteMethod]] | Writes a method to the control
+[[ZOrder]] | Sets the z-order of the control
 
 <br>
 
@@ -122,32 +127,32 @@ Method | Description
 
 Event | Description
 -- | --
-[[Click]] | Executed when the user clicks on the control.
-[[DblClick]] | Executed when the user double-clicks on the control.
-[[Destroy]] | Executed before a control is released from memory.
+[[Click]] | Executed when the user clicks on the control
+[[DblClick]] | Executed when the user double-clicks on the control
+[[Destroy]] | Executed before a control is released from memory
 [[DownClick]] | Executed when the down arrow is pressed to navigate the list
-[[Error]] | Executed if an unhandled error occurs.
-[[GotFocus]] | Executed when a control receives focus.
-[[Init]] | Executed when a control is created.
-[[InteractiveChange]] | Executed when the control is changed by the user.
-[[KeyPress]] | Executed when a key is pressed.
-[[LostFocus]] | Executed when a control loses focus.
-[[MiddleClick]] | Executed on middle mouse click.
-[[MouseDown]] | Executed when a mouse button is pressed.
-[[MouseEnter]] | Executed when the user moves the mouse into the control.
-[[MouseHover]] | Executed when the mouse hovers over the control.
-[[MouseLeave]] | Executed when the user moves the mouse out of the control.
-[[MouseMove]] | Executed when the mouse moves over the control.
-[[MouseUp]] | Executed when a mouse button is released.
-[[MouseWheel]] | Executed when the mouse wheel is scrolled.
-[[ProgrammaticChange]] | Executed when the control is changed by code.
+[[Error]] | Executed if an unhandled error occurs
+[[GotFocus]] | Executed when a control receives focus
+[[Init]] | Executed when a control is created
+[[InteractiveChange]] | Executed when the control is changed by the user
+[[KeyPress]] | Executed when a key is pressed
+[[LostFocus]] | Executed when a control loses focus
+[[MiddleClick]] | Executed on middle mouse click
+[[MouseDown]] | Executed when a mouse button is pressed
+[[MouseEnter]] | Executed when the user moves the mouse into the control
+[[MouseHover]] | Executed when the mouse hovers over the control
+[[MouseLeave]] | Executed when the user moves the mouse out of the control
+[[MouseMove]] | Executed when the mouse moves over the control
+[[MouseUp]] | Executed when a mouse button is released
+[[MouseWheel]] | Executed when the mouse wheel is scrolled
+[[ProgrammaticChange]] | Executed when the control is changed by code
 [[RangeHigh]] | Returns the number of elements to display
 [[RangeLow]] | Returns the number of the first element displayed
-[[RightClick]] | Executed on right mouse click.
+[[RightClick]] | Executed on right mouse click
 [[UpClick]] | Executed when the up arrow key is pressed to navigate the list
-[[Valid]] | Executed when changed interactively.
-[[VisibleChanged]] | Executed when visibility changes.
-[[When]] | Executed to determine if the control can receive focus.
+[[Valid]] | Executed when changed interactively
+[[VisibleChanged]] | Executed when visibility changes
+[[When]] | Executed to determine if the control can receive focus
 
 <br>
 
