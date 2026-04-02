@@ -124,7 +124,6 @@ Event | Description
 	    .fillcolor=rgb(255,0,0)
 	    .bordercolor=rgb(255,0,0)
 	    .polypoints="apoints"
-	    .writemethod("click","do Poly2Click")
 	endwith
 
 
