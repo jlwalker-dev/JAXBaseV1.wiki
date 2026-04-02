@@ -10,6 +10,7 @@ Property | Data Type | Read Only| Description
 [[Anchor]] | Numeric | | Specifies which edges of the control are bound when the parent resizes
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
 [[BorderColor]] | Color | | Specifies the color of the border.  Default is 255,255,255
+[[BorderStyle]] | Numeric | | Specifies the style of line making up the border
 [[BorderWidth]] | Numeric | | Specifies the width of the border to place around the barcode image.
 [[Class]] | Character | Y | Name of the control's class
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
