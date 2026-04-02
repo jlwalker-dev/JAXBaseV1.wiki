@@ -7,6 +7,7 @@ A tool bar creates a graphical menu like structure for quickly selecting an opti
 Property | Data Type | Read Only | Description
 -- | -- | -- | -- 
 [[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active
+[[ActiveControl]] | Direct reference to the current active control
 [[Anchor]] | Numeric |   | Defines how the edges of the control are bound to the edges of the container
 [[BackColor]] | Numeric<br>or String |   | Integer value representing the RBG background color.  If a string, must be in r,g,b format
 [[BackStyle]] | N | | Setting the value to 0 causes the control's background to be transparent while setting to 1 makes it opaque
@@ -21,11 +22,11 @@ Property | Data Type | Read Only | Description
 [[Class]] | Character | Y |  Name of the class control is based upon
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
-[[Comment]] | | |
+[[Comment]] | | | User-defined comment for the control
 [[ControlCount]] | Numeric | Y |  Number of objects in the group.
 [[Enabled]] | Logical |   | Indicates if the control can respond to user events
-[[Forecolor]] | | |
-[[Height]] | Numeric |   | Height, in pixels
+[[Forecolor]] | | | Sets the foreground color which can be inherited or used by child controls
+[[Height]] | Numeric |   | Height, in vpixels
 [[Left]] | Numeric |   | Leftmost position of control in the parent
 [[Name]] | Character |  | Name of object
 [[Objects]] | Object[] | Y | Collection of objects attached to the control
@@ -34,7 +35,7 @@ Property | Data Type | Read Only | Description
 [[Spacing]] | Numeric | | Number of pixels used to pad the buttons in the group. Altering this value affects the positioning and size of all buttons.
 [[TabIndex]] | Numeric |  | This controls the tab order of controls
 [[TabStop]] | Logical |  | Indicates if this control can be reached via the TAB key
-[[Tag]] | Character | | 
+[[Tag]] | Character | | User defined tag, similar to comment.
 [[Top]] | Numeric |  | Topmost position of control in the parent
 [[ToolTipText]] | Character | | Allows you to quickly add short tooltip captions.
 [[Value]] | N | | Value indicating which button was pressed
@@ -93,27 +94,28 @@ Event | Description
 <br><br>
 
 ### Notes
-By default, the height and width of the toolbuttons are calculated to fit into the toolbar based on the Height, Width, Spacing, and ButtonCount properties of the tool bar.<br>
+In VFP, the toolbar more like a form withy properties controlbox, HWnd, ScaleMode, etc.  However, in JAXBase a toolbar is more like a container that limits child objects to the ToolButton base class.<br>
+
+By default, the height and width of the ToolButtons are calculated to fit into the toolbar based on the Height, Width, Spacing, and ButtonCount properties of the toolbar.<br>
 
 The ADDOBJECT method will only allow you to add objects with a base class of ToolButton.<br>
 
 The button's click event will send its position value to the ToolBar value property.  You can override this behavior by overwriting the click event of each button in the command group.<br>
 
-_ButtonCaptions_ provides a way to quickly add captions to the buttons by specifying a comma or semicolon delimited list.
-* Captions that are empty will not change the associated button
-* Captions equal to an asterisk "*" will make the button invisible and disable it, otherwise the button will be made visible and enabled.
-* _ButtonCaptions_ is not destructive, meaning you can specify new button captions at any time.
+_ButtonCaptions_ provides a way to quickly enable/disable buttons by specifying a semicolon delimited list.
+* Captions starting with "+" will enable a disabled button
+* Captions starting with "-" will make the button disabled
+* _ButtonCaptions_ is not destructive, meaning you can specify new button captions at any time
 
-_ButtonNames_ provides a way to quickly name buttons by specifying a comma or semicolon delimited list.
-* By default, a button in a command group is named CommandX where x is the order it was created.
+_ButtonNames_ provides a way to quickly name buttons by specifying a comma or semicolon delimited list
+* By default, a button in a command group is named ButtonX where x is the order it was created
 * A blank name entry will not rename the associated button
-* If you do not specify enough names in the list, the remaining buttons are left unchanged.<br>
+* If you do not specify enough names in the list, the remaining buttons are left unchanged<br>
 
-_ButtonPictures_ provides a way to quickly assign pictures by specifying a comma or semicolon delimited list.
-* _ButtonPictures_ is not destructive.  If you do not specify enough names in the list, the remaining buttons are left unchanged.
-* If the name is blank, the current picture is untouched.
-* If the name is an asterisk (*), the picture is removed and the control becomes invisible.
-
+_ButtonPictures_ provides a way to quickly assign pictures by specifying a comma or semicolon delimited list
+* _ButtonPictures_ is not destructive.  If you do not specify enough names in the list, the remaining buttons are left unchanged
+* If the picture is blank, the current picture is untouched
+* If the picture is "-", the picture is removed and the border is set to 0, effectively making a separator
 
 <br><br>
 
@@ -186,7 +188,7 @@ _ButtonPictures_ provides a way to quickly assign pictures by specifying a comma
 	oFrm.Show
 	
 	Read Events
-	      
+	
 
 <br><br>
 
