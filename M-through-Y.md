@@ -1,4 +1,4 @@
-### Functions Reference M - Y<br>
+### Function Reference
 
 # M
 [[MAX()]]<br>
