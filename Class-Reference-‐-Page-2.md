@@ -1,4 +1,4 @@
-**[[HEADER]]<br>**
+HEADER<br>
 HTTP<br>
 [[IMAGE]]<br>
 IPC<br>
