@@ -36,7 +36,7 @@ Property | Data Type | Read Only | Description
 [[Trust]] | Numeric | | Indicates whether self-signed server certificates are allowed
 [[UserID]] | Character | | User ID used to make the connection
 [[UserPW]] | Character | | User Password used to make the connection
-[[Wait]] | Logical | | If .T., commands wait until completed
+[[Wait]] | Logical | | If .T., commands wait until completed (Support slated for Version 1, ignored until fully supported)
 
 <br>
 
@@ -59,7 +59,7 @@ Method | Description
 ### Events
 Event | Description
 -- | --
-[[AfterQuery]] | Executed after a query been called, returning query information, status and any available results
+[[AfterQuery]] | Executed after an action completes
 [[Connected]] | Executed when a successful connection is made with the SQL backend server
 [[Destroy]] | Executed before a control is released from memory
 [[Disconnected]] | Executed when the SQL connection disconnects or breaks
@@ -97,7 +97,11 @@ Event | Description
 <br>
 
 ### Notes
+When an action completes, the _ResultInfo_ object is updated before the **Fail** or **Success** events fire.<br>
 
+The **AfterQuery** event is called by the **Fail** and **Success** events.  If you add code to those events, you must use DODEFAULT in order to allow **AfterQuery** to execute.<br>
+
+When _Wait_ = .F., the cursor indicated in _ResultSet_ will be built while the program executes.  Care must be taken to not cause a deadlock condition.<br>
 
 <br>
 
