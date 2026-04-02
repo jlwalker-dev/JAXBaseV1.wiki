@@ -91,12 +91,15 @@ You can assign a hotkey to a label, similar to a [[CommandButton]] or [[ToolButt
 ### Example
 	
 	* These objects, once applied to a form, create a logical label/control construct
-	* in that the ALT+N key combination will cause the Label.Click event to set the
-	* focus to the txtName control
+	* in that the ALT+N key combination will cause the Label.Click event to execute at
+	* which point focus is set to the txtName control
 	oLbl=CREATEOBJECT("label",[Name="lblName";Top=50;Left=15;Width=75,Caption="\<Name: "])
 	oLbl.WriteMethod("click","txtName.SetFocus()")
 	oTxt=CREATEOBJECT("textbox",[Name="txtName";Top=50;Left=100;Width=250])
 	
+
+<br>
+
 ### See Also
 [[Combobox]]<br>
 [[Editbox]]<br>
