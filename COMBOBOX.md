@@ -53,7 +53,7 @@ Property | Data Type | Read Only | Description
 [[ItemForeColor]] | | | The color used to display the text of items in the control
 [[ItemIDData]] | | | Retrieves the ID assigned by JAXBase
 [[Left]] | Numeric |   | Leftmost position of control in the parent
-[[List]] | string[] | Y | The array that holds columns of information assigned to the control
+[[List]] | Character[] | Y | The array used to access the items in the control
 [[ListCount]] | Numeric | Y | Number of items in the List array
 [[ListIndex]] | Numeric | Y | The current item index from the array
 [[ListItem]] | Character | Y | The current displayed item from the array
