@@ -7,7 +7,7 @@ A tool bar creates a graphical menu like structure for quickly selecting an opti
 Property | Data Type | Read Only | Description
 -- | -- | -- | -- 
 [[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active
-[[ActiveControl]] | Object | | Direct reference to the current active control
+[[ActiveControl]] | Object | Y | Direct reference to the current active control
 [[Anchor]] | Numeric |   | Defines how the edges of the control are bound to the edges of the container
 [[BackColor]] | Numeric<br>or String |   | Integer value representing the RBG background color.  If a string, must be in r,g,b format
 [[BackStyle]] | N | | Setting the value to 0 causes the control's background to be transparent while setting to 1 makes it opaque
