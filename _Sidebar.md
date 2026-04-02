@@ -14,8 +14,7 @@
 * [[Language Reference]]
   * Command Reference 
     * [[A-B]] [[C]] [[D]] [[E-L]] 
-    * [[M]] [[N]] 
-    * [[O]] [[P]] [[Q]] [[R]] [[S]]
+    * [[M-P]] [[Q]] [[R]] [[S]]
     * [[SET A through L]] 
     * [[SET M through T]] 
     * [[T]] [[U]] [[W]] [[Z]]
