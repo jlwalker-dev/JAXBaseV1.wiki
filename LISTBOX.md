@@ -47,11 +47,11 @@ Property | Data Type | Read Only | Description
 [[IncrementalSearch]] | Logical | | Specifies if the control uses incremental search based on keyboard input
 [[IntegralHeight]] | Logical | | Forces the height of the control to show full lines
 [[ItemBackColor]] | Color | | The color used as the background of items in the control
-[[ItemData]] | | | Retrieves the numeric value manually set prior to use
+[[ItemData]] | Numeric | | Retrieves the numeric value manually set prior to use
 [[ItemForeColor]] | Color | | The color used to display the text of items in the control
-[[ItemIDData]] | | | Retrieves the ID assigned by JAXBase
+[[ItemIDData]] | Numeric | | Retrieves the ID assigned by JAXBase
 [[Left]] | Numeric |   | Leftmost position of control in the parent
-[[List]] | string[] | Y | The array that holds columns of information assigned to the control
+[[List]] | Character[] | Y | The array used to access the items in the control
 [[ListCount]] | Numeric | Y | Number of items in the List array
 [[ListIndex]] | Numeric | Y | The current item index from the array
 [[ListItem]] | Character | Y | The current displayed item from the array
