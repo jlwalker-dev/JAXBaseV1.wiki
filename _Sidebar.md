@@ -13,9 +13,8 @@
   * [[Linux Updates]]
 * [[Language Reference]]
   * Command Reference 
-    * [[A-B]] [[C]] [[D]] [[E-G]] 
-    * [[F]] [[G]] [[H]] [[I]] 
-    * [[K]] [[L]] [[M]] [[N]] 
+    * [[A-B]] [[C]] [[D]] [[E-L]] 
+    * [[M]] [[N]] 
     * [[O]] [[P]] [[Q]] [[R]] [[S]]
     * [[SET A through L]] 
     * [[SET M through T]] 
