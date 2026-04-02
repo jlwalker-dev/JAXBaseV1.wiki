@@ -1,7 +1,41 @@
+### Status
+Can be tested, but some properties, methods, and events are not yet functional.<br>
+
+<br>
 
 ### Remarks
+Used to create a menu item that for adding to a menu.<br>
+
+<br>
 
 ### Properties
+Property | Data Type | Read Only | Description
+-- | -- | -- | -- 
+[[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
+[[BackColor]] | Numeric<br>or String |   | Integer value representing the RBG background color.  If a string, must be in r,g,b format.
+[[BackStyle]] | N | | Setting the value to 0 causes the control's background to be transparent while setting to 1 makes it opaque
+[[BaseClass]] | Character | Y |  JAXBase class this control inherits from
+[[Caption]] | Character | | Text displayed in the control
+[[Class]] | Character | Y |  Name of the class control is based upon
+[[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
+[[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
+[[ControlCount]] | Numeric | Y |  Number of objects in the group.
+[[Enabled]] | Logical |   | Indicates if the control can respond to user events
+[[FontBold]] | Logical |   | .T. sets the control's font as bold
+[[FontItalic]] | Logical |   | .T. sets the control's font as italics
+[[FontName]] | Character |   | Name of font to use
+[[FontSize]] | Numeric |   | Size of font
+[[Icon]] | Character |   | File name of icon placed to left of caption
+[[Name]] | Character |  | Name of object
+[[Objects]] | Object[] | Y | Collection of objects attached to the control
+[[Parent]] | Object | Y | Object to which the control is attached
+[[ParentClass]] | Character | Y | Class of parent object
+[[RightToLeft]] | | |
+[[Tag]] | Character | | 
+[[ToolTipText]] | Character | | Used to add tooltip captions.
+[[Visible]] | Logical |  | If .F. then this control is invisible
+
+<br><br>
 
 ### Methods
 
@@ -53,7 +87,8 @@ VisibleChanged | Executed when visibility changes.
 When | Executed to determine if the control can receive focus.
 
 ### Notes
-A menuitem can only have a menubar as a parent.  Attempting to attach a menu item to any other object will raise an error.
+A menuitem can only have a menuitem or menubar as a parent.  Attempting to attach a menu item to any other object will raise an error.
 
 ### See Also
+[[Menu]]<br>
 [[Class Reference]]<br>
