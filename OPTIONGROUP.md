@@ -11,8 +11,9 @@ Property | Data Type | Read Only | Description
 [[BackColor]] | Numeric<br>or String |   | Integer value representing the RBG background color.  If a string, must be in r,g,b format.
 [[BackStyle]] | | | |
 [[BaseClass]] | Character | Y |  JAXBase class this control inherits from
-[[BorderColor]]  | | | |
-[[BorderWidth]]  | | | |
+[[BorderColor]] | Color | | Specifies the color of the border.  Default is 255,255,255
+[[BorderStyle]] | Numeric | | Specifies the style of line making up the border
+[[BorderWidth]] | Numeric | | Specifies the width of the border to place around the barcode image.
 [[ButtonCaptions]] | Character | | Sets up captions for buttons using a delimited string
 [[ButtonCount]] | Numeric | | Number of buttons in the group (minimum allowed is 2).<br>You must enter a valid value into _buttoncount_ or _buttonnames_ when setting up the command group.
 [[ButtonCaptions]] | Character | | Sets up captions for buttons using a delimited string
@@ -23,7 +24,7 @@ Property | Data Type | Read Only | Description
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
 [[ControlCount]] | Numeric | Y |  Number of objects in the group.
-[[ControlSource]] | | | |
+[[ControlSource]] | | | Field or variable to which the control is bound
 [[Enabled]] | Logical |   | Indicates if the control can respond to user events
 [[Height]] | Numeric |   | Height, in pixels
 [[Left]] | Numeric |   | Leftmost position of control in the parent
