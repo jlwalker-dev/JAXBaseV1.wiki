@@ -1,4 +1,0 @@
-[[TEXT/ENDTEXT]]<br>
-[[THROW]]<br>
-[[TRUNCATE]]<br>
-[[TRY/CATCH/FINALLY/ENDTRY]]<br>
