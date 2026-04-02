@@ -1,3 +1,4 @@
+# A
 [[Legacy Commands]]<br>
 [[Macro substitution]]<br>
 [[Remarks]]<br>
@@ -17,6 +18,8 @@
 &nbsp;&nbsp;&nbsp;[[APPEND FROM JSON]]<br>
 [[ASSERT]]<br>
 [[AVERAGE]]<br>
+
+# B
 [[BEGIN TRANSACTION]]<br>
 [[BLANK]]<br>
 [[BROWSE]]<br>
