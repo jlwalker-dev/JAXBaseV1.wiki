@@ -21,7 +21,7 @@ _[[COMBOBOX]]<br>_
 [[EMPTY]]<br>
 FILE<br>
 [[FORM]]<br>
-_[[FORMSET]]_<br>
+[[FORMSET]]<br>
 FTP<br>
 _[[GRID]]<br>_
 **[[HEADER]]<br>**
