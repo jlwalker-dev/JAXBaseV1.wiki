@@ -121,6 +121,7 @@ Event | Description
 [[Scrolled]] | Executed when the controls scroll bars are moved
 [[Unload]] | Executed when a control is unloaded from memory
 [[VisibleChanged]] | Executed when visibility changes.
+[[When]] | Executed to determine if the control can receive focus.
 
 <br>
 
