@@ -96,23 +96,22 @@ Property | Data Type | Read Only | Description
 
 Method | Description
 -- | --
-[[AddItem]] |
-[[AddListItem]] |
+[[AddItem]] | Used to add a new row to the list based on list index
+[[AddListItem]] | Used to add a new item to the list based on item ID
 [[AddProperty]] | Adds a property to the control.
-[[Clear]] |
-[[IndextToItemID]] |
-[[ItemIDToIndex |
+[[Clear]] | Clears the items from the control
+[[IndextToItemID]] | Returns the index for a given item ID
+[[ItemIDToIndex | Returns the Item ID for a given index
 [[Move]] | Moves the control to a new position.
 [[ReadExpression]] | Reads an expression.
 [[ReadMethod]] | Reads a method.
 [[Refresh]] | Repaints the control and updates any values.
-[[RemoveItem]] |
-[[RemoveListItem]] |
-[[Requery]] |
-[[ResetToDefault]] | Resets properties to default values.
+[[RemoveItem]] | Removes an item based on index
+[[RemoveListItem]] | Removes an item based on item ID
+[[Requery]] | Refreshes the control by reading in the row source again
+[[ResetToDefault]] | Resets the property/method to the inherited value
 [[SaveAsClass]] | Saves the object as a class.
 [[SetFocus]] | Sets focus to the control.
-SetViewPort |
 [[WriteExpression]] | Writes an expression.
 [[WriteMethod]] | Writes a method to the control.
 [[ZOrder]] | Sets the z-order of the control.
@@ -142,8 +141,8 @@ Event | Description
 [[MouseUp]] | Executed when a mouse button is released.
 [[MouseWheel]] | Executed when the mouse wheel is scrolled.
 [[ProgrammaticChange]] | Executed when the control is changed by code.
-[[RangeHigh]] |
-[[RangeLow]] | 
+[[RangeHigh]] | Returns the number of elements to display
+[[RangeLow]] | Returns the number of the first element displayed
 [[RightClick]] | Executed on right mouse click.
 [[UpClick]] | Executed when the up arrow key is pressed to navigate the list
 [[Valid]] | Executed when changed interactively.
