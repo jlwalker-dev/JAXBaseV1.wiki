@@ -1,5 +1,5 @@
 HTTP<br>
-_[[IMAGE]]_<br>
+[[IMAGE]]<br>
 IPC<br>
 IRC<br>
 [[LABEL]]<br>
@@ -8,7 +8,7 @@ IRC<br>
 _[[MENU]]_<br>
 **[[MENUITEM]]<br>**
 [[OPTIONBUTTON]]<br>
-_[[OPTIONGROUP]]_<br>
+[[OPTIONGROUP]]<br>
 PAGE<br>
 PAGEFRAME<br>
 PGP<br>
