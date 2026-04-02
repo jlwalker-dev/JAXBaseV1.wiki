@@ -12,7 +12,7 @@ BROWSER<br>
 [[CHECKBOX]]<br>
 COLLECTION<br>
 _[[COLUMN]]<br>_
-_[[COMBOBOX]]<br>_
+[[COMBOBOX]]<br>
 [[COMMANDBUTTON]]<br>
 [[COMMANDGROUP]]<br>
 [[CONTAINER]]<br>
