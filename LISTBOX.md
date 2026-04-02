@@ -9,98 +9,152 @@ The LISTBOX is a versatile way of allowing the user to select one or more items 
 <br>
 
 ### Properties
+
 Property | Data Type | Read Only | Description
 -- | -- | -- | -- 
-[[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
-[[Anchor]] | Numeric  |  | Numeric value indicating how the control is anchored to the parent   
-[[BackColor]] | Numeric |   | Integer representing the RBG color of the background or string in format 255|255|255
+[[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active
+[[Alignment]] | Numeric | | Specifies the alignment of the caption text
+[[Anchor]] | Numeric |   | Defines how the edges of the control are bound to the edges of the container
+[[AutohideScrollBar]] | Logical | | Indicates if scrollbar should automatically hide
+[[BackColor]] | Numeric |   | Integer value representing the RBG background color
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
-[[BorderStyle]] | Numeric |   | Border style:<br>0 – None<br>1 – Fixed Single<br>2 – Fixed Dialog<br>3 – Sizable (Default)
-[[Class]] | Character | Y |  Name of the class control is based upon
+[[BorderColor]] | Numeric | | Integer value representing the RGB border color
+[[BorderStyle]] | Numeric | | Integer value representing border style
+[[BorderWidth]] | Numeric | | Width of the border around the control
+[[BoundColumn]] | Numeric | | Column to which the value is bound
+[[BoundTo]] | Logical | | If .F., use the _ListIndex_ while .T. means to use the numeric value column listed in _BoundColumn_
+[[Class]] | Character | Y | Name of the class control is based upon
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
-[[Enabled]] | Logical |   | Indicates if the form can respond to user events
-[[ErrorText]] | Character | | Used by the ErrorMessage event
+[[ColumnCount]] | Numeric | | Numer of columns in the _List_ array, 0 and 1 mean a 1D array
+[[ColumnLines]] | Logical | | .T. causes column lines to appear between displayed columns.<br>(Slated for Ver 2)
+[[ColumnWidths]] | Character | | A comma-delimited list of integers specifying the width in [[vpixels]] for each column.<br>(Slated for Ver 2)
+[[Comment]] | Character |   | User-defined comment for the control
+[[ControlSource]] | Character |   | Binds the control to a data source
+[[DisabledBackColor]] | Color | | Back color of disabled control
+[[DisabledForeColor]] | Color | | Text color of disabled control
+[[DisabledItemBackColor]] | Color | | Back color of disabled items
+[[DisabledItemForeColor]] | Color | | Text color of disabled items
+[[DisplayValue]] | Character | | Displays the contents of the first column of the selected item
+[[Enabled]] | Logical |   | Indicates if the control can respond to user events
+[[FirstElement]] | | | Specifies which element from List[] is first displayed
 [[FontBold]] | Logical |   | .T. sets the control's font as bold
 [[FontItalic]] | Logical |   | .T. sets the control's font as italics
-[[FontName]] | Character |   | Name of font to use
+[[FontName]] | Character |   | Name of font in use
 [[FontSize]] | Numeric |   | Size of font
-[[FontStrikeThrough]] | Logical |  | .T. sets the control's font as strikethrough
-[[FontUnderline]] | Logical |   | .T. sets the control's font as underline
-[[ForeColor]] | Numeric |   | Color of font
-[[Format]] | Character | | Format code indicating the type of value (see table below).
-[[Height]] | Numeric |   | Height in [[vpixels]]
-[[Left]] | Numeric |   | Leftmost position of control in the display area
-[[Mask]] | Character | | Characters describing how to format input (see table below).<br> Example: 999-99-999 or yyyyMMdd HH:mm:ss
-[[MultiSelect]]  | Logical  |   | .T. means more than one item can be selected
-[[Name]] | Character |  | Name of control
-[[Parent]] | Object | Y | Object to which the control is attached
+[[ForeColor]] | Numeric |   | Integer value representing the RBG foreground color
+[[Height]] | Numeric | | Height, in pixels
+[[IncrementalSearch]] | Logical | | Specifies if the control uses incremental search based on keyboard input
+[[IntegralHeight]] | Logical | | Forces the height of the control to show full lines
+[[ItemBackColor]] | Color | | The color used as the background of items in the control
+[[ItemData]] | | | Retrieves the numeric value manually set prior to use
+[[ItemForeColor]] | Color | | The color used to display the text of items in the control
+[[ItemIDData]] | | | Retrieves the ID assigned by JAXBase
+[[Left]] | Numeric |   | Leftmost position of control in the parent
+[[List]] | string[] | Y | The array that holds columns of information assigned to the control
+[[ListCount]] | Numeric | Y | Number of items in the List array
+[[ListIndex]] | Numeric | Y | The current item index from the array
+[[ListItem]] | Character | Y | The current displayed item from the array
+[[ListItemID]] | Numeric | Y | The current item ID from the array
+[[MoverBars]] | Logical |  | Displays mover bars for reordering items<br>(Slated for Version 2)
+[[MultiSelect]] | Logical |   | Dictates whether more than one item can be selected
+[[Name]] | Character |  | Name of object
+[[NewIndex]] | Numeric | Y | Index of the most recently added item
+[[NewItemID]] | Numeric | Y | Item ID of the most recently added item
+[[NullDisplay]] | Character | | The value to use when a null value is encountered
+[[NumberOfElements]] | | | Limits the number of items that an array can have in the list
+[[Parent]] | Object | Y | Object to which the form is attached
 [[ParentClass]] | Character | Y | Class of parent object
-[[PasswordChar]] | Character | | Mask character to obfuscate the display of the text
-[[ReadOnly]] | Logical |   | When .T., the user cannot modify its contents
-[[RightToLeft]] | Logical |  | Scale Factor between Text and Graphic user interfaces
-[[SelectedItemBackColor]] | Color | | Reserved for future use
-[[SelectedItemForeColor]] | Color | | Reserved for future use
-[[TabIndex]] | Numeric |   |   
-[[TabStop]] | Numeric |   |   
-[[Text]] |   |   |     
-[[Top]] | Numeric |   | Topmost position of control in display area
-[[Visible]] | Logical |   | 
-[[Width]] | Numeric |   | Width of control
+[[Picture]] | Character | | The name of the graphics file or field to used in the control (Version 2)
+[[RightToLeft]] | Logical |   | Displays text in right to left order
+[[RowSource]] | Character | | Specifies the source of the values
+[[RowSourceType]] | Numeric | | Specifies the type of source
+[[Selected]] | Logical | | .T. if an item has been selected
+[[SelectedID]] | | |
+[[SelectedBackColor]] | Color | | The background color of the selected item in the text box portion of the control
+[[SelectedForeColor]] | Color | | The text color of the selected item in the text box portion of the control
+[[SelectedID]] | Logical |  | Gets or sets selection of an item based on item ID
+[[SelectedItemForeColor]] | Color | | The background color of the selected item in the dropdown portion of the control
+[[SelectedItemBackColor]] | Color | | The text color of the selected item in the dropdown portion of the control
+[[Sorted]] | Logical | | Specifies if the list is sorted
+[[TabIndex]] | Numeric | | This controls position in the tab order of controls
+[[TabStop]] | Numeric | | Indicates if this control can be reached via the TAB key
+[[Tag]] | Character | | Unused by JAXBase, but useful for placing string information into the class object.
+[[Top]] | Numeric |  | Topmost position of control in the parent
+[[ToolTipText]] | Character | | Tool tip text displayed for the control
+[[TopIndex]] | Numeric | Y | Index of the topmost item shown in the list
+[[TopItemID]] | Numeric | Y | Item ID of the topmost item shown in the list
+[[Value]] | | | The value of the bound column of the selected item
+[[Visible]] | Logical | | If .F. then this control is invisible
+[[Width]] | Numeric | | Width of control
 
-<br><br>
-
+<br>
 
 ### Methods
+
 Method | Description
 -- | --
-[[AddProperty]] | Adds a property to the control.
-[[Move]] | Moves the control to a new position.
-[[ReadExpression]] | Reads an expression.
+[[AddItem]] | Used to add a new row to the list based on list index
+[[AddListItem]] | Used to add a new item to the list based on item ID
+[[AddProperty]] | Adds a property to the control
+[[Clear]] | Clears the items from the control
+[[IndextToItemID]] | Returns the index for a given item ID
+[[ItemIDToIndex | Returns the Item ID for a given index
+[[Move]] | Moves the control to a new position
+[[ReadExpression]] | Reads an expression
 [[ReadMethod]] | Reads a method.
-[[Refresh]] | Repaints the control and updates any values.
-[[ResetToDefault]] | Resets properties to default values.
+[[Refresh]] | Repaints the control and updates any values
+[[RemoveItem]] | Removes an item based on index
+[[RemoveListItem]] | Removes an item based on item ID
+[[Requery]] | Refreshes the control by reading in the row source again
+[[ResetToDefault]] | Resets the property/method to the inherited value
 [[SaveAsClass]] | Saves the object as a class.
-[[SetToOriginalValue]] | Sets to the original value.
-[[SetFocus]] | Sets focus to the control.
-[[WriteExpression]] | Writes an expression.
-[[WriteMethod]] | Writes a method to the control.
-[[ZOrder]] | Sets the z-order of the control.
+[[SetFocus]] | Sets focus to the control
+[[WriteExpression]] | Writes an expression
+[[WriteMethod]] | Writes a method to the control
+[[ZOrder]] | Sets the z-order of the control
 
 <br>
 
 ### Events
+
 Event | Description
 -- | --
-[[Click]] | Executed when the user clicks on the control.
-[[DblClick]] | Executed when the user double-clicks on the control.
-[[Destroy]] | Executed before a control is released from memory.
-[[Error]] | Executed if an unhandled error occurs.
-[[GotFocus]] | Executed when a control receives focus.
-[[Init]] | Executed when a control is created.
-[[InteractiveChange]] | Executed when the control is changed by the user.
-[[KeyPress]] | Executed when a key is pressed.
-[[LostFocus]] | Executed when a control loses focus.
-[[MiddleClick]] | Executed on middle mouse click.
-[[MouseDown]] | Executed when a mouse button is pressed.
-[[MouseEnter]] | Executed when the user moves the mouse into the control.
-[[MouseHover]] | Executed when the mouse hovers over the control.
-[[MouseLeave]] | Executed when the user moves the mouse out of the control.
-[[MouseMove]] | Executed when the mouse moves over the control.
-[[MouseUp]] | Executed when a mouse button is released.
-[[MouseWheel]] | Executed when the mouse wheel is scrolled.
-[[ProgrammaticChange]] | Executed when the control is changed by code.
-[[RightClick]] | Executed on right mouse click.
-[[Valid]] | Executed when changed interactively.
-[[VisibleChanged]] | Executed when visibility changes.
-[[When]] | Executed to determine if the control can receive focus.
+[[Click]] | Executed when the user clicks on the control
+[[DblClick]] | Executed when the user double-clicks on the control
+[[Destroy]] | Executed before a control is released from memory
+[[Error]] | Executed if an unhandled error occurs
+[[GotFocus]] | Executed when a control receives focus
+[[Init]] | Executed when a control is created
+[[InteractiveChange]] | Executed when the control is changed by the user
+[[KeyPress]] | Executed when a key is pressed
+[[LostFocus]] | Executed when a control loses focus
+[[MiddleClick]] | Executed on middle mouse click
+[[MouseDown]] | Executed when a mouse button is pressed
+[[MouseEnter]] | Executed when the user moves the mouse into the control
+[[MouseHover]] | Executed when the mouse hovers over the control
+[[MouseLeave]] | Executed when the user moves the mouse out of the control
+[[MouseMove]] | Executed when the mouse moves over the control
+[[MouseUp]] | Executed when a mouse button is released
+[[MouseWheel]] | Executed when the mouse wheel is scrolled
+[[ProgrammaticChange]] | Executed when the control is changed by code
+[[RangeHigh]] | Returns the number of elements to display
+[[RangeLow]] | Returns the number of the first element displayed
+[[RightClick]] | Executed on right mouse click
+[[Valid]] | Executed when changed interactively
+[[VisibleChanged]] | Executed when visibility changes
+[[When]] | Executed to determine if the control can receive focus
 
+<br>
 <br>
 
 ### Notes<br>
-_AddItem_ and _AddListItem_ are identical in use.  If a value is sent, it is converted to character data and added to the list.  If an array is sent, the values in the first column are converted to character data before being added to the list.<br>
+The backslash ("\\") is a special character when used in item expression, and the following rules apply:
+* You can disable an item in a list box or combo box by adding a single backslash to the beginning of the expression.
+* Any multiple of two backslashes used in the expression is displayed as a single backslash. For example, two backslashes used together display as one, and three or four backslashes together display as two. 
+* If the expression begins with multiple backslashes, the item is not disabled. If you want to disable an item that begins with multiple backslashes, add a backslash and a close bracket (]) to the beginning of the item. For example, the following disables the UNC path item: 
 
-_RemoveItem_ and _RemoveListItem_ are identical in use.  Typically, a string value is sent that matches an item to be removed.  However, if a numeric value is sent, whether as a value or as an element in the first column of an array, and it is within the range of 1 to the number of list items, then the list item at that position is removed.  Otherwise, the numeric value is converted into a string and an attempt is made to find and remove a matching item.<br><br>
+`oForm.oList.AddItem("\]\\\Server\\Share\\Folder")`
 
 <br>
 
