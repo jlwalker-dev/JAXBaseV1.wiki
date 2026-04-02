@@ -20,17 +20,18 @@ Property | Data Type | Read Only| Description
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library.
 [[Comment]] | Character |   | User-defined comment for the control.
 [[Enabled]] | Logical |   | Indicates if the control can respond to user events.
-[[Height]] | Numeric |   | Height, in pixels.
+[[Height]] | Numeric |   | Height of display area in vpixels.
 [[Left]] | Numeric |   | Leftmost position of control in the parent.
+[[LineWidth]] | Numeric | | Describes the thickness of the lines when drawing the shape
 [[Name]] | Character |   | Name of object.
 [[Parent]] | Object | Y | Object to which the control is attached.
 [[ParentClass]] | Character | Y | Class of parent object.
-[[Points]] | Numeric | Y | Number of drawing points. 
+[[Points]] | Numeric | Y | Number of drawing points is always 2 for a line. 
 [[Rotation]] | Numeric |  | Sets the rotation for the line in degrees (0.000 to 360.000)<br><br> Invalid values are ignored.
 [[Tag]] | Character |   | User-defined tag.
 [[Top]] | Numeric |   | Topmost position of control in the parent.
 [[Visible]] | Logical | | .F. hides the control
-[[Width]] | Numeric |   | Width of form
+[[Width]] | Numeric |   | Width of display area in vpixels
 
 
 ### Methods
