@@ -20,18 +20,19 @@ Property | Data Type | ReadOnly | Description
 [[Class]] | Character | Y | Name of the class control is based upon
 [[ClassID]] | Character | Y |   | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
-ColumnLines | Logical | | .T. causes column lines to appear between displayed columns.<br>(Slated for Ver 2)
-ColumnWidths | Character | | A comma-delimited list of integers specifying the width in [[vpixels]] for each column.<br>(Slated for Ver 2)
+[[ColumnCount]] | Numeric | | 
+[[ColumnLines]] | Logical | | .T. causes column lines to appear between displayed columns.<br>(Slated for Ver 2)
+[[ColumnWidths]] | Character | | A comma-delimited list of integers specifying the width in [[vpixels]] for each column.<br>(Slated for Ver 2)
 [[Comment]] | Character |   | User-defined comment for the control.
 [[ControlSource]] | Character |   | Binds the control to a data source.
-DisabledBackColor | Color | |
-DisabledForeColor | Color | |
-DisabledItemBackColor | Color | |
-DisabledItemForColor | Color | |
-DisplayCount | Numeric | |
-DisplayValue | Character | |
+[[DisabledBackColor]] | Color | |
+[[DisabledForeColor]] | Color | |
+[[DisabledItemBackColor]] | Color | |
+[[DisabledItemForeColor]] | Color | |
+[[DisplayCount]] | Numeric | |
+[[DisplayValue]] | Character | |
 [[Enabled]] | Logical |   | Indicates if the control can respond to user events
-FirstElement | | | 
+[[FirstElement]] | | | 
 [[FontBold]] | Logical |   | .T. sets the control's font as bold
 [[FontItalic]] | Logical |   | .T. sets the control's font as italics
 [[FontName]] | Character |   | Name of font in use
@@ -39,49 +40,54 @@ FirstElement | | |
 [[ForeColor]] | Numeric |   | Integer value representing the RBG foreground color
 [[Format]] | | | 
 [[Height]] | Numeric |   | Height, in pixels
-HideSelection | | | 
-IncrementalSearch | | | 
-InputMask | | | 
-ItemBackColor | | | 
-ItemData | | | 
-ItemForeColor | | | 
-ItemIDData | | | 
+[[HideSelection]] | | | 
+[[IncrementalSearch]] | | | 
+[[InputMask]] | | | 
+[[ItemBackColor]] | | | 
+[[ItemData]] | | | 
+[[ItemForeColor]] | | | 
+[[ItemIDData]] | | | 
 [[Left]] | Numeric |   | Leftmost position of control in the parent
+[[List]] | string[] | Y | 
+[[ListCount]] | Numeric | Y |
+[[ListIndex]] | Numeric | Y |
+[[ListItem]] | Character | Y |
+[[ListItemID]] | Numeric | Y | 
+[[Margin]] | Numeric | Y | 
 [[MaxLength]] | Numeric |   | Maximum height when dropdown is displayed.
 [[Name]] | Character |  | Name of object
-NewIndex | | | 
-NewItemID | | | 
-NullDisplay | | | 
+[[NewIndex]] | Numeric | Y | 
+[[NewItemID]] | Numeric | Y | 
+[[NullDisplay]] | Character | | 
 [[NumberOfElements]] | | | 
 [[Parent]] | Object | Y | Object to which the form is attached
 [[ParentClass]] | Character | Y | Class of parent object
-PictureSelectionDisplay | | | 
-[[ReadOnly]] | | | 
+[[PictureSelectionDisplay]] | Numeric | | 
+[[ReadOnly]] | Logical | | 
 [[RightToLeft]] | Logical |   | Displays text in right to left order
-[[RowSource]] | | | 
-[[RowSourceType]] | | | 
-[[Selected]] | | | 
-SelectedBackColor | | | 
-SelectedForeColor | | | 
-SelectedItemForeColor | | | 
-SelectedItemBackColor | | | 
-[[SelectedID]] | | | 
-SelLength | | | 
-SelStart | | | 
-SelText | | | 
-[[Sorted]] | | | 
-[[Style]] | | | 
+[[RowSource]] | Character | | 
+[[RowSourceType]] | Numeric | | 
+[[Selected]] | Logical | | 
+[[SelectedBackColor]] | Color | | 
+[[SelectedForeColor]] | Color | | 
+[[SelectedItemForeColor]] | Color | | 
+[[SelectedItemBackColor]] | Color | | 
+[[SelectedID]] | Logical | Y | 
+[[SelLength]] | Numeric | | 
+[[SelStart]] | Numeric | | 
+[[SelText]] | Character | | 
+[[Sorted]] | Logical | | 
 [[TabIndex]] | Numeric |   | This controls position in the tab order of controls
 [[TabStop]] | Numeric |   | Indicates if this control can be reached via the TAB key
-[[Tag]] | | | 
-[[Text]] | | | 
-[[Top]] | Numeric |   | Topmost position of control in the parent
-[[TopIndex]] | | | 
-[[TopItemID]] | | | 
-[[ToolTipText]] | | | 
+[[Tag]] | Character | | 
+[[Text]] | Character | | 
+[[Top]] | Numeric |  | Topmost position of control in the parent
+[[TopIndex]] | Numeric | Y | 
+[[TopItemID]] | Numeric | Y | 
+[[ToolTipText]] | Character | | 
 [[Value]] | | | 
-[[Visible]] | Logical |   | If .F. then this    control is invisible
-[[Width]] | Numeric |   | Width of control
+[[Visible]] | Logical | | If .F. then this    control is invisible
+[[Width]] | Numeric | | Width of control
 
 <br>
 
@@ -146,7 +152,7 @@ Event | Description
 <br>
 
 ### Notes
-The backslash ("\") is a special character when used in item expression, and the following rules apply:
+The backslash ("\\") is a special character when used in item expression, and the following rules apply:
 * You can disable an item in a list box or combo box by adding a single backslash to the beginning of the expression.
 * Any multiple of two backslashes used in the expression is displayed as a single backslash. For example, two backslashes used together display as one, and three or four backslashes together display as two. 
 * If the expression begins with multiple backslashes, the item is not disabled. If you want to disable an item that begins with multiple backslashes, add a backslash and a close bracket (]) to the beginning of the item. For example, the following disables the UNC path item: 
