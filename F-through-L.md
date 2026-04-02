@@ -1,4 +1,4 @@
-### Function Reference F - L
+### Function Reference
 
 # F
 [[FCOUNT()]]<br>
