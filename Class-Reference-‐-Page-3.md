@@ -9,7 +9,7 @@ TCP<br>
 [[TEXTBOX]]<br>
 TIMER<br>
 [[TOOLBAR]]<br>
-_[[TOOLBUTTON]]_<br>
+[[TOOLBUTTON]]<br>
 UDP<br>
 [[VIDEO]]<br>
 <br><br>
