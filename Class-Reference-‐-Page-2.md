@@ -7,7 +7,7 @@ IRC<br>
 **[[LISTBOX]]<br>**
 _[[MENU]]_<br>
 **[[MENUITEM]]<br>**
-_[[OPTIONBUTTON]]_<br>
+[[OPTIONBUTTON]]<br>
 _[[OPTIONGROUP]]_<br>
 PAGE<br>
 PAGEFRAME<br>
