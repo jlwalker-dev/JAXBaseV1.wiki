@@ -4,7 +4,7 @@ Can be tested, but some properties, methods, and events are not yet functional.<
 <br>
 
 ### Remarks
-A command button provides a way to initiate an event by the user to perform an action like moving to a different record, closing a form, or saving data.  When clicked, the CLICK event is executed.<br>
+A ToolButton provides a way to initiate an event by the user to perform an action like moving to a different record, closing a form, or saving data.  When clicked, the CLICK event is executed.<br>
 
 The [[ToolBar]] control groups a number of ToolButtons that can act as a logically related group, such as navigation or editing controls.<br>
 
@@ -48,7 +48,7 @@ Property | Data Type | Read Only | Description
 [[Tag]] | Character |   | User-defined tag.
 [[ToolTipText]] | Character |   | Text for the tool tip.
 [[Top]] | Numeric |   | Topmost position of control in the parent
-[[Value]] | Varies | | Holds variable value type. Used by the CommandGroup class, otherwise it is a user supplied value.
+[[Value]] | Varies | | Used by the ToolBar class, otherwise it is a user defined value.
 [[Visible]] | Logical |   | If .F. then this control is invisible
 [[Width]] | Numeric |   | Width of control
 [[WordWrap]] | Logical | | .T. indicates that the text can wrap in the control while .F. indicates that text is clipped
@@ -109,6 +109,6 @@ A ToolButton can only have a ToolBar as a parent.<br>
 <br>
 
 ### See Also
-[[CommandGroup]]<br>
+[[ToolBar]]<br>
 [[Form]]<br>
 [[Class Reference]]<br>
