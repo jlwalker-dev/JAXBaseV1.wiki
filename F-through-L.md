@@ -1,4 +1,6 @@
 ### Function Reference F - L
+
+# F
 [[FCOUNT()]]<br>
 [[FDATE()]]<br>
 [[FIELD()]]<br>
@@ -17,6 +19,8 @@ FONTMETRIC() (Ver 2)<br>
 [[FTIME()]]<br>
 [[FULLPATH()]]<br>
 [[FV()]]<br>
+
+# G
 GETAUTOINCVALUE() (Ver 2)<br>
 GETCP() (Ver 2)<br>
 [[GETDATE()]]<br>
@@ -37,10 +41,14 @@ GETNEXTMODIFIED() (Ver 2)<br>
 GETCURSORADAPTER() (Ver 2)<br>
 [[GOMONTH()]]<br>
 [[GUID()]]<br>
+
+# H
 [[HEADER()]]<br>
 [[HEXTOINT()]]<br>
 [[HEXTONUM()]]<br>
 [[HOUR()]]<br>
+
+# I
 [[ICASE()]]<br>
 IDXCOLLATE() (Ver 2)<br>
 [[IIF()]]<br>
@@ -67,6 +75,8 @@ ISPEN()<br>
 [[ISREADONLY()]]<br>
 [[ISRLOCKED()]]<br>
 [[ISUPPER()]]<br>
+
+# J
 [[JSONTOCURSOR()]]<br>
 [[JSONTOOBJ()]]<br>
 [[JUSTDRIVE()]]<br>
@@ -75,8 +85,12 @@ ISPEN()<br>
 [[JUSTFULLPATH()]]<br>
 [[JUSTPATH()]]<br>
 [[JUSTSTEM()]]<br>
+
+# K
 KBBUFFER() (Ver 2)<br>
 [[KEY()]]<br>
+
+# L
 [[LASTKEY()]]<br>
 [[LEFT()]]<br>
 LEFTC() (Ver 2)<br>
