@@ -83,13 +83,13 @@ Event | Description
 	    .database="jaxtests"
 	    .userid="myID"
 	    .password="myPW"
-	    .trust=1
+	    .trust=0
 	    .connect()
 	endwith
 	
 	if mySQL.IsConnected
 	    result=mySQL.Exec("select * from phonebook")
-	    ? result
+	    ? result,"records returned"
 	endif
 	
 
