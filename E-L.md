@@ -27,7 +27,7 @@
 # K
 [[KEYBOARD]]<br>
 
-#L
+# L
 [[LIST Commands]]<br>
 [[LOCATE]]<br>
 [[LOCAL]]<br>
