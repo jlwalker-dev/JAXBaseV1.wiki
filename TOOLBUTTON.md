@@ -2,33 +2,34 @@
 
 Property | Data Type | Read Only | Description
 -- | -- | -- | -- 
-[[AError]] | Array | Y | Array of _ERROR    class for errors captured by the ERROR event, if active.
-[[Anchor]] | Numeric | | Defines how the    edges of the control are bound to the edges of the container
-[[Autosize]] | Logical |  | Specifies if the    control can automatically resize to fit the text in the caption.
-[[BackColor]] | Numeric |  | Integer value    representing the RBG background color
-[[BaseClass]] | Character | Y | JAXBase class    this control inherits from
-[[Caption]] | Character |   | Hold the text    that is displayed by this control
-[[Class]] | Character | Y | Name of the    class control is based upon
+[[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
+[[Anchor]] | Numeric | | Defines how the edges of the control are bound to the edges of the container
+[[Autosize]] | Logical |  | Specifies if the control can automatically resize to fit the text in the caption.
+[[BackColor]] | Numeric |  | Integer value representing the RBG background color
+[[BaseClass]] | Character | Y | JAXBase class this control inherits from
+[[Caption]] | Character |   | Hold the text that is displayed by this control
+[[Class]] | Character | Y | Name of the class control is based upon
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
-[[ClassLibrary]] | Character | Y | Indicates if the    class is part of a class library
-[[Enabled]] | Logical |   | Indicates if the    control can respond to user events
-[[FontBold]] | Logical |   | .T. sets the    control's font as bold
-[[FontItalic]] | Logical |   | .T. sets the    control's font as italics
-[[FontName]] | Character |   | Name of font in    use
+[[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
+[[Enabled]] | Logical |   | Indicates if the control can respond to user events
+[[FontBold]] | Logical |   | .T. sets the control's font as bold
+[[FontItalic]] | Logical |   | .T. sets the control's font as italics
+[[FontName]] | Character |   | Name of font in use
 [[FontSize]] | Numeric |   | Size of font
-[[FontStrikeThrough]] | Logical |   | .T. sets the    control's font as strikethrough
-[[FontUnderline]] | Logical |   | .T. sets the    control's font as underline
-[[ForeColor]] | Numeric |   | Integer value    representing the RBG foreground color
-[[Height]] | Numeric |   | Height, in    pixels
-[[Left]] | Numeric |   | Leftmost    position of control in the parent
+[[FontStrikeThrough]] | Logical |   | .T. sets the control's font as strikethrough
+[[FontUnderline]] | Logical |   | .T. sets the control's font as underline
+[[ForeColor]] | Numeric |   | Integer value representing the RBG foreground color
+[[Height]] | Numeric |   | Height, in pixels
+[[Left]] | Numeric |   | Leftmost position of control in the parent
 [[Name]] | Character |  | Name of object
-[[Parent]] | Object | Y | Object to which    the form is attached
-[[ParentClass]] | Character | Y | Class of parent    object
-[[RightToLeft]] | Logical |   | Displays text in    right to left order
-[[TabIndex]] | Numeric |  | This controls    position in the tab order of controls
-[[TabStop]] | Numeric |   | Indicates if    this control can be reached via the TAB key
-[[Top]] | Numeric |   | Topmost position    of control in the parent
-[[Visible]] | Logical |   | If .F. then this    control is invisible
+[[Parent]] | Object | Y | Object to which the form is attached
+[[ParentClass]] | Character | Y | Class of parent object
+[[Picture]] | Character | | Name of graphic file or registered image
+[[RightToLeft]] | Logical |   | Displays text in right to left order
+[[TabIndex]] | Numeric |  | This controls position in the tab order of controls
+[[TabStop]] | Numeric |   | Indicates if this control can be reached via the TAB key
+[[Top]] | Numeric |   | Topmost position of control in the parent
+[[Visible]] | Logical |   | If .F. then this control is invisible
 [[Width]] | Numeric |   | Width of control
 
 <br><br>
