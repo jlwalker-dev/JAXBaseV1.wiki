@@ -17,7 +17,7 @@
     * [[M-P]] [[Q-S]]
     * [[SET A through L]] 
     * [[SET M through T]] 
-    * [[T]] [[U]] [[W]] [[Z]]
+    * [[T-Z]]
     * [[Math]]
     * [[New Commands & Functions]]
   * Function Reference
