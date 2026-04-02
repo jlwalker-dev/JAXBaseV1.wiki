@@ -8,7 +8,7 @@ _[[SQL]]<br>_
 TCP<br>
 [[TEXTBOX]]<br>
 TIMER<br>
-_[[TOOLBAR]]_<br>
+[[TOOLBAR]]<br>
 _[[TOOLBUTTON]]_<br>
 UDP<br>
 [[VIDEO]]<br>
