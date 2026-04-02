@@ -36,7 +36,7 @@ Property | Data Type | Read Only | Description
 [[Trust]] | Numeric | | Indicates whether self-signed server certificates are allowed
 [[UserID]] | Character | | User ID used to make the connection
 [[UserPW]] | Character | | User Password used to make the connection
-[[Wait]] | Logical | | If .T., commands wait until completed (Support slated for Version 1, ignored until fully supported)
+[[Wait]] | Logical | | If .T. (default), execution waits until the current action is completed<br>(Slated for Version 1, ignored until support is announced)
 
 <br>
 
