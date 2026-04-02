@@ -6,7 +6,7 @@ IRC<br>
 [[LINE]]<br>
 **[[LISTBOX]]<br>**
 [[MENU]]<br>
-**[[MENUITEM]]<br>**
+[[MENUITEM]]<br>
 [[OPTIONBUTTON]]<br>
 [[OPTIONGROUP]]<br>
 PAGE<br>
