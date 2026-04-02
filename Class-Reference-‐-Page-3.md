@@ -4,7 +4,8 @@ SMS<br>
 SMTP<br>
 [[SOUND]]<br>
 [[SPINNER]]<br>
-_[[SQL]]<br>_
+[[SQL]]<br>
+[[SQLResult]]<br>
 TCP<br>
 [[TEXTBOX]]<br>
 TIMER<br>
