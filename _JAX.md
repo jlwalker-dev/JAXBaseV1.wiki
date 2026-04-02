@@ -14,6 +14,8 @@ Screen | Object | Direct reference to the main JAXBase screen
 Version | Numeric | Version is returned in Major.Minor format (ex: 2.14)
 X64 | Logical | .T. indicates running under the 64-bit version
 | |
+| |
+| |
 ClassEditor | Character | Location and name of the editor (default is EDIT_VCX.APP)
 FileEditor | Character | Location and name of the editor (default is empty string)
 FormEditor | Character | Location and name of the editor (default is EDIT_SCX.APP)
