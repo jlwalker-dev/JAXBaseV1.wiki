@@ -1,4 +1,5 @@
-### Function Reference $ through E<br>
+### Function Reference
+
 [[$]]<br>
 [[%]]<br>
 [[Scope Operator]]<br>
