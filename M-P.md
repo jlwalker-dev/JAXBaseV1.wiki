@@ -11,3 +11,16 @@
 &nbsp;&nbsp;&nbsp;[[MODIFY REPORT]]<br>
 &nbsp;&nbsp;&nbsp;[[MODIFY STRUCTURE]]<br>
 [[MOUSE]]<br>
+[[NODEFAULT]]<br>
+[[ON Commands]]<br>
+&nbsp;&nbsp;&nbsp;[[ON ERROR]]<br>
+&nbsp;&nbsp;&nbsp;[[ON KEY LABEL]]<br>
+&nbsp;&nbsp;&nbsp;[[ON SHUTDOWN]]<br>
+[[OPEN]]<br>
+[[PACK]]<br>
+[[PARAMETERS]]<br>
+[[PLAY]]<br>
+[[PRINT]]<br>
+[[PRIVATE]]<br>
+[[PROCEDURE]]<br>
+[[PUBLIC]]<br>
