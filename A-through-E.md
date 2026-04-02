@@ -2,6 +2,8 @@
 [[$]]<br>
 [[%]]<br>
 [[Scope Operator]]<br>
+
+# A
 [[ABS()]]<br>
 [[ACLASS()]]<br>
 [[ACOPY()]]<br>
@@ -47,6 +49,8 @@ ATCLINE() (Ver 2)<br>
 [[AUSED()]]<br>
 [[AVARIABLES()]]<br>
 [[AWORKAREAS()]]<br>
+
+# B
 [[BETWEEN()]]<br>
 BINDEVENT() (Ver 2)<br>
 [[BINTOC()]]<br>
@@ -60,6 +64,8 @@ BINDEVENT() (Ver 2)<br>
 [[BITTEST()]]<br>
 [[BITXOR()]]<br>
 [[BOF()]]<br>
+
+# C
 [[CANDIDATE()]]<br>
 [[CAPSLOCK()]]<br>
 [[CDOW()]]<br>
@@ -86,6 +92,8 @@ CURSORSETPROP() (Ver 2)<br>
 [[CURSORTOJSON()]]<br>
 [[CURSORTOXML()]]<br>
 [[CURVAL()]]<br>
+
+# D
 [[DATE()]]<br>
 [[DATETIME()]]<br>
 [[DAY()]]<br>
@@ -109,6 +117,8 @@ DIFFERENCE() (Ver 2)<br>
 [[DTOS()]]<br>
 [[DTOT()]]<br>
 [[DYM()]]<br>
+
+# E
 [[EMPTY()]]<br>
 [[EOF()]]<br>
 [[EVALUATE()]]<br>
