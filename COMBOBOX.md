@@ -5,7 +5,7 @@ A combo box initially displays a single item until you select the combo box.  It
 
 ### Properties
 
-Property | Data Type | ReadOnly | Description
+Property | Data Type | Read Only | Description
 -- | -- | -- | -- 
 [[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
 [[Alignment]] | Numeric | | Specifies the alignment of the caption text.
@@ -16,77 +16,78 @@ Property | Data Type | ReadOnly | Description
 [[BorderStyle]] | Numeric | | Integer value representing border style.
 [[BorderWidth]] | Numeric | | Width of the border around the control.
 [[BoundColumn]] | Numeric | | Column to which the value is bound.
-[[BoundTo]] | Logical | | .T. binds the column to the value
+[[BoundTo]] | Logical | | If .F., use the _ListIndex_ while .T. means to use the numeric value column listed in _BoundColumn_
 [[Class]] | Character | Y | Name of the class control is based upon
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
-[[ColumnCount]] | Numeric | | 
+[[ColumnCount]] | Numeric | | Numer of columns in the _List_ array, 0 and 1 mean a 1D array
 [[ColumnLines]] | Logical | | .T. causes column lines to appear between displayed columns.<br>(Slated for Ver 2)
 [[ColumnWidths]] | Character | | A comma-delimited list of integers specifying the width in [[vpixels]] for each column.<br>(Slated for Ver 2)
 [[Comment]] | Character |   | User-defined comment for the control.
 [[ControlSource]] | Character |   | Binds the control to a data source.
-[[DisabledBackColor]] | Color | |
-[[DisabledForeColor]] | Color | |
-[[DisabledItemBackColor]] | Color | |
-[[DisabledItemForeColor]] | Color | |
-[[DisplayCount]] | Numeric | |
-[[DisplayValue]] | Character | |
+[[DisabledBackColor]] | Color | | Back color of disabled control
+[[DisabledForeColor]] | Color | | Text color of disabled control
+[[DisabledItemBackColor]] | Color | | Back color of disabled items
+[[DisabledItemForeColor]] | Color | | Text color of disabled items
+[[DisplayCount]] | Numeric | | Number of items to display in the drop down
+[[DisplayValue]] | Character | | Displays the contents of the first column of the selected item
 [[Enabled]] | Logical |   | Indicates if the control can respond to user events
-[[FirstElement]] | | | 
+[[FirstElement]] | | | Specifies which element from List[] is first displayed
 [[FontBold]] | Logical |   | .T. sets the control's font as bold
 [[FontItalic]] | Logical |   | .T. sets the control's font as italics
 [[FontName]] | Character |   | Name of font in use
 [[FontSize]] | Numeric |   | Size of font
 [[ForeColor]] | Numeric |   | Integer value representing the RBG foreground color
-[[Format]] | | | 
-[[Height]] | Numeric |   | Height, in pixels
-[[HideSelection]] | | | 
-[[IncrementalSearch]] | | | 
-[[InputMask]] | | | 
-[[ItemBackColor]] | | | 
-[[ItemData]] | | | 
-[[ItemForeColor]] | | | 
-[[ItemIDData]] | | | 
+[[Format]] | | | Specifies the input and output format of the Value property
+[[Height]] | Numeric | | Height, in pixels
+[[HideSelection]] | | | If .T., the selected item appears selected even if the control loses focus
+[[IncrementalSearch]] | | | Specifies if the control uses incremental search based on keyboard input
+[[InputMask]] | | | Specifies how data is entered and displayed
+[[ItemBackColor]] | | | The color used as the background of items in the control
+[[ItemData]] | | | Retrieves the numeric value manually set prior to use
+[[ItemForeColor]] | | | The color used to display the text of items in the control
+[[ItemIDData]] | | | Retrieves the ID assigned by JAXBase
 [[Left]] | Numeric |   | Leftmost position of control in the parent
-[[List]] | string[] | Y | 
-[[ListCount]] | Numeric | Y |
-[[ListIndex]] | Numeric | Y |
-[[ListItem]] | Character | Y |
-[[ListItemID]] | Numeric | Y | 
-[[Margin]] | Numeric | Y | 
+[[List]] | string[] | Y | The array that holds columns of information assigned to the control
+[[ListCount]] | Numeric | Y | Number of items in the List array
+[[ListIndex]] | Numeric | Y | The current item index from the array
+[[ListItem]] | Character | Y | The current displayed item from the array
+[[ListItemID]] | Numeric | Y | The current item ID from the array
+[[Margin]] | Numeric | Y | The margin width used in the text
 [[MaxLength]] | Numeric |   | Maximum height when dropdown is displayed.
 [[Name]] | Character |  | Name of object
-[[NewIndex]] | Numeric | Y | 
-[[NewItemID]] | Numeric | Y | 
-[[NullDisplay]] | Character | | 
-[[NumberOfElements]] | | | 
+[[NewIndex]] | Numeric | Y | Index of the most recently added item
+[[NewItemID]] | Numeric | Y | Item ID of the most recently added item
+[[NullDisplay]] | Character | | The value to use when a null value is encountered
+[[NumberOfElements]] | | | Limits the number of items that an array can have in the list
 [[Parent]] | Object | Y | Object to which the form is attached
 [[ParentClass]] | Character | Y | Class of parent object
-[[PictureSelectionDisplay]] | Numeric | | 
-[[ReadOnly]] | Logical | | 
+[[Picture]] | Character | | The name of the graphics file or field to used in the control (Version 2)
+[[PictureSelectionDisplay]] | Numeric | | Controls how the picture specified in the Picture property is displayed (Version 2)
+[[ReadOnly]] | Logical | | Specifies if the control is read only
 [[RightToLeft]] | Logical |   | Displays text in right to left order
-[[RowSource]] | Character | | 
-[[RowSourceType]] | Numeric | | 
-[[Selected]] | Logical | | 
-[[SelectedBackColor]] | Color | | 
-[[SelectedForeColor]] | Color | | 
-[[SelectedItemForeColor]] | Color | | 
-[[SelectedItemBackColor]] | Color | | 
-[[SelectedID]] | Logical | Y | 
-[[SelLength]] | Numeric | | 
-[[SelStart]] | Numeric | | 
-[[SelText]] | Character | | 
-[[Sorted]] | Logical | | 
-[[TabIndex]] | Numeric |   | This controls position in the tab order of controls
-[[TabStop]] | Numeric |   | Indicates if this control can be reached via the TAB key
-[[Tag]] | Character | | 
-[[Text]] | Character | | 
+[[RowSource]] | Character | | Specifies the source of the values
+[[RowSourceType]] | Numeric | | Specifies the type of source
+[[Selected]] | Logical | | .T. if an item has been selected
+[[SelectedBackColor]] | Color | | The background color of the selected item in the text box portion of the control
+[[SelectedForeColor]] | Color | | The text color of the selected item in the text box portion of the control
+[[SelectedID]] | Logical | Y | The ID of the selected item
+[[SelectedItemForeColor]] | Color | | The background color of the selected item in the dropdown portion of the control
+[[SelectedItemBackColor]] | Color | | The text color of the selected item in the dropdown portion of the control
+[[SelLength]] | Numeric | | The starting position of selected text
+[[SelStart]] | Numeric | | The length of selected text
+[[SelText]] | Character | | The text that has been selected
+[[Sorted]] | Logical | | Specifies if the list is sorted
+[[TabIndex]] | Numeric | | This controls position in the tab order of controls
+[[TabStop]] | Numeric | | Indicates if this control can be reached via the TAB key
+[[Tag]] | Character | | Unused by JAXBase, but useful for placing string information into the class object.
+[[Text]] | Character | | The text displayed in the text box portion of the control
 [[Top]] | Numeric |  | Topmost position of control in the parent
-[[TopIndex]] | Numeric | Y | 
-[[TopItemID]] | Numeric | Y | 
-[[ToolTipText]] | Character | | 
-[[Value]] | | | 
-[[Visible]] | Logical | | If .F. then this    control is invisible
+[[TopIndex]] | Numeric | Y | Index of the topmost item shown in the list
+[[TopItemID]] | Numeric | Y | Item ID of the topmost item shown in the list
+[[ToolTipText]] | Character | | Tool tip text displayed for the control
+[[Value]] | | | The value of the bound column of the selected item
+[[Visible]] | Logical | | If .F. then this control is invisible
 [[Width]] | Numeric | | Width of control
 
 <br>
