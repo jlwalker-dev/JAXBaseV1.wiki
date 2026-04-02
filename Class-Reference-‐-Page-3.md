@@ -8,6 +8,7 @@ SMTP<br>
 [[SQLResult]]<br>
 TCP<br>
 [[TEXTBOX]]<br>
+THREAD<br>
 TIMER<br>
 [[TOOLBAR]]<br>
 [[TOOLBUTTON]]<br>
