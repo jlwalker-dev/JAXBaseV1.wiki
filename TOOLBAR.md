@@ -176,8 +176,8 @@ _ButtonPictures_ provides a way to quickly assign pictures by specifying a comma
 	    .Left=0
 	    .Top=0
 	    .ButtonCount=20
-	    .ButtonPictures="pointer;*;label;textbox;editbox;commandbutton;commandgroup;optiongroup;";
-	        +"checkbox;combobox;listbox;spinner;grid;image;pageframe;line;shape;container;*;form"
+	    .ButtonPictures="pointer;-;label;textbox;editbox;commandbutton;commandgroup;optiongroup;";
+	        +"checkbox;combobox;listbox;spinner;grid;image;pageframe;line;shape;container;-;form"
 	
 	    .WriteMethod("mouseenter","this.setfocus")
 	    .WriteMethod("click",[oFrm.lblTest.Caption="Button"+transform(this.Value)])
