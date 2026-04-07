@@ -5,6 +5,7 @@ AI<br>
 [[BARCODE]]<br>
 BROWSER<br>
 [[CHECKBOX]]<br>
+[[CODEBOX]]<br>
 COLLECTION<br>
 COLUMN<br>
 [[COMBOBOX]]<br>
