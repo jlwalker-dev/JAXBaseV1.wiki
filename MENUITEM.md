@@ -108,17 +108,17 @@ Event | Description
 	
 	* Save As
 	octrl2=createobject("menuitem",[Caption="Save As";Name="mni_SaveAs"])
-	octrl.writemethod("click","do menuclick with 'saveas'")
+	octrl2.writemethod("click","do menuclick with 'saveas'")
 	omitem.AddObject(octrl2)
 	
 	* Exit
 	octrl2=createobject("menuitem",[Caption="Exit";Name="mni_Exit"])
-	octrl.writemethod("click","do menuclick with 'exit'")
+	octrl2.writemethod("click","do menuclick with 'exit'")
 	omitem.AddObject(octrl2)
 	omenu.AddObject(omitem)
 	
 	* Menu - Edit
-	omitem=createobject("menuitem",Caption="Edit";Name="mni_Edit")
+	omitem=createobject("menuitem",Caption="Edit";Name="mni_Edit"])
 	
 	* Copy
 	octrl2=createobject("menuitem",[Caption="Copy";Name="mni_Copy"])
