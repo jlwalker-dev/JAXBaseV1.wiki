@@ -124,6 +124,7 @@ Event | Description
 [[Label]]<br>
 [[Spinner]]<br>
 [[TextBox]]<br>
+[[Program Editor]]<br>
 [[Class Reference]]<br>
 [[Class Reference ‐ Page 2]]<br>
 [[Class Reference ‐ Page 3]]<br>
