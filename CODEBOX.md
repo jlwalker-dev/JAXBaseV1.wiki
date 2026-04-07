@@ -4,7 +4,7 @@ Can be tested, but mask, format, and several other properties, methods, and even
 <br>
 
 ### Remarks
-The TEXTBOX is one of the primary ways of allowing the user to enter information.  It has the ability to handle all data types and provides the ability to format input.<br>
+The CODEBOX is useful for writing scripts and programs.  It has the ability to support tab spacing, indentation, and syntax coloring.  It also has a find/replace function.<br>
 
 <br>
 
