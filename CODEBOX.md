@@ -32,7 +32,7 @@ Property | Data Type | Read Only | Description
 [[FontItalic]] | Logical |   | .T. sets the control's font as italics
 [[FontName]] | Character |   | Name of font to use
 [[FontSize]] | Numeric |   | Size of font
-[[ForeColor]] | Numeric |   | Color of font
+[[ForeColor]] | Color |   | Color of font
 [[Height]] | Numeric |   | Height in [[vpixels]]
 [[Left]] | Numeric |   | Leftmost position of control in the display area
 [[Margin]] | Numeric | | Specifies the spacing around the borders of the control
