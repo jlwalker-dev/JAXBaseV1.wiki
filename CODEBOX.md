@@ -1,5 +1,5 @@
 ### Status
-Can be tested, but mask, format, and several other properties, methods, and events need to be completed.<br>
+Can be tested, but several other properties, methods, and events need to be completed.<br>
 
 <br>
 
