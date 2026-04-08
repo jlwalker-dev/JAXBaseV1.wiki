@@ -54,7 +54,7 @@ Property | Data Type | Read Only | Description
 [[Text]] | Character  | Y |  Returns all text in the text-entry area of the control
 [[ToolTipText]] | Character | | Text for the tool tip.
 [[Top]] | Numeric | | Topmost position of control in display area
-[[Value]] | | | Returns the value of the text<br>(e.g. Numeric in Numeric out, Logical in Logical out, etc)
+[[Value]] | Character | | Returns the value of the text<br>(e.g. Numeric in Numeric out, Logical in Logical out, etc)
 [[Visible]] | Logical | | Indicates if the control is visible
 [[Width]] | Numeric |   | Width of control
 
