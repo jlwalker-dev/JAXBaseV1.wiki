@@ -166,6 +166,19 @@ The backslash ("\\") is a special character when used in item expression, and th
 
 <br>
 
+### Example
+	
+	* Display a combo box with some font choices
+	ocbo=createobject("combobox",[Name="cboFont";top=0;left=360;height=23;width=150;borderwidth=1])
+	with ocbo
+	    .AddItem("Courier New")
+	    .AddiIem("Ariel")
+	    .AddiIem("Times New Roman")
+	    .ListIndex=1   && Display Courier New
+	endwith
+
+<br>
+
 ### See Also
 [[Class Reference]]<br>
 
