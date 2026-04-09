@@ -78,7 +78,7 @@ Method | Description
 <br>
 
 ### Events
-
+"find","replace"
 Event | Description
 -- | --
 [[Click]] | Executed when the user clicks on the control.
@@ -86,20 +86,21 @@ Event | Description
 [[Destroy]] | Executed before a control is released from memory.
 [[Error]] | Executed if an unhandled error occurs.
 [[GotFocus]] | Executed when a control receives focus.
-[[Init]] | Executed when a control is created.
-[[InteractiveChange]] | Executed when the control is changed by the user.
-[[KeyPress]] | Executed when a key is pressed.
-[[LostFocus]] | Executed when a control loses focus.
-[[MiddleClick]] | Executed on middle mouse click.
-[[MouseDown]] | Executed when a mouse button is pressed.
-[[MouseEnter]] | Executed when the user moves the mouse into the control.
-[[MouseHover]] | Executed when the mouse hovers over the control.
-[[MouseLeave]] | Executed when the user moves the mouse out of the control.
-[[MouseMove]] | Executed when the mouse moves over the control.
-[[MouseUp]] | Executed when a mouse button is released.
-[[MouseWheel]] | Executed when the mouse wheel is scrolled.
-[[ProgrammaticChange]] | Executed when the control is changed by code.
-[[RightClick]] | Executed on right mouse click.
+[[Init]] | Executed when a control is created
+[[InteractiveChange]] | Executed when the control is changed by the user
+[[KeyPress]] | Executed when a key is pressed
+[[LostFocus]] | Executed when a control loses focus
+[[MiddleClick]] | Executed on middle mouse click
+[[MouseDown]] | Executed when a mouse button is pressed
+[[MouseEnter]] | Executed when the user moves the mouse into the control
+[[MouseHover]] | Executed when the mouse hovers over the control
+[[MouseLeave]] | Executed when the user moves the mouse out of the control
+[[MouseMove]] | Executed when the mouse moves over the control
+[[MouseUp]] | Executed when a mouse button is released
+[[MouseWheel]] | Executed when the mouse wheel is scrolled
+[[ProgrammaticChange]] | Executed when the control is changed by code
+[[RightClick]] | Executed on right mouse click
+[[TextCommand]] | Send a text command to the control
 [[Valid]] | Executed when changed interactively.
 [[VisibleChanged]] | Executed when visibility changes.
 [[When]] | Executed to determine if the control can receive focus.
