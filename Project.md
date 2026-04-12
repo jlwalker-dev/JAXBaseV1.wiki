@@ -1,7 +1,7 @@
 ## Current Status - April 12, 2026
-I realized I took a wrong turn with ComboBox and ListBox classes and had to come up with a solution to the linked arrays in those two classes represented by List and ListItemID arrays.  I could have just set up two different arrays, but quite frankly, that would have been a nightmare.  So Ihad another Grok session to learn how to set up two "linked arrays" together using a common dictionary was suggested.  It's taking time as this is a fairly fussy bit of logic.  However, I'll update the code once I have the ComboBox working for RowSource 0 & 1 and then get ListBox updated for the same.<br>
+I realized I took a wrong turn with ComboBox and ListBox classes and had to come up with a solution to the linked arrays in those two classes represented by List and ListItemID arrays.  I could have just set up two different arrays, but quite frankly, that would have been a nightmare.  So I had another Grok session to figure out how to set up two "linked arrays" together using a common dictionary.  I'm taking my time as this is a fairly fussy bit of logic.  However, I'll update the code once I have the ComboBox working for RowSource 0 & 1 and then get ListBox updated for the same.<br>
 <br>
-Once I have combo and list boxes working minimally, I'll move on to V0.6 and start working on V0.7 where the current classes will be fleshed out fully and SQL functionality set up.<br>
+Once I that's done, I'll declare it as V0.6 and start working on V0.7 where the visual classes will be fleshed out fully, the non-visual classes to be set up for basic functionality, and the  and SQL functionality set up which is the goalpost for starting V0.8, where the work really begins.<br>
 <br>
 The good news is that this same concept lends itself as a solution for the list/combo boxes will work to get the Collection class running like people would expect.<br><br>
 
