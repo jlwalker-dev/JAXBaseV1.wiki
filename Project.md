@@ -1,4 +1,13 @@
-## Current Status - March 28, 2026
+## Current Status - April 12, 2026
+I realized I took a wrong turn with ComboBox and ListBox classes and had to come up with a solution to the linke Dictionary-Array in those two classes represented by List and ListItemID arrays.  I could have just set up two different arrays, but quite frankly, that would have been a nightmare.  So Ihad another Grok session to learn how to set up two "linked arrays" together using a common dictionary was suggested.  It's taking time as this is a fairly fussy bit of logic.  However, I'll update the code once I have the ComboBox working for RowSource 0 & 1 and then get ListBox updated for the same.<br>
+<br>
+Once I have combo and list boxes working minimally, I'll move on to V0.6 and start working on V0.7 where the current classes will be fleshed out fully and SQL functionality set up.<br>
+<br>
+The good news is that this same concept lends itself as a solution for the list/combo boxes will work to get the Collection class running like people would expect.<br><br>
+
+<br>
+
+### March 28, 2026
 With a little help from Grok, I was able to quickly pinpoint the issue and the left/top properties are set again after the form has rendered.  Top seems to be the only property that's having trouble, but Grok says Left can also be a problem under certain conditions, so I added that to the helper routine.  I expect I'll need to add some recursion once I add Container and PageFrame/Pages to the testing list, but that's a minor consideration.<br>
 <br>
 I have a feeling that I've still got way more code than needed, or at the very least a lot of the work is being done too soon in the process.  It was perfect for WinForms, but Avalonia is a beast of a different color and if it turns out that I'm right, then I'll stop everything an fix it.<br>
