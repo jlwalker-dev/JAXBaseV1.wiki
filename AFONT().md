@@ -1,4 +1,4 @@
-AFONT(ArrayName [,cFontName])<br>
+AFONT(ArrayName [,cFontName [,nFontSize | nFontCharSet [, nFlags]]])<br>
 
 
 ### Remarks
@@ -11,14 +11,25 @@ Name of array to place the font information into.<br>
 **cFontName**<br>
 Specifies the name of the font for which information is placed into the array.<br><br>
 
+**nFontSize**<br>
+Specifies a size for the font to look for.<br><br>
+
+**nFontCharSet**<br>
+Specifies a character set for the font.<br><br>
+
+**nFontFlags**<br>
+nFontFlag | Description
+ -- | --
+ 0 | Third parameter is treated as a font size value.<br>If third parameter is -1, array is updated with all available font sizes for the font specified in cFontName for nonproportional fonts, such as MS Sans Serif, and AFONT( ) returns True (.T.). This behavior in Visual FoxPro 8.0 and later is equivalent to passing only the first two parameters.
+1 | Third parameter is treated as a font character set. Array is populated with character sets available for the specified font.<br>If the third parameter passed is -1, array is updated with all available font character sets for the font specified in cFontName.
+
+
+
 ### Example
->`* Demonstrate the AFONT() function`<br>
->`CLOSE ALL`<br>
->`CLEAR ALL`<br>
->
->`? AFONT(afInfo)`<br>
->
->`LIST MEMO LIKE afInfo`<br>
+	
+	* Demonstrate the AFONT() function
+	? AFONT(afInfo)
+	LIST MEMO LIKE afInfo
 
 
 ### Note
