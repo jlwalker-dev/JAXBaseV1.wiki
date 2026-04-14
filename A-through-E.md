@@ -20,7 +20,7 @@
 AEVENTS() (Ver 2)<br>
 [[AFIELDS()]]<br>
 [[AFONT()]]<br>
-[[AFONTGLYPHS()]]<>
+[[AFONTGLYPHS()]]<br>
 [[AFONTINFO()]]<br>
 [[AINS()]]<br>
 [[AINSTANCE()]]<br>
