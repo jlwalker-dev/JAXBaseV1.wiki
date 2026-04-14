@@ -40,4 +40,7 @@ Due to differences in Windows and Linux, the AFONT() function simply retrieves f
 If the cFontName parameter is not passed, all available font information is loaded to the array.<br>
 
 ### See Also
+[[FONTGLYPHS()]] Function<br>
+[[FONTINFO()]] Function<br>
 [[TXTWDITH()]] Function<br>
+Functions [[A through E]]<br>
