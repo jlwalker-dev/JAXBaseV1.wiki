@@ -33,6 +33,8 @@ nFontFlag | Description
 
 
 ### Note
+AFONT() returns .T. for success or .F. for an error or font not found.<br>
+
 Due to differences in Windows and Linux, the AFONT() function simply retrieves font information with name as the only filter.<br>
 
 If the cFontName parameter is not passed, all available font information is loaded to the array.<br>
