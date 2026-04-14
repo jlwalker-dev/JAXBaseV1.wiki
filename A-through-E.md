@@ -20,8 +20,8 @@
 AEVENTS() (Ver 2)<br>
 [[AFIELDS()]]<br>
 [[AFONT()]]<br>
-[[AFONTINFO()]]<br>
 [[AFONTGLYPHS()]]<>
+[[AFONTINFO()]]<br>
 [[AINS()]]<br>
 [[AINSTANCE()]]<br>
 [[ALEN()]]<br>
