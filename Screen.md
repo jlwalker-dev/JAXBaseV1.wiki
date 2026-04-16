@@ -51,7 +51,7 @@ WindowState | Current state: 0=Normal, 1=Minimized, 2=Maximized
 ### Notes
 The JAXBase _Screen object is read-only<br>
 
-You can use CREATEOBJECT() to create a _Screen object, but it will be an empty class with no connection to the JAXBase environment.<br>
+You can use CREATEOBJECT() to create a Screen object, but it will be an empty class with no connection to the JAXBase environment.<br>
 <br>
 
 [[Class Reference]]<br>
