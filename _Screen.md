@@ -1,4 +1,6 @@
-The _Screen class is used by JAXBase to provide access to the visual object in the system.
+The _Screen class is used by JAXBase to provide access to the visual object in the system.  You can use CREATEOBJECT() to create a _Screen object, but it will be an empty class with no connection to the JAXBase environment.<br>
+
+<br>
 
 Property | Description
  -- | --
