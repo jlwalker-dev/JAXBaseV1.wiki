@@ -28,4 +28,4 @@ If the cName parameter is omitted, then all form references are returned.<br><br
 [[AGETFORMSETS()]] Function<br>
 [[FORM]] Class<br>
 [[FORMSET]] Class<br>
-[[_Screen]] Class<br>
+[[SCREEN]] Class<br>
