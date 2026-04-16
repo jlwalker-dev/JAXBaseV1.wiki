@@ -22,8 +22,6 @@ AEVENTS() (Ver 2)<br>
 [[AFONT()]]<br>
 [[AFONTGLYPHS()]]<br>
 [[AFONTINFO()]]<br>
-[[AGETFORMS()]]<br>
-[[AGETFORMSETS()]]<br>
 [[AINS()]]<br>
 [[AINSTANCE()]]<br>
 [[ALEN()]]<br>
