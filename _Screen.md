@@ -1,7 +1,14 @@
+### WARNING
+Like all objects in JAXBase, all controls associated with this class are referenced using ControlCount and the Objects[] array properties.<br>
+
+<br>
+
+### Remarks
 The _Screen class is used by JAXBase to provide access to the visual object in the system.  You can use CREATEOBJECT() to create a _Screen object, but it will be an empty class with no connection to the JAXBase environment.<br>
 
 <br>
 
+### Properties
 Property | Description
  -- | --
 ActiveControl | Object reference to the currently focused control on the active form
@@ -38,7 +45,13 @@ Visible | Whether the main JAXBase window is visible
 Width | Width of the client area of the main JAXBase window
 WindowState | Current state: 0=Normal, 1=Minimized, 2=Maximized
 
-<br><br>
+<br>
+
+### Notes
+The JAXBase _Screen object is read-only<br>
+
+<br>
+
 [[Class Reference]]<br>
 [[Class Reference ‐ Page 2]]<br>
 [[Class Reference ‐ Page 3]]<br>
