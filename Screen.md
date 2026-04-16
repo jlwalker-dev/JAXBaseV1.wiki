@@ -39,7 +39,7 @@ MaxButton | Determines if Maximize button is enabled
 MinButton | Determines if Minimize button is enabled
 Monitor | Reference to the monitor that the top left corner of the main JAXBase window resides
 Movable | Whether the user can move the main window by dragging the title bar
-Objects | Collection/array of controls directly attached to the main JAXBase window
+Objects | Array of forms and formsets directly registered in the JAXBase environment
 Picture | Background image displayed on the main desktop area
 Top | Top position int the client area of the main window
 Visible | Whether the main JAXBase window is visible
