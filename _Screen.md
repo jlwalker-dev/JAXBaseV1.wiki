@@ -23,24 +23,25 @@ Caption | Title text displayed in the main window title bar
 Closable | Whether the main window can be closed via the control menu (.T./.F.)
 ControlCount | Number of controls directly on the _SCREEN 
 ControlBox | Whether the control box (minimize/maximize/close buttons) is visible
-FontBold |
-FontItalic |
-FontName |
-FontSize |
+FontBold | Determins if text is displayed in bold
+FontItalic | Determines if text is displayed in italics
+FontName | Name of font used to display text
+FontSize | Size of font
 ForeColor | Text color for output to the main screen area
 Height | Height of the client area of the main JAXBase window
 Icon | Icon displayed in the title bar and taskbar for the main window
-Left | Left position of the client area of the main window
-MaxHeight |
+Left | Left position in the client area of the main window
+MaxHeight | Maximum allowable height of the main window
 MinHeight | Minimum allowable height of the main window
-MaxWidth | 
+MaxWidth | Maximum  allowable width of the window
 MinWidth | Minimum allowable width of the window
-MaxButton | 
+MaxButton | Determines if Maximize button is enabled
 MinButton | Determines if Minimize button is enabled
+Monitor | Reference to the monitor that the top left corner of the main JAXBase window resides
 Movable | Whether the user can move the main window by dragging the title bar
 Objects | Collection/array of controls directly attached to the main JAXBase window
 Picture | Background image displayed on the main desktop area
-Top | Top position of the client area of the main window
+Top | Top position int the client area of the main window
 Visible | Whether the main JAXBase window is visible
 Width | Width of the client area of the main JAXBase window
 WindowState | Current state: 0=Normal, 1=Minimized, 2=Maximized
