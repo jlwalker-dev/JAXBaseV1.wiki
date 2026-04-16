@@ -1,10 +1,10 @@
 ### WARNING
-Like all objects in JAXBase, all controls associated with this class are referenced using ControlCount and the Objects[] array properties.<br>
+Like all objects in JAXBase, all controls associated with this class are referenced using ControlCount and the Objects[] array properties.<br><br>
 
 <br>
 
 ### Remarks
-The _Screen class is used by JAXBase to provide access to the visual object in the system.  You can use CREATEOBJECT() to create a _Screen object, but it will be an empty class with no connection to the JAXBase environment.<br>
+The _Screen class is used by JAXBase to provide access to the visual object in the system.<br<br>
 
 <br>
 
@@ -51,6 +51,7 @@ WindowState | Current state: 0=Normal, 1=Minimized, 2=Maximized
 ### Notes
 The JAXBase _Screen object is read-only<br>
 
+You can use CREATEOBJECT() to create a _Screen object, but it will be an empty class with no connection to the JAXBase environment.<br>
 <br>
 
 [[Class Reference]]<br>
