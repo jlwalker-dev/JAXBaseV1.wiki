@@ -30,7 +30,6 @@ GETCP() (Ver 2)<br>
 GETFIELDSTATE() (Ver 2)<br>
 GETFONT() (Ver 2)<br>
 [[GETFORM()]]<br>
-[[GETFORMOBJECT()]]<br>
 [[GETJSON()]]<br>
 GETNEXTMODIFIED() (Ver 2)<br>
 [[GETOBJECT()]]<br>
