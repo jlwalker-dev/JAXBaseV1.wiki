@@ -9,16 +9,14 @@ A highly improved version of the AFONT() function creating a 2D array with full 
 Name of array to place the font information into.<br>
 
 **cFontName**<br>
-Specifies the name of the font for which information is placed into the array.<br><br>
+Optional parameter specifies the name match for which font information is placed into the array.<br><br>
 
 ### Example
->`* Demonstrate the AFONT() function`<br>
->`CLOSE ALL`<br>
->`CLEAR ALL`<br>
->
->`? AFONT(afInfo)`<br>
->
->`LIST MEMO LIKE afInfo`<br>
+	
+	* Demonstrate the AFONTINFO() function
+	? AFONTINFO(afInfo)
+	
+	LIST MEMO LIKE afInfo
 
 
 ### Note
@@ -27,4 +25,7 @@ AFONTINFO() returns the number of array rows in the specified array.<br>
 <br>
 
 ### See Also
+[[AFONT()]] Function<br>
+[[AFONTGLYPHS()]] Function<br>
 [[TXTWDITH()]] Function<br>
+Functions [[[A through E]]
