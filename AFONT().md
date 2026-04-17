@@ -44,3 +44,5 @@ If the cFontName parameter is not passed, all available font information is load
 [[AFONTINFO()]] Function<br>
 [[TXTWDITH()]] Function<br>
 Functions [[A through E]]<br>
+Functions [[F through L]]<br>
+Functions [[M through Y]]<br>
