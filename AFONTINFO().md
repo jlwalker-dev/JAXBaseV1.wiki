@@ -28,4 +28,6 @@ AFONTINFO() returns the number of array rows in the specified array.<br>
 [[AFONT()]] Function<br>
 [[AFONTGLYPHS()]] Function<br>
 [[TXTWDITH()]] Function<br>
-Functions [[[A through E]]
+Functions [[A through E]]<br>
+Functions [[F through L]]<br>
+Functions [[M through Y]]<br>
