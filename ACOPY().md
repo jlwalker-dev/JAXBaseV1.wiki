@@ -50,4 +50,7 @@ If the array does not exist, it will be created.  If the destination is not an a
 [[AINS()]] Function<br>
 [[ASCAN()]] Function<br>
 [[ASORT()]] Function<br>
+Functions [[A through E]]<br>
+Functions [[F through L]]<br>
+Functions [[M through Y]]<br>
 [[How JAXBase Deals with Arrays]]<br>
