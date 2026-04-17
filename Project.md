@@ -1,4 +1,22 @@
-## Current Status - April 12, 2026
+## Current Status - April, 17 2026
+The ComboBox basics are working correctly and the infrastructure will easily support ColumnCount greater than 1 and should work exactly like VFP common uses.  Lots of testing left to do as this is actually a fairly complex control.  Will start with ListBox soon, but since there is a lot of identical code between the two, it should go pretty fast.<br>
+
+I'll drop the current code with those updates after ListBox is fixed.  That will also likely be the end of V0.6 and the start of 0.7 where I'll be addressing any short-comings in visual classes and getting the basics of the non-visual classes working.<br>
+
+By the end of V 0.7, I expect to have all visual classes working to documented specs and include the first version of the following open-source JAXCode based editors.<br>
+* PRG Editor
+* Table Editor
+* Form Editor
+* Class Editor
+* Project Editor
+
+I'm very serious about making all of the editors open-source and JAXCode based.  I don't want to hide anything behind the IDE that could be written in JAXCode.<br>
+
+I'm also going to take a couple of my VFP projects from some years back and see what challenges pop up to convert to JAXBase.  That will tell me a lot about future direction of the language.<br>
+
+<br>
+
+### April 12, 2026
 I realized I took a wrong turn with ComboBox and ListBox classes and had to come up with a solution to the linked arrays in those two classes represented by List and ListItemID arrays.  I could have just set up two different arrays, but quite frankly, that would have been a nightmare.  So I had another Grok session to figure out how to set up two "linked arrays" together using a common dictionary.  I'm taking my time as this is a fairly fussy bit of logic.  However, I'll update the code once I have the ComboBox working for RowSource 0 & 1 and then get ListBox updated for the same.<br>
 <br>
 The good news is that this same concept lends itself as a solution for the list/combo boxes will work to get the Collection class running like people would expect.<br>
