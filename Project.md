@@ -1,4 +1,36 @@
-## Current Status - April, 17 2026
+## Current Status - April 19, 2026
+ComboBox _List_ & _ListItem_ properties now debugged.  Both required new data types which (at this time) are not availble to the JAXCode developer.  The _List_ property uses the new datatype M, and datatype E is a dictionary.  At first, I was thinking that adding a C# style dictionary to JAXBase would be quite handy, but I realized that the Collection class was basically the XBase version.  True, the XBase version only allows numeric keys, but I'm going to hold off on any new datatypes until after Version 1 is released.
+
+RowSourceTypes 0 & 1 (which are essecially the same) work nicely.  I've got the basic logic set up for type 5 (array) but will wait until I have the ListBox debugged before I tackle that.
+
+I'll push the latest update and announce the starti of Version 0.6 development once I have ComboBox and ListBox debugged for RowSourceType 0, 1, and 5 and I've got the PRG editor able to be tied into the system.  Of course JAXBase has an internal editor for PRG files and memo fields, but JAXBase will have the ability to use an external PRG if pointed to the PRG or JXP file.  I'm not sure an external PRG editor will be that big of a deal, but there are some pretty creative people out there who might come up with some wonderful ideas.
+
+<br>
+
+**Opinion**<br>
+I've been watching the "AI revolution" for several months and I'm finally to the point of saying something about it.<br>
+
+I've been using Grok. When it comes to coding, Grok fantastic at distilling manuals and discussions down into easy to understand "lessons" with example code that almost always works.  Basically, a dynamic C# Code Bible.<br>
+
+Grok is also quite good at digging up and regurgitating code at the junior grade level.  However, if I try to do something that has no close match out there in the world, it's easy to get into a doom loop where Grok keeps switching back and forth between a few bad ideas.  I see that other AIs have the same problem.  At the first sign of entering a doom loop, I tell Grok to forget everything after a certain timestamp, and I switch over to using him as a C# Bible while I figure it out myself.<br>
+
+I just wish that AI had come along a few years earler, because I know that parts of the system would have been quite different and more streamlined had I had the ability to toss ideas and get coding advice early on. (Remember, I'm a seasoned VFP developer, not an experienced C# developer).<br>
+
+In regards to what's happening today, I think that the current AI claims are mostly hype and any company blindly replacing it's creative workers en-mass with AI is going to get exactly what they deserve.  I'll have no pity for those idiots.<br>
+
+Do I think AI has a place in the workplace?  Most definitely YES!  I've been using Grok both as a mentor and JR developer.  Grok is a fantastic search engine and can do a pretty good job of coding druge work if you give it a clear prompt, stick with drudge work, and don't try to do too much at once.  The more complex coding is best left to a human, unless someone else has already done something very similar to what you want done (which by definition then becomes copy/paste/refactor drudge work).<br>
+
+I'm near retirement, but I'm not going to drop out just because AI is here.  It's a new tool, and I've never feared learning about new tools.  What I do think is that until they have an AI that is concerned about the end result (fanciful thinking at this point), then it's going to be a fantastic search engine, decent Jr developer, and dynamic Coding Bible for developers.  I think a smart Junior Dev who puts in the time doing drudge work and using AI as a Coding Bible and search engine should excel beyond Jr level much faster than those that don't use AI.  Mid-Level devlopers will be well versed at using AI and knowing when it's best to just write the code.  Senior Devs will be engineers that layout the road map and makes sure everyone below is "doing it right".  Senior Dev work may not be as fun, anymore, but it should be interesting for the right people.<br>
+
+As for the job market, I think the closest analog is post-Y2k.  Companies are now suddenly find they are overweight on the employee side, but in a year or so, a lot of the developers that keep working on their skills will find a good job market again.  I went through the post-Y2k, kept up with my skills development and worked anywhere doinog almost anything to keep the lights on.  That very painful period lasted almost 18 months.  So have faith, do what you have to do, and keep working on your skill development.<br>
+
+Finally, I do believe that AI is going to threaten Open-Source development.  Right now the law basically allows AI companies to rip-off and ignore copyright/copyleft laws.  This will have to change.  I don't think you have a valid argument that AI is like a human who is learning by using existing materials.  It's quite obvious that AI is not creating new product, rather it's regurgitating what alreay exists.  THAT is a violation of copyright laws and I expect it's eventually going to bite those companies in the hind-quarters unless they can pull the classic trick developed by certain people (*cough* Bill & Steve) and get .Gov to ignore and even approve of their blatant violations of existing copyright law and hypocritical enforcement of said laws to protect their empires.<br>
+
+----------<br>
+
+<br>
+
+### April 17, 2026
 The ComboBox basics are working correctly and the infrastructure will easily support ColumnCount greater than 1 and should work exactly like VFP common uses.  Lots of testing left to do as this is actually a fairly complex control.  Will start with ListBox soon, but since there is a lot of identical code between the two, it should go pretty fast.<br>
 
 I'll drop the current code with those updates after ListBox is fixed.  That will also likely be the end of V0.6 and the start of 0.7 where I'll be addressing any short-comings in visual classes and getting the basics of the non-visual classes working.<br>
