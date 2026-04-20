@@ -72,7 +72,7 @@ Property | Data Type | Read Only | Description
 [[ReadOnly]] | Logical | | Specifies if the control is read only
 [[RightToLeft]] | Logical |   | Displays text in right to left order
 [[RowSource]] | Character | | Specifies the source of the values
-[[RowSourceType]] | Numeric | | Specifies the type of source
+[[RowSourceType]] | Numeric | | Specifies the type of source - **Warning: JAXBase has some differences from VFP.**
 [[Selected]] | Logical | | .T. if an item has been selected
 [[SelectedBackColor]] | Color | | The background color of the selected item in the text box portion of the control
 [[SelectedForeColor]] | Color | | The text color of the selected item in the text box portion of the control
