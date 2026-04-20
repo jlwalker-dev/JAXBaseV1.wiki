@@ -19,7 +19,7 @@ Value | Type | Description
 ### Notes
 ***AddItem***, ***AddListItem***, ***RemoveItem***, and ***RemoveListItem*** methods are ignored unless _RowSourceType_ is 0 or 1.<br>
 
-If _RowSourceType_=2 and _RowSource_=Alias.Field1,Field2,Field3... the Alias is stripped from the comma-delimited string.<br>
+If _RowSourceType_=2 and _RowSource_=Alias.Field1,Field2,Field3... the Alias is stripped from the first entry of the comma-delimited string.<br>
 
 In _RowSourceType_=4 and 6 require that the alias already be open.<br>
 
