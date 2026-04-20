@@ -38,7 +38,12 @@ Some of these improvements will be tested in Version 1.0 while others are destin
 
 [[Parallel processing]] - Controlled on a granular level for optimizing and regulating its use.<br>
 
+<br><br>
 
+### Properties
+
+**RowSourceType**<br>
+The _RowSourceType_ property, depending on the control, allows you to specify an alias which must be open.  However, if there is a fully qualified path, such as _RowSource_=C:\Data\States then if the States table is not open, it will be opened in shared mode and the control acts as normal.  If the table cannot be found or is open in exclusive mode, an error will be raised.<br>
 
 <br>
 
