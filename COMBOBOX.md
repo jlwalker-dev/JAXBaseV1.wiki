@@ -53,10 +53,10 @@ Property | Data Type | Read Only | Description
 [[ItemForeColor]] | | | The color used to display the text of items in the control
 [[ItemIDData]] | | | Retrieves the ID assigned by JAXBase
 [[Left]] | Numeric |   | Leftmost position of control in the parent
-[[List]] | Character[] | Y | The array used to access the items in the control
+[[List]] | Numeric[] | Y | The array used to access the items in the control
 [[ListCount]] | Numeric | Y | Number of items in the List array
 [[ListIndex]] | Numeric | Y | The current item index from the array
-[[ListItem]] | Character | Y | The current displayed item from the array
+[[ListItem]] | Collection[] | Y | Array holding the list item information for the combo box
 [[ListItemID]] | Numeric | Y | The current item ID from the array
 [[Margin]] | Numeric | Y | The margin width used in the text
 [[MaxLength]] | Numeric |   | Maximum height when dropdown is displayed
@@ -163,6 +163,12 @@ The backslash ("\\") is a special character when used in item expression, and th
 * If the expression begins with multiple backslashes, the item is not disabled. If you want to disable an item that begins with multiple backslashes, add a backslash and a close bracket (]) to the beginning of the item. For example, the following disables the UNC path item: 
 
 `oForm.oList.AddItem("\]\\\Server\\Share\\Folder")`
+
+List and ListItem arrays are expected to have array subscripts when used, such as:
+	
+	cItem=myCombo.List[1]
+
+If the arraay subscripts are missing, then List and ListItem will both return empty strings.  This is consistent with other XBase languages.
 
 <br>
 
