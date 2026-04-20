@@ -8,7 +8,7 @@ I'll push the latest update and announce the start of Version 0.6 development on
 <br>
 
 ***
-**Opinion**
+### Opinion
 ***
 I've been watching the "AI revolution" for several months and I'm finally to the point of saying something about it.<br>
 
