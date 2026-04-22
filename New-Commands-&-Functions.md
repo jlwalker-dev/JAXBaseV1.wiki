@@ -1,37 +1,39 @@
 ### Remarks
 **This section details plans for post Version 1.0 development.<br>**
 
-Some of these improvements will be tested in Version 1.0 while others are destined for Version 2.0 which will be written in _C++_ or _Rust_.<br><br>
+Some of these improvements will be tested in Version 1 while others are destined for Version 2 which will be written in _C++_ or _Rust_.<br>
+
+<br>
 
 ### Improvements
 
-* Security will become a central tenant of JAXBase Version 2.0 providing native encryption and secure data handling.
+* Security will become a central tenant of JAXBase Version 2.0 providing native encryption and secure data handling
 
-* Implement precision math routines for scientific and financial development. There are some very good solutions in both C++ and RUST. This may include new data types and/or commands that will allow the developer to help prevent introducing values from imprecise sources into the calculations.
+* Implement precision math routines and data types for scientific and financial development
 
-* Improved transaction handling for tables.
+* Improved transaction handling for tables
 
 * 64-bit Tables, support for indexes similar to the VFP CDX index.  Other options for 64 bit tables will include:
   * At-Rest encryption
   * Broken index detection and automatic repair
 
-* Full JSON support to improve upon what Version 1.0 provides.
+* Full JSON support to improve upon what Version 1.0 provides
 
-* Full Unicode/UTF-8 handling.
+* Full Unicode/UTF-8 handling
 
-* Multilingual support with Spanish & Russian being amongst the first supported languages.
+* Multilingual support with Spanish & Russian being amongst the first supported languages
 
-* Improve REST/HTTP client and add server capabilities.
+* Improve REST/HTTP client and add server capabilities
 
-* Ability to extend the language using plugins.
+* Ability to extend the language using plugins
 
-* Memory mapped I/O and zero-copy databases.
+* Memory mapped I/O and zero-copy databases
 
-* Improved debugging and profiling.
+* Improved debugging and profiling
 
-* Cloud integration tools.
+* Cloud integration tools
 
-* Improved AI integration and guardrails.
+* Improved AI integration and enchanced guardrails
 
 <br><br>
 
