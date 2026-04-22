@@ -27,6 +27,10 @@ _RowSourceType_=6 and 8 work identical to VFP.<br>
 
 _RowSourceType_=9 is new and a semicolon or comma-delmited list is used to populate the control.  Example: 1,2,3,4,5 is a list of numbers that will be converted to strings and placed into the control.<br>
 
+Fields in _RowSourceType_ = 2,3,4,6 that are of type Memo, General, or Blob are ignored even if specifically listed in RowSource.<br>
+
+All records marked for deletion are skipped.<br>
+
 
 
 
