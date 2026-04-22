@@ -1,4 +1,11 @@
-## Current Status - April 19, 2026
+## Current Status - April 22, 2026
+Before moving onto the ListBox class, I have decided to add RowSourceType=2 (alias), 5 (array), 6 (field list), 7 (Files), and 8 (Table structure) to make sure the new logic is sound and will make it possible to accurately emulate how VFP List and Combo boxes work (with some planned improvements and extensions coming before Version 1.0).<br>
+
+The remaining types (3 - SQL, 4 - Query, 9 - JSON, and 10 - Collection).  Type 9 will depart from VFP as I beleive POPUP support is better replaced by JSON support.<br>
+
+<br>
+
+### April 19, 2026
 ComboBox _List_ & _ListItem_ properties now debugged.  Both required new data types which (at this time) are not available to the JAXCode developer.  The _List_ property uses the new datatype M, and datatype E is a dictionary.  At first, I was thinking that adding a C# style dictionary to JAXBase would be quite handy, but I realized that the Collection class was basically the XBase version.  True, the XBase version only allows numeric keys, but I'm going to hold off on any new datatypes until after Version 1 is released.
 
 RowSourceTypes 0 & 1 (which are essentially the same) work nicely.  I've got the basic logic set up for type 5 (array) but will wait until I have the ListBox debugged before I tackle that.
