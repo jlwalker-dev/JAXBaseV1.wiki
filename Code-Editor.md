@@ -1,4 +1,4 @@
-This JAXCode program will create a simple code editor.
+This JAXBase program will create a simple code editor.
 	
 	* JAXBase program/script editor
 	oFrm=CreateObject("form",[Name="myForm";AutoCenter=.T.;Width=640;Height=480;Caption="TextBox Demo";MinWidth=640;MinHeight=480])
