@@ -30,6 +30,7 @@
   * [[Advanced Topics]]
   * [[Appendix]]
   * [[Code Examples]]
+  * [[Tools]]
 
 <br>
 
