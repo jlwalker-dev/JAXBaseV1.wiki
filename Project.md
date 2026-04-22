@@ -1,7 +1,7 @@
 ## Current Status - April 22, 2026
 Before moving onto the ListBox class, I have decided to add RowSourceType=2 (alias), 5 (array), 6 (field list), 7 (Files), and 8 (Table structure) to make sure the new logic is sound and will make it possible to accurately emulate how VFP List and Combo boxes work (with some planned improvements and extensions coming before Version 1.0).<br>
 
-The remaining types (3 - SQL, 4 - Query, 9 - JSON, and 10 - Collection).  Type 9 will depart from VFP as I beleive POPUP support is better replaced by JSON support.<br>
+The remaining types (3 - SQL, 4 - Query, 9 - JSON, and 10 - Collection) will come at or around the initial release of Version 1.  Type 9 will depart from VFP as I beleive JSON support makes more sense.<br>
 
 <br>
 
