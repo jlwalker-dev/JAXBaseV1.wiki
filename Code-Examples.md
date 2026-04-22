@@ -10,7 +10,7 @@ This page provides access to many JAXCode examples.<br><br>
 <br>
 
 ### SmallBiz Project
-The SmallBiz project will be designed for a booth or small sole proprietor system.  It will have just the basics and be designed to provide a demonstration on setting up a small business system.<br>
+The SmallBiz project will be designed for a small sole proprietor kiosk or mail order business.  It will have just the basics and be designed to provide a demonstration on setting up a small business system.<br>
 
 [[Setup]]<br>
 [[MainMenu]]<br>
@@ -22,4 +22,5 @@ The SmallBiz project will be designed for a booth or small sole proprietor syste
 [[Recieving]] (Post Version 1.0 release)<br>
 [[Reservations]] (Post Version 1.0 release)<br>
 [[Rentals]] (Post Version 1.0 release)<br>
+[[Cards]] Demo for handling credit/debit cards (Post Version 1.0 release)<br>
 
