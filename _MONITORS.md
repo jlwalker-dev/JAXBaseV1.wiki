@@ -7,14 +7,11 @@ See [[MONITOR]] for more information regarding the properties.<br>
 
 Each element is updated when a change to the monitor properties it represents is detected.<br>
 
-<br>
-
-### See Also
 If the operating system alters the number of available monitors, the the following will happen:
   * If the number of monitors increases, the new monitors will be available in the _Monitors system variable
   * If the number decreases, entries that no longer reference a device will return 0 for _Monitor_ and false (.F.) for _Primary_, while other properties will raise a system error<br>
 
-<br><br>
+<br>
 
 ### See Also
 [[_Screen]] system variable<br>
