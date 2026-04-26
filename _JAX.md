@@ -1,31 +1,35 @@
 The _JAX environment variable provides current information of the JAXBase system.<br>
 
+<br>
 
-Property | Data Type | Description
--- | -- | --
-ActiveForm | Object | Direct reference to the currently active form
-ActiveProject | Object | Direct reference to the currently active project file
-Config | Character | Configuration file name and path
-DefaultFolder | Character | Same as   SET("Default") – returns current default folder
-FullName | Character | Path and name of the JAXBase IDE or Runtime application
-Instance | Character | SYSID value differentiating multiple copies of the same application
-PathList | Character | Search paths   delimited by semicolons
-Screen | Object | Direct reference to the main JAXBase screen
-Version | Numeric | Version is returned in Major.Minor format (ex: 2.14)
-X64 | Logical | .T. indicates running under the 64-bit version
+### Properties
+
+Property | Data Type | Read Only | Description
+-- | -- | -- | --
+ActiveForm | Object | Y | Direct reference to the currently active form
+ActiveMonitor | Object | Y | Direct reference to the monitor that contains the upper left corner of the active form
+ActiveProject | Object | Y | Direct reference to the currently active project file
+Config | Character | Y | Full configuration file name including path
+DefaultFolder | Character | Y | Same as   SET("Default") which returns the current default folder
+FullName | Character | Y | Full name of the JAXBase IDE or Runtime application including path
+Instance | Character | Y | System ID differentiating multiple copies of the same application
+PathList | Character | Y | Search path list with paths delimited by semicolons
+Screen | Object | Y | Direct reference to the main JAXBase screen
+Version | Numeric | Y | Version returned as Major.Minor format (ex: 2.14)
+X64 | Logical | Y | True (.T.) indicates running under the 64-bit version
 | |
 | |
 | |
-ClassEditor | Character | Location and name of the editor (default is EDIT_VCX.APP)
-FileEditor | Character | Location and name of the editor (default is empty string)
-FormEditor | Character | Location and name of the editor (default is EDIT_SCX.APP)
-ImageEditor | Character | Location and name of the editor (default is EDIT_IMG.APP)
-LabelEditor | Character | Location and name of the editor (default is EDIT_LBX.APP)
-MenuEditor | Character | Location and name of the editor (default is EDIT_MNX.APP)
-ProjectEditor | Character | Location and name of the editor (default is EDIT_PJX.APP)
-ProgramEditor | Character | Location and name of the editor (default is empty string)
-ReportEditor | Character | Location and name of the editor (default is EDIT_RPX.APP)
-TableEditor | Character | Location and name of the editor (default is EDIT_DBF.APP)
+ClassEditor | Character | Y | Location and name of the editor (default is EDIT_VCX.APP)
+FileEditor | Character | Y | Location and name of the editor (default is empty string)
+FormEditor | Character | Y | Location and name of the editor (default is EDIT_SCX.APP)
+ImageEditor | Character | Y | Location and name of the editor (default is EDIT_IMG.APP)
+LabelEditor | Character | Y | Location and name of the editor (default is EDIT_LBX.APP)
+MenuEditor | Character | Y | Location and name of the editor (default is EDIT_MNX.APP)
+ProjectEditor | Character | Y | Location and name of the editor (default is EDIT_PJX.APP)
+ProgramEditor | Character | Y | Location and name of the editor (default is empty string)
+ReportEditor | Character | Y | Location and name of the editor (default is EDIT_RPX.APP)
+TableEditor | Character | Y | Location and name of the editor (default is EDIT_DBF.APP)
 
 <br>
 
