@@ -7,3 +7,10 @@ See [[MONITOR]] for more information regarding the properties.<br>
 
 Each element is updated when a change to the monitor properties it represents is detected.<br>
 
+<br>
+
+### See Also
+[[_Screen]] system variable<br>
+[[_JAX]] system variable<br>
+[[MONITOR]] class<br>
+[[SCREEN]] class<br>
