@@ -8,7 +8,7 @@ IRC<br>
 [[LISTBOX]]<br>
 [[MENU]]<br>
 [[MENUITEM]]<br>
-[[Monitor]]<br>
+[[MONITOR]]<br>
 [[OPTIONBUTTON]]<br>
 [[OPTIONGROUP]]<br>
 PAGE<br>
