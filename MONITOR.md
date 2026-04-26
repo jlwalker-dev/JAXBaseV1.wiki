@@ -1,0 +1,40 @@
+### Remarks
+The EMPTY class starts with no properties.  The EMPTY class is used as a basic object for storing information by various JAXBase commands and objects.<br>
+
+<br><br>
+
+### Properties
+
+Property | Data Type | Read Only|  Description
+-- | -- | -- | -- 
+[[Class]] | Character | Y | Name of the class control is based upon
+[[ClassID]] | Character | Y | ID assigned by JAXBase
+[[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
+[[Comment]] | Character |   | This property is not used by JAXBase and can hold string information for the application
+[[Height]] | Numeric | Y | Height of the working area
+[[Left]] | Numeric | Y | Leftmost position of the working area
+[[Monitor]] | Numeric | | Monitor ID representing the screen area of a monitor
+[[Name]] | Character |   | Name of object
+[[Parent]] | Object | Y | Object to which the control is attached
+[[ParentClass]] | Character | Y | Class of parent object
+[[Tag]] | Character | | This property is not used by JAXBase and can hold string information for the application
+[[Top]] | Numeric | Y | Topmost position of working area
+[[Width]] | Numeric | Y | 150 | Width of working area
+
+<br><br>
+
+### Note
+The MONITOR class represents a physical or virtual monitor attached to your computing environment which is managed by the operating system.<br>
+
+The Working Area of a Monitor may be smaller than the full size of client area, but represents the area that is not affected by notches or cutouts.<br>
+
+<br><br>
+
+### See Also
+[[_Monitors]] system variable<br>
+[[_Screen]] system variable<br>
+[[_JAX]] system variable<br>
+[[Screen]] class<br>
+[[Class Reference]]<br>
+[[Class Reference ‐ Page 2]]<br>
+[[Class Reference ‐ Page 3]]<br>
