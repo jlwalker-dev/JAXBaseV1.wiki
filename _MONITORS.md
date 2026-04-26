@@ -3,7 +3,7 @@ _MONITORS is an array of MONITOR objects which provide information on connected 
 <br>
 
 ### Notes
-See [[MONITOR]] for more information regarding the properties.<br>
+See the [[MONITOR]] class for more information regarding the available properties.<br>
 
 Each element is updated when a change to the monitor properties it represents is detected.<br>
 
