@@ -27,7 +27,7 @@ ImageEditor | Character | Y | Location and name of the editor (default is EDIT_I
 LabelEditor | Character | Y | Location and name of the editor (default is EDIT_LBX.APP)
 MenuEditor | Character | Y | Location and name of the editor (default is EDIT_MNX.APP)
 ProjectEditor | Character | Y | Location and name of the editor (default is EDIT_PJX.APP)
-ProgramEditor | Character | Y | Location and name of the editor (default is empty string)
+ProgramEditor | Character | Y | Location and name of the editor (default is empty string which brings up the internal code editor)
 ReportEditor | Character | Y | Location and name of the editor (default is EDIT_RPX.APP)
 TableEditor | Character | Y | Location and name of the editor (default is EDIT_DBF.APP)
 
