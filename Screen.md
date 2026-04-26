@@ -39,6 +39,7 @@ MinWidth | Minimum allowable width of the window
 MaxButton | Determines if Maximize button is enabled
 MinButton | Determines if Minimize button is enabled
 Monitor | Reference to the monitor that the top left corner of the main JAXBase window resides
+[MousePointer]] | Numeric | | Controls what mouse pointer is used when pointer is over the control
 Movable | Whether the user can move the main window by dragging the title bar
 Objects | Array of forms and formsets directly registered in the JAXBase environment
 Picture | Background image displayed on the main desktop area
