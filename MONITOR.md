@@ -30,7 +30,7 @@ The _monitor_ class can only be assigned a non-zero value once, and after that a
 
 The Working Area of a Monitor may be smaller than the full size of client area, but represents the area that is not affected by notches or cutouts.<br>
 
-If the operating system alters the number of available monitors, the the following will happen:
+If the operating system alters the number of available monitors, the following will happen:
   * If the number of monitors increases, the new monitors will be available in the _Monitors system variable
   * If the number decreases, entries that no longer reference a device will return 0 for _Monitor_ and false (.F.) for _Primary_, while other properties will raise a system error<br>
 
