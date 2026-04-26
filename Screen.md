@@ -21,6 +21,7 @@ BaseClass | Returns "Screen"
 BorderStyle | Style of the window border (0=None, 1=Fixed Single, 2=Sizable, 3=Fixed Dialog)
 Caption | Title text displayed in the main window title bar
 Closable | Whether the main window can be closed via the control menu (.T./.F.)
+Comment | Property unused by JAXBase which can hold a user defined value
 ControlCount | Number of controls directly on the _SCREEN 
 ControlBox | Whether the control box (minimize/maximize/close buttons) is visible
 FontBold | Determins if text is displayed in bold
