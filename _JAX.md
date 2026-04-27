@@ -1,4 +1,4 @@
-The _JAX environment variable provides current information of the JAXBase system.<br>
+The _JAX environment variable is analogous to the _VFP variable in Visual FoxPro and provides current information of the JAXBase application.<br>
 
 <br>
 
