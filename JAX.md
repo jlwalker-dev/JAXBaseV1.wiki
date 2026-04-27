@@ -9,10 +9,10 @@ Property | Data Type | Read Only | Description
 ActiveForm | Object | Y | Direct reference to the currently active form
 ActiveMonitor | Object | Y | Direct reference to the monitor that contains the upper left corner of the active form
 ActiveProject | Object | Y | Direct reference to the currently active project file
+ClassID | Character | Y | System ID differentiating multiple copies of the same application
 Config | Character | Y | Full configuration file name including path
 DefaultFolder | Character | Y | Same as   SET("Default") which returns the current default folder
 FullName | Character | Y | Full name of the JAXBase IDE or Runtime application including path
-Instance | Character | Y | System ID differentiating multiple copies of the same application
 PathList | Character | Y | Search path list with paths delimited by semicolons
 Screen | Object | Y | Direct reference to the main JAXBase screen
 Version | Numeric | Y | Version returned as Major.Minor format (ex: 2.14)
