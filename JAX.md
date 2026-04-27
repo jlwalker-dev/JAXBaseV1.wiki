@@ -19,19 +19,23 @@ Version | Numeric | Y | Version returned as Major.Minor format (ex: 2.14)
 X64 | Logical | Y | True (.T.) indicates running under the 64-bit version
 | |
 | |
-| |
-ClassEditor | Character | Y | Location and name of the editor (default is EDIT_VCX.APP)
-FileEditor | Character | Y | Location and name of the editor (default is empty string)
-FormEditor | Character | Y | Location and name of the editor (default is EDIT_SCX.APP)
-ImageEditor | Character | Y | Location and name of the editor (default is EDIT_IMG.APP)
-LabelEditor | Character | Y | Location and name of the editor (default is EDIT_LBX.APP)
-MenuEditor | Character | Y | Location and name of the editor (default is EDIT_MNX.APP)
-ProjectEditor | Character | Y | Location and name of the editor (default is EDIT_PJX.APP)
-ProgramEditor | Character | Y | Location and name of the editor (default is empty string which brings up the internal code editor)
-ReportEditor | Character | Y | Location and name of the editor (default is EDIT_RPX.APP)
-TableEditor | Character | Y | Location and name of the editor (default is EDIT_DBF.APP)
+**Editor references** | | 
+ClassEditor | Character |  | Location and name of the editor (default is EDIT_VCX.APP)
+FileEditor | Character |  | Location and name of the editor (default is empty string)
+FormEditor | Character |  | Location and name of the editor (default is EDIT_SCX.APP)
+ImageEditor | Character |  | Location and name of the editor (default is EDIT_IMG.APP)
+LabelEditor | Character |  | Location and name of the editor (default is EDIT_LBX.APP)
+MenuEditor | Character |  | Location and name of the editor (default is EDIT_MNX.APP)
+ProjectEditor | Character |  | Location and name of the editor (default is EDIT_PJX.APP)
+ProgramEditor | Character |  | Location and name of the editor (default is empty string which brings up the internal code editor)
+ReportEditor | Character |  | Location and name of the editor (default is EDIT_RPX.APP)
+TableEditor | Character |  | Location and name of the editor (default is EDIT_DBF.APP)
 
 <br>
 
 ### Note
-A JAX object is read only.  Changes to associated SET commands are reflected immediately.<br>
+Except for the editor references, a JAX object is read only.  All properties reflect the current state of the application.<br>
+
+Reminder: SET commands reflect the current state in the current [[datasession]].
+
+Creating a JAX class via JAX code will provide information on the environment, but the editor references will be blank.  Altering them will not affect the JAXBase environment.<br>
