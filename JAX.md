@@ -38,4 +38,4 @@ Except for the editor references, a JAX object is read only.  All properties ref
 
 Reminder: SET commands reflect the current state in the current [[datasession]].
 
-Creating a JAX class via JAX code will provide information on the environment, but the editor references will be blank.  Altering them will not affect the JAXBase environment.<br>
+Creating a JAX class via code will provide information on the environment, but the editor references will be blank.  Altering them will not affect the JAXBase environment.<br>
