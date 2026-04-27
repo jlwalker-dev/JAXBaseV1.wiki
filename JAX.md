@@ -1,4 +1,4 @@
-The _JAX variable is analogous to the _VFP variable in Visual FoxPro.  It is an application wide variable that provides information about the environment.  The JAX class is used to create the _JAX variable.  You can create a JAX class variable in your program and like the _JAX variable, it will be a read-only object.<br>
+The object is used to create the [[_JAX]] variable which is analogous to the _VFP variable in Visual FoxPro.
 
 <br>
 
