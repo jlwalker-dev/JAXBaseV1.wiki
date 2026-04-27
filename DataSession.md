@@ -1,7 +1,16 @@
-Property | Type | ReadOnly | Description
- -- | -- | -- | --
-Datasession | Numeric | | 1 - Use the public data session<br>2 - Use the next lowest open data session as the private data session for this form.
+### Remarks
+A data session is a protected environment for tables and databases.  The same database or table can be opened up in different data sessions and they will be treated the same as a multi-user environment.<br>
 
 <br>
-Data sessions are siloed containers for tables and databases.  Each data session has its own set of JAXBase Settings (controlled by the SET command).  When a new data session is created, the settings are copied from the current settings in Data Session 1.<br><br>
 
+### Notes
+Data sessions are siloed containers for tables and databases.  Each data session has its own set of JAXBase Settings (controlled by the SET command).  When a new data session is created, the settings are copied from the current settings of Data Session 1.<br>
+
+The FORM class contains the _Datasession_ property and is read-only at runtime. Its value can be <br>
+&nbsp;&nbsp;&nbsp;1 - Use the public data session<br>&nbsp;&nbsp;&nbsp;2 - Use the next lowest open data session as the private data session for this form.<br>
+
+<br>
+
+### See Also
+[[FORM]] class<br>
+[[SET COMMANDS]]
