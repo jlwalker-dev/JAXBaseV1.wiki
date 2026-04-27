@@ -3,6 +3,7 @@ HTTP<br>
 [[IMAGE]]<br>
 IPC<br>
 IRC<br>
+[[JAX]]<br>
 [[LABEL]]<br>
 [[LINE]]<br>
 [[LISTBOX]]<br>
