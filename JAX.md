@@ -19,14 +19,16 @@ X64 | Logical | Y | True (.T.) indicates running under the 64-bit version
 | |
 | |
 **Editor references** | | 
-ClassEditor | Character |  | Location and name of the editor (default is EDIT_VCX.APP)
+ClassEditor | Character |  | Location and name of the editor (default is EDIT_CLX.APP)
 FileEditor | Character |  | Location and name of the editor (default is empty string)
 FormEditor | Character |  | Location and name of the editor (default is EDIT_SCX.APP)
 ImageEditor | Character |  | Location and name of the editor (default is EDIT_IMG.APP)
 LabelEditor | Character |  | Location and name of the editor (default is EDIT_LBX.APP)
+LibraryEditor | Character | | Location and name of the editor (default is EDIT_VCX.APP)
 MenuEditor | Character |  | Location and name of the editor (default is EDIT_MNX.APP)
 ProjectEditor | Character |  | Location and name of the editor (default is EDIT_PJX.APP)
 ProgramEditor | Character |  | Location and name of the editor (default is empty string which brings up the internal code editor)
+QueryEditor | Character | | Location and name of the editor (default is EDIT_QRP.APP)
 ReportEditor | Character |  | Location and name of the editor (default is EDIT_RPX.APP)
 TableEditor | Character |  | Location and name of the editor (default is EDIT_DBF.APP)
 
