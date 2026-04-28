@@ -14,14 +14,17 @@ Config | Character | Y | Full configuration file name including path
 DefaultFolder | Character | Y | Same as SET("Default") which returns the current default folder
 FullName | Character | Y | Full name of the JAXBase IDE or Runtime application including path
 PathList | Character | Y | Search path list with paths delimited by semicolons
+ToolFolder | Character | Y | JAX Tools folder
 Version | Numeric | Y | Version returned as Major.Minor format (ex: 2.14)
 X64 | Logical | Y | True (.T.) indicates running under the 64-bit version
 | |
 | |
-**Editor references** | | 
+**Editor references** | | | The default folder is ToolFolder 
+BlobEditor | Character | | Location and name of the editor (default is EDIT_HEX.APP)
 ClassEditor | Character |  | Location and name of the editor (default is EDIT_CLX.APP)
 FileEditor | Character |  | Location and name of the editor (default is empty string)
 FormEditor | Character |  | Location and name of the editor (default is EDIT_SCX.APP)
+GeneralEidotr | Character | | Loaction and name of the editor (default is EDIT_GEN.APP)
 ImageEditor | Character |  | Location and name of the editor (default is EDIT_IMG.APP)
 LabelEditor | Character |  | Location and name of the editor (default is EDIT_LBX.APP)
 LibraryEditor | Character | | Location and name of the editor (default is EDIT_VCX.APP)
