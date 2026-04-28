@@ -11,10 +11,9 @@ ActiveMonitor | Object | Y | Direct reference to the monitor that contains the u
 ActiveProject | Object | Y | Direct reference to the currently active project file
 ClassID | Character | Y | System ID differentiating multiple copies of the same application
 Config | Character | Y | Full configuration file name including path
-DefaultFolder | Character | Y | Same as   SET("Default") which returns the current default folder
+DefaultFolder | Character | Y | Same as SET("Default") which returns the current default folder
 FullName | Character | Y | Full name of the JAXBase IDE or Runtime application including path
 PathList | Character | Y | Search path list with paths delimited by semicolons
-Screen | Object | Y | Direct reference to the main JAXBase screen
 Version | Numeric | Y | Version returned as Major.Minor format (ex: 2.14)
 X64 | Logical | Y | True (.T.) indicates running under the 64-bit version
 | |
