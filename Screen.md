@@ -120,6 +120,7 @@ You can use CREATEOBJECT() to create a Screen object, but it will be an empty cl
 [[FORM]] Class<br>
 [[FORMSET]] Class<br>
 [[MONITOR]] Class<br>
+[[_Screen]] system object<br>
 [[Class Reference]]<br>
 [[Class Reference ‐ Page 2]]<br>
 [[Class Reference ‐ Page 3]]<br>
