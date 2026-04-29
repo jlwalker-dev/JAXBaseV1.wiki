@@ -37,10 +37,10 @@ If the operating system alters the number of available monitors, the following w
 <br><br>
 
 ### See Also
-[[_Monitors]] system variable<br>
-[[_Screen]] system variable<br>
+[[_MONITORS]] system variable<br>
+[[_SCREEN]] system variable<br>
 [[_JAX]] system variable<br>
-[[Screen]] class<br>
+[[SCREEN]] class<br>
 [[Class Reference]]<br>
 [[Class Reference ‐ Page 2]]<br>
 [[Class Reference ‐ Page 3]]<br>
