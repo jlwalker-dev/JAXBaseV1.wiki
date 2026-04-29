@@ -4,7 +4,7 @@ Like all objects in JAXBase, all controls associated with this class are referen
 <br>
 
 ### Remarks
-The _Screen class is used by JAXBase to provide access to the visual object in the system.<br<br>
+The _Screen class is used by JAXBase to provide access to the visual objects in the system.<br<br>
 
 <br>
 
