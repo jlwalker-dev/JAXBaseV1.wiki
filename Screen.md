@@ -59,18 +59,13 @@ Property | Description
 Method | Description
 -- | --
 [[AddProperty]] | Adds a property to the control.
-[[AddObject]] | Allows you to add an object to the control
 [[Move]] | Moves the control to a new position.
 [[ReadExpression]] | Used to read an expression as shown on the property sheet of an editor.
 [[ReadMethod]] | Used to read the source code of a method. Typically, used by an editor application.
 [[Refresh]] | Repaints the control and updates any values.
-[[Release]] | Causes the control to be closed and released from memory
-[[RemoveObject]] | Removes object from the control
-[[ResetToDefault]] | Resets properties to default value of the control.
 [[SaveAsClass]] | Saves the object as a class.
 [[SetAll]] | Sets a specific property in all child objects to a value
 [[SetFocus]] | Sets focus to the control.
-[[SetMousePointer]] | Sets the mouse pointer to a specific icon
 [[Show]] | Causes the control to be displayed
 [[WriteExpression]] | Writes an expression.
 [[WriteMethod]] | Writes a method to the control.
