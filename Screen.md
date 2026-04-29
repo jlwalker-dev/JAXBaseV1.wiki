@@ -112,7 +112,7 @@ Event | Description
 <br>
 
 ### Notes
-You can use CREATEOBJECT() to create a Screen object, but it will be an empty class with no connection to the JAXBase environment.<br>
+You can use CREATEOBJECT() to create a Screen object, but it will be an empty class with no connection to the JAXBase environment or the IDE.<br>
 
 <br>
 
