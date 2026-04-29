@@ -19,7 +19,7 @@ Property | Data Type | Read Only|  Description
 [[ParentClass]] | Character | Y | Class of parent object
 [[Tag]] | Character | | This property is not used by JAXBase and can hold string information for the application
 [[Top]] | Numeric | Y | Topmost position of working area
-[[Width]] | Numeric | Y | 150 | Width of working area
+[[Width]] | Numeric | Y | Width of working area
 
 <br><br>
 
