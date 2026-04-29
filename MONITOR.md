@@ -26,7 +26,7 @@ Property | Data Type | Read Only|  Description
 ### Note
 The MONITOR class represents a physical or virtual monitor attached to your computing environment which is managed by the operating system.<br>
 
-The _monitor_ class can only be assigned a non-zero value once, and after that any new values are ignored.
+The _monitor_ property can only be assigned a non-zero value once, and after that any new values are ignored.  Each monitor must have a unique integer value.
 
 The Working Area of a Monitor may be smaller than the full size of client area, but represents the area that is not affected by notches or cutouts.<br>
 
