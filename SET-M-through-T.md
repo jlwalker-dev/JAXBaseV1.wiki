@@ -25,6 +25,7 @@
 &nbsp;&nbsp;&nbsp;[[SET SKIP]]<br>
 &nbsp;&nbsp;&nbsp;[[SET SPACE]]<br>
 &nbsp;&nbsp;&nbsp;[[SET SQLCONNECTION]]<br>
+&nbsp;&nbsp;&nbsp;[[SET STACKSIZE]]<br>
 &nbsp;&nbsp;&nbsp;[[SET STEP]]<br>
 &nbsp;&nbsp;&nbsp;[[SET STRICTDATE]]<br>
 &nbsp;&nbsp;&nbsp;[[SET SYSMENU]]<br>
