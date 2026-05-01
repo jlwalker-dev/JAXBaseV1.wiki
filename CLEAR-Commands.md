@@ -4,10 +4,10 @@
 [[CLEAR CLASSLIB]]<br>
 [[CLEAR CONSOLE]]<br>
 [[CLEAR DEBUG]]<br>
-[[CLEAR JLES]]<br>
 [[CLEAR EVENTS]]<br>
 [[CLEAR ERRORS]]<br>
 [[CLEAR FIELDS]]<br>
+[[CLEAR JLES]]<br>
 [[CLEAR MEMORY]]<br>
 [[CLEAR PROGRAM]]<br>
 [[CLEAR READ]]<br>
