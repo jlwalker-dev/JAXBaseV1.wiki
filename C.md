@@ -9,10 +9,10 @@
 &nbsp;&nbsp;&nbsp;[[CLEAR CLASSLIB]]<br>
 &nbsp;&nbsp;&nbsp;[[CLEAR CONSOLE]]<br>
 &nbsp;&nbsp;&nbsp;[[CLEAR DEBUG]]<br>
-&nbsp;&nbsp;&nbsp;[[CLEAR DLLS]]<br>
 &nbsp;&nbsp;&nbsp;[[CLEAR EVENTS]]<br>
 &nbsp;&nbsp;&nbsp;[[CLEAR ERRORS]]<br>
 &nbsp;&nbsp;&nbsp;[[CLEAR FIELDS]]<br>
+&nbsp;&nbsp;&nbsp;[[CLEAR JLES]]<br>
 &nbsp;&nbsp;&nbsp;[[CLEAR MEMORY]]<br>
 &nbsp;&nbsp;&nbsp;[[CLEAR PROGRAM]]<br>
 &nbsp;&nbsp;&nbsp;[[CLEAR READ]]<br>
