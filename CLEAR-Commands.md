@@ -1,9 +1,15 @@
 [[CLEAR]]<br>
+[[CLEAR ALL]]<br>
 [[CLEAR CLASS]]<br>
+[[CLEAR CLASSLIB]]<br>
 [[CLEAR CONSOLE]]<br>
+[[CLEAR DEBUG]]
+[[CLEAR DLLS]]<br>
 [[CLEAR EVENTS]]<br>
 [[CLEAR ERRORS]]<br>
-[[CLEAR MACROS]]<br>
+[[CLEAR FIELDS]]<br>
 [[CLEAR MEMORY]]<br>
 [[CLEAR PROGRAM]]<br>
+[[CLEAR READ]]<br>
+[[CLEAR RESOURCES]]<br>
 [[CLEAR TYPEAHEAD]]<br>
