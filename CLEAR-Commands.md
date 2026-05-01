@@ -3,7 +3,7 @@
 [[CLEAR CLASS]]<br>
 [[CLEAR CLASSLIB]]<br>
 [[CLEAR CONSOLE]]<br>
-[[CLEAR DEBUG]]
+[[CLEAR DEBUG]]<br>
 [[CLEAR DLLS]]<br>
 [[CLEAR EVENTS]]<br>
 [[CLEAR ERRORS]]<br>
