@@ -4,7 +4,7 @@
 [[CLEAR CLASSLIB]]<br>
 [[CLEAR CONSOLE]]<br>
 [[CLEAR DEBUG]]<br>
-[[CLEAR DLLS]]<br>
+[[CLEAR JLES]]<br>
 [[CLEAR EVENTS]]<br>
 [[CLEAR ERRORS]]<br>
 [[CLEAR FIELDS]]<br>
