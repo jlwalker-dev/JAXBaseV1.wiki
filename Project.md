@@ -1,9 +1,9 @@
 ## Current Status - May 2, 2026
-I'm packing more code into V0.5 as I'm putting things together, becaue I'm realizing that I can get several things, like ON ERROR and other language constructs, working with minimal additional effort beause the infrastructure is now there.  I've written up a lot of notes and am going to move onto V0.6 after I've debugged yjr mre TRY/CATCH and ON ERROR logic, and get ComboBox/ListBox working for row source types for 0-None, 1-Values, and 5-Arrays.  
+I'm packing more code into V0.5 as I'm putting things together, becaue I'm realizing that I can get several things, like ON ERROR and other language constructs, working with minimal additional effort beause the infrastructure is now there.  I've written up a lot of notes and am going to move onto V0.6 after I've debugged TRY/CATCH and ON ERROR logic, and get ComboBox/ListBox working for row source types for 0-None, 1-Values, and 5-Arrays.  
 
-I realized I need to add events to the DBF code to detect when the the table is opened/closed, the record pointer moves, a record's deletion status changes, or a field is updated.  May also need to create an event for when the controlling index is changed, but I'm not sure on that.  That's all stuff that needs to be finalized in V0.8, but sooner would be better.<br>
+I realized that supporting anything table related means that I need to add events to the DBF code to detect when the the table is opened/closed, the record pointer moves, a record's deletion status changes, or a field is updated.  May also need to create an event for when the controlling index is changed, but I'm not sure on that.  That's all stuff that needs to be finalized by V0.8.<br>
 
-Try/Catch had several restarts as I was forced to really get into a deep dive on expected execution flow and handling.  I'm happy to say it looks like I got it smoothed out using the current logic.<br>
+Try/Catch had several restarts as I was forced to really get into a deep dive on expected execution flow and handling.  I'm happy to say it looks like I got it smoothed out with some not-quite-minor updates.<br>
 
 <br>
 
