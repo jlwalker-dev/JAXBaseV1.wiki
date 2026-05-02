@@ -1,4 +1,13 @@
-## Current Status - April 22, 2026
+## Current Status - May 2, 2026
+I'm packing more code into V0.5 as I'm putting things together, becaue I'm realizing that I can get several things, like ON ERROR and other language constructs, working with minimal additional effort beause the infrastructure is now there.  I've written up a lot of notes and am going to move onto V0.6 after I've debugged yjr mre TRY/CATCH and ON ERROR logic, and get ComboBox/ListBox working for row source types for 0-None, 1-Values, and 5-Arrays.  
+
+I realized I need to add events to the DBF code to detect when the the table is opened/closed, the record pointer moves, a record's deletion status changes, or a field is updated.  May also need to create an event for when the controlling index is changed, but I'm not sure on that.  That's all stuff that needs to be finalized in V0.8, but sooner would be better.<br>
+
+Try/Catch had several restarts as I was forced to really get into a deep dive on expected execution flow and handling.  I'm happy to say it looks like I got it smoothed out using the current logic.<br>
+
+<br>
+
+### April 22, 2026
 Before moving onto the ListBox class, I have decided to add RowSourceType=2 (alias), 5 (array), 6 (field list), 7 (Files), and 8 (Table structure) to make sure the new logic is sound and will make it possible to accurately emulate how VFP List and Combo boxes work (with some planned improvements and extensions coming before Version 1.0).<br>
 
 The remaining types (3 - SQL, 4 - Query, 9 - JSON, and 10 - Collection) will come at or around the initial release of Version 1.  Type 9 will depart from VFP as I believe JSON support makes more sense.<br>
