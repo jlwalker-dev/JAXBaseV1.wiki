@@ -3,7 +3,7 @@
 
 Some of these improvements will be tested in Version 1 while others are destined for Version 2 which will be written in _C++_ or _Rust_ with a UI framework like [QT](https://www.qt.io/development/qt-framework) for superior cross-platform capabilities.<br>
 
-`<a href="https://www.qt.io/development/qt-framework" target="_blank" rel="noopener noreferrer">QT</a>`
+<a href="https://www.qt.io/development/qt-framework" target="_blank" rel="noopener noreferrer">QT</a>
 
 
 <br>
