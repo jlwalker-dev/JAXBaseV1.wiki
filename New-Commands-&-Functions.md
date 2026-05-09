@@ -1,7 +1,7 @@
 ### Remarks
 **This section details plans for post Version 1.0 development.<br>**
 
-Some of these improvements will be tested in Version 1 while others are destined for Version 2 which will be written in _C++_ or _Rust_ with a UI framework like [QT](https://www.qt.io/development/qt-framework) for superior cross-platform capabilities.<br>
+Some of these improvements will be tested in Version 1 while others are destined for Version 2 which will be written in _C++_ or _Rust_ with a UI framework like [QT](https://www.qt.io/development/qt-framework) (external link) for superior cross-platform capabilities.<br>
 
 <br>
 
