@@ -44,7 +44,6 @@ Some of these improvements will be tested in Version 1 while others are destined
 
 <br><br>
 
-
 ### Properties
 
 **RowSourceType**<br>
@@ -52,6 +51,11 @@ The _RowSourceType_ property, depending on the control, allows you to specify an
 
 **DisabledDeleted**<br>
 ListBox and ComboBox controls will have this new property which has a default of false (.F.).  If true (.T.) then deleted records will be included in the respective controls as disabled.<br>
+
+**Form.DrewsResize** (working name)<br>
+Boolean value, when True (.T.), causes the controls on the form to be resized with the form, including font size.  Works in conjunction with the anchor property.<br>
+
+A demonstration of what this property will do can be seen in the VFP Visual MaxFrame by Drew Speedie.<br><br>
 
 
 <br>
