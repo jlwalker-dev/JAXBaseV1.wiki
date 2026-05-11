@@ -43,7 +43,7 @@ Property | Data Type | Read Only | Description
 [[MaxLength]] | Numeric | | Maximum number of characters allowed
 [[Name]] | Character |  | Name of control
 [[NullDisplay]] | Character | | Text displayed for null values
-[[Padding]] | Numeric | Number of pixels used to pad between the border of the control and it's contents
+[[Padding]] | Numeric | | Number of pixels used to pad between the border of the control and it's contents
 [[Parent]] | Object | Y | Object to which the control is attached
 [[ParentClass]] | Character | Y | Class of parent object
 [[PasswordChar]] | Character | | Mask character to obfuscate the display of the text
