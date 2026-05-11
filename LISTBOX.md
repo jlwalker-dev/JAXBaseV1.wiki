@@ -63,6 +63,7 @@ Property | Data Type | Read Only | Description
 [[NewItemID]] | Numeric | Y | Item ID of the most recently added item
 [[NullDisplay]] | Character | | The value to use when a null value is encountered
 [[NumberOfElements]] | | | Limits the number of items that an array can have in the list
+[[Padding]] | Numeric | | Number of pixels used to pad between the border of the control and it's contents
 [[Parent]] | Object | Y | Object to which the form is attached
 [[ParentClass]] | Character | Y | Class of parent object
 [[Picture]] | Character | | The name of the graphics file or field to used in the control (Version 2)
