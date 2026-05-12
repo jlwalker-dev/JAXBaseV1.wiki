@@ -50,25 +50,23 @@ Opened | Executes after a file is successfully opened
 
 
 ### Notes
-Attempting to read past the end of the file when the EOF flag is set to true (.T.) will return an empty result, add an error to the AError array, and set the ReadCount property to 0.<br>
+Attempting to read past the end of the file when the EOF flag is set to true (.T.) will return an empty result, add an error to the _AError_ array, and set the _ReadCount_ property to 0.<br>
 
 When writing to a binary file, if the value of Position is greater than the length of the file, the file is extended before the string is written.<br>
 
 The File class deals with ASCII strings containing the character values ranging from 0 to 255.  Double byte strings will be supported in Version 2.<br>
 
-The FileName, Name, and Binary properties are read-only while the file is open.<br>
+The _FileName_, _Name_, and _Binary_ properties are read-only while the file is open.<br>
 
-With a file opened for binary handling, if the Position property is set to -1, the file is read from or written to at the current position pointer, which is reflected by the CurrentPosition property.  Otherwise, the value of Position is used to set the position of the next read/write operation.<br>
+With a file opened for binary handling, if the _Position_ property is set to -1, the file is read from or written to at the current position pointer, which is reflected by the _CurrentPosition_ property.  Otherwise, the value of _Position_ is used to set the position of the next read/write operation.<br>
 
-The CurrentPosition property is updated after a Read or Write operation.  When dealing with a binary file, the Position and CurrentPosition refers to a byte location in the file.  When set for text handling, it refers to the line in the file.<br>
+The _CurrentPosition_ property is updated after a Read or Write operation.  When dealing with a binary file, the _Position_ and _CurrentPosition_ refers to a byte location in the file.  When set for text handling, it refers to the line in the file.<br>
 
-The Position pointer is ignored if the file is opened for text handling.<br>
+The _Position_ property is ignored when writing to a text file as a text file is always appended.<br>
 
-When a file is opened for binary handling and a read or write operation occurs.  The CurrentPosition is updated.  If the Position property is set to 0 or greater, it is also set to the new current byte position.  <br>
+When a file is opened for binary handling and a read or write operation occurs.  The _CurrentPosition_ is updated.  If the Position property is set to 0 or greater, it is also set to the new current byte position.  <br>
 
-When a file is opened for text handling with ReadWrite attribute, JAXBase attempts to provide an accurate next record to read from value in the CurrentPosition property.  However, when a write operation occurs, the CurrentPosition property is set to -1.  Entering 0 in Position resets the read pointer to the top of the file.  If any other value is entered, the file is traversed until the CurrentPosition-1 record is read.  If the number of lines is less than the Position value, the CurrentPosition will contain the number of lines in the file.<br>
-
-The GOTO() method will also accept the strings "TOP", "BOTTOM", or "BOT" and is not case sensitive.  The CurrentPosition property is updated with the results.  When successful, it will set the Position property to -1.<br><br>
+When a file is opened for text handling with ReadWrite attribute, JAXBase attempts to provide an accurate next record to read from value in the _CurrentPosition_ property.  However, when a write operation occurs, the _CurrentPosition_ property is set to -1.  Entering 0 in _Position_ resets the read pointer to the top of the file.  If any other value is entered, the file is traversed until the CurrentPosition-1 record is read.  If the number of lines is less than the Position value, the _CurrentPosition_ will contain the number of lines in the file.<br>
 
 
 ### See Also
