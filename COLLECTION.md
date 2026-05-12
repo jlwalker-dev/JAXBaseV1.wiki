@@ -11,7 +11,7 @@ Property | Data Type | Read Only| Description
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
 [[Count]] | Numeric | Y | Number of items in collection
-[[Item]] | Object[] | | Array of child objects in collection
+[[Item]] | Collection | | Array/dictionary of child objects in collection
 [[Parent]] | Object | Y | Object to which the control is attached
 [[ParentClass]] | Character | Y | Class of parent object
 [[Tag]] | Character | Y | User-defined tag.
