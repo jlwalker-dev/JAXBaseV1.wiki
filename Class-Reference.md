@@ -6,7 +6,7 @@ AI<br>
 BROWSER<br>
 [[CHECKBOX]]<br>
 [[CODEBOX]]<br>
-**[[COLLECTION]]**<br>
+[[COLLECTION]]<br>
 COLUMN<br>
 [[COMBOBOX]]<br>
 [[COMMANDBUTTON]]<br>
