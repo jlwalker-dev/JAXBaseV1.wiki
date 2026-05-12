@@ -15,7 +15,7 @@ COLUMN<br>
 [[CUSTOM]]<br>
 [[EDITBOX]]<br>
 [[EMPTY]]<br>
-**[[FILE]]**<br>
+[[FILE]]<br>
 [[FORM]]<br>
 [[FORMSET]]<br>
 **[[FTP]]**<br>
