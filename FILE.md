@@ -43,11 +43,11 @@ Write | **Binary Files**<br>Write(cString    [,nPosition]) writes the number of 
 
 Event | Description
 -- | --
-Closed | Executed when    the file is successfully closed
-Destroy | Executed before    the class is released from memory
-Error | Error handler    for this class
-Init | Initialization    event
-Opened | Executes after a    file is successfully opened
+Closed | Executed when the file is successfully closed
+Destroy | Executed before the class is released from memory
+Error | Error handler for this class
+Init | Initialization event
+Opened | Executes after a file is successfully opened
 
 
 ### Notes
