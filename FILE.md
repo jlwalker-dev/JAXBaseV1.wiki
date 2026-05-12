@@ -4,24 +4,24 @@ The FILE class replaces the low-level file commands found in many xBase dialects
 
 ### Properties
 
-Property | Data Type | Description
--- | -- | --
-AError | Array    Read-Only | Array of _ERROR class for errors captured by the ERROR event, if active.
-Attributes | Character    Read-Only | The following file attributes are provided by JAXBase when a file is opened.<br>RO – Read Only<br>WO – Write Only<br>RW – Read & Write<br>B – Opened as binary file<br>T – Opened as text file 
-BaseClass | Character    Read-Only | FILE
-Binary | Logical | If .T. then the file is read from and written to at the byte level while .F. reads and    writes text lines terminated by the EOL character(s).
-Class | Character | Name of this    class
-ClassID | Character    Read-Only | JAXBase object    ID assigned at initialization
-ClassLibrary | Character    Read-Only | Indicates if the    class is part of a class library
-Comment | Character | Holds user    supplied information
-CurrentPosition | Numeric    Read-Only | **Binary Files**<br>Current byte position in file.  Text file returns -1.<br><br>**Text Files**<br>Returns next    line to be read.
-EOF | Logical | End of file flag
-Name | Character | Name of form
-Parent | Object    Read-Only | Object to which    the form is attached
-ParentClass | Character    Read-Only | Class of parent    object
-Tag | Character | Holds user    supplied information
-FileName | Character | Name of file to    open (including path).  If path is not included, JAXBase will attempt to find it in the search path.  Upon successful open, the property will    hold the fully qualified name.
-Position | Numeric | **Binary Files**<br>Set to -1 if you wish to write to the end of the file<br>Set to 0 or higher start reading or writing at a specific byte location.<br><br>**Text Files**<br>Line to read from next.
+Property | Data Type | Read Only | Description
+-- | -- | -- | --
+AError | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
+Attributes | Character    | Y | The following file attributes are provided by JAXBase when a file is opened.<br>&nbsp;&nbsp;&nbsp;RO – Read Only<br>&nbsp;&nbsp;&nbsp;WO – Write Only<br>&nbsp;&nbsp;&nbsp;RW – Read & Write<br>&nbsp;&nbsp;&nbsp;B – Opened as binary file<br>&nbsp;&nbsp;&nbsp;T – Opened as text file <br>RO, WO, and RW are mutually exclusive
+BaseClass | Character  | Y | FILE
+Binary | Logical |  | If .T. then the file is read from and written to at the byte level while .F. reads and    writes text lines terminated by the EOL character(s).
+Class | Character |  | Name of this    class
+ClassID | Character    | Y | JAXBase object    ID assigned at initialization
+ClassLibrary | Character    | Y | Indicates if the    class is part of a class library
+Comment | Character |  | Holds user    supplied information
+CurrentPosition | Numeric | Y | **Binary Files**<br>Current byte position in file.  Text file returns -1.<br><br>**Text Files**<br>Returns next    line to be read.
+EOF | Logical |  | End of file flag
+Name | Character |  | Name of form
+Parent | Object    | Y | Object to which    the form is attached
+ParentClass | Character | Y | Class of parent    object
+Tag | Character |  | Holds user    supplied information
+FileName | Character | |  Name of file to    open (including path).  If path is not included, JAXBase will attempt to find it in the search path.  Upon successful open, the property will    hold the fully qualified name.
+Position | Numeric |  | **Binary Files**<br>Set to -1 if you wish to write to the end of the file<br>Set to 0 or higher start reading or writing at a specific byte location.<br><br>**Text Files**<br>Line to read from next.
 
 
 
