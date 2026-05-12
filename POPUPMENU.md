@@ -31,7 +31,8 @@ Method | Description
 -- | --
 [[AddProperty]] | Adds a property to the control.
 [[AddObject]] | Add a MenuItem to the MenuPop.
-[[DISPLAY]] | Show the MenuPop at a specific location
+[[Close]] | Closes the popup menu
+[[Display]] | Show the MenuPop at a specific location
 [[ReadExpression]] | Reads an expression.
 [[ReadMethod]] | Reads a method.
 [[Refresh]] | Repaints the control and updates any values.
