@@ -6,7 +6,7 @@ AI<br>
 BROWSER<br>
 [[CHECKBOX]]<br>
 [[CODEBOX]]<br>
-COLLECTION<br>
+**[[COLLECTION]]**<br>
 COLUMN<br>
 [[COMBOBOX]]<br>
 [[COMMANDBUTTON]]<br>
@@ -15,10 +15,10 @@ COLUMN<br>
 [[CUSTOM]]<br>
 [[EDITBOX]]<br>
 [[EMPTY]]<br>
-FILE<br>
+**[[FILE]]**<br>
 [[FORM]]<br>
 [[FORMSET]]<br>
-FTP<br>
+**[[FTP]]**<br>
 GRID<br>
 <br><br>
 [[Class Reference]]<br>
