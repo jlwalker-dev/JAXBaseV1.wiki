@@ -24,13 +24,13 @@ Method | Description
 -- | --
 [[Add]] | Adds an item to the collection
 [[AddProperty]] | Adds a property to the class object
-[[GetKey]] | 
-[[Item]] | 
-[[ReadExpression]] |
+[[GetKey]] | Returns the key if an index is provided and an index if a key is provided
+[[Item]] | The default accessor method returning the collection element based on an index or key
+[[ReadExpression]] | Read an expression from the properties sheet
 [[Remove]] | Removes the specified object from the collection
-[[ResetToDefault]] |
-[[SaveAsClass]] | 
-[[WriteExpression]] |
+[[ResetToDefault]] | Resets the property/method to the inherited value
+[[SaveAsClass]] | Saves the current object and value
+[[WriteExpression]] | Write an expression to the properties sheet
 [[WriteMethod]] | Allows you to insert new code into any method or event.  If the method does not exist, it is created.
 
 <br>
