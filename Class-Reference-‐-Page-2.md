@@ -1,8 +1,8 @@
 HEADER<br>
-HTTP<br>
+**[[HTTP]]**<br>
 [[IMAGE]]<br>
-IPC<br>
-IRC<br>
+**[[IPC]]**<br>
+**[[IRC]]**<br>
 [[JAX]]<br>
 [[LABEL]]<br>
 [[LINE]]<br>
@@ -12,13 +12,13 @@ IRC<br>
 [[MONITOR]]<br>
 [[OPTIONBUTTON]]<br>
 [[OPTIONGROUP]]<br>
-PAGE<br>
-PAGEFRAME<br>
-PGP<br>
-PIPE<br>
-POP3<br>
-POPUPMENU<br>
-PRINTER<br>
+**[[PAGE]]**<br>
+**[[PAGEFRAME]]**<br>
+**[[PGP]]**<br>
+**[[PIPE]]**<br>
+**[[POP3]]**<br>
+**[[POPUPMENU]]**<br>
+**[[PRINTER]]**<br>
 <br><br>
 [[Class Reference]]<br>
 [[Class Reference ‐ Page 3]]<br>
