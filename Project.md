@@ -1,4 +1,11 @@
-## Current Status - May 2, 2026
+## Current Status - May 12, 2026 - Start of Version 0.6
+All of the goals for Version 0.5 have been met and it is time to move on to Version 0.6.  The [[Roadmap]] has been updated to show expected completion dates and goals required for each version.
+
+I will be setting up a JAXBasePRG Git site which will contain JAXBase source code of the various tools, sample, and test programs written for JAXBase and a link will be published in the README when it's ready.
+
+<br>
+
+### May 2, 2026
 I'm packing more code into V0.5 as I'm putting things together, becaue I'm realizing that I can get several things, like ON ERROR and other language constructs, working with minimal additional effort beause the infrastructure is now there.  I've written up a lot of notes and am going to move onto V0.6 after I've debugged TRY/CATCH and ON ERROR logic, and get ComboBox/ListBox working for row source types for 0-None, 1-Values, and 5-Arrays.  
 
 I realized that supporting anything table related means that I need to add events to the DBF code to detect when the the table is opened/closed, the record pointer moves, a record's deletion status changes, or a field is updated.  May also need to create an event for when the controlling index is changed, but I'm not sure on that.  That's all stuff that needs to be finalized by V0.8.<br>
