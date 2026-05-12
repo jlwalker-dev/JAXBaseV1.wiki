@@ -1,19 +1,19 @@
 [[SCREEN]]<br>
 [[SEPARATOR]]<br>
 [[SHAPE]]<br>
-SMS<br>
-SMTP<br>
+**[[SMS]]**<br>
+**[[SMTP]]**<br>
 [[SOUND]]<br>
 [[SPINNER]]<br>
 [[SQL]]<br>
 [[SQLResult]]<br>
-TCP<br>
+**[[TCP]]**<br>
 [[TEXTBOX]]<br>
 THREAD<br>
-TIMER<br>
+**[[TIMER]]**<br>
 [[TOOLBAR]]<br>
 [[TOOLBUTTON]]<br>
-UDP<br>
+**[[UDP]]**<br>
 [[VIDEO]]<br>
 <br><br>
 [[Class Reference]]<br>
