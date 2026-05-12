@@ -29,12 +29,11 @@ Position | Numeric |  | **Binary Files**<br>Set to -1 if you wish to write to th
 
 Method | Description
 -- | --
-Close | Closes the file    connection
-Length | Returns the current    byte count of the file.
-Goto | Goto(nPos \|    "TOP" \| "BOTTOM") – sets the CurrentPosition to the    numeric value or 0 if "TOP" is sent, or the last position in the    file if "BOTTOM" is sent.
-Open | Open(nAttributes) opens the file    and creates a file connection.  The    value of nAttributes are:<br>Value (additive)        Description<br>1                  Create a new file, delete if it already exists<br>2                  Open for reading<br>4                  Open for writing<br>8                  Open for      binary handling<br><br>Examples:<br>15 - create new file for read/write using binary handling<br>6 – open existing file for read/write
+Close | Closes the file connection
+Length | Returns the current byte count of the file.
+Open | Open(nAttributes) opens the file and creates a file connection.  The    value of nAttributes are:<br>Value (additive) Description<br>1 Create a new file, delete if it already exists<br>2 Open for reading<br>4 Open for writing<br>8 Open for binary handling<br><br>Examples:<br>15 - create new file for read/write using binary handling<br>6 – open existing file for read/write
 Read | **Binary File**<br>Read(nBytes) used for reading a specified number of bytes from a binary file.    If the end of file is encountered, the EOF flag is set to .T.<br>ReadCount is  updated with the number of bytes read.<br><br>**Text File**<br>Read(nLines) used to read the next nLines from a text file.    If the end of file is encountered, the EOF flag is set to .T.<br>ReadCount is updated with the number of lines read.
-Write | **Binary Files**<br>Write(cString    [,nPosition]) writes the number of bytes in cString starting at the value  in the property Position, or if nPosition is provided, at that byte location.    After a successful write, Position (if 0 or greater) is updated to the current position.<br>CurrentPosition property is set to the next byte location after the write complestes.<br>WriteCount is updated with the number of bytes written.<br><br>**Text Files**<br>Write(cString) always appends the string at the end of the file.<br>CurrentPosition is set to -1.<br>WriteCount is    updated with the number of lines written.
+Write | **Binary Files**<br>Write(cString [,nPosition]) writes the number of bytes in cString starting at the value  in the property Position, or if nPosition is provided, at that byte location.    After a successful write, Position (if 0 or greater) is updated to the current position.<br>CurrentPosition property is set to the next byte location after the write complestes.<br>WriteCount is updated with the number of bytes written.<br><br>**Text Files**<br>Write(cString) always appends the string at the end of the file.<br>CurrentPosition is set to -1.<br>WriteCount is    updated with the number of lines written.
 
 
 
