@@ -1,1 +1,79 @@
-#### Remarks
+### Remarks
+Opens a TCP port<br>
+
+<br>
+
+## Properties
+Property | Data Type | Read Only | Description
+-- | -- | -- | -- 
+[[Active]] | Boolean | Y | Indicates if the connection is active
+[[Available]] | Numeric | Y | Indicates amount of data waiting in the queue
+[[AError]] | Array | Y | Array containing errors captured by the ERROR event
+[[BaseClass]] | Character | Y | JAXBase class this control inherits from
+[[Class]] | Character | Y | Name of the class control is based upon
+[[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
+[[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
+[[Comment]] | Character |   | User-defined comment for the control
+[[Connected]] | Logical | Y | 
+[[History]] | Array | | Lines of FTP history in descending order (newest entry first)
+[[HistoryMax]] | Numeric | | Number of entries in the history array
+[[IP]] | Numeric | Y | IP Address
+[[Parent]] | Object | Y | Object to which the control is attached
+[[ParentClass]] | Character | Y | Class of parent object
+[[ReceiveBufferSize]] | Numeric | Y | Get or set the receiving buffer size
+[[ReceiveTimeOut]] | Numeric | Y | Milliseconds to wait once a read operation is initiated
+[[Secure]] | Boolean | Y | True (.T.) indicates that the connection will be a TLS connection
+[[SendBuffferSize]] | Numeric | | Get or set the receiving buffer size
+[[SendTimeOut]] | Numeric | Y | Milliseconds to wait once a send operation is initiated
+[[Socket]] | Numeric | | Port created for communications
+[[Status]] | Numeric | Y | Status of the connection
+[[Tag]] | Character |   | Unused by JAXBase; good for holding extra information
+
+<br>
+
+### Methods
+
+Method | Description
+-- | --
+[[AddProperty]] | Adds a property to the control
+[[Close]] | Closes the connection
+[[Command]] | Used to pass a command to the FTP server
+[[Connect]] | Create a connection
+[[Open]] | Opens a connection
+[[ReadExpression]] | Reads an expression from the property sheet
+[[ReadMethod]] | Reads the source code of a method
+[[ResetToDefault]] | Resets properties to default values
+[[SaveAsClass]] | Saves the object as a class.
+[[WriteExpression]] | Writes an expression to the property sheet
+[[WriteMethod]] | Writes source code to a method
+
+<br>
+
+### Events
+
+Event | Description
+-- | --
+[[Connected]] | Executed when a connection is successfully created
+[[Destroy]] | Executed before a control is released from memory
+[[Disconnected]] | Executes when the connection drops
+[[Error]] | Executed if an unhandled error occurs
+[[Init]] | Executed when a control is created
+[[Load]] | Executed before the control is initialized
+[[StatusChanged]] | Executed when the FTP status changes
+
+<br>
+
+### Notes
+
+
+<br>
+
+### See Also
+[[HTTP]] class<br>
+[[SMS]] class<br>
+[[TCP]] class<br>
+[[UDP]] class<br>
+[[Class Reference]]<br>
+[[Class Reference ‐ Page 2]]<br>
+[[Class Reference ‐ Page 3]]<br>
+
