@@ -1,5 +1,5 @@
 ### Remarks
-Opens a TCP port<br>
+Used for TCP communications<br>
 
 <br>
 
