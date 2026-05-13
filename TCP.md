@@ -17,7 +17,7 @@ Property | Data Type | Read Only | Description
 [[Connected]] | Logical | Y | 
 [[History]] | Array | | Lines of FTP history in descending order (newest entry first)
 [[HistoryMax]] | Numeric | | Number of entries in the history array
-[[IP]] | Numeric | Y | IP Address
+[[Host]] | Character | Y | Address of host site
 [[Parent]] | Object | Y | Object to which the control is attached
 [[ParentClass]] | Character | Y | Class of parent object
 [[ReceiveBufferSize]] | Numeric | Y | Get or set the receiving buffer size
