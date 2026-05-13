@@ -54,11 +54,13 @@ Event | Description
 <br>
 
 ### Notes
-The _Video_ property will accept a media name (obtained via REGISTER VIDEO), a valid file name, or a web address of a video clip.<b>
+
 
 <br>
 
 ### See Also
-[[REGISTER]] command<br>
-[[Sound]]<br>
+[[HTTP]] class<br>
+[[SMS]] class<br>
+[[TCP]] class<br>
+[[UDP]] class<br>
 [[Class Reference]]<br>
