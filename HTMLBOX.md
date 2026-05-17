@@ -63,8 +63,6 @@ Method | Description
 
 Event | Description
 -- | --
-[[Click]] | Executed when the user clicks on the control.
-[[DblClick]] | Executed when the user double-clicks on the control.
 [[Destroy]] | Executed before a control is released from memory.
 [[Error]] | Executed if an unhandled error occurs.
 [[GotFocus]] | Executed when a control receives focus.
@@ -72,16 +70,9 @@ Event | Description
 [[InteractiveChange]] | Executed when the control is changed by the user.
 [[KeyPress]] | Executed when a key is pressed.
 [[LostFocus]] | Executed when a control loses focus.
-[[MiddleClick]] | Executed on middle mouse click.
-[[MouseDown]] | Executed when a mouse button is pressed.
-[[MouseEnter]] | Executed when the user moves the mouse into the control.
-[[MouseHover]] | Executed when the mouse hovers over the control.
-[[MouseLeave]] | Executed when the user moves the mouse out of the control.
-[[MouseMove]] | Executed when the mouse moves over the control.
-[[MouseUp]] | Executed when a mouse button is released.
-[[MouseWheel]] | Executed when the mouse wheel is scrolled.
+[[OnGet]] |
+[[OnPost]] | 
 [[ProgrammaticChange]] | Executed when the control is changed by code.
-[[RightClick]] | Executed on right mouse click.
 [[Valid]] | Executed when changed interactively.
 [[VisibleChanged]] | Executed when visibility changes.
 [[When]] | Executed to determine if the control can receive focus.
@@ -90,44 +81,28 @@ Event | Description
 
 ### Example
 
-	* Simple textbox test
+	* Simple HTMLBOX test
 	oFrm=CreateObject("form")
 	With oFrm
 	    .AutoCenter=.T.
 	    .Width=850
 	    .Height=600
-	    .Name="TextBoxDemo"
-	    .Caption="TextBox Demo"
+	    .Name="HTMLDemo"
+	    .Caption="HTMLBox Demo"
 	EndWith
 	
-	oLbl=CreateObject("label",[name="lblFirst";caption="First Name:";left=15;top=65;width=75;height=23])
-	oFrm.AddObject(oLbl)
+	oHtm=CreateObject("htmlbox",[name="htmTest";url="";left=5;top=5;width=840;height=590;anchor=15;displayonly=.T.])
+	oFrm.AddObject(oHtm)
 	
-	oTxt=CreateObject("textbox",[name="txtFirst";left=100;top=65;width=200;height=27;format="!"])
-	oTxt.WriteMethod("valid",[? "First:", this.value])
-	oFrm.AddObject(oTxt)
-	
-	oLbl=CreateObject("label",[name="lblLast";caption="Last Name:";left=15;top=100;width=75;maxlength=30;height=23])
-	oFrm.AddObject(oLbl)    
-	
-	oTxt=CreateObject("textbox",[name="txtLast";left=100;top=100;width=200;height=27;inputmask="!AAAAAAAAAAAAAAAAAAA"])
-	oTxt.WriteMethod("valid",[? "Last:", this.value])
-	oFrm.AddObject(oTxt)    
-	
-	oLbl=CreateObject("label",[name= "lblZip";caption="Zip Code:";left=15;top=250;width=75;height=23])
-	oFrm.AddObject(oLbl)        
-	
-	oTxt=CreateObject("textbox",[name="txtZip";left=100;top=250;width=100;height=27;inputmask="99999-9999";format="R"])
-	oTxt.WriteMethod("valid",[? "Zip:", this.value])
-	oFrm.AddObject(oTxt)    
-
 	oFrm.Show
+	oHtm.url=[https://github.com/jlwalker-dev/JAXBaseV1/wiki]
+	oHtm.SetFocus
 	Read Events 
 
 <br>
 
 ### Notes
-Date and DateTime formatted data is validated before the _Valid_ method executes, and only when the @D or @T code is in the _Format_ property.<br>
+<br>
 
 
 <br>
@@ -135,8 +110,10 @@ Date and DateTime formatted data is validated before the _Valid_ method executes
 ### See Also
 [[EditBox]]<br>
 [[Form]]<br>
+[[HTTP]]<br>
 [[Label]]<br>
 [[Spinner]]<br>
+[[TextBox]]<br>
 [[Class Reference]]<br>
 [[Class Reference ‐ Page 2]]<br>
 [[Class Reference ‐ Page 3]]<br>
