@@ -55,20 +55,22 @@ Method | Description
 
 Event | Description
 -- | --
-[[BytesReceived]] | Executed with a binary block is received
 [[Connected]] | Executed when a connection is successfully created
 [[Destroy]] | Executed before a control is released from memory
 [[Disconnected]] | Executes when the connection drops
 [[Error]] | Executed if an unhandled error occurs
 [[Init]] | Executed when a control is created
-[[LineReceived]] | Executed with a text line is received
 [[Load]] | Executed before the control is initialized
+[[ReceivedBytes]] | Executed with a binary block is received
+[[ReceivedLine]] | Executed with a text line is received
 [[StatusChanged]] | Executed when the web control's status changes
 
 <br>
 
 ### Notes
-Text data is always delimited with a carriage return/line feed combination e.g. chr(13)+chr(10)<br>
+The text data sent is always delimited with a carriage return/line feed combination e.g. chr(13)+chr(10)<br>
+
+Each line of text data which is received is always delimited with chr(13)+chr(10) combination, but the delimiters are not passed back to the program by ReadLine method or the ReceivedLine event.
 
 
 <br>
