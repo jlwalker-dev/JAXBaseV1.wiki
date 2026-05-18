@@ -17,7 +17,7 @@ Property | Data Type | Read Only | Description
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
 [[Comment]] | Character |   | User-defined comment for the control
-[[Connected]] | Logical | Y | 
+[[IsConnected]] | Logical | Y | Returns true (.T.) if the connection is active
 [[History]] | Array | | Lines of FTP history in descending order (newest entry first)
 [[HistoryMax]] | Numeric | | Number of entries in the history array
 [[Host]] | Character | Y | Address of host site
