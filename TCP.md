@@ -10,6 +10,7 @@ Property | Data Type | Read Only | Description
 [[Available]] | Numeric | Y | Indicates amount of data waiting in the queue
 [[AError]] | Array | Y | Array containing errors captured by the ERROR event
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
+[[Binary]] | Logical | | If true (.T.) then binary data is sent/received, otherwise text data is sent/received.
 [[BufferedBytes]] | Numeric | Y | Bytes of data waiting in the binary buffer
 [[BufferedLines]] | Numeric | Y | Lines waiting in the text buffer
 [[Class]] | Character | Y | Name of the class control is based upon
@@ -67,6 +68,7 @@ Event | Description
 <br>
 
 ### Notes
+Text data is always delimited with a carriage return/line feed combination e.g. chr(13)+chr(10)<br>
 
 
 <br>
