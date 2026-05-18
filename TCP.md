@@ -10,7 +10,8 @@ Property | Data Type | Read Only | Description
 [[Available]] | Numeric | Y | Indicates amount of data waiting in the queue
 [[AError]] | Array | Y | Array containing errors captured by the ERROR event
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
-[[Bytes]] | Numeric | Y | Bytes of data waiting in the binary buffer
+[[BufferedBytes]] | Numeric | Y | Bytes of data waiting in the binary buffer
+[[BufferedLines]] | Numeric | Y | Lines waiting in the text buffer
 [[Class]] | Character | Y | Name of the class control is based upon
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
@@ -19,7 +20,6 @@ Property | Data Type | Read Only | Description
 [[History]] | Array | | Lines of FTP history in descending order (newest entry first)
 [[HistoryMax]] | Numeric | | Number of entries in the history array
 [[Host]] | Character | Y | Address of host site
-[[Lines]] | Numeric | Y | Lines waiting in the text buffer
 [[Parent]] | Object | Y | Object to which the control is attached
 [[ParentClass]] | Character | Y | Class of parent object
 [[ReceiveBufferSize]] | Numeric | Y | Get or set the receiving buffer size
