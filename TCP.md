@@ -10,6 +10,7 @@ Property | Data Type | Read Only | Description
 [[Available]] | Numeric | Y | Indicates amount of data waiting in the queue
 [[AError]] | Array | Y | Array containing errors captured by the ERROR event
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
+[[Bytes]] | Numeric | Y | Bytes of data waiting in the binary buffer
 [[Class]] | Character | Y | Name of the class control is based upon
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
@@ -18,6 +19,7 @@ Property | Data Type | Read Only | Description
 [[History]] | Array | | Lines of FTP history in descending order (newest entry first)
 [[HistoryMax]] | Numeric | | Number of entries in the history array
 [[Host]] | Character | Y | Address of host site
+[[Lines]] | Numeric | Y | Lines waiting in the text buffer
 [[Parent]] | Object | Y | Object to which the control is attached
 [[ParentClass]] | Character | Y | Class of parent object
 [[ReceiveBufferSize]] | Numeric | Y | Get or set the receiving buffer size
@@ -36,10 +38,9 @@ Property | Data Type | Read Only | Description
 Method | Description
 -- | --
 [[AddProperty]] | Adds a property to the control
-[[Close]] | Closes the connection
+[[Disconnect]] | Close the connection
 [[Command]] | Used to pass a command to the FTP server
 [[Connect]] | Create a connection
-[[Open]] | Opens a connection
 [[ReadExpression]] | Reads an expression from the property sheet
 [[ReadMethod]] | Reads the source code of a method
 [[ResetToDefault]] | Resets properties to default values
