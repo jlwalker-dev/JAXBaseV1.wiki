@@ -53,11 +53,13 @@ Method | Description
 
 Event | Description
 -- | --
+[[BytesReceived]] | Executed with a binary block is received
 [[Connected]] | Executed when a connection is successfully created
 [[Destroy]] | Executed before a control is released from memory
 [[Disconnected]] | Executes when the connection drops
 [[Error]] | Executed if an unhandled error occurs
 [[Init]] | Executed when a control is created
+[[LineReceived]] | Executed with a text line is received
 [[Load]] | Executed before the control is initialized
 [[StatusChanged]] | Executed when the FTP status changes
 
