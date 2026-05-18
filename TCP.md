@@ -61,7 +61,7 @@ Event | Description
 [[Init]] | Executed when a control is created
 [[LineReceived]] | Executed with a text line is received
 [[Load]] | Executed before the control is initialized
-[[StatusChanged]] | Executed when the FTP status changes
+[[StatusChanged]] | Executed when the web control's status changes
 
 <br>
 
