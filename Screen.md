@@ -21,6 +21,10 @@ Property | Description
 [[BorderStyle]] | Style of the window border (0=None, 1=Fixed Single, 2=Sizable, 3=Fixed Dialog)
 [[Caption]] | Title text displayed in the main window title bar
 [[Closable]] | Whether the main window can be closed via the control menu (.T./.F.)
+[[CommandWindowHeight]] | Height of command window
+[[CommandWindowLeft]] | Left position of the top left corner of the command window
+[[CommandWindowTop]] | Top position of the top left corner of the command window
+[[CommandWindowWidth]] | Width of the command window
 [[Comment]] | Property unused by JAXBase which can hold a user defined value
 [[ControlCount]] | Read-only value indicating the number of class objects attached on the _SCREEN 
 [[ControlBox]] | Whether the control box (minimize/maximize/close buttons) is visible
