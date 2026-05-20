@@ -171,3 +171,9 @@ Wrap calls in try/catch blocks:<br>
 		print "HTTP Error: " + olErr.Message
 	endtry
 
+
+
+### See Also
+[[HTTPClient]]<br>
+[[Class Reference]]<br>
+[[Web Documentation]]<br>
