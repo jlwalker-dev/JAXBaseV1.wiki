@@ -1,6 +1,6 @@
 HEADER<br>
 **[[HTMLBOX]]**<br>
-**[[HTTP]]**<br>
+**[[HTTPCLIENT]]**<br>
 [[IMAGE]]<br>
 **[[IPC]]**<br>
 **[[IRC]]**<br>
