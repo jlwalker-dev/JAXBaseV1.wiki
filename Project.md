@@ -1,4 +1,13 @@
-## Current Status - May 12, 2026 - Start of Version 0.6
+## Current Status - May 22, 2026
+GROK seems to have greatly improved in code generation but still lacks what other code generators seem to be able to do.  However, it's $30 a month and if I go about the process correctly, can greatly improve my throughput while maintaining a credible amound of understanding of the code.<br>
+
+I've been working on web classes and have a working TCPClient.  I've coded and (very) lightly tested the TCPServer, HTTPClient, HTTPBox (display and navigate HTML), and a NOSTRClient.  I've also got an MQTTClient that I'll be testing soon.  In all, it's been a pretty productive ten days, considering I only work on the project on my spare time.  I've decided to drop most of the remaining extra web classes (IPC, PIPE, IRC, etc) as they can always be added after Version 1.0 drops.<br>
+
+I'm also going to need to make a decision on how to handle the private keys I'll be generating.  I could store them using a web component so that JAXBase never sees the key, but then I can't easily move that key to another workstation or store it for safe keeping.  For now it's strictly an open key in memory, but I'll do some research before I move onto Version 0.7, with at least setting up an easy to implement encryption capability in JAXBase.  I'm not going to try to work with anything that's quantum protected as that can wait until Version 2.  I'll probably just go with something fast that provids an annoying level of protection.<br>
+
+<br><br>
+
+May 12, 2026 - Start of Version 0.6
 All of the goals for Version 0.5 have been met and it is time to move on to Version 0.6.  The [[Roadmap]] has been updated to show expected completion dates and goals required for each version.
 
 I will be setting up a JAXBasePRG Git site which will contain JAXBase source code of the various tools, sample, and test programs written for JAXBase and a link will be published in the README when it's ready.
