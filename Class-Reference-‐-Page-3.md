@@ -2,7 +2,6 @@
 [[SEPARATOR]]<br>
 [[SHAPE]]<br>
 **[[SMS]]**<br>
-**[[SMTP]]**<br>
 [[SOUND]]<br>
 [[SPINNER]]<br>
 [[SQL]]<br>
@@ -13,7 +12,6 @@ THREAD<br>
 **[[TIMER]]**<br>
 [[TOOLBAR]]<br>
 [[TOOLBUTTON]]<br>
-**[[UDP]]**<br>
 [[VIDEO]]<br>
 <br><br>
 [[Class Reference]]<br>
