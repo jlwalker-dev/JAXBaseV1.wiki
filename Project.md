@@ -1,9 +1,9 @@
 ## Current Status - May 22, 2026
-GROK seems to have greatly improved in code generation but still lacks what other code generators seem to be able to do.  However, it's $30 a month and if I go about the process correctly and I've got a proces that greatly improves my throughput while maintaining a credible amound of understanding of the code.<br>
+GROK seems to have greatly improved in code generation but still lacks what other code generators seem to be able to do.  However, it's $30 a month and if I go about the process correctly and I've got a process that greatly improves my throughput while maintaining a credible amount of understanding of the code.<br>
 
-I've been working on web classes and have a working TCPClient.  I've coded and (very) lightly tested the TCPServer, HTTPClient, HTTPBox (display and navigate HTML), and a NOSTRClient.  I've also got an MQTTClient that I'll be testing soon.  In all, it's been a pretty productive ten days, considering I only work on the project on my spare time.  I've decided to drop most of the remaining extra web classes (IPC, PIPE, IRC, etc) as they can always be added after Version 1.0 drops.<br>
+I've been working on web classes and have a working TCPClient.  I've coded and (very) lightly tested the TCPServer, HTTPClient, HTTPBox (display and navigate HTML), and a NOSTRClient.  I've also got an MQTTClient that I'll be testing soon.  In all, it's been a pretty productive ten days, considering I only work on the project on my spare time.  I've decided to drop most of the remaining extra web classes (PIPE, IRC, etc) as they can always be added after Version 1.0 drops.<br>
 
-I'm also going to need to make a decision on how to handle the private keys I'll be generating.  I could store them using a web component so that JAXBase never sees the key, but then I can't easily move that key to another workstation or store it for safe keeping.  For now it's strictly an open key in memory, but I'll do some research before I move onto Version 0.7, with at least setting up an easy to implement encryption capability in JAXBase.  I'm not going to try to work with anything that's quantum protected as that can wait until Version 2.  I'll probably just go with something fast that provids an annoying level of protection.<br>
+I'm also going to need to make a decision on how to handle the private keys I'll be generating.  I could store them using a web component so that JAXBase never sees the key, but then I can't easily move that key to another workstation or store it for safe keeping.  For now it's strictly an open key in memory, but I'll do some research before I move onto Version 0.7, with at least setting up an easy to implement encryption capability in JAXBase.  I'm not going to try to work with anything that's quantum protected as that can wait until Version 2.  I'll probably just go with something fast that provides an annoying level of protection.<br>
 
 <br><br>
 
@@ -15,7 +15,7 @@ I will be setting up a JAXBasePRG Git site which will contain JAXBase source cod
 <br>
 
 ### May 2, 2026
-I'm packing more code into V0.5 as I'm putting things together, becaue I'm realizing that I can get several things, like ON ERROR and other language constructs, working with minimal additional effort beause the infrastructure is now there.  I've written up a lot of notes and am going to move onto V0.6 after I've debugged TRY/CATCH and ON ERROR logic, and get ComboBox/ListBox working for row source types for 0-None, 1-Values, and 5-Arrays.  
+I'm packing more code into V0.5 as I'm putting things together, because I'm realizing that I can get several things, like ON ERROR and other language constructs, working with minimal additional effort because the infrastructure is now there.  I've written up a lot of notes and am going to move onto V0.6 after I've debugged TRY/CATCH and ON ERROR logic, and get ComboBox/ListBox working for row source types for 0-None, 1-Values, and 5-Arrays.  
 
 I realized that supporting anything table related means that I need to add events to the DBF code to detect when the the table is opened/closed, the record pointer moves, a record's deletion status changes, or a field is updated.  May also need to create an event for when the controlling index is changed, but I'm not sure on that.  That's all stuff that needs to be finalized by V0.8.<br>
 
