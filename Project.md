@@ -7,7 +7,7 @@ I'm also going to need to make a decision on how to handle the private keys I'll
 
 <br><br>
 
-May 12, 2026 - Start of Version 0.6
+### May 12, 2026 - Start of Version 0.6
 All of the goals for Version 0.5 have been met and it is time to move on to Version 0.6.  The [[Roadmap]] has been updated to show expected completion dates and goals required for each version.
 
 I will be setting up a JAXBasePRG Git site which will contain JAXBase source code of the various tools, sample, and test programs written for JAXBase and a link will be published in the README when it's ready.
