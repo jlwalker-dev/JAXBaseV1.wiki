@@ -2,8 +2,6 @@ HEADER<br>
 **[[HTMLBOX]]**<br>
 **[[HTTPCLIENT]]**<br>
 [[IMAGE]]<br>
-**[[IPC]]**<br>
-**[[IRC]]**<br>
 [[JAX]]<br>
 [[LABEL]]<br>
 [[LINE]]<br>
@@ -16,8 +14,6 @@ HEADER<br>
 **[[PAGE]]**<br>
 **[[PAGEFRAME]]**<br>
 **[[PGP]]**<br>
-**[[PIPE]]**<br>
-**[[POP3]]**<br>
 [[POPUPMENU]]<br>
 **[[PRINTER]]**<br>
 <br><br>
