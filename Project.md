@@ -1,5 +1,5 @@
 ## Current Status - May 22, 2026
-GROK seems to have greatly improved in code generation but still lacks what other code generators seem to be able to do.  However, it's $30 a month and if I go about the process correctly, can greatly improve my throughput while maintaining a credible amound of understanding of the code.<br>
+GROK seems to have greatly improved in code generation but still lacks what other code generators seem to be able to do.  However, it's $30 a month and if I go about the process correctly and I've got a proces that greatly improves my throughput while maintaining a credible amound of understanding of the code.<br>
 
 I've been working on web classes and have a working TCPClient.  I've coded and (very) lightly tested the TCPServer, HTTPClient, HTTPBox (display and navigate HTML), and a NOSTRClient.  I've also got an MQTTClient that I'll be testing soon.  In all, it's been a pretty productive ten days, considering I only work on the project on my spare time.  I've decided to drop most of the remaining extra web classes (IPC, PIPE, IRC, etc) as they can always be added after Version 1.0 drops.<br>
 
