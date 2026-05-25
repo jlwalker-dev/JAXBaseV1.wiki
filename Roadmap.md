@@ -17,7 +17,6 @@ The following are tentative release dates and will be updated as needed.<br><br>
   * SQL class can make connection to PostgreSQL
   * SELECT statement can work with DBFs with WHERE, GROUP BY, ORDER BY
   * Most table commands have basic SQL support
-  * Browser class working fully
 
 <br>
 
