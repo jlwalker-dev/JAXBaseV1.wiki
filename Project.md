@@ -1,4 +1,9 @@
-## Current Status - May 22, 2026
+## Current Status - May 25, 2026
+I need a second dev box so I can perform proper testing for internet and intranet communications.  I know I can run 2 instances of VS, but I've run into problems with that in not finding out until much later that there are problems when running two separate boxes.  I've decided that since I already have Visual Studio on my 8GB Raspberry Pi 5, I might as well download and compile the code.  I don't need it to do much more than load the command box and perform a couple of simple commands to consider it a success.  If I can get it working enough to see a path for Linux, I'll start saving up for a new Linux workstation with Ubuntu.  I'd really like it if I could have a Linux version ready by V0.8!
+
+<br><br>
+
+### May 22, 2026
 GROK seems to have greatly improved in code generation but still lacks what other code generators seem to be able to do.  However, it's $30 a month and if I go about the process correctly and I've got a process that greatly improves my throughput while maintaining a credible amount of understanding of the code.<br>
 
 I've been working on web classes and have a working TCPClient.  I've coded and (very) lightly tested the TCPServer, HTTPClient, HTTPBox (display and navigate HTML), and a NOSTRClient.  I've also got an MQTTClient that I'll be testing soon.  In all, it's been a pretty productive ten days, considering I only work on the project on my spare time.  I've decided to drop most of the remaining extra web classes (PIPE, IRC, etc) as they can always be added after Version 1.0 drops.<br>
