@@ -3,7 +3,7 @@ The following are tentative release dates and will be updated as needed.<br><br>
 ### IN PROGRESS
 - **Q4 2026** – V0.6 will be released as open source as GNU General Public License version 2 (GPL-2.0) <br>
   _Goals_
-  * Remaining visual should be able to unit test all documented properties, methods, and events (except for Browser class)
+  * Remaining visual classes should be able to unit test all documented properties, methods, and events (except for Browser class)
   * All non-visual classes should meet minimum unit testing requirements (Except AI class - saved for V0.8)
   * SQL class should be usable for SQL Server and MySQL
   * Web classes should be able to make basic connections and perform minimal IO
