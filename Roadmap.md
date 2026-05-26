@@ -12,7 +12,7 @@ The following are tentative release dates and will be updated as needed.<br><br>
 <br>
 
 ### Future
-- **Q3 2027** – V0.7 release<br>
+- **Q3 2027** – V0.7 begins<br>
   _Goals_
   * SQL class can make connection to PostgreSQL
   * SELECT statement can work with DBFs with WHERE, GROUP BY, ORDER BY
@@ -20,7 +20,7 @@ The following are tentative release dates and will be updated as needed.<br><br>
 
 <br>
 
-- **Q4 2027** – Finish utilities in JAXCode for initial release<br>
+- **Q4 2027** – Begin working on utilities, samples, and tools in JAXCode for Version 1.0 release<br>
   _Goals_
   * Table editor
   * Class & Class library editor
@@ -29,7 +29,7 @@ The following are tentative release dates and will be updated as needed.<br><br>
 
 <br>
 
-- **Q3 2029** – V0.8 release<br>
+- **Q4 2028** – V0.8 begins<br>
   _Goals_
   * Full SQL support in table commands
   * AI class completed with AI guardrails integrated into language
@@ -38,7 +38,7 @@ The following are tentative release dates and will be updated as needed.<br><br>
   
 <br>
 
-- **Q1 2030** - V0.9 release<br>
+- **Q3 2029** - V0.9 begins<br>
   _Goals_
   * Add High Precision math capabilities
   * Final utilities written in JAXCode
