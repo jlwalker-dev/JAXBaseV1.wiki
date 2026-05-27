@@ -12,6 +12,7 @@ Used to create a connection to a backend database, such as SQL Server, MySQL, or
 Property | Data Type | Read Only | Description
 -- | -- | -- | --
 [[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
+[[AppName]] | Character | |
 [[AuthType]] | Numeric | | Type of authentication to use<br>0 - OS Authentication<br>1 - User/PW authentication
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
 [[Class]] | Character | Y |  Name of the class control is based upon
@@ -21,10 +22,13 @@ Property | Data Type | Read Only | Description
 [[ConnectionString]] | Character | | Holds the string used to connect to the backend database server
 [[Database]] | Character | | Name of the database in use
 [[Driver]] | Character | | Name of the driver used to make the connection
-[[Engine]] | Numeric | | Specifies the type of backend database
 [[Encryption]] | Numeric | | Specifies if encryption is to be used<br>0 - No encryption<br>1 - Encrypt if available<br>2 - Require encryption
-[[Instance]] | Character | Y | Connection instance
+[[Engine]] | Numeric | | Specifies the type of backend database
+[[IntegratedSecurity]] | Logical | |
 [[IsConnected]] | Logical | Y | Indicates if there is an active connection
+[[Name]] | Character | | Name of class
+[[Parent]] | Object | Y | Object reference to parent to which this class is attached
+[[ParentClass]] | Character | Y | Class of parent
 [[Port]] | Numeric | | Optional value indicating the port in use
 [[ResultInfo]] | Object | | Result information is stored here
 [[ResultSet]] | Character | | Name of alias to store records returned from a query, if empty, a name is created
@@ -36,7 +40,7 @@ Property | Data Type | Read Only | Description
 [[Trust]] | Numeric | | Indicates whether self-signed server certificates are allowed
 [[UserID]] | Character | | User ID used to make the connection
 [[UserPW]] | Character | | User Password used to make the connection
-[[Wait]] | Logical | | If .T. (default), execution waits until the current action is completed<br>(Slated for Version 1, ignored until support is announced)
+[[Wait]] | Logical | | If true (.T.), execution waits until the current action is completed<br>(Ignored until thread support is announced)
 
 <br>
 
