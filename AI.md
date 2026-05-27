@@ -58,7 +58,9 @@ The AI class is a non-visual class.  While it can be positioned onto a control a
 
 The AI class does not support adding child objects directly to the control, but you can add an object to the property list using the AddProperty method.<br>
 
-The History objects are in the format
+It is a best practice to use a separate AI class for each conversation or role.<br>
+
+The History objects are in the format:
 
 Property | Type | Description
  -- | -- | --
