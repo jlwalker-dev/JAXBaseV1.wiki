@@ -10,17 +10,20 @@ Used to create a connection and interact with an AI, such as GROK, OPENAI, Gemin
 Property | Data Type | Read Only  | Description
 -- | -- | -- | -- 
 AError | Array | Y  | Array of _ERROR class for errors captured by the ERROR event, if active.
-AI | Character | |
+AI | Character | | AI model to use
 Class | Character | Y | Name of the class control is based upon
 ClassID | Character | Y | JAXBase object ID assigned at initialization
 ClassLibrary | Character | Y | Indicates if the class is part of a class library
-ConnectionString | Charcter |  |
+ConnectionString | Charcter |  | Connection string to model
 Enabled | Logical |  | Indicates if the control can respond to user events
+Height | Numeric | | Height of control
 Left | Numeric |   | Leftmost position of control in the parent
 Name | Character |  | Name of object
 Parent | Object |  Y  | Object to which the form is attached
 ParentClass | Character | Y | Class of parent object
+TimeOut | Numeric | | Number of seconds to wait for model response
 Top | Numeric |   | Topmost position of control in the parent
+Width | Numeric | | Width of control
 
 <br>
 
@@ -31,8 +34,8 @@ Method | Description
 AddProperty | Adds a property to an object
 AddMethod | Adds a user defined method to an object
 Connect | Connects to the requested API
-Disconnect | Closes the active connection, if there it exists
-Request |
+Disconnect | Closes the active connection
+Request | Request to send to the model and returns response
 
 <br>
 
@@ -42,16 +45,15 @@ Event | Description
 -- | --
 Destroy | Executed before a control is released from memory
 Error | Executed if an unhandled error occurs
-Response | Executed when a control receives a response from the API
 Init | Executed when a control is created
 
 <br>
 
 ### Notes
 
-The AI class is a non-visual class.  While it can be positioned onto a control in the form editor using the Left/Right properties, it will not be seen when the form is rendered.<br>
+The AI class is a non-visual class.  While it can be positioned onto a control along with its size in the form editor, it will not be seen when the form is rendered.<br>
 
-The AI class does not support adding child objects directly to the control.  You can assign an object to user defined properties that are of type _object_ or not assigned a type.
+The AI class does not support adding child objects directly to the control, but you can add an object to the property list using the AddProperty method.
 
 
 <br>
