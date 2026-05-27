@@ -62,9 +62,11 @@ The History objects are in the format
 
 Property | Type | Description
  -- | -- | --
-Request | object | 
-Response | object | 
-Instructions| object |
+Created | DateTime | DateTime value of request
+Model | Character | Model use in request
+Request | Character | JSON representation of request
+Response | Character | JSON representation of response
+Instructions| Character | JSON representation of instructions
 
 
 <br>
