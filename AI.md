@@ -1,5 +1,5 @@
 # Under construction
-This class will under development until Version 1.0 is released and the properties, methods, and events can and will evolve over time.  The goal is to make this class provide the basics for chat, code, agentic responses.
+This class will under development until Version 1.0 is released and the properties, methods, and events can and will evolve over time.  The goal is to make this class provide the for chat, code, agentic responses.
 
 ### Remarks
 Used to create a connection and interact with an AI, such as GROK, OPENAI, Gemini, or any other supported AI.<br><br>
