@@ -48,6 +48,7 @@ Event | Description
 Destroy | Executed before a control is released from memory
 Error | Executed if an unhandled error occurs
 Init | Executed when a control is created
+Timeout | Executed if the AI response does not arrive before the timeout expires
 
 <br>
 
