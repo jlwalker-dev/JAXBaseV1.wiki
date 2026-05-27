@@ -73,4 +73,4 @@ Instructions| Character | JSON representation of instructions
 
 ### See Also
 [[Class Reference]]<br>
-[OpenAI API](https://developers.openai.com/api/docs/guides/migrate-to-responses)
+[OpenAI API](https://developers.openai.com/api/docs/guides/migrate-to-responses) (External page)
