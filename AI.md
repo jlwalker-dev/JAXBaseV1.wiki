@@ -1,12 +1,14 @@
 # Under construction
-This class will under development until Version 1.0 is released and the properties, methods, and events can and will evolve over time.  The goal is to make this class provide the for chat, code, agentic responses.
+This class will under development until Version 1.0 is released and the properties, methods, and events can and will evolve over time.  The goal is to make this class as easy to use for basic needs yet be capable for extremely sophisticated uses by exposing the various API properties for customization.
+
+<br>
 
 ### Remarks
 Used to create a connection and interact with an AI, such as GROK, OPENAI, Gemini, or any other supported AI.<br><br>
 
+<br>
 
 ### Properties
-
 Property | Data Type | Read Only  | Description
 -- | -- | -- | -- 
 AError | Array | Y  | Array of _ERROR class for errors captured by the ERROR event, if active.
@@ -30,7 +32,6 @@ Width | Numeric | | Width of control
 <br>
 
 ### Methods
-
 Method | Description
 -- | --
 AddProperty | Adds a property to an object
@@ -42,7 +43,6 @@ Request | Request to send to the model and returns response
 <br>
 
 ### Events
-
 Event | Description
 -- | --
 Destroy | Executed before a control is released from memory
@@ -53,7 +53,6 @@ Timeout | Executed if the AI response does not arrive before the timeout expires
 <br>
 
 ### Notes
-
 The AI class is a non-visual class.  While it can be positioned onto a control along with its size in the form editor, it will not be seen when the form is rendered.<br>
 
 The AI class does not support adding child objects directly to the control, but you can add an object to the property list using the AddProperty method.<br>
@@ -69,7 +68,6 @@ Model | Character | Model use in request
 Request | Character | JSON representation of request
 Response | Character | JSON representation of response
 Instructions| Character | JSON representation of instructions
-
 
 <br>
 
