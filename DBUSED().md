@@ -1,4 +1,4 @@
-DBUSED(cDatabaseName)<br>
+DBUSED(cDatabaseName [, aVar])<br>
 
 ### Remarks
 Returns a value of true (.T.) if the specified database is open.<br><br>
@@ -6,6 +6,19 @@ Returns a value of true (.T.) if the specified database is open.<br><br>
 ### Parameters
 **cDatabaseName**<br>
 Character expression of the database to query.<br>
+
+**aVar**<br>
+Name of optional array to create.  If the variable name already exists, the value is overwritten.  The array will contain rows containing the following information.
+
+Element | Data Type | Description
+ -- | -- | --
+1 | Numeric | Data session where this database is open
+2 | Character | Alias name of the database
+3 | Numeric | Connection handle (>0 for backend SQL databases)
+4 | Numeric | SQL Engine type (1=MS SQL, 2=MySQL, 3=PostgreSQL)
+
+The array is sorted by data session and alias name.
+
 
 ### Example 
 >`* Demonstrate DBUSED()`<br>
