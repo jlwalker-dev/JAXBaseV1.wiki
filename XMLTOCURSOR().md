@@ -23,6 +23,7 @@ nFlag   (Additive) | Description
 16 | Ignore binary fields over 254 characters
 
 <br>
+
 ### Return Value
 Numeric<br><br>
 
