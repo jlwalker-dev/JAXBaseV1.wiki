@@ -53,6 +53,7 @@ IDXCOLLATE() (Ver 2)<br>
 [[IIF()]]<br>
 [[IMAGEREGISTER()]]<br>
 [[IMAGE()]]<br>
+[[INDBC()]]<br>
 [[INDEXSEEK()]]<br>
 [[INLIST()]]<br>
 [[INLISTC()]]<br>
