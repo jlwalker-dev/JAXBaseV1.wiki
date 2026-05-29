@@ -36,7 +36,7 @@ FULLPATH() uses the current default path and path list when searching for the fi
 
 FULLPATH() is affected by the SET NAMING command.<br>
 
-If cFileName is not found in the default path, FULLPATH() will search the path list, and if found, return the file with an absolute path.  If it is not found, the file is appended to the default path.<br><br>
+If cFileName is not found in the default path, FULLPATH() will search the path list, and if found, return the file with an absolute path.  If it is not found, the file is appended to the default path.<br>
 
 When searching for a file, use FILE() to make sure the resulting path and file exists.<br>
 
