@@ -8,7 +8,7 @@ Returns a string representing a file with an absolute path.<br><br>
 **cFileName**<br>
 Character expression holding a file or partial path and file name.<br><br>
 
-**lSearch**<br>  Slated for Version 1.0
+**lSearch**  Slated for Version 1.0<br>
 If true (.T.), all subfolders will be searched in the default and path list folders.<br><br>
 
 <br>
