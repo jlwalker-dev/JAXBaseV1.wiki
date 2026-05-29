@@ -1,4 +1,4 @@
-GETPICT([cFileExtensions][, cFileNameCaption[[,cOpenButtonCaption])
+GETPICT([cFileExtensions][, cFileNameCaption [,cOpenButtonCaption [,cPath]]] )
 
 ### Remarks
 Displays the Open Picture dialog box and returns the name of the picture chosen.  The dialog contains an area that allows you to view a thumbnail of the image.<br>
@@ -14,6 +14,9 @@ Character expression to display in the File Name label.<br>
 
 **cOpenButtonCaption**<br>
 Character expression to display in the Open Button's caption.<br>
+
+**cPath**<br>
+Path location to start the search.  If blank, the default folder is used.<br>
 
 <br>
 
