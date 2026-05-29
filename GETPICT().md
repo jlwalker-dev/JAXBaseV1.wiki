@@ -1,47 +1,54 @@
 GETPICT([cFileExtensions][, cFileNameCaption[[,cOpenButtonCaption])
 
+### Remarks
+Displays the Open Picture dialog box and returns the name of the picture chosen.<br>
 
-Status
-Slated for Version 0.6
+<br>
 
-Remarks
-Displays the Open Picture dialog box and returns the name of the picture chosen.
+### Parameters
+**cFileExtensions**<br>
+Character expression with list of comma or semicolon delimited extensions.<br>
 
-Parameters
-cFileExtensions
-Character expression with list of comma or semicolon delimited extensions.
+**cFileNameCaption**<br>
+Character expression to display in the File Name label.<br>
 
-cFileNameCaption
-Character expression to display in the File Name label.
+**cOpenButtonCaption**<br>
+Character expression to display in the Open Button's caption.<br>
 
-cOpenButtonCaption
-Character expression to display in the Open Button's caption.
+<br>
 
-Example
-* Demonstrate GETPICT()
-CLEAR ALL
-CLOSE ALL
-SET EXCLUSIVE ON
-SET CONSOLE ON
-ACTIVATE CONSOLE
-CLEAR
+### Example
 
-SET DEFAULT TO (_JAXFolder+"GRAPHICS")
-? GETPICT("BMP,JPG,PNG","Select","Select")
+	* Demonstrate GETPICT()
+	CLEAR ALL
+	CLOSE ALL
+	SET EXCLUSIVE ON
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	SET DEFAULT TO (_JAXFolder+"GRAPHICS")
+	? GETPICT("BMP,JPG,PNG","Select","Select")
 
 
-Return Value
-Character
+<br>
+
+### Return Value
+Character<br>
 
  
-Note
-Returns the absolute file path of the selected picture unless the CANCEL button is clicked or the dialog is exited with the close control, then an empty character string is returned. 
+<br>
 
-cFileExtensions simply filters the directory listing, but can be overridden by the user if they enter a file skeleton in the edit box and hit the ENTER key.
+### Note
+Returns the absolute file path of the selected picture unless the CANCEL button is clicked or the dialog is exited with the close control, then an empty character string is returned. <br>
 
-No file type validation is performed by GETPICT().
+cFileExtensions simply filters the directory listing, but can be overridden by the user if they enter a file skeleton in the edit box and hit the ENTER key.<br>
 
-See Also
-GETFILE() Function
-LOCFILE() Function
-PUTFILE() Function
+No file type validation is performed by GETPICT().<br>
+
+<br>
+
+### See Also
+[[GETFILE()]] Function<br>
+[[LOCFILE()]] Function<br>
+[[PUTFILE()]] Function<br>
