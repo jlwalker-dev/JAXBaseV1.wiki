@@ -23,10 +23,10 @@ Example
 	SET NAMING TO LOWER
 	ACTIVATE CONSOLE
 	CLEAR
-	
-	SET DEFAULT TO (_JAXTemp)
-	=STRTOFILE("test","TEST.txt")
-	? FULLPATH("test.txt")		&& Returns c:\temp\test.txt
+
+	SET PATH TO (_JAXTEMP)
+	=STRTOFILE("test",_JAXTEMP+"\TEST.txt")
+	? FULLPATH("test.txt")		&& Returns the _JAXTEMP folder
 
 ### Return Value
 Character<br><br>
