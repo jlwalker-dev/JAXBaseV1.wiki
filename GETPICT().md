@@ -1,7 +1,7 @@
 GETPICT([cFileExtensions][, cFileNameCaption[[,cOpenButtonCaption])
 
 ### Remarks
-Displays the Open Picture dialog box and returns the name of the picture chosen.<br>
+Displays the Open Picture dialog box and returns the name of the picture chosen.  The dialog contains an area that allows you to view a thumbnail of the image.<br>
 
 <br>
 
