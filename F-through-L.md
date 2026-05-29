@@ -100,6 +100,7 @@ LENC() (Ver 2)<br>
 LIKEC() (Ver 2)<br>
 [[LINENO()]]<br>
 [[LOADPICTURE()]]<br>
+[[LOCFILE()]]<br>
 [[LOCK()]]<br>
 [[LOG()]]<br>
 [[LOG10()]]<br>
