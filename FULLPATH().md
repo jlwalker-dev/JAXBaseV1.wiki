@@ -26,7 +26,7 @@ Example
 
 	SET PATH TO (_JAXTEMP)
 	=STRTOFILE("test",_JAXTEMP+"\TEST.txt")
-	? FULLPATH("test.txt")		&& Returns the _JAXTEMP folder
+	? FULLPATH("test.txt")		&& Returns the value of _JAXTEMP
 
 ### Return Value
 Character<br><br>
