@@ -27,11 +27,15 @@ Example
 Character<br><br>
 
 ### Note
-FULLPATH() returns the file name with the absolute path, making it easier to address a file or pass a file with path to another module or program.<br>
+FULLPATH() uses the current default path and path list when searching for the file and returns the file name with the absolute path, making it easier to address a file or pass a file with path to another module or program.<br>
 
 FULLPATH() is affected by the SET NAMING command.<br>
 
-If cFileName is not found, FULLPATH() will search the path list, and if found, return the file with an absolute path.  If it is not found, an empty character string is returned.<br><br>
+If cFileName is not found in the default path, FULLPATH() will search the path list, and if found, return the file with an absolute path.  If it is not found, the file is appended to the default path.<br><br>
+
+When searching for a file, use FILE() to make sure the resulting path and file exists.<br>
+
+<br>
 
 ### See Also
 [[DBF()]] Function<br>
