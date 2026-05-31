@@ -8,7 +8,7 @@ Creates a cursor using a JSON file.<br><br>
 Character expression holding the name of the JSON file to convert.<br>
 
 **cAlias**<br>
-Character expression holding the name of the cursor to create.  If not provided then an alias name will be provided<br>
+Character expression holding a legal cursor name.  If not provided then an alias name will be provided.  If the alias already exists, an error will be raised.<br>
 
 **lAppendData**<br>
 If true (.T.), any data provided in the JSON file will be appended to the cursor.<br>
