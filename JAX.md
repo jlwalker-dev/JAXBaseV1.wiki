@@ -13,9 +13,12 @@ ClassID | Character | Y | System ID differentiating multiple copies of the same 
 Config | Character | Y | Full configuration file name including path
 DefaultFolder | Character | Y | Same as SET("Default") which returns the current default folder
 FullName | Character | Y | Full name of the JAXBase IDE or Runtime application including path
+HomeFolder | Character | Y | Folder containing the JAXBase IDE or runtime executable
 PathList | Character | Y | Search path list with paths delimited by semicolons
+TempFolder | Character | Y | Location of the temp folder
 ToolFolder | Character | Y | JAX Tools folder
 Version | Numeric | Y | Version returned as Major.Minor format (ex: 2.14)
+WorkFolder| Character | Y | Location of the work folder
 X64 | Logical | Y | True (.T.) indicates running under the 64-bit version
 | |
 | |
