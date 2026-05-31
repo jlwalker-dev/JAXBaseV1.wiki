@@ -1,14 +1,19 @@
-JSONTOCURSOR(cJSONFile, cCursor)<br>
+JSONTOCURSOR(cJSONFile [, cAlias [, lAppendData]])<br>
 
 ### Remarks
-Writes JSON data to a cursor.<br><br>
+Creates a cursor using a JSON file.<br><br>
 
 ### Parameters
-**cJASON**<br>
+**cJSONFile**<br>
 Character expression holding the name of the JSON file to convert.<br>
 
-**cCursor**
-Character expression holding the name of the cursor to create or append to.<br><br>
+**cAlias**<br>
+Character expression holding the name of the cursor to create.  If not provided then an alias name will be provided<br>
+
+**lAppendData**<br>
+If true (.T.), any data provided in the JSON file will be appended to the cursor.<br>
+
+<br>
 
 ### Return Value
 Numeric<br><br>
