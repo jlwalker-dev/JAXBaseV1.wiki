@@ -1,7 +1,9 @@
 JSONTOCURSOR(cJSONFile [, cAlias [, lAppendData]])<br>
 
 ### Remarks
-Creates a cursor using a JSON file.<br><br>
+Creates a cursor using a JSON file.<br>
+
+<br>
 
 ### Parameters
 **cJSONFile**<br>
@@ -16,10 +18,14 @@ If true (.T.), any data provided in the JSON file will be appended to the cursor
 <br>
 
 ### Return Value
-Numeric<br><br>
+Numeric<br>
+
+<br>
 
 ### Note
-CURSORTOJSON() returns the number of records written.  If an error occurs during the process, the cursor will not be created, or the cursor being appended to may contain invalid or partial data.<br><br>
+CURSORTOJSON() returns the number of records written.  If an error occurs during the process, the cursor will not be created.<br>
+
+<br>
 
 ### See Also
 [[CURSORTOJSON()]] Function<br>
