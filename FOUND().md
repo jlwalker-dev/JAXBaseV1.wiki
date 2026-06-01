@@ -42,3 +42,5 @@ If there is no table open in the work area you specify, FOUND() returns false (.
 [[SEEK]] Command<br>
 [[SEEK()]] Function<br>
 [[EOF()]] Function<br>
+
+Functions [[F through L]]<br>
