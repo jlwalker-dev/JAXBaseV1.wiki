@@ -2,7 +2,7 @@ FULLPATH(cFileName [,lSearch])<br>
 
 
 ### Remarks
-Returns a string representing a file with an absolute path.<br>
+Returns a string representing an absolute path for the provided file.<br>
 
 <br>
 
@@ -26,9 +26,9 @@ If true (.T.), all subfolders will be searched in the default and path list fold
 	ACTIVATE CONSOLE
 	CLEAR
 
-	SET PATH TO (_JAXTEMP)
-	=STRTOFILE("test",_JAXTEMP+"\TEST.txt")
-	? FULLPATH("test.txt")		&& Returns the value of _JAXTEMP
+	SET PATH TO (_JAX.TempFolder),(_JAX.WorkFolder)
+	=STRTOFILE("test",_JAX.TempFolder+"TEST.txt")
+	? FULLPATH("test.txt")		&& Returns the value of _JAX.TempFolder
 
 <br>
 
@@ -44,7 +44,11 @@ FULLPATH() is affected by the SET NAMING command.<br>
 
 If cFileName is not found in the default path, FULLPATH() will search the path list, and if found, return the file with an absolute path.  If it is not found, the file is appended to the default path.<br>
 
+If a full or relative path is provided with the file name (e.g. "..\Test\test.txt") then the default path is used to determine if the provided path information is correct and if the file is found, the full path is returned.<br>
+
 When searching for a file, use FILE() to make sure the resulting path and file exists.<br>
+
+If the search is unsuccessful, an empty string is returned.<br>
 
 <br>
 
