@@ -14,7 +14,8 @@ Numeric expression indicating the work area to check.<br>
 **cTableAlias**<br>
 Character expression indicating the alias of the table to check.<br>
 
-Example
+### Example
+
 	* Demonstrate FIELD()
 	CLEAR ALL
 	CLOSE ALL
