@@ -74,4 +74,4 @@ Field sizes can also be obtained using the DISPLAY STRUCTURE command or AFIELDS(
 [[Appendix B – Table File Structure]]<br>
 [[Appendix D – JAXBase Data Types]]<br>
 
-
+Functions [[F through L]]<br>
