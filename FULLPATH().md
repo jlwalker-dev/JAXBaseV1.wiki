@@ -1,4 +1,4 @@
-FULLPATH(cFileName [,lSearch])<br>
+FULLPATH(cFileName)<br>
 
 
 ### Remarks
@@ -9,9 +9,6 @@ Returns a string representing an absolute path for the provided file.<br>
 ### Parameters
 **cFileName**<br>
 Character expression holding a file or partial path and file name.<br><br>
-
-**lSearch**  Slated for Version 1.0<br>
-If true (.T.), all subfolders will be searched in the default and path list folders.<br>
 
 <br>
 
