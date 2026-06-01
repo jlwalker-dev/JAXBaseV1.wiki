@@ -55,3 +55,5 @@ If the search is unsuccessful, an empty string is returned.<br>
 [[GETFILE()]] Function<br>
 [[LOCFILE()]] Function<br>
 [[SET NAMING]] Command<br>
+
+Functions [[F through L]]<br>
