@@ -29,3 +29,5 @@ Numeric<br><br>
 [[CEILING()]] Function<br>
 [[INT()]] Function<br>
 [[ROUND()]] Function<br>
+
+Functions [[F through L]]<br>
