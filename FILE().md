@@ -37,3 +37,5 @@ Returns a value of true (.T.) if the file is found.<br><br>
 [[FULLPATH()]] Function<br>
 [[GETFILE()]] Function<br>
 [[LOCFILE()]] Function<br>
+
+Functions [[F through L]]<br>
