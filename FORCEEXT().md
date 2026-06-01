@@ -47,3 +47,5 @@ FORCEEXT() does not do any checking.  It assumes that it is being given a legal 
 [[JUSTPATH()]] Function<br>
 [[JUSTSTEM()]] Function<br>
 [[SET NAMING]] Command<br>
+
+Functions [[F through L]]<br>
