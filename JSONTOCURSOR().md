@@ -31,3 +31,6 @@ CURSORTOJSON() returns the number of records written.  If an error occurs during
 [[CURSORTOJSON()]] Function<br>
 [[CURSORTOXML()]] Function<br>
 [[XMLTOCURSOR()]] Function<br>
+
+Functions [[F through L]]<br>
+
