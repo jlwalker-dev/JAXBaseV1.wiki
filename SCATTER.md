@@ -48,7 +48,7 @@ Adds the fields to the memory/json object.  If the object exists, the matching p
 
 ### Example
 
-	* Demonstrate SCATTER`<br>
+	* Demonstrate SCATTER
 	CLEAR ALL
 	CLOSE ALL
 	SET CONSOLE ON
