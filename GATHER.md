@@ -36,23 +36,32 @@ Memory variables that match the fields in the table are used to update the curre
 **NAME cObject**<br>
 The object's properties are used to find matching field names to update.<br>
 
-**JSON cExpression**<br>
-Places matching field information from the JSON object in the record.<br>
+<br>
 
 **FIELDS FieldList**<br>
 Specifies the fields to populate from the array.<br>
 
+<br>
+
 **FIELDS LIKE**<br>
 Specifies a field skeleton where matching fields are populated from the array.<br>
+
+<br>
 
 **FIELDS EXCEPT**<br>
 Specifies fields to skip when populating from an array.<br>
 
+<br>
+
 **MEMO**<br>
 Updates memo, general, and blob fields if there are matching memory references.  MEMO will not work with FROM ARRAY.<br>
  
+<br>
+
 **BLANK**<br>
 If there is a FIELDS expression, blanks out all values for the matching fields.  Otherwise, blanks out the fields with matching names in memory.<br><br>
+
+<br>
 
 ### Example
 >`* Demonstrate GATHER`<br>
@@ -68,14 +77,16 @@ If there is a FIELDS expression, blanks out all values for the matching fields. 
 >`GATHER FROM JSON cInfo`<br>
 >`BROWSE`<br>
 
+<br>
 
 ### Note
-You must have ARRAY, MEMVAR, NAME, or JSON after FROM to specify how to save the requested fields.
 When gathering from an array, If there are too few columns, the rest of the fields are ignored, and if there are too many columns, the rest of the columns are ignored.<br>
 
 If there is more than one row in the array, the extra rows are ignored.<br>
 
-If a JSON string has more than one entry, only the first entry is used to is update the current record.<br><br>
+If a JSON string is an array, only the first element is used to update the current record.<br>
+
+<br>
 
 ### See Also
 [[REPLACE]] Command<br>
