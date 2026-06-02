@@ -44,7 +44,7 @@ Specifies fields to skip when populating from an array.<br>
 <br>
 
 **MEMO**<br>
-Updates memo, general, and blob fields if there are matching memory references.  MEMO will not work with FROM ARRAY.<br>
+Updates memo, general, and blob fields if there are matching memory references.  MEMO will not work with FROM cArray.<br>
  
 <br>
 
