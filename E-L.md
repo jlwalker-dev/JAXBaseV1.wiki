@@ -15,10 +15,10 @@
 [[GETEXPR]]<br>
 [[GOTO]]<br>
 
-#H
+# H
 [[HELP]]<br>
 
-#I
+# I
 [[IF/ELSEIF/ELSE/ENDIF]]<br>
 [[IMPORT]]<br>
 [[INDEX]]<br>
