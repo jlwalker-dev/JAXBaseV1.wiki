@@ -73,7 +73,7 @@ If there is a FIELDS expression, blanks out all values for the matching fields. 
 	CLEAR
 	
 	* Only the JOHN SMITH entry will be added to the table
-	cInfo="{Name:"JOHN SMITH", Age: 30},{Name:JANE DOE",Age: 28}"
+	cInfo="[{Name:"JOHN SMITH", Age: 30},{Name:JANE DOE",Age: 28}]"
 	
 	CREATE TABLE TEST1 (Name C(20), Age I)
 	GATHER FROM JSON cInfo
