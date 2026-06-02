@@ -21,7 +21,7 @@ Copies specified fields to an array.  If the ADDITIVE keyword exists, an error i
 Memory variables are created to hold the fields in the current record.  If the memory variables already exist, they are overwritten.<br>
 
 **NAME cObject**<br>
-The current fields are moved to an object based on the EMPTY class.<br>
+The current fields are moved to an object variable based on the EMPTY class.<br>
 
 **JSON varName**<br>
 Places field information into a JSON variable.<br>
