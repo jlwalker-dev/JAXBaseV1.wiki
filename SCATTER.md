@@ -64,7 +64,7 @@ Adds the fields to the memory/json object.  If the object exists, the matching p
 <br>
 
 ### Note
-You must have ARRAY, MEMVAR, NAME, or JSON after TO to specify where to save the requested fields.<br>
+You must have an variable name after TO, NAME, or JSON to specify where to save the requested fields.  MEMVAR saves the fields to memory using the same names.<br>
 
 When scattering to an array, if the ARRAY does not exist, it is created with the corresponding columns.  If the array name does exist, it is overwritten.<br>
 
