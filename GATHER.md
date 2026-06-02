@@ -64,18 +64,19 @@ If there is a FIELDS expression, blanks out all values for the matching fields. 
 <br>
 
 ### Example
->`* Demonstrate GATHER`<br>
->`CLEAR ALL`<br>
->`CLOSE ALL`<br>
->`SET CONSOLE ON`<br>
->`ACTIVATE CONSOLE`<br>
->`CLEAR`<br>
->
->`cInfo="{Name:"JOHN SMITH", Age: 30},{Name:JANE DOE",Age: 28}"`<br>
->
->`CREATE TABLE TEST1 (Name C(20), Age I) `<br>
->`GATHER FROM JSON cInfo`<br>
->`BROWSE`<br>
+
+	* Demonstrate GATHER
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	cInfo="{Name:"JOHN SMITH", Age: 30},{Name:JANE DOE",Age: 28}"
+	
+	CREATE TABLE TEST1 (Name C(20), Age I)
+	GATHER FROM JSON cInfo
+	BROWSE
 
 <br>
 
