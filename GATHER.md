@@ -1,4 +1,4 @@
-GATHER FROM ARRAY cArray | MEMVAR | NAME cObject | JSON cExpression<br>
+GATHER FROM ARRAY|JSON cExpr | MEMVAR | NAME cObject | <br>
 &nbsp;&nbsp;&nbsp;&nbsp;[FIELDS FieldList | FIELDS LIKE Skeleton | FIELDS EXCEPT Skeleton]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[MEMO][BLANK]<br>
 
@@ -13,10 +13,22 @@ Moves information from memory to the current record.<br><br>
 GATH<br><br>
 
 ### Parameters
-**FROM ARRAY cArrayName**<br>
-If a FIELDS expression exists, works from Column 1 to column x filling in the fields of the record.  <br><br>
+**cExpr**<br>
+cExpr is a variable name literal or an expression in parentheses holding the name of the array or JSON variable.  You cannot use a JSON string in place of the variable name.<br>
+
+<br>
+
+**FROM ARRAY**<br>
+If a FIELDS expression exists, works from Column 1 to column x filling in the fields of the record.  <br>
 
 If there are no FIELDS expression, starts with the first field and moves towards the last field, filling them in with information from the columns of the array, except for MEMO, GENERAL, and BLOB fields are always skipped.<br>
+
+<br>
+
+**FROM JSON**<br>
+Works similar to the NAME option where the properties of the JSON object are used to fill in fields.  If there is no match to a field name, it is not updated.  Extra properties are ignored.<br>
+
+<br>
 
 **MEMVAR**<br>
 Memory variables that match the fields in the table are used to update the current record.<br>
