@@ -1,4 +1,4 @@
-TEXT [to cVar [ADDITIVE][TEXTMERGE][NOSHOW][PRETEXT eExpression]]<br>
+TEXT [to cVar [ADDITIVE] [TEXTMERGE] [NOSHOW] [PRETEXT eExpression]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Merge Text<br>
 ENDTEXT<br>
 
