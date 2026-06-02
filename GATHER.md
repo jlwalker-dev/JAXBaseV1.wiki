@@ -1,4 +1,4 @@
-GATHER FROM cArrray |JSON cExpr | MEMVAR | NAME cObject | <br>
+GATHER FROM cArrray | JSON cExpr | MEMVAR | NAME cObject | <br>
 &nbsp;&nbsp;&nbsp;&nbsp;[FIELDS FieldList | FIELDS LIKE Skeleton | FIELDS EXCEPT Skeleton]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[MEMO][BLANK]<br>
 
