@@ -5,7 +5,7 @@ ENDTEXT<br>
 <br>
 
 ### Remarks
-Used to create custom text blocks for mail merging or commands to send to a SQL engine.<br><br>
+Used to create custom text blocks for mail merging or commands to send to a SQL engine.<br>
 
 <br>
 
