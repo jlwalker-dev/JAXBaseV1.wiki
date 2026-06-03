@@ -53,7 +53,7 @@ If eExpression is a numerical expression, use the following table to understand 
 	
 	We have you listed as <<IsParty()>> and would like to remind you that
 	you live in voting precinct <<Precinct>>.  Your voting location is located
-	<<VotingLoc>>.
+	at <<VotingLoc>>.
 	
 	Thank you,
 	
