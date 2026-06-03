@@ -2,13 +2,12 @@ TEXT [to cVar [ADDITIVE] [TEXTMERGE] [NOSHOW] [PRETEXT eExpression]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Merge Text<br>
 ENDTEXT<br>
 
-
-### Status
-Slated for Version 1.0<br><br><br>
-
+<br>
 
 ### Remarks
 Used to create custom text blocks for mail merging or commands to send to a SQL engine.<br><br>
+
+<br>
 
 ### Parameters
 **Merge Text**<br>
@@ -38,35 +37,38 @@ If eExpression is a numerical expression, use the following table to understand 
 <b>4 | Eliminate carriage returns
 <b>8 | Eliminate line feeds
 
+<br>
+
 ### Example
->`* Demonstrate TEXT/ENDTEXT`<br>
->`CLEAR ALL`<br>
->`CLOSE ALL`<br>
->`SET CONSOLE ON`<br>
->`ACTIVATE CONSOLE`<br>
->`CLEAR`<br>
->
->`USE (_JAXFolder+"data\polldata")`<br>
->
->`TEXT TO cText TEXTMERGE NOSHOW`<br>
->`Dear <<Name>,`<br>
->
->`We have you listed as <<IsParty()>> and would like to remind you that`<br>
->`you live in voting precinct <<Precinct>>.  Your voting location is located`<br>
->`<<VotingLoc>>.`<br>
->
->`Thank you,`<br>
->
->`Jack B Nimble`<br>
->`Office of Voter Registration`<br>
->`ENDTEXT`<br>
->
->`? cText`<br>
->`USE`<br>
->`RETURN`<br>
->
->`PROCEDURE IsParty`<br>
->`RETURN ICASE(Party="R","Republican",Party="D","Democrat","Independent")`<br><br>
+
+	* Demonstrate TEXT/ENDTEXT
+	CLEAR ALL
+	CLOSE ALL
+	CLEAR
+	
+	USE (_JAXFolder+"data\polldata")
+	
+	TEXT TO cText TEXTMERGE NOSHOW
+	Dear <<Name>,
+	
+	We have you listed as <<IsParty()>> and would like to remind you that
+	you live in voting precinct <<Precinct>>.  Your voting location is located
+	<<VotingLoc>>.
+	
+	Thank you,
+	
+	Jack B Nimble
+	Office of Voter Registration
+	ENDTEXT
+	
+	? cText
+	USE
+	RETURN
+	
+	PROCEDURE IsParty
+	RETURN ICASE(Party="R","Republican",Party="D","Democrat","Independent")
+
+<br>
 
 ### Note
 The text merge delimiters are set using the SET TEXTMERGE DELIMITERS command.<br>
@@ -80,6 +82,8 @@ You have two ways of sending the results of the text command to a device.  <br>
 • You can direct console output to an alternate file or printer.<br>
 
 While textmerge can be used to create letters, there are more modern methods discussed at Merging Text.<br>
+
+<br>
 
 ### See Also
 [[SET MEMOWIDTH]] Command<br>
