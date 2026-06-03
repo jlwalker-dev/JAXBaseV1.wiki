@@ -46,7 +46,7 @@ If eExpression is a numerical expression, use the following table to understand 
 	CLOSE ALL
 	CLEAR
 	
-	USE (_JAXFolder+"data\polldata")
+	USE (_JAX.SampleFolder+"data\polldata")
 	
 	TEXT TO cText TEXTMERGE NOSHOW
 	Dear <<Name>>,
