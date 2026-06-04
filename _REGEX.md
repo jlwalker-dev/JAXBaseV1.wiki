@@ -20,3 +20,8 @@ Split | Returns an array containing text being split based on the Regex pattern 
 Pattern and Text properties can come in handy when you wish to perform several different actions using the same pattern or text.<br>
 
 For more information, see [[Using the Regular Expression Object]]
+
+<br>
+
+### See Also
+[[Environment Objects and Arrays]]
