@@ -18,3 +18,8 @@ NumLock | Logical | .T. if number   lock mode is set (arrows do not work)
 ScrollLock | Logical | .T. if scroll   lock is set
 Queue | Numeric | Length of   queue
 Next | Numeric | Next key at   top of queue – remove using INKEY() or CLEAR command
+
+<br>
+
+### See Also
+[[Environment Objects and Arrays]]
