@@ -5,7 +5,7 @@
 [[_KEYBOARD]]<br>
 [[_MONITORS]]<br>
 [[_MOUSE]]<br>
-_OS (see [[OS]])<br>
+[[_OS]]<br>
 [[_PRINTERS]]<br>
 [[_REGEX]]<br>
 [[_TABLE]]<br>
