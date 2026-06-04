@@ -1,7 +1,7 @@
 ### Status
 Full support slated for Version 2
 
-_DRIVES is an object array that contains _DRIVE objects which report on drive/volume/share information received from the operating system.  The array is updated automatically.<br>
+_DRIVES is an object array that contains DRIVE objects which report on drive/volume/share information received from the operating system.  The array is updated automatically.<br>
 
 
 Property | Data Type | Description
@@ -15,3 +15,7 @@ Type | Numeric | Fixed,   Removable, Share, etc.
 
 ### Note
 The _Drives environment array objects are read only
+
+### See Also
+[[Environment Objects and Arrays]]
+
