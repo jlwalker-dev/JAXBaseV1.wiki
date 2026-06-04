@@ -1,4 +1,4 @@
-The _CPUS array contains _CPU objects that provide information regarding the computer running JAXBase.  This object is initialized at startup and remains static for the duration of the session.<br>
+The _CPUS array contains CPU objects that provide information regarding the computer running JAXBase.  This object is initialized at startup and remains static for the duration of the session.<br>
 
 Property | Data Type | Description
 -- | -- | --
@@ -10,3 +10,8 @@ ClockSpeed | Numeric | Clock speed   reported by the OS
 
 ### Note
 The _CPU environment array objects are read only.
+
+
+### See Also
+[[CPU]]
+[[Environment Objects and Arrays]]
