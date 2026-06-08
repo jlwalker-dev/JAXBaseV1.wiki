@@ -73,7 +73,7 @@ The text data sent is always delimited with a carriage return/line feed combinat
 
 Each line of text data which is received is always delimited with chr(13)+chr(10) combination, but the delimiters are not passed back to the program by ReadLine method or the ReceivedLine event.
 
-There is a TCPClient for each connection in the TCPServer class.  All properties except for Command and Tag are marked as read only when created in the TCPServer class.<br>
+There is a TCPClient for each connection in the TCPServer class.  All properties except for _Comment_ and _Tag_ are marked as read only when created in the TCPServer class.<br>
 
 <br>
 
