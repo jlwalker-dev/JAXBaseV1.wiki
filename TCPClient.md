@@ -76,7 +76,7 @@ Each line of text data which is received is always delimited with chr(13)+chr(10
 <br>
 
 ### See Also
-[[HTTP]] class<br>
+[[HTTPCLIENT]] class<br>
 [[SMS]] class<br>
 [[TCPSERVER]] class<br>
 [[UDP]] class<br>
