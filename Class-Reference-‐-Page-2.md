@@ -1,6 +1,6 @@
 HEADER<br>
-**[[HTMLBOX]]**<br>
-**[[HTTPCLIENT]]**<br>
+[[HTMLBOX]]<br>
+[[HTTPCLIENT]]<br>
 [[IMAGE]]<br>
 [[JAX]]<br>
 [[LABEL]]<br>
@@ -11,10 +11,10 @@ HEADER<br>
 [[MONITOR]]<br>
 [[OPTIONBUTTON]]<br>
 [[OPTIONGROUP]]<br>
-**[[OS]]**<br>
-**[[PAGE]]**<br>
-**[[PAGEFRAME]]**<br>
-**[[PGP]]**<br>
+[[OS]]<br>
+[[PAGE]]<br>
+[[PAGEFRAME]]<br>
+[[PGP]]<br>
 [[POPUPMENU]]<br>
 **[[PRINTER]]**<br>
 <br><br>
