@@ -16,7 +16,7 @@ HEADER<br>
 [[PAGEFRAME]]<br>
 [[PGP]]<br>
 [[POPUPMENU]]<br>
-**[[PRINTER]]**<br>
+[[PRINTER]]<br>
 <br><br>
 [[Class Reference]]<br>
 [[Class Reference ‐ Page 3]]<br>
