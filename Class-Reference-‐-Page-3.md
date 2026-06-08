@@ -6,7 +6,7 @@
 [[SPINNER]]<br>
 [[SQL]]<br>
 [[SQLResult]]<br>
-[[TCPCLIENT]]<br>
+[[TCP]]<br>
 [[TEXTBOX]]<br>
 THREAD<br>
 [[TIMER]]<br>
