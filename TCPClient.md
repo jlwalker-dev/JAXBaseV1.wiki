@@ -21,6 +21,7 @@ Property | Data Type | Read Only | Description
 [[History]] | Array | | Lines of FTP history in descending order (newest entry first)
 [[HistoryMax]] | Numeric | | Number of entries in the history array
 [[Host]] | Character | Y | Address of host site
+[[Name]] | Character |  | Name of client
 [[Parent]] | Object | Y | Object to which the control is attached
 [[ParentClass]] | Character | Y | Class of parent object
 [[ReceiveBufferSize]] | Numeric | Y | Get or set the receiving buffer size
@@ -72,6 +73,10 @@ The text data sent is always delimited with a carriage return/line feed combinat
 
 Each line of text data which is received is always delimited with chr(13)+chr(10) combination, but the delimiters are not passed back to the program by ReadLine method or the ReceivedLine event.
 
+There is a TCPClient for each connection in the TCPServer class.  The following properties are marked as read only when created by the TCPServer class.
+&nbps;&nbps;&nbps;&nbps;Name<br>
+&nbps;&nbps;&nbps;&nbps;Socket<br>
+&nbps;&nbps;&nbps;&nbps;<br>
 
 <br>
 
