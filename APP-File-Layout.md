@@ -16,7 +16,7 @@ Y   | 16 bytes | MD5 Checksum
 
 As an example, if there is a 10 byte text file named NUMB3RS that contains the values 0123456789, then the seven segments of the file will be stored in the APP as follows:
 
-**0xFFFF 0x07 0x0000000A T NUMB3RS 0123456789 0X0MD5CHECKSUM00000000000000000000**
+**0xFFFF 0x07 0x0000000A T NUMB3RS 0123456789 0X781E5E245D69B566979B86E28D23F2C7**
 
 Segment | Description | Value
  -- | -- | --
@@ -26,7 +26,7 @@ Segment | Description | Value
 4 | File Type | T
 5 | File Name | NUMB3RS
 6 | File Name | 0123456789
-7 | Checksum | 0X0MD5CHECKSUM00000000000000000000
+7 | Checksum | 0X781E5E245D69B566979B86E28D23F2C7
 
 
 
