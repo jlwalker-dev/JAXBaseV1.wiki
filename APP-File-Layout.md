@@ -1,6 +1,6 @@
 # Under Construction
 
-The APP file is a 7z archive which holds the JXP, JXS, and other file structures referenced by a table of contents after the APP header.  Each table of contents entry is made up of seven fields for a total of 128 bytes.<br>
+The APP file holds the JXP, JXS, and other files referenced by a table of contents after the APP header.  Each table of contents entry is made up of seven fields for a total of 128 bytes.<br>
 
 <br>
 
@@ -15,21 +15,21 @@ Segment | Bytes | Description
 4 | 100 | File Name (1 to 70 ASCII bytes, right padded with 0x00)<br>File stem for supported types and full file name for type 0xFF (unsupported)<br>File path is not allowed.
 5 | 4   | Up to 4,294,967,295 bytes - File content
 6 | 16  | MD5 Checksum
-7 | 1   | Terminator 0x0D
+7 | 1   | End of Line flag - 0x0D
 
-As an example, if there is a 10 byte text file named NUMB3RS that contains the values 0123456789, then the seven segments of the file will be stored in the APP as follows:
+As an example, if there is a 10 byte text file named NUMB3RS that contains the values 0123456789 and is the first entry in the TOC, then the seven segments of the file will be stored in the APP as follows:
 
-**0xFFFF 0x07 0x0000000A T** ***NUMB3RS<91 bytes of 0x00>*** **0123456789 0x781E5E245D69B566979B86E28D23F2C7**
+**0x0000 0x07 0x00000000 T** ***NUMB3RS<91 bytes of 0x00>*** **0123456789 0x781E5E245D69B566979B86E28D23F2C7 0x0D**
 
 Segment | Description | Value
  -- | -- | --
-1 | Header bytes | 0xFFFF
-2 | Length of File | 0x0000000A
-3 | File Type | 0x54 - T (text)
-4 | File Name | NUMB3RS (0x00 right padded for additional 91 bytes)
+1 | Entry | 0x0000
+2 | File Position | 0x00000000
+3 | File Type | 0x54 - Text file
+4 | File Name | NUMB3RS (0x00 right padded for an additional 91 bytes)
 5 | Content   | 0123456789
-6 | EOF Flag  | 0x1A1A
-7 | Checksum | 0x781E5E245D69B566979B86E28D23F2C7
+6 | Checksum | 0x781E5E245D69B566979B86E28D23F2C7
+7 | EOL Flag | 0x0D
 
 <br>
 
