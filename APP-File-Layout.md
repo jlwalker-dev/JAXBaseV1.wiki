@@ -49,7 +49,7 @@ Byte | Description
 
 **Image Files**<br>
 
-Byte | ASCII | Description
+Byte | Description
  -- |  --
 0x30 | Bitmap Image
 0x31 | GIF Image
