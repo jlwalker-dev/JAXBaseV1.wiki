@@ -70,3 +70,15 @@ Byte | Extension
 0x23 | MPEG
 0x24 | VOB
 0x25 | WMV
+
+<br>
+
+**Audio Files***
+
+Byte | Extension
+ -- | --
+0x11 | ALAC (.m4a)
+0x12 | AAC / M4A (.aac, .m4a)
+0x13 | MP3
+0x14 | WAV (.wav)
+0x15 | WMA (.wma)
