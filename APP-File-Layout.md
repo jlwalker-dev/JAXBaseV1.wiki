@@ -31,7 +31,7 @@ Segment | Description | Value
 
 
 ### File Types
-This list represents the known file types
+These lists represent the currently supported file extensions for each type.<br>
 
 **JAXCode Files**<br>
 
@@ -45,6 +45,8 @@ Byte | Description
 0x57 | JXW (compiled View file)
 0xFF | Unknown
 
+<br>
+
 **Image Files**<br>
 
 Byte | ASCII | Description
@@ -55,6 +57,8 @@ Byte | ASCII | Description
 0x33 | JPG Image
 0x34 | PNG Image
 0x35 | SVG Image
+
+<br>
 
 **Video Files**<br>
 
