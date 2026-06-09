@@ -49,7 +49,7 @@ Byte | Description
 
 **Image Files**<br>
 
-Byte | Description
+Byte | Extension
  -- |  --
 0x30 | BMP
 0x31 | GIF
@@ -62,7 +62,7 @@ Byte | Description
 
 **Video Files**<br>
 
-Byte | Description
+Byte | Extension
  -- | --
 0x20 | MP4
 0x21 | AVI
