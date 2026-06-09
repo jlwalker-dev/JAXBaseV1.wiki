@@ -32,6 +32,7 @@ Segment | Description | Value
 7 | EOF Flag  | 0x1A1A
 8 | Checksum | 0x781E5E245D69B566979B86E28D23F2C7
 
+<br>
 
 ### File Types
 These lists represent the currently supported file extensions for each type.<br>
