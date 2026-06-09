@@ -1,18 +1,19 @@
-The APP file is a 7z archive which holds the JXP, JXS, and other file structures separated by header and terminator bytes.<br>
+The APP file is a 7z archive which holds the JXP, JXS, and other file structures separated by header and terminator bytes.  Each file is made up of eight segments.<br>
 
 <br>
 
 ### App header
 
-Byte Positions | Byte Value | Description
+Segment | Number of Byte | Description
  -- | -- | --
-1   | 0xFFFF | Header bytes for next file
-3   | 1 - 255 | Length of file name (0x00 - 0xFF)
-4   | 1 - 4,294,967,295 | Length of file (0x0000 - 0xFFFF)
-8   | Byte | File Type (see table below)
-9   | ASCII Values | File Name
-X   | Up to 4,294,967,295 bytes | File content
-Y   | 16 bytes | MD5 Checksum
+1   | 2 | 0xFFFF - Header bytes for next file
+2   | 1 | byte value 0x01 - 0xFF - Length of file name
+3   | 4 | byte value 0x00000001 - 0xFFFFFFFF -  Length of file (1 - 4,294,967,295)
+4   | 1 | byte value - File Type (see table below)
+5   | x | File Name ( 1 - 255 ASCII bytes)<br>File stem for known types and full file name for type 0xFF (unknown)<br>File path is not allowed.
+6   | x | Up to 4,294,967,295 bytes - File content
+7   | 2 | 0x1A1A
+8   | 16 bytes | MD5 Checksum
 
 As an example, if there is a 10 byte text file named NUMB3RS that contains the values 0123456789, then the seven segments of the file will be stored in the APP as follows:
 
@@ -23,11 +24,45 @@ Segment | Description | Value
 1 | Header bytes | 0xFFFF
 2 | Length of File Name | 0x07
 3 | Length of File | 0x0000000A
-4 | File Type | T
+4 | File Type | 0x54 - T (text)
 5 | File Name | NUMB3RS
 6 | File Name | 0123456789
 7 | Checksum | 0X781E5E245D69B566979B86E28D23F2C7
 
 
+### File Types
+This list represents the known file types
 
+**JAXCode Files**<br>
 
+Byte | Description
+ -- | --
+0x44 | JXD (compiled class definition source file)
+0x51 | JXQ (compiled Query file)
+0x53 | JXS (form file)
+0x56 | JXV (class library)
+0x58 | JXP (compile PRG)
+0x57 | JXW (compiled View file)
+0xFF | Unknown
+
+**Image Files**<br>
+
+Byte | ASCII | Description
+ -- |  --
+0x30 | Bitmap Image
+0x31 | GIF Image
+0x32 | ICO
+0x33 | JPG Image
+0x34 | PNG Image
+0x35 | SVG Image
+
+**Video Files**<br>
+
+Byte | Description
+ -- | --
+0x20 | MP4
+0x21 | AVI
+0x22 | MOV
+0x23 | MPEG
+0x24 | VOB
+0x25 | WMV
