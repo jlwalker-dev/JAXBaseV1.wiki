@@ -78,7 +78,7 @@ Byte | Extension
 
 <br>
 
-**Audio Files***
+**Audio Files**
 
 Byte | Extension
  -- | --
