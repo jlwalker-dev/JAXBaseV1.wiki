@@ -1,36 +1,35 @@
 # Under Construction
 
-The APP file is a 7z archive which holds the JXP, JXS, and other file structures separated by header and terminator bytes.  Each file is made up of eight segments.<br>
+The APP file is a 7z archive which holds the JXP, JXS, and other file structures referenced by a table of contents after the APP header.  Each table of contents entry is made up of seven fields for a total of 128 bytes.<br>
 
 <br>
 
-### App header
-***100 bytes***<br>
+### Table of Contents Record
+***128 bytes***<br>
 
-Segment | Number of Bytes | Description
+Segment | Bytes | Description
  -- | -- | --
-1   | 2 | 0xFFFF - Header bytes for next file
-3   | 4 | byte value 0x00000001 - 0xFFFFFFFF -  Length of file (1 - 4,294,967,295)
-4   | 1 | byte value - File Type (see table below)
-5   | 70 | File Name ( 1 - 70 ASCII bytes, zero right padded)<br>File stem for known types and full file name for type 0xFF (unknown)<br>File path is not allowed.
-6   | 4 | Up to 4,294,967,295 bytes - File content
-7   | 2 | 0x1A1A
-8   | 16 | MD5 Checksum
+1 | 2   | 0x0000 - 0xFFFF - entry number
+2 | 4   | 0x00000001 - 0xFFFFFFFF -  Length of file (1 - 4,294,967,295)
+3 | 1   | File Type (see table below)
+4 | 100 | File Name ( 1 - 70 ASCII bytes, zero right padded)<br>File stem for known types and full file name for type 0xFF (unknown)<br>File path is not allowed.
+5 | 4   | Up to 4,294,967,295 bytes - File content
+6 | 16  | MD5 Checksum
+7 | 1   | Terminator 0x0D
 
 As an example, if there is a 10 byte text file named NUMB3RS that contains the values 0123456789, then the seven segments of the file will be stored in the APP as follows:
 
-**0xFFFF 0x07 0x0000000A T** ***NUMB3RS<63 bytes of 0x00>*** **0123456789 0x781E5E245D69B566979B86E28D23F2C7**
+**0xFFFF 0x07 0x0000000A T** ***NUMB3RS<91 bytes of 0x00>*** **0123456789 0x781E5E245D69B566979B86E28D23F2C7**
 
 Segment | Description | Value
  -- | -- | --
 1 | Header bytes | 0xFFFF
-2 | Length of File Name | 0x07
-3 | Length of File | 0x0000000A
-4 | File Type | 0x54 - T (text)
-5 | File Name | NUMB3RS (0x00 right padded for additional 63 bytes)
-6 | Content   | 0123456789
-7 | EOF Flag  | 0x1A1A
-8 | Checksum | 0x781E5E245D69B566979B86E28D23F2C7
+2 | Length of File | 0x0000000A
+3 | File Type | 0x54 - T (text)
+4 | File Name | NUMB3RS (0x00 right padded for additional 91 bytes)
+5 | Content   | 0123456789
+6 | EOF Flag  | 0x1A1A
+7 | Checksum | 0x781E5E245D69B566979B86E28D23F2C7
 
 <br>
 
