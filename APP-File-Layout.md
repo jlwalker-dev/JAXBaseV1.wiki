@@ -51,12 +51,12 @@ Byte | Description
 
 Byte | Description
  -- |  --
-0x30 | Bitmap Image
-0x31 | GIF Image
+0x30 | BMP
+0x31 | GIF
 0x32 | ICO
-0x33 | JPG Image
-0x34 | PNG Image
-0x35 | SVG Image
+0x33 | JPG
+0x34 | PNG
+0x35 | SVG
 
 <br>
 
