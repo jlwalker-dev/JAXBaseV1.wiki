@@ -38,8 +38,10 @@ These lists represent the currently supported file extensions for each type.<br>
 Byte | Description
  -- | --
 0x44 | JXD (compiled class definition source file)
+0x48 | H (include file)
 0x51 | JXQ (compiled Query file)
 0x53 | JXS (form file)
+0x54 | TXT (text file)
 0x56 | JXV (class library)
 0x58 | JXP (compile PRG)
 0x57 | JXW (compiled View file)
@@ -57,6 +59,9 @@ Byte | Extension
 0x33 | JPG
 0x34 | PNG
 0x35 | SVG
+0x3A | PDF
+0x3B | CSV
+0x3C | SDF
 
 <br>
 
@@ -82,3 +87,4 @@ Byte | Extension
 0x13 | MP3
 0x14 | WAV
 0x15 | WMA
+
