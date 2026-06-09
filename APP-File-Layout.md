@@ -77,8 +77,8 @@ Byte | Extension
 
 Byte | Extension
  -- | --
-0x11 | ALAC (.m4a)
-0x12 | AAC / M4A (.aac, .m4a)
+0x11 | M4A
+0x12 | AAC
 0x13 | MP3
-0x14 | WAV (.wav)
-0x15 | WMA (.wma)
+0x14 | WAV
+0x15 | WMA
