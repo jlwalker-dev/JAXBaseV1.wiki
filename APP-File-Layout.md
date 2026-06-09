@@ -26,7 +26,7 @@ Segment | Description | Value
 4 | File Type | T
 5 | File Name | NUMB3RS
 6 | File Name | 0123456789
-7 | Check Sum | 0X0MD5CHECKSUM00000000000000000000
+7 | Checksum | 0X0MD5CHECKSUM00000000000000000000
 
 
 
