@@ -17,7 +17,7 @@ Segment | Bytes | Description
 6 | 16  | MD5 Checksum
 7 | 1   | End of Line flag - 0x0D
 
-As an example, if there is a 10 byte text file named NUMB3RS that contains the values 0123456789 and is the first entry in the TOC, then the seven segments of the file will be stored in the APP as follows:
+As an example, if there is a 10 byte text file named NUMB3RS that contains the values 0123456789 and is the first entry in the TOC, then the seven segments of the file's table of contents record will be stored in the APP as follows:
 
 **0x0000 0x07 0x00000000 T** ***NUMB3RS<91 bytes of 0x00>*** **0123456789 0x781E5E245D69B566979B86E28D23F2C7 0x0D**
 
