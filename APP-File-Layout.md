@@ -1,6 +1,6 @@
 # Under Construction
 
-The APP file holds the JXP, JXS, and other files referenced by a table of contents after the APP header.  Each table of contents entry is made up of seven fields for a total of 128 bytes.<br>
+The APP file holds the JXP, JXS, and other files referenced by a table of contents after the APP header.  Each table of contents entry is made up of seven fields for a total of 128 bytes each.<br>
 
 <br>
 
