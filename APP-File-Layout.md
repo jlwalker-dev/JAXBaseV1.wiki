@@ -37,23 +37,27 @@ Segment | Description | Value
 These lists represent the currently supported file extensions for each type.<br>
 
 **JAXCode Files**<br>
-
 Byte | Description
  -- | --
-0x44 | JXD (compiled class definition source file)
+0x41 | APP (included App file)
+0x42 | DBC (Future support for Database Containers)
+0x43 | CDX (Future support for structured indexes)
+0x44 | DBF (JAXBase Table)
+0x46 | JXD (compiled class definition source file)
 0x48 | H (include file)
+0x49 | IDX (Index file)
+0x4D | FPT (JAXBase Memo file)
+0x50 | JXP (compile PRG)
 0x51 | JXQ (compiled Query file)
 0x53 | JXS (form file)
 0x54 | TXT (text file)
 0x56 | JXV (class library)
-0x58 | JXP (compile PRG)
 0x57 | JXW (compiled View file)
 0xFF | Unknown
 
 <br>
 
 **Image Files**<br>
-
 Byte | Extension
  -- |  --
 0x30 | BMP
@@ -62,14 +66,10 @@ Byte | Extension
 0x33 | JPG
 0x34 | PNG
 0x35 | SVG
-0x3A | PDF
-0x3B | CSV
-0x3C | SDF
 
 <br>
 
 **Video Files**<br>
-
 Byte | Extension
  -- | --
 0x20 | MP4
@@ -82,7 +82,6 @@ Byte | Extension
 <br>
 
 **Audio Files**
-
 Byte | Extension
  -- | --
 0x11 | M4A
