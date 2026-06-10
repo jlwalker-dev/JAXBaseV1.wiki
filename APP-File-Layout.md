@@ -12,7 +12,7 @@ Segment | Bytes | Description
 1 | 2   | 0x0000 - 0xFFFF - entry number
 2 | 4   | 0x00000001 - 0xFFFFFFFF -  Starting Position of file after TOC (1 to 4,294,967,295)
 3 | 1   | File Type (see table below)
-4 | 100 | File Name (1 to 70 ASCII bytes, right padded with 0x00)<br>File stem for supported types and full file name for type 0xFF (unsupported)<br>File path is not allowed.
+4 | 100 | File Name (1 to 100 ASCII bytes, right padded with 0x00)<br>File stem for supported types and full file name for type 0xFF (unsupported)<br>File path is not allowed.
 5 | 4   | Up to 4,294,967,295 bytes - File content
 6 | 16  | MD5 Checksum
 7 | 1   | End of Line flag - 0x0D
