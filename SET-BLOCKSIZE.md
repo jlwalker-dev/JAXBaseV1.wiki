@@ -20,6 +20,8 @@ By default, the block size is set to 16 at startup.<br>
 
 The blocksize is set when a table is created and cannot be altered.<br>
 
+<br>
+
 ### See Also
 [[Block Memo]]<br>
 
