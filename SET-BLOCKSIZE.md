@@ -20,6 +20,8 @@ By default, the block size is set to 16 at startup.<br>
 
 The blocksize is set when a table is created and cannot be altered.<br>
 
+If a nBytes is less than 0 or greater than 4,096, an error is raised.<br>
+
 <br>
 
 ### See Also
