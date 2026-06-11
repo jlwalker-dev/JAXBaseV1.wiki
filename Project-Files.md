@@ -23,8 +23,8 @@ User      | Memo       |    |User-defined or custom data field (flexible for ext
 <br>
 
 ### Notes
-The JAXBase project file has identical field names to Visual FoxPro project file only for fields that are used by JAXBase.  If you attemp to modify a VFP project file in JAXBase, a new table using the JAXBase structure is created and the old project files are renamed _<projectFile>-VFP.pj*_.<br>
+The JAXBase project file has identical field names to Visual FoxPro project file only for fields that are used by JAXBase.  If you attemp to modify a VFP project file in JAXBase, a new table using the JAXBase structure is created and the old project filesnames are renamed as **_projectFile_-VFP**.<br>
 
 Unlike VFP, the Name and HomeDir fields have a maximum of 254 bytes, removing the need to completely recreate the project if the memo file is lost or damaged.<br>
 
-If the memo field (.FPT) is corrupted or lost, it will be recreated on the fly and any information that can be saved from the corrupted memo file will be copied over.  The old PJT memo field is renamed _<projectFile>-BAD.pjt_ and a warning is displayed for the user.<br>
+If the memo field (.FPT) is corrupted or lost, it will be recreated on the fly and any information that can be saved from the corrupted memo file will be copied over.  The old PJT memo field is renamed **_projectFile_-BAD.pjt** and a warning is displayed for the user.<br>
