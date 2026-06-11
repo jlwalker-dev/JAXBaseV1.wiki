@@ -15,8 +15,8 @@
   * Command Reference 
     * [[A-B]] [[C]] [[D]] [[E-L]] 
     * [[M-P]] [[Q-S]] [[T-Z]]
-    * [[SET A through L]] 
-    * [[SET M through T]] 
+    * Settings: [[SET A through L]] 
+    * Settings: [[SET M through T]] 
     * [[Math]]
     * [[New Commands & Functions]]
   * Function Reference
