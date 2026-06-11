@@ -6,4 +6,8 @@ When a block is written to the file, it's starting position is recorded in the f
 
 The block length is set at time of table creation and is controlled by the SET BLOCKLENGTH TO command.<br>
 
-A table's block size cannot be altered after creation in version 1, however the **ChangeBlockMemo.prg** program in the _Tools_ folder can be used to create a new table with a different block size and save it under a new name.
+A table's block size cannot be altered after creation in version 1, however the **ChangeBlockMemo.prg** program in the _Tools_ folder can be used to copy an existing table to a new table using with a different block size.<br>
+
+<br>
+
+### See Also
