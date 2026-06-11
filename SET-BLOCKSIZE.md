@@ -26,4 +26,4 @@ If a nBytes is less than 0 or greater than 4,096, an error is raised.<br>
 
 ### See Also
 [[Block Memo]]<br>
-
+Settings: [[SET A through L]]<br>
