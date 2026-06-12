@@ -37,23 +37,26 @@ Segment | Description | Value
 These lists represent the currently supported file extensions for each type.<br>
 
 **JAXCode Files**<br>
-Byte | Description
- -- | --
-0x41 | APP (included App file)
-0x42 | DBC (Future support for Database Containers)
-0x43 | CDX (Future support for structured indexes)
-0x44 | DBF (JAXBase Table)
-0x46 | JXD (compiled class definition source file)
-0x48 | H (include file)
-0x49 | IDX (Index file)
-0x4D | FPT (JAXBase Memo file)
-0x50 | JXP (compile PRG)
-0x51 | JXQ (compiled Query file)
-0x53 | JXS (form file)
-0x54 | TXT (text file)
-0x56 | JXV (class library)
-0x57 | JXW (compiled View file)
-0xFF | Unknown
+Byte | Char | Description
+ -- | -- | --
+0x41 | A |APP (included App file)
+0x42 | B |DBC (Future support for Database Containers)
+0x43 | C |CDX (Future support for structured indexes)
+0x44 | D |DBF (JAXBase Table)
+0x44 | E |EXE (Future support for JAXBase exe)
+0x46 | F |JXD (compiled class definition source file)
+0x48 | H |H (include file)
+0x49 | I |IDX (Index file)
+0x4C | L |JXL (Future support for Library files)
+0x4D | M |FPT (JAXBase Memo file)
+0x4E | N |INI (INI Configuration)
+0x50 | P |JXP (compile PRG)
+0x51 | Q |JXQ (compiled Query file)
+0x53 | S |JXS (form file)
+0x54 | T |TXT (text file)
+0x56 | V |JXV (class library)
+0x57 | W |JXW (compiled View file)
+0xFF |  |Unknown
 
 <br>
 
