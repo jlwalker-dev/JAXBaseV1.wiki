@@ -79,6 +79,7 @@ SETFLDSTATE() (Ver 2)<br>
 [[SIN()]]<br>
 [[SOUNDEX()]]<br>
 [[SPACE()]]<br>
+[[SQL Functions]]<br>
 [[SQRT()]]<br>
 [[STR()]]<br>
 STRCONV() (Ver 2)<br>
