@@ -32,11 +32,10 @@ endif
 SQLDisconnect(h)
 set procedure to
 
-endif
-
+<br>
 
 ### See Also
-[[SQL]]
-[[BEGIN TRANSACTION]]
-[[END TRANSACTION]]
-[[OPEN DATABASE]]
+[[SQL]]<br>
+[[BEGIN TRANSACTION]]<br>
+[[END TRANSACTION]]<br>
+[[OPEN DATABASE]]<br>
