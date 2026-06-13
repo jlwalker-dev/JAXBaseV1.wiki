@@ -16,21 +16,24 @@ The _TOOLS_ folder holds the SQLFUNCTIONS.PRG which is a procedure file that con
 <br>
 
 ### Example
-SET PROCEDURE TO (_JAX.ToolsFolder+"SQLFUNCTIONS")
-lcSQL="server=128.0.0.0;driver=SQL SERVER;database=jaxsamples;trusted connection=yes"
-h=SQLStringConnect(lcSQL)
 
-if h>0
-lcSQL="select * from districts where state='VA'"
-e=SQLExec(h,lcSQL,"vadistricts")
-if e<0
-? "error"
-else
-? e,"records"
-endif
+	SET PROCEDURE TO (_JAX.ToolsFolder+"SQLFUNCTIONS")
+	lcSQL="server=128.0.0.0;driver=SQL SERVER;database=jaxsamples;trusted connection=yes"
+	h=SQLStringConnect(lcSQL)
+	
+	if h>0
+		lcSQL="select * from districts where state='VA'"
+		e=SQLExec(h,lcSQL,"vadistricts")
+		if e<0
+			? "error"
+		else
+			? e,"records"
+		endif
 
-SQLDisconnect(h)
-set procedure to
+		SQLDisconnect(h)
+	endif
+
+	set procedure to
 
 <br>
 
