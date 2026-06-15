@@ -12,6 +12,7 @@ The _TOOLS_ folder holds the SQLFUNCTIONS.PRG which is a procedure file that con
 [[SQLROLLBACK]]<br>
 [[SQLSETPROP]]<br>
 [[SQLSTRINGCONNECT]]<br>
+[[SQLTRANSACTION]]<br>
 
 <br>
 
