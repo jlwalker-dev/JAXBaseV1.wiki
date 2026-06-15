@@ -38,5 +38,8 @@ All SQL connections are assigned to the current data session and cannot be acces
 ### Notes
 You can use SQLConnect() to obtain a new handle created by a shared connection opened using SQLSTRINGCONNECT()<br>
 
+<br>
+
+### See Also
 
 
