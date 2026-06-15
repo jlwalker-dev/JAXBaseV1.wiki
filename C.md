@@ -36,6 +36,7 @@
 [[CREATE Commands]]<br>
 &nbsp;&nbsp;&nbsp;[[CREATE CLASS]]<br>
 &nbsp;&nbsp;&nbsp;[[CREATE CLASSLIB]]<br>
+&nbsp;&nbsp;&nbsp;[[CREATE CONNECTION]]<br>
 &nbsp;&nbsp;&nbsp;[[CREATE CURSOR/TABLE]]<br>
 &nbsp;&nbsp;&nbsp;[[CREATE DATABASE]]<br>
 &nbsp;&nbsp;&nbsp;[[CREATE FORM]]<br>
