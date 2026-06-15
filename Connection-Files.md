@@ -15,7 +15,7 @@ Integrated | Logical | If true (.T.), integrated security will be used.
 Trust | Logical | 1 | If true (.T.), JAXBase will accept self-signed certificates.
 UserID | VarChar | 128 | Encrypted version of the User ID used during the connection.  If blank, then the default for the engine is used.  On Windows, it would default to Trusted_Connection=Yes and use the currently signed-in user's information.
 Password | VarChar | 128 | Encrypted version of the password used to connect to the SQL Engine.
-
+Comment | VarChar | 254 | User comment for the entry.
 
 
 ### Notes
