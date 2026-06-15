@@ -10,7 +10,7 @@ Server | VarChar | 30 | Name or IP address of the server hosting the backend SQL
 Port | Numeric | 5 | Port number to use during connection (0 = engine default).
 Database | VarChar | 128 | Name of SQL database
 AuthType | Numeric | 2 | Authentication type for the engine.<br><br>**MS SQL Server**<br>0 - SQL User/Password<br>1 - Windows Authentication<br>2 - Domain Authentication<br><br>**MySQL**<br>0 - SQL User/Password<br>
-Encryption | Logical | 1 | If true (.T.), an encrypted connection will be attempted if the engine supports it.  The Encrypted property of the SQL class will signal if an encrypted connection was successfully created.
+Encryption | Logical | 1 | If true (.T.), an encrypted connection will be attempted if the engine supports it.  The _Encrypted_ property of the SQL class will signal if an encrypted connection was successfully created.
 Integrated | Logical | 1 | If true (.T.), integrated security will be used, if supported by the engine.
 Trust | Logical | 1 | If true (.T.), the engine will be instructed to accept self-signed certificates.
 UserID | VarChar | 128 | Encrypted version of the User ID used during the connection.  If blank, then the default for the engine is used.  On Windows, it would default to Trusted_Connection=Yes and use the currently signed-in user's information.
