@@ -17,7 +17,14 @@ Numeric<br>
 <br>
 
 ### Notes
-SQLDISCONNECT( ) returns 1 if the connection is successfully terminated, 2 if the connection does not exist, – 1 if there is a connection level error, and – 2 if there is an environment level error.<br>
+SQLDISCONNECT( ) returns the following values:<br>
+
+Value | Description
+ -- | --
+1 | Connection was successfully terminated
+2 | Connection does not exist
+– 1 | Connection level error
+– 2 | Environment level error
 
 <br>
 
