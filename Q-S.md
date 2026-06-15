@@ -41,6 +41,7 @@
 [[SET Commands]]<br>
 [[SKIP]]<br>
 [[SORT]]<br>
+[[SQL Functions]] SQLConnect, SQLStringConnect, SQLExec, etc.<br>
 [[STORE]]<br>
 [[SUM]]<br>
 [[SUSPEND]]<br>
