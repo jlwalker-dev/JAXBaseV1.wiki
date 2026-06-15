@@ -4,17 +4,17 @@ Name | Type | Width | Description
  -- | -- | -- | --
 Name | VarChar | 30 | Name of SQL Connection
 App | VarChar | 30 | Optional application name using this connection.
-EngineType | N | 2 | Integer value indicating type of SQL engine<br>0 - None, 1 - SQL Server, 2 - MySQL, 3 - PostGreSQL
-Driver | C | 80 | Name of the driver used to connect tothe backend SQL engine.
-Server | C | 30 | Name or IP address of the server hosting the backend SQL engine.
-Port | N | 5 | Port number to use during connection (0 = engine default).
-Database | C | 128 | Name of SQL database
-AuthType | N | 2 | Authentication type for the engine.<br><br>**MS SQL Server**<br>0 - SQL User/Password<br>1 - Windows Authentication<br>2 - Domain Authentication<br><br>**MySQL**<br>0 - SQL User/Password<br>
-Encrytion | L | 1 | If true (.T.), an encrypted connection will be attempted.  Failure to create an encrypted connection will raise an error at connection time.
-Integrated | L | If true (.T.), integrated security will be used.
-Trust | L | 1 | If true (.T.), JAXBase will accept self-signed certificates.
-UserID | C | 128 | Encrypted version of the User ID used during the connection.  If blank, then the default for the engine is used.  On Windows, it would default to Trusted_Connection=Yes and use the currently signed-in user's information.
-Password | C | 128 | Encrypted version of the password used to connect to the SQL Engine.
+EngineType | Numeric | 2 | Integer value indicating type of SQL engine<br>0 - None, 1 - SQL Server, 2 - MySQL, 3 - PostGreSQL
+Driver | VarChar | 80 | Name of the driver used to connect tothe backend SQL engine.
+Server | VarChar | 30 | Name or IP address of the server hosting the backend SQL engine.
+Port | Numeric | 5 | Port number to use during connection (0 = engine default).
+Database | VarChar | 128 | Name of SQL database
+AuthType | Numeric | 2 | Authentication type for the engine.<br><br>**MS SQL Server**<br>0 - SQL User/Password<br>1 - Windows Authentication<br>2 - Domain Authentication<br><br>**MySQL**<br>0 - SQL User/Password<br>
+Encrytion | Logical | 1 | If true (.T.), an encrypted connection will be attempted.  Failure to create an encrypted connection will raise an error at connection time.
+Integrated | Logical | If true (.T.), integrated security will be used.
+Trust | Logical | 1 | If true (.T.), JAXBase will accept self-signed certificates.
+UserID | VarChar | 128 | Encrypted version of the User ID used during the connection.  If blank, then the default for the engine is used.  On Windows, it would default to Trusted_Connection=Yes and use the currently signed-in user's information.
+Password | VarChar | 128 | Encrypted version of the password used to connect to the SQL Engine.
 
 
 
