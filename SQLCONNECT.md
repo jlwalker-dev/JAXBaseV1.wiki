@@ -41,5 +41,8 @@ You can use SQLConnect() to obtain a new handle created by a shared connection o
 <br>
 
 ### See Also
-
+[[SQLDISCONNECT]]<br>
+[[SQLEXEC]]<br>
+[[SQLSTRINGCONNECT]]<br><br>
+[[SQL Functions]]<br>
 
