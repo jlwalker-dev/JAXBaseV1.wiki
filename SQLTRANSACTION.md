@@ -27,7 +27,7 @@ You can nest as many transactions as allowed by the backend engine, but only the
 If the command fails, a JAXBase error is raised and the current transaction rolls back all changes created during the transaction, and the current transaction is closed.<br>
 
 ### See Also
-[[SQLConnect]]<br>
+[[SQLCONNECT]]<br>
 [[SQLDISCONNECT]]<br>
 [[SQLEXEC]]<br>
 [[SQLSTRINGCONNECT]]<br>
