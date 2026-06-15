@@ -13,7 +13,7 @@ Opens the Connection Editor pointed at by [[_JAX]].ConnectionEditor<br>
 
 ### Parameters
 **cConnectionName | ?**<br>
-If cConnectionName is provided, creates or opens an existing connection file (.SCF file).  Providing ? or a blank connection name will create a new connection.<br>
+If cConnectionName is provided, creates or opens an existing connection from the Connections.SCF file.  Providing ? or a blank connection name will create a new connection.<br>
 
 **cDataSourceName**<br>
 The name of the data source.<br>
@@ -36,3 +36,4 @@ The connection string used to attach to a SQL backend engine.<br>
 [[OPEN DATABASE]] Command<br>
 [[SQL]] Class<br>
 [[SQL Functions]]<br>
+[[Connection Files]]<br>
