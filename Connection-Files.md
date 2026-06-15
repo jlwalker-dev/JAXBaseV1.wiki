@@ -9,7 +9,7 @@ Driver | C | 80 | Name of the driver used to connect tothe backend SQL engine.
 Server | C | 30 | Name or IP address of the server hosting the backend SQL engine.
 Port | N | 5 | Port number to use during connection (0 = engine default).
 Database | C | 128 | Name of SQL database
-AuthType | N | 2 | Authentication type for the engine.<br>MS SQL Server: 0 - SQL User/Password<br>1 - Windows Authentication<br>2 - Domain Authentication<br>
+AuthType | N | 2 | Authentication type for the engine.<br><br>**MS SQL Server**<br>0 - SQL User/Password<br>1 - Windows Authentication<br>2 - Domain Authentication<br><br>**MySQL**<br>0 - SQL User/Password<br>
 Encrytion | L | 1 | If true (.T.), an encrypted connection will be attempted.  Failure to create an encrypted connection will raise an error at connection time.
 Integrated | L | If true (.T.), integrated security will be used.
 Trust | L | 1 | If true (.T.), JAXBase will accept self-signed certificates.
