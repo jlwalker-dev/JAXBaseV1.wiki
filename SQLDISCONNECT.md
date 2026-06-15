@@ -31,4 +31,5 @@ Value | Description
 ### See Also
 [[SQLConnect]]<br>
 [[SQLExec]]<br>
-[[SQLStringConnect]]<br>
+[[SQLStringConnect]]<br><br>
+[[SQL Functions]]<br>
