@@ -1,6 +1,6 @@
 A connection table (SQLConnections.SCF) is a table that contains fields related to all known SQL connections.  The Connections.SCF table is as follows:
 
-Field Name | Type | Width | Description
+Name | Type | Width | Description
  -- | -- | -- | --
 Name | VarChar | 30 | Name of SQL Connection
 App | VarChar | 30 | Optional application name using this connection.
