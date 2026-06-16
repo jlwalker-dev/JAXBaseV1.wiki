@@ -36,5 +36,7 @@ If you do not give it parameters, FCOUNT() uses the current work area.  If a wor
 [[FIELD()]] Function<br>
 [[FSIZE()]] Function<br>
 
-Functions [[F through L]]<br>
+[[A through E]]<br>
+[[F through L]]<br>
+[[M through Y]]
 
