@@ -127,5 +127,8 @@ When _Wait_ = .F., the cursor indicated in _ResultSet_ will be built while the p
 
 ### See Also
 [[SELECT]]<br>
+[[SQLGETPROP]]<br>
+[[SQLSETPROP]]<br>
 [[USE]]<br>
+
 [[Class Reference]]<br>
