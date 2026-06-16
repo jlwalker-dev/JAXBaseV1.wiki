@@ -33,4 +33,6 @@ FDATE() returns the last modified date of a file.  If a Fully Qualified File Nam
 [[FULLPATH()]] Function<br>
 [[SET PATH]] Command<br>
 
-Functions [[F through L]]<br>
+[[A through E]]<br>
+[[F through L]]<br>
+[[M through Y]]
