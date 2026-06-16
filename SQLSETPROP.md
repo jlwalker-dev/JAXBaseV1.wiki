@@ -32,5 +32,6 @@ Please see the [[SQL]] class for a list of properties supported.<br>
 [[CREATE CONNECTION]]<br>
 [[SQLEXEC]]<br>
 [[SQLROLLBACK]]<br>
+[[SQLGETPROP]]<br>
 [[SQLSETPROP]]<br>
 [[SQLSTRINGCONNECT]]<br><br>[[SQL Functions]]<br>
