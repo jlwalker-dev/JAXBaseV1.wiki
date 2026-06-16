@@ -20,6 +20,9 @@ JAXBase is highly object-oriented, and most legacy/MS-DOS commands and last-cent
 * Legacy xBase allows you to define array subscripts using () or [], but JAXBase requires [] for defining an array subscript.  This provides clarity to your code.<br><br>
 * Entering a numeric expression in a XBase program as a command in a program assumes a GOTO command.  In JAXBase, if a JAX or UDF function is in the expression, it will be executed, but the results returned by expression are discarded.<br><br>
 * Most legacy systems won't allow you to have an object variable A through J because those are work area references.  In the case of B=A.CAPTION, if there is no open matching workarea/field, but there is an object variable named A, then the object variable is referenced.  However, if A was not an object variable, a _Field Not Found_ error is raised.
+* Remote tables are not supported in Version 1, though they are expected to show up in Version 2
+* DataSource connections (e.g. DSN=Name) is not supported in Version 1, only ODBC connection strings
+
 
 <br>
 <br>
