@@ -9,7 +9,7 @@ The _TOOLS_ folder holds the SQLFUNCTIONS.PRG which is a procedure file that con
 [[SQLDISCONNECT]]<br>
 [[SQLEXEC]]<br>
 [[SQLGETPROP]]<br>
-SQLMORERESULTS _Supported expected after Version 1 release_<br>
+SQLMORERESULTS _Support expected after Version 1 release_<br>
 [[SQLROLLBACK]]<br>
 [[SQLSETPROP]]<br>
 [[SQLSTRINGCONNECT]]<br>
