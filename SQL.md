@@ -39,7 +39,7 @@ Property | Data Type | Read Only | Description
 [[ODBCChdbc]] | Numeric | | _Not yet supported_
 [[ODBCChstmt]] | Numeric | | _Not yet supported_  
 [[OrderBy]] | Character | | _Not yet supported_
-[[PacketSize]] | Numeric | | _Not yet supported_
+[[PacketSize]] | Numeric | | Specifies how many bytes are in each packet.  512 - 4096 is best for smaller data fetches while 16384+ is better for bulk data transfer, or large result sets
 [[Parent]] | Object | Y | Object reference to parent to which this class is attached
 [[ParentClass]] | Character | Y | Class of parent
 [[Password]] | Character | | Password used to make connection
