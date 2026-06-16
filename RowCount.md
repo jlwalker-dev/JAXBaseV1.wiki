@@ -1,0 +1,1 @@
+Number of rows affected or returned by the previously executed SQL statement.
