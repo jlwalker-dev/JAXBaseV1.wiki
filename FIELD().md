@@ -40,4 +40,6 @@ If there is no table open in the work area, an error is generated.<br><br>
 [[FCOUNT()]] Function<br>
 [[FSIZE()]] Function<br>
 
-Functions [[F through L]]<br>
+[[A through E]]<br>
+[[F through L]]<br>
+[[M through Y]]
