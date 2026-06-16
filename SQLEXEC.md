@@ -39,7 +39,7 @@ Column | Type | Description
 <br>
 
 ### Notes
-The SQL class [[SQL]].ResultInfo contains the [[SQLResult]] object that contains the count information along with other information helpful for debugging a query.<br>
+The SQL class _ResultInfo_ property contains the [[SQLResult]] object that contains the count information along with other helpful for information for debugging a query.<br>
 
 ### See Also
 [[SQL]]<br>
