@@ -5,7 +5,7 @@
 [[SOUND]]<br>
 [[SPINNER]]<br>
 [[SQL]]<br>
-[[SQLResult]]<br>
+[[SQLRESULT]]<br>
 [[TCPCLIENT]]<br>
 [[TCPSERVER]]<br>
 [[TEXTBOX]]<br>
