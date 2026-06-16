@@ -42,7 +42,7 @@ Property | Data Type | Read Only | Description
 [[PacketSize]] | Numeric | | _Not yet supported_
 [[Parent]] | Object | Y | Object reference to parent to which this class is attached
 [[ParentClass]] | Character | Y | Class of parent
-[[Password]] | Character | | 
+[[Password]] | Character | | Password used to make connection
 [[Port]] | Numeric | | Optional value indicating the port in use
 [[QueryTimeOut]] | Numeric | | _Not yet supported_
 [[ResultInfo]] | Object | | Result information is stored here _Not yet supported_
