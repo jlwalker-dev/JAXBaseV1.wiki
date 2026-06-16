@@ -33,7 +33,7 @@ Property | Data Type | Read Only | Description
 [[IntegratedSecurity]] | Logical | |
 [[IsConnected]] | Logical | Y | Indicates if there is an active connection
 [[KeyField]] | Character | | Optional primary key field
-[[KeyExpression]] Character | | Optional primary key expression used to get a new key value (e.g. WRKSTNID()+SYSID())
+[[KeyExpression]] | Character | | Optional primary key expression used to get a new key value (e.g. WRKSTNID()+SYSID())
 [[Manual]] | Logical | |
 [[Name]] | Character | | Name of class
 [[ODBCChdbc]] | Numeric | | _Not yet supported_
