@@ -19,6 +19,8 @@ Name of the SQL class property to retrieve.<br>
 ### Returns
 Object, Array, Character, Numeric, or Logical data type.<br>
 
+<br>
+
 ### Notes
 The [[SQL Functions]] use the [[SQL]] class, and you can typically use less code and memory if you use the SQL class instead of the SQL Functions.<br>
 
