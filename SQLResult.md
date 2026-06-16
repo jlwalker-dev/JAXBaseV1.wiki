@@ -8,12 +8,13 @@ Property | Data Type | Read Only | Description
 -- | -- | -- | --
 [[AError]] | Array | Y | Error information returned by the SQL engine
 [[Database]] | Character | Y | Database affected
-[[RowCount]] | Numeric | Y | Number of rows returned
-[[RowsAffected]] | Numeric | Y | Number of rows affected
-[[Table]] | Character | Y | Where appropriate, names the table that was affected
+[[RowCount]] | Numeric | Y | Number of rows returned or affected
+[[SQLStatement]] | Character | Y | Returns the SQL statement sent to the backend engine
+[[Status]] | Numeric | Y | Current status of the SQL Execution (typically 0 = Completed, 1 = Executing, or -1 = Failed)
+[[Table]] | Character | Y | When updating a single table, names the table that was affected
+
 
 ### Notes
-This object is very useful when the SQL.Wait property is set to .F.
 
 <br>
 
