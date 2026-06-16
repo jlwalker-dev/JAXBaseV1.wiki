@@ -13,34 +13,50 @@ Property | Data Type | Read Only | Description
 -- | -- | -- | --
 [[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
 [[AppName]] | Character | |
+[[Asynchronous]] | Logical | |
 [[AuthType]] | Numeric | | Type of authentication to use<br>0 - OS Authentication<br>1 - User/PW authentication
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
+[[BatchMode]] | Logical | | 
 [[Class]] | Character | Y |  Name of the class control is based upon
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
 [[Comment]] | Character | | User-defined comment for the control.
-[[ConnectionString]] | Character | | Holds the string used to connect to the backend database server
+[[ConnectString]] | Character | | Holds the string used to connect to the backend database server
+[[ConnectTimeOut]] | N |
 [[Database]] | Character | | Name of the database in use
+[[DataSource]] | Character | | _Not yet supported_
 [[Driver]] | Character | | Name of the driver used to make the connection
 [[Encryption]] | Numeric | | Specifies if encryption is to be used<br>0 - No encryption<br>1 - Encrypt if available<br>2 - Require encryption
 [[Engine]] | Numeric | | Specifies the type of backend database
+[[FetchCount]] | Numeric | | Specifies maximum number of records to retrieve - typically used in conjunction with _OrderBy_ property
+[[IdleTimeOut]] | Numeric | |
 [[IntegratedSecurity]] | Logical | |
 [[IsConnected]] | Logical | Y | Indicates if there is an active connection
+[[KeyField]] | Character | | Optional primary key field
+[[KeyExpression]] Character | | Optional primary key expression used to get a new key value (e.g. WRKSTNID()+SYSID())
+[[Manual]] | Logical | |
 [[Name]] | Character | | Name of class
+[[ODBCChdbc]] | Numeric | | _Not yet supported_
+[[ODBCChstmt]] | Numeric | | _Not yet supported_  
+[[OrderBy]] | Character | | _Not yet supported_
+[[PacketSize]] | Numeric | | _Not yet supported_
 [[Parent]] | Object | Y | Object reference to parent to which this class is attached
 [[ParentClass]] | Character | Y | Class of parent
+[[Password]] | Character | | 
 [[Port]] | Numeric | | Optional value indicating the port in use
-[[ResultInfo]] | Object | | Result information is stored here
-[[ResultSet]] | Character | | Name of alias to store records returned from a query, if empty, a name is created
+[[QueryTimeOut]] | Numeric | | _Not yet supported_
+[[ResultInfo]] | Object | | Result information is stored here _Not yet supported_
+[[ResultSetName]] | Character | | Name of alias to store records returned from a query, if empty, a name is created
 [[Security]] | Numeric | | Sets type of security
 [[Server]] | Character | | Name of the connected server
+[[Shared]] | Logical | | _Not yet supported_
 [[State]] | Numeric | Y | Indicates the state of the connection
 [[Status]] | Numeric | | Indicates the state of an executing command or query
 [[Tag]] | Character | | User defined information, similar to _Comment_
+[[Transactions]] | Numeric | | _Not yet supported_
 [[Trust]] | Numeric | | Indicates whether self-signed server certificates are allowed
 [[UserID]] | Character | | User ID used to make the connection
-[[UserPW]] | Character | | User Password used to make the connection
-[[Wait]] | Logical | | If true (.T.), execution waits until the current action is completed<br>(Ignored until thread support is announced)
+[[WaitTime]] | Numeric | | _Not yet supported_
 
 <br>
 
