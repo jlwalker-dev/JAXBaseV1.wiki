@@ -121,6 +121,7 @@ UNBINDEVENTS() (Ver 2)<br>
 
 # W
 [[WEEK()]]<br>
+[[WRKSTNID()]]<br>
 
 # X
 [[XMLTOCURSOR()]]<br>
