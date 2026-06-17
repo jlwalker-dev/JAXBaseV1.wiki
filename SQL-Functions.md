@@ -14,7 +14,6 @@ SQLMORERESULTS _Support expected after Version 1 release_<br>
 [[SQLSETPROP]]<br>
 [[SQLSTRINGCONNECT]]<br>
 [[SQLTABLES]]<br>
-[[SQLVIEWS]]<br>
 [[SQLGETVIEW]]<br>
 [[SQLTRANSACTION]]<br>
 
