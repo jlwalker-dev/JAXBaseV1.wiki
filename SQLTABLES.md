@@ -43,5 +43,5 @@ The following types are always understood and translated, if required, to the ba
 [[SQLDISCONNECT]]<br>
 [[SQLEXEC]]<br>
 [[SQLSTRINGCONNECT]]<br>
-[[SQLGETVIEW]]<br>
+[[SQLGETVIEW]]<br><br>
 [[SQL Functions]]<br>
