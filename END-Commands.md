@@ -5,5 +5,5 @@
 [[ENDFUNCTION]]<br>
 [[ENDPROCEDURE]]<br>
 [[ENDSCAN]]<br>
-[[ENDTRANSACTION]]<br>
+[[END TRANSACTION]]<br>
 [[ENDTRY]]<br>
