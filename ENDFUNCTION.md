@@ -5,8 +5,9 @@ The ENDFUNCTION command is provided for backwards compatibility to other XBase l
 ### Abbreviations
 ENDFUNC<br>
 
+<br>
 
 ### See Also
-[[ENDPROC]]
+[[ENDPROC]]<br>
 [[FUNCTION]]<br>
 [[PROCEDURE]]<br>
