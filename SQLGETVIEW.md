@@ -15,5 +15,5 @@ Character
 [[SQLDISCONNECT]]<br>
 [[SQLEXEC]]<br>
 [[SQLSTRINGCONNECT]]<br>
-[[SQLTABLES]]<br>
+[[SQLTABLES]]<br><br>
 [[SQL Functions]]<br>
