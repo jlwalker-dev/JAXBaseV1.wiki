@@ -8,6 +8,6 @@ ENDFUNC<br>
 <br>
 
 ### See Also
-[[ENDPROC]]<br>
+[[ENDPROCEDURE]]<br>
 [[FUNCTION]]<br>
 [[PROCEDURE]]<br>
