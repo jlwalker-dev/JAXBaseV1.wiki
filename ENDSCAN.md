@@ -8,4 +8,4 @@ Denotes the end of a SCAN command.
 <br>
 
 ### See Also
-[[SCAN]]<br>
+[[SCAN/ENDSCAN]]<br>
