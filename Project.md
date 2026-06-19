@@ -1,5 +1,5 @@
 ## Current Status - June 19, 2026
-The SQL class and engines are being reworked to fit in with new flow logic.  I've also been investigating on a way to implement local DBF table buffering which may help me in my quest to tie SQL tables into DBF table commands like SKIP, LOCATE, etc.<br>
+The SQL class and engines are being reworked to fit in with new flow logic.  I've also been investigating on a way to implement local DBF table buffering which may help me in my quest to tie SQL tables into DBF table commands like SKIP, LOCATE, etc.  I know that Remote Views are how VFP does it and I've considered doing that, but I feel it would be cleaner and easier for developers if I made the whole remote view system as transparent as possible.  If I do support the VFP Remote View, it will be on top of what I create and as an extra layer to make it easier to convert a VFP project.<br>
 
 Documentation and additional propery/method support is being included in many classes, though some will remain at basic functionality until Version 1.0 is released.<br>
 
