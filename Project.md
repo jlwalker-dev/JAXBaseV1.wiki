@@ -1,4 +1,21 @@
-## Current Status - May 25, 2026
+## Current Status - June 19, 2026
+The SQL class and engines are being reworked to fit in with new flow logic.  I've also been investigating on a way to implement local DBF table buffering which may help me in my quest to tie SQL tables into DBF table commands like SKIP, LOCATE, etc.<br>
+
+Documentation and additional propery/method support is being included in many classes, though some will remain at basic functionality until Version 1.0 is released.<br>
+
+I've had my eye on Raspberry Pi/PICO projects for a few years and I've decided this is a perfect time to spend one or two evenings a week putting together some basic projects that are not much more than get a module and then copy/paste Python code from the internet.  They will all include some sort of TCP or HTTP server for JAXBase to connect and extract data.  One of the Raspberry Pi projects will be using an SMS HAT and will be one way that JAXBase can support SMS communications.<br>
+
+The SMS class and a few other classes and features are going to be removed from the core system and made into add-on JBL (JAXBase Library) files designed to provide a way to extend the JAXBase language.  JBL files will also be how JAXBase becomes multi-lingual capable.  English language prompts and messages are going to be moved to a **jaxlang-en.jbl** file.<br>
+
+I've got my SQL Server up and running full-time so that I can start testing and refining SQL capabilities.  I'll be ordering a 16GB Raspberry Pi 5 to load Ubuntu and MySQL so that I can get basic support set up for that engine.  I don't thing I'll get to PostgreSQL until next year.<br>
+
+I'm going to take another stab at grids, soon, to see if I can't get a browser window working in order to make JAXBase look like a serious project.<br>
+
+As I'm finishing off Version 0.6, I'm going to plan on creating a Windows installer.  If I can figure out the Linux .Net system and get it running, I'll also make a linux distro.  I expect to get a Version 0.6 installer avalable by early October.<br>
+
+<br>
+
+### May 25, 2026
 I need a second dev box so I can perform proper testing for internet and intranet communications.  I know I can run 2 instances of VS, but I've run into problems with that in not finding out until much later that there are problems when running two separate boxes.  I've decided that since I already have Visual Studio on my **8GB Raspberry Pi 5**, I might as well download and compile the code.  I don't need it to do much more than compile cleanly and do a couple of simple commands to consider it a complete success.  If I can get that, I'll see a path for Linux and start saving up for a new workstation.
 
 I can tell that GROK has been stupefied.  Up to a week or so ago, I was getting fantastic help from GROK, now it's back to an improved version of the one in January.  I actually had a doom loop the other day, something that I would get all the time in January, but by February I didn't see anymore.  I get it... GROK's subscribers have been going elsewhere and there's a lot more short-term money in renting out Colossus that improving GROK.  However, I really like GROK and have been doing some great work with it and hate seeing the poor beast get dumbed down.
