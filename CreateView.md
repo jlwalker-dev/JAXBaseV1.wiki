@@ -17,6 +17,7 @@ SQL command that will create the view.<br>
 ### Notes
 If the view already exists, the old one is dropped from the database and the new one will take its place.<br>
 
+SQL Server and MySQL allow you to create vies that reference tables in other databases, but PostgreSQL does not.  Since JAXBase attempts to maintain cross-platform compatibility, it will not directly support database cross-over.<br>
 
 <br>
 
