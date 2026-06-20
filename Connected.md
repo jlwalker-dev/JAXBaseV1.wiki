@@ -1,7 +1,7 @@
 The CONNECTED even executes when the associated connection is created or the connection has reconnected.<br>
 
 ### See Also
-[[HTTPClient]]
+[[HTTPClient]]<br>
 [[SQL]]<br>
 [[TCPClient]]<br>
 [[TCPServer]]<br>
