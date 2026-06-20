@@ -14,6 +14,9 @@ TRUNCATE is identical to the [[ZAP]] command and is included to more easily supp
 ### Notes
 Like ZAP, a TRUNCATE action cannot be undone.  Once records are truncated, they are lost.<br>
 
+Only open dbf indexes are always updated after a TRUNCATE.<br>
+All SQL indexes are updated after a TRUNCATE.<br>
+
 <br>
 
 ### See Also
