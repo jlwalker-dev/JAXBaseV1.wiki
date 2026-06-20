@@ -33,6 +33,8 @@ Numeric - 0 if success, -1 if failure
 ### Notes
 If the connection does not have authorization to perform the action, an error is added in AError and -1 is returned.<br>
 
+If the index name already exists, the old one is dropped and the new one takes its place.<br>
+
 You can only use column names in an index.  Unlike XBase, SQL typically does not allow expressions (e.g. LEFT(FIRST,3) or UPPER(TEST)) as an expression.  To obtain that type of granular capabilities, you can use a filter or use JAXBase code to narrow down the scope of what you are looking for once the data is brought into a cursor.<br>
 
 When naming an index, convention is to add "PK_" to the beginning of a primary key index, "UK_" for unique indexes, and "IX_" to the beginning if other indexes.<br>
