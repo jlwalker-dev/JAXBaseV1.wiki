@@ -16,8 +16,11 @@ Name of the object to return.  Wildcards * and ? are permitted.<br>
 Name to use for the cursor.  SQLResult is used if not supplied.<br>
 
 <br>
+
 ### Returns
 Numeric - 0 if success, -1 if failure<br>
+
+<br>
 
 ### Notes
 The following depicts the cursor structure returned for each type:
@@ -47,7 +50,7 @@ Filter | Memo | | Filter expression used to create the index
 Field Name | Type | Length | Description
  -- | -- | -- | --
 Name | Character | 128 | Name of table
-RecCount | Numeric | Number of records in table
+RecCount | Numeric | 10 | Number of records in table
 Fields | Memo | | JSON string of field info that can be converted to an array using JSONTOARRAY() or a cursor using JSONTOCURSOR()
 
 <br>
@@ -60,9 +63,11 @@ Fields | Memo | | JSON string of field info that can be converted to an array us
 Filter | Memo | | Filter expression used in creating the view
 SQL | Memo | | SQL Statement used to create the view
 
+<br>
 
 ### Notes
 
+<br>
 
 ### See Also
 [[CREATEDATABASE]]<br>
