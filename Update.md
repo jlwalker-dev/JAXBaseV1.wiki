@@ -14,10 +14,14 @@ Specifies actions to take with a primary key match or mismatch. Values can be co
 
 Bit | Value | Action
  -- | -- | --
-0   | 1     | Update if primary key matches
-1   | 2     | Append if primary key does not match or primary key field not found in current work area
-2   | 4     | Stop if an error occurs due to trigger or constraint
-3   | 8     | Perform an automatic transaction, roll back all updates if the process stops due to an error
+0   | 1   | Update if primary key matches
+1   | 2   | Append if primary key does not match or primary key field not found in current work area
+2   | 4   | Attempt to convert data if the there is a data type mismatch
+3   | 8   | Stop if an error occurs due to trigger or constraint
+4   | 16  | Perform an automatic transaction, roll back all updates if the process stops due to an error
+5   | 32  | _Future setting_
+6   | 64  | _Future setting_
+7   | 128 | Perform a review, (perform actions but rollback changes), return errors that are created
 
 <br>
 
