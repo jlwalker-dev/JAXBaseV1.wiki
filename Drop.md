@@ -34,4 +34,3 @@ If the security of the connection will not allow you to perform the action, an e
 [[TRUNCATE]]<br>
 <br>
 [[SQL]] Class<br>
-[[TRUNCATE]]<br>
