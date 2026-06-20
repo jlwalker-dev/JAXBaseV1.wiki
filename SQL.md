@@ -22,7 +22,7 @@ Property | Data Type | Read Only | Description
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
 [[Comment]] | Character | | User-defined comment for the control
 [[ConnectString]] | Character | | Holds the string used to connect to the backend database server
-[[ConnectTimeOut]] | N | Number of seconds to wait for a connection to form
+[[ConnectTimeOut]] | N | | Number of seconds to wait for a connection to form
 [[Database]] | Character | | Name of the database in use
 [[Driver]] | Character | | Name of the driver used to make the connection
 [[Encryption]] | Numeric | | Specifies if encryption is to be used<br>0 - No encryption<br>1 - Encrypt if available<br>2 - Require encryption
