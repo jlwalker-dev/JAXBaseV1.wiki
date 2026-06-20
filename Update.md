@@ -19,8 +19,8 @@ Bit | Value | Action
 2   | 4   | Attempt to convert data if the there is a data type mismatch
 3   | 8   | Stop if an error occurs due to trigger or constraint
 4   | 16  | Perform an automatic transaction, roll back all updates if the process stops due to an error
-5   | 32  | _Future setting_
-6   | 64  | _Future setting_
+5   | 32  | _unused_
+6   | 64  | _unused_
 7   | 128 | Perform a review, (ignore bit 4, perform actions, rollback changes regardless of outcome), return errors created in run
 
 <br>
