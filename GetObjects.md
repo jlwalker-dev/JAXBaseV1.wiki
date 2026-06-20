@@ -74,6 +74,6 @@ One row is created in the cursor for each matching object.<br>
 [[CREATEDATABASE]]<br>
 [[CREATEINDEX]]<br>
 [[CREATETABLE]]<br>
-[[CRATEVIEW]]<br>
+[[CREATEVIEW]]<br>
 <br>
 [[SQL]] Class<br>
