@@ -64,18 +64,22 @@ Property | Data Type | Read Only | Description
 Method | Description
 -- | --
 [[AddProperty]] | Adds a property to the control.
+[[AlterTable]] | Alter a table
 [[Connect]] | Initiates a connection with the specified SQL backend server
+[[CreateDatabase]] | Create a new database
+[[CreateIndex]] | Create a new index
+[[CreateTable]] | Create a new table
+[[CreateView]] | Create a View
 [[Disconnect]] | Disconnect from the SQL backend server
 [[Drop]] | Used to drop a database, index, table or view
 [[Exec]] | Execute a SQL query or stored procedure
-[[GetObject]] | Returns an object with database, index, table, or view information
-[[List]] | Returns a semicolon delimited string of all available databases, indexes, tables or views
-[[SQLAlter]] | Alter a table or view
-[[SQLCreate]] | Create a new database, index, table, or view
-[[SQLDelete]] | Delete a database, index, table, or view
-[[SQLGet]] | Get information on a database, index, table, or view
+[[GetDatabase]] | Returns an object with database information
+[[GetIndex]] | Returns an object with index information
+[[GetObjects]] | Returns a list of databases, indexex, tables, or views
+[[GetTable]] | Returns an object with table information
+[[GetView]] | Returns an object with view information
 [[Truncate]] | Remove all records from a table
-[[Update]] | Pushes records from the current work area into a SQL table
+[[Update]] | Pushes records from the current work area into a SQL table, appending, deleting, or updating as needed
 
 <br>
 
