@@ -31,9 +31,6 @@ When addressing the table, the system first checks to see if there is an active 
 
 ### See Also
 [[SELECT (DBF)]]<br>
-[[DELETE]] Command<br>
-[[INSERT]] Command<br>
 [[TRUNCATE]] Command<br>
 [[UPDATE]] Command<br>
-[[ZAP]] Command<br>
 [[Supporting Different SQL Engines]]<br>
