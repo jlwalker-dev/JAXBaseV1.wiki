@@ -1,0 +1,33 @@
+UPDATE(cDestTable [[, nControl]])<br>
+
+<br>
+
+### Remarks
+Takes the data from the current work area and attempts to update the table reference by cDestTable.<br>
+
+### Parameters
+**cDestTable**<br>
+A character expression holding the name of the table in the current database to update.<br>
+
+**nControl**
+Specifies actions to take with a primary key match or mismatch.<br>
+
+Bit | Value | Action
+0   | 1     | Update if primary key matches
+1   | 2     | Append if primary key does not match or primary key field not found in current work area
+2   | 4     | Stop if an error occurs due to trigger or constraint
+3   | 8     | Perform an automatic transaction, roll back all updates if the process stops due to an error
+
+<br>
+
+### Returns
+Numeric - 0+ = success with number of records affected, -1 = Failure
+
+### Notes
+The AError will contain any errors encountered during processing.  Column 2 (line) will contain the record number of the source table where the error occurred.  Column 4 (procedure) will usually contain the name of the trigger or constraint that caused the failure.<br>
+
+### See Also
+[[EXEC]]<br>
+<br>
+[[SQL]] class<br>
+
