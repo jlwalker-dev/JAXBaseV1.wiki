@@ -49,6 +49,8 @@ Data sessions greater than 1 can be CLOSED, releasing the memory it consumed.  W
 Forms that have a private data session will open the lowest available data session ID.  Manually closing a form's data session will potentially generate numerous errors.  Care should be taken to keep track of the data session IDs that you create with SELECT DATASESSION.<br><br>
 
 ### See Also
+[[SELECT (DBF)]]<br>
+[[SELECT (SQL)]]<br>
 [[ADATASESSIONS()]] Function<br>
 [[ALIAS()]] Function<br>
 [[AWORKAREAS()]] Function<br>
