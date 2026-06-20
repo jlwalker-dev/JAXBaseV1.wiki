@@ -37,14 +37,17 @@ If the index name already exists, the old one is dropped and the new one takes i
 
 You can only use column names in an index.  Unlike XBase, SQL typically does not allow expressions (e.g. LEFT(FIRST,3) or UPPER(TEST)) as an expression.  To obtain that type of granular capabilities, you can use a filter or use JAXBase code to narrow down the scope of what you are looking for once the data is brought into a cursor.<br>
 
+To create a descending index, place (DESC) after the column name.  For instance:<br>
+
 When naming an index, convention is to add "PK_" to the beginning of a primary key index, "UK_" for unique indexes, and "IX_" to the beginning if other indexes.<br>
 
 The full convention used by many (though not required) for indexes in SQL is to use the type (PK_, UK_ or IX_) followed by table and then columns.<br>
 
-CREATEINDEX Expression | Equivalent SQL Index Expression
- -- | --
-CREATEINDEX("IX_CUSTOMERS_LAST_FIRST","CUSTOMERS","LAST,FIRST","","") | CREATE INDEX IX_CUSTOMERS_LAST_FIRST ON CUSTOMERS(LAST,FIRST)
-CREATEINDEX("UX_CUSTOMERS_SSN","CUSTOMERS","SSN","","U") | CREATE UNIQUE INDEX UX_CUSTOMERS_SSN ON CUSTOMERS(SSN)
+	
+	CREATEINDEX("IX_CUSTOMERS_LAST_FIRST","CUSTOMERS","LAST,FIRST","","") -> CREATE INDEX IX_CUSTOMERS_LAST_FIRST ON CUSTOMERS(LAST,FIRST)
+	CREATEINDEX("UX_CUSTOMERS_SSN","CUSTOMERS","SSN","","U") -> CREATE UNIQUE INDEX UX_CUSTOMERS_SSN ON CUSTOMERS(SSN)
+	CREATEINDEX("IX_CUSTOMERS_BIRTHDATE_DESC","CUSTOMERS","BIRTHDATE","","D") -> CREATE INDEX IX_CUSTOMERS_BIRTHDATE ON CUSTOMERS(BIRTHDATE (DESC))
+
 
 <br>
 Primary keys are different in that there can only be one primary key per table, and that the primary key most often means that the table records are ordered by that primary key.  However, some SQL engines need to have the primary key refreshed to reorder the table while others do it automatically.<br><br>
@@ -55,7 +58,6 @@ The filter expression is basically adding WHERE <expression> to the index.  The 
 
 The only attributes currently supported is "U" for Unique indexes and "P" for Primary indexes.<br>
 
-To create a descending index, place (DESC) after the column name.  For instance:<br>
 
 Expression | Description
  -- | --
