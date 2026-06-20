@@ -4,7 +4,6 @@ The DISCONNECTED event executes when the associated connection is dropped, eithe
 [[CONNECT]]<br>
 [[CONNECTED]]<br>
 [[DISCONNECT]]<br>
-[[HTTPClient]]<br>
 <br>
 [[HTTPClient]]<br>
 [[SQL]]<br>
