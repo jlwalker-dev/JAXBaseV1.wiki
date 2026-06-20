@@ -65,12 +65,14 @@ Method | Description
 -- | --
 [[AddProperty]] | Adds a property to the control.
 [[Connect]] | Initiates a connection with the specified SQL backend server
-[[Create]] | Create a new database, index, table, or view
 [[Disconnect]] | Disconnect from the SQL backend server
 [[Drop]] | Used to drop a database, index, table or view
 [[Exec]] | Execute a SQL query or stored procedure
 [[GetObject]] | Returns an object with database, index, table, or view information
 [[List]] | Returns a semicolon delimited string of all available databases, indexes, tables or views
+[[SQLAlter]] | Alter a table or view
+[[SQLCreate]] | Create a new database, index, table, or view
+[[SQLDelete]] | Delete a database, index, table, or view
 [[Truncate]] | Remove all records from a table
 [[Update]] | Pushes records from the current work area into a SQL table
 
