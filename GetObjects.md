@@ -66,6 +66,7 @@ SQL | Memo | | SQL Statement used to create the view
 <br>
 
 ### Notes
+One row is created in the cursor for each matching object.<br>
 
 <br>
 
