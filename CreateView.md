@@ -1,7 +1,24 @@
+CREATEVIEW(cViewname, cSQLCommand)
+
+<br>
+
+### Remarks
+A view is essentially a built-in SELECT statement for "veiwing" data in a table simply by selecting the view.  The View editor can be used to ease the process of creating a view.<br>
+
+<br>
+
+### Parameters
+**cViewName**<br>
+Name of view to create.<br>
+
+**cSQLCommand**<br>
+SQL command that will create the view.<br>
+
+### Notes
+If the view already exists, the old one is dropped from the database and the new one will take its place.<br>
 
 
-
-
+<br>
 
 ### See Also
 [[CONNECT]]<br>
