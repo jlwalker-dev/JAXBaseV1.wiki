@@ -1,4 +1,4 @@
-GETOBJECT(cType, cName [, cCursorName])<br>
+GETOBJECTS(cType, cName [, cCursorName])<br>
 
 <br>
 
