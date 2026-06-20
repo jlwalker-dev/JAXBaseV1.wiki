@@ -10,7 +10,7 @@ Takes the data from the current work area and attempts to update the table refer
 A character expression holding the name of the table in the current database to update.<br>
 
 **nControl**<br>
-Specifies actions to take with a primary key match or mismatch.<br>
+Specifies actions to take with a primary key match or mismatch. Values can be combined as needed.<br>
 
 Bit | Value | Action
  -- | -- | --
