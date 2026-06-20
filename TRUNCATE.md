@@ -18,3 +18,5 @@ Like ZAP, a TRUNCATE command cannot be undone.  Once records are truncated, they
 
 ### See Also
 [[ZAP]]<br>
+<br>
+[[SQL]] Class<br>
