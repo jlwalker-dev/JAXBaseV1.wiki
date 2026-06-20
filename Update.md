@@ -21,7 +21,7 @@ Bit | Value | Action
 4   | 16  | Perform an automatic transaction, roll back all updates if the process stops due to an error
 5   | 32  | _Future setting_
 6   | 64  | _Future setting_
-7   | 128 | Perform a review, (perform actions but rollback changes), return errors that are created
+7   | 128 | Perform a review, (ignore bit 4, perform actions, rollback changes regardless of outcome), return errors created in run
 
 <br>
 
