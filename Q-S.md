@@ -37,7 +37,6 @@
 [[SCATTER]]<br>
 [[SEEK]]<br>
 [[SELECT]]<br>
-[[SELECT (SQL)]]<br>
 [[SET Commands]]<br>
 [[SKIP]]<br>
 [[SORT]]<br>
