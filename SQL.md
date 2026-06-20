@@ -75,7 +75,7 @@ Method | Description
 [[Exec]] | Execute a SQL query or stored procedure
 [[GetDatabase]] | Returns an object with database information
 [[GetIndex]] | Returns an object with index information
-[[GetObjects]] | Returns a list of databases, indexex, tables, or views
+[[GetObjects]] | Returns a list of databases, indexes, tables, or views
 [[GetTable]] | Returns an object with table information
 [[GetView]] | Returns an object with view information
 [[Truncate]] | Remove all records from a table
