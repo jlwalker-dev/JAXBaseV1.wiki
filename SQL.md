@@ -13,28 +13,27 @@ Property | Data Type | Read Only | Description
 -- | -- | -- | --
 [[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
 [[AppName]] | Character | |
-[[Asynchronous]] | Logical | |
+[[Asynchronous]] | Logical | | _Not yet supported_ - When .T. control will return to the calling program for most method calls
 [[AuthType]] | Numeric | | Type of authentication to use<br>0 - OS Authentication<br>1 - User/PW authentication
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
 [[BatchMode]] | Logical | | 
 [[Class]] | Character | Y |  Name of the class control is based upon
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
-[[Comment]] | Character | | User-defined comment for the control.
+[[Comment]] | Character | | User-defined comment for the control
 [[ConnectString]] | Character | | Holds the string used to connect to the backend database server
-[[ConnectTimeOut]] | N |
+[[ConnectTimeOut]] | N | Number of seconds to wait for a connection to form
 [[Database]] | Character | | Name of the database in use
-[[DataSource]] | Character | | _Not yet supported_
 [[Driver]] | Character | | Name of the driver used to make the connection
 [[Encryption]] | Numeric | | Specifies if encryption is to be used<br>0 - No encryption<br>1 - Encrypt if available<br>2 - Require encryption
 [[Engine]] | Numeric | | Specifies the type of backend database
 [[FetchCount]] | Numeric | | Specifies maximum number of records to retrieve - typically used in conjunction with _OrderBy_ property
-[[IdleTimeOut]] | Numeric | |
+[[IdleTimeOut]] | Numeric | | Number of seconds that elapse before closing a connection due to timeout
 [[IntegratedSecurity]] | Logical | |
 [[IsConnected]] | Logical | Y | Indicates if there is an active connection
 [[KeyField]] | Character | | Optional primary key field
 [[KeyExpression]] | Character | | Optional primary key expression used to get a new key value (e.g. WRKSTNID()+SYSID())
-[[Manual]] | Logical | |
+[[Manual]] | Logical | | 
 [[Name]] | Character | | Name of class
 [[ODBCChdbc]] | Numeric | | _Not yet supported_
 [[ODBCChstmt]] | Numeric | | _Not yet supported_  
