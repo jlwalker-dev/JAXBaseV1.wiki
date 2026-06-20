@@ -33,6 +33,6 @@ There are legal field types in all SQL engines that will not translate over to J
 [[DISCONNECT]]<br>
 [[CREATEDATABASE]]<br>
 [[CREATEINDEX]]<br>
-[[CREATETABLE]]<br>
+[[CREATEVIEW]]<br>
 <br>
 [[SQL]] Class<br>
