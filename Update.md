@@ -5,6 +5,8 @@ UPDATE(cDestTable [, nControl])<br>
 ### Remarks
 Takes the data from the current work area and attempts to update the table reference by cDestTable.<br>
 
+<br>
+
 ### Parameters
 **cDestTable**<br>
 A character expression holding the name of the table in the current database to update.<br>
