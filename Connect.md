@@ -31,6 +31,8 @@ The _Status_ property contains a 0+ value indicating current connection status.<
 <br>
 
 ### See Also
-[[Disconnect]]<br>
+[[CONNECTED]]<br>
+[[DISCONNECT]]<br>
+[[DISCONNECTED]]<br>
 <br>
 [[SQL]] Class<br>
