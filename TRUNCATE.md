@@ -12,7 +12,7 @@ TRUNCATE is identical to the [[ZAP]] command and is included to more easily supp
 <br>
 
 ### Notes
-Like ZAP, a TRUNCATE command cannot be undone.  Once records are truncated, they are lost.<br>
+Like ZAP, a TRUNCATE action cannot be undone.  Once records are truncated, they are lost.<br>
 
 <br>
 
