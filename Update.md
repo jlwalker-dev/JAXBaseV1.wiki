@@ -28,8 +28,12 @@ Bit | Value | Action
 ### Returns
 Numeric - 0+ = success with number of records affected, -1 = Failure
 
+<br>
+
 ### Notes
 The AError will contain any errors encountered during processing.  Column 2 (line) will contain the record number of the source table where the error occurred.  Column 4 (procedure) will usually contain the name of the trigger or constraint that caused the failure.<br>
+
+<br>
 
 ### See Also
 [[EXEC]]<br>
