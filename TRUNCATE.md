@@ -1,20 +1,21 @@
-**JAXBase Command**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;TRUNCATE [TABLE [database!]tableName] [IN nWorkArea | cAlias [SESSION nSessionID]]<br>
-
-**SQL Method**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;sqlobjec.TRUNCATE(tablName)
+TRUNCATE(cTablName)
 
 <br>
 
 ### Remarks
-TRUNCATE is identical to the [[ZAP]] command and is included to more easily support syntax for back end SQL engines.<br><br>
+The action of the TRUNCATE method is identical to the [[ZAP]] command for DBFs where all records are removed from a table.<br>
+
+<br>
+
+### Parameters
+**cTableName**<br>
+Name of table to truncate from the current SQL database.<br>
 
 <br>
 
 ### Notes
 Like ZAP, a TRUNCATE action cannot be undone.  Once records are truncated, they are lost.<br>
 
-Only open dbf indexes are always updated after a TRUNCATE.<br>
 All SQL indexes are updated after a TRUNCATE.<br>
 
 <br>
