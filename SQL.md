@@ -73,6 +73,7 @@ Method | Description
 [[SQLAlter]] | Alter a table or view
 [[SQLCreate]] | Create a new database, index, table, or view
 [[SQLDelete]] | Delete a database, index, table, or view
+[[SQLGet]] | Get information on a database, index, table, or view
 [[Truncate]] | Remove all records from a table
 [[Update]] | Pushes records from the current work area into a SQL table
 
