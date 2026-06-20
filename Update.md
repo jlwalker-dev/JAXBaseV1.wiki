@@ -13,6 +13,7 @@ A character expression holding the name of the table in the current database to 
 Specifies actions to take with a primary key match or mismatch.<br>
 
 Bit | Value | Action
+ -- | -- | --
 0   | 1     | Update if primary key matches
 1   | 2     | Append if primary key does not match or primary key field not found in current work area
 2   | 4     | Stop if an error occurs due to trigger or constraint
