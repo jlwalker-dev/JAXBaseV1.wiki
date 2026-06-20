@@ -73,7 +73,7 @@ Method | Description
 [[Disconnect]] | Disconnect from the SQL backend server
 [[Drop]] | Used to drop a database, index, table or view
 [[Exec]] | Execute a SQL query or stored procedure
-[[GetObject]] | Returns a list of databases, indexes, tables, or views
+[[GetObjects]] | Returns a list of databases, indexes, tables, or views
 [[Truncate]] | Remove all records from a table
 [[Update]] | Pushes records from the current work area into a SQL table, appending, deleting, or updating as needed
 
