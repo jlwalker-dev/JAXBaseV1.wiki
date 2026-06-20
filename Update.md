@@ -9,7 +9,7 @@ Takes the data from the current work area and attempts to update the table refer
 **cDestTable**<br>
 A character expression holding the name of the table in the current database to update.<br>
 
-**nControl**
+**nControl**<br>
 Specifies actions to take with a primary key match or mismatch.<br>
 
 Bit | Value | Action
