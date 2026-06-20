@@ -1,4 +1,4 @@
-UPDATE(cDestTable [[, nControl]])<br>
+UPDATE(cDestTable [, nControl])<br>
 
 <br>
 
