@@ -82,14 +82,11 @@ Method | Description
 ### Events
 Event | Description
 -- | --
-[[AfterQuery]] | Executed after an action completes
 [[Connected]] | Executed when a successful connection is made with the SQL backend server
 [[Destroy]] | Executed before a control is released from memory
 [[Disconnected]] | Executed when the SQL connection disconnects or breaks
 [[Error]] | Executed if an error occurs in the class
-[[Fail]] | Executed if an action fails
 [[Init]] | Executed when the class is created
-[[Success]] | Executed when an action successfully completes
 
 <br>
 
