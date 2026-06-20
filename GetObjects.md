@@ -1,0 +1,73 @@
+GETOBJECT(cType, cName [, cCursorName])<br>
+
+<br>
+
+### Remarks
+Returns a cursor containing information on the objects that match the requested name.<br>
+
+### Parameters
+**cType**<br>
+Character expression holding "D", "I", "T", or "V" signifying the type of object to return.<br>
+
+**cName**
+Name of the object to return.  Wildcards * and ? are permitted.<br>
+
+**cCursorName**
+Name to use for the cursor.  SQLResult is used if not supplied.<br>
+
+<br>
+### Returns
+Numeric - 0 if success, -1 if failure<br>
+
+### Notes
+The following depicts the cursor structure returned for each type:
+
+**Database**<br>
+Field Name | Type | Length | Description
+ -- | -- | -- | --
+Name   | Character | 128 | Name of database
+Tables | Numeric | 10 | Number of tables in the database
+Views  | Numeric | 10 | Number of views in the database
+Size   | Numeric | 10 | Disk space consumed by the database in K bytes
+
+<br>
+
+**Indexes**<br>
+Field Name | Type | Length | Description
+ -- | -- | -- | --
+Name   | Character | 128 | Name of index
+Table  | Character | 128 | Name of table to which index is attached
+Type | Character | 1 | Type of index:<br>P - Primary<br>I - Index<br>U - Unique
+Expression | Memo | | Expression used to create the index
+Filter | Memo | | Filter expression used to create the index
+
+<br>
+
+**Tables**
+Field Name | Type | Length | Description
+ -- | -- | -- | --
+Name | Character | 128 | Name of table
+RecCount | Numeric | Number of records in table
+Fields | Memo | | JSON string of field info that can be converted to an array using JSONTOARRAY() or a cursor using JSONTOCURSOR()
+
+<br>
+
+**Views**
+Field Name | Type | Length | Description
+ -- | -- | -- | --
+Name | Character | 128 | Name of table
+Fields | Memo | | JSON string of field info that can be converted to an array using JSONTOARRAY() or a cursor using JSONTOCURSOR()
+Filter | Memo | | Filter expression used in creating the view
+SQL | Memo | | SQL Statement used to create the view
+
+
+### Notes
+
+
+### See Also
+[[CREATEDATABASE]]<br>
+[[CREATEINDEX]]<br>
+[[CREATETABLE]]<br>
+[[CRATEVIEW]]<br>
+<br>
+[[SQL]] Class<br>
