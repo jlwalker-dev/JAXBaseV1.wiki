@@ -40,8 +40,6 @@ Property | Data Type | Read Only | Description
 [[Password]] | Character | | Password used to make connection
 [[Port]] | Numeric | | Optional value indicating the port in use
 [[QueryTimeOut]] | Numeric | | _Not yet supported_
-[[ResultInfo]] | Object | | Result information is stored here _Not yet supported_
-[[ResultSetName]] | Character | | Name of alias to store records returned from a query, if empty, a name is created using SYSID()
 [[Security]] | Numeric | | Sets type of security
 [[Server]] | Character | | Name of the connected server
 [[Shared]] | Logical | | _Not yet supported_
