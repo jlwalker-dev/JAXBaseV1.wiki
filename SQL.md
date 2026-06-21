@@ -27,7 +27,7 @@ Property | Data Type | Read Only | Description
 [[Driver]] | Character | | Name of the driver used to make the connection
 [[Encryption]] | Numeric | | Specifies if encryption is to be used<br>0 - No encryption<br>1 - Encrypt if available<br>2 - Require encryption
 [[Engine]] | Numeric | | Specifies the type of backend database
-[[FetchCount]] | Numeric | | Specifies maximum number of records to retrieve - typically used in conjunction with _OrderBy_ property
+[[FetchCount]] | Numeric | | Specifies maximum number of records to retrieve
 [[IdleTimeOut]] | Numeric | | Number of seconds that elapse before closing a connection due to timeout
 [[IntegratedSecurity]] | Logical | | When set to true (.T.), uses the logged in user's information to authenticate with the SQL engine
 [[IsConnected]] | Logical | Y | Indicates if there is an active connection
@@ -35,7 +35,6 @@ Property | Data Type | Read Only | Description
 [[Name]] | Character | | Name of class
 [[ODBCChdbc]] | Numeric | | _Not yet supported_
 [[ODBCChstmt]] | Numeric | | _Not yet supported_  
-[[OrderBy]] | Character | | _Not yet supported_
 [[PacketSize]] | Numeric | | Specifies how many bytes are in each packet
 [[Parent]] | Object | Y | Object reference to parent to which this class is attached
 [[ParentClass]] | Character | Y | Class of parent
