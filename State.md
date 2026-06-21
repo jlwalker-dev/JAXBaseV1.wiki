@@ -1,4 +1,4 @@
-Indicates the state of the connection.<br>
+Indicates the state of the connection, especially with _BatchMode=.F._ and _asynchronous=.T._ settings.<br>
 
 Value | Description
  -- | --
@@ -6,7 +6,6 @@ Value | Description
 1 | finished executing
 2 | no more data found
 
-<br>
 
 ### See Also
 [[SQL]]<br>
