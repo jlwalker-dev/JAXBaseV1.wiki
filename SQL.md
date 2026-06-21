@@ -31,8 +31,6 @@ Property | Data Type | Read Only | Description
 [[IdleTimeOut]] | Numeric | | Number of seconds that elapse before closing a connection due to timeout
 [[IntegratedSecurity]] | Logical | | When set to true (.T.), uses the logged in user's information to authenticate with the SQL engine
 [[IsConnected]] | Logical | Y | Indicates if there is an active connection
-[[KeyField]] | Character | | Optional primary key field
-[[KeyExpression]] | Character | | Optional primary key expression used to get a new key value (e.g. WRKSTNID()+SYSID())
 [[Manual]] | Logical | | 
 [[Name]] | Character | | Name of class
 [[ODBCChdbc]] | Numeric | | _Not yet supported_
