@@ -30,7 +30,7 @@ Property | Data Type | Read Only | Description
 [[IdleTimeOut]] | Numeric | | Number of seconds that elapse before closing a connection due to timeout
 [[IntegratedSecurity]] | Logical | | When set to true (.T.), uses the logged in user's information to authenticate with the SQL engine
 [[IsConnected]] | Logical | Y | Indicates if there is an active connection
-[[Manual]] | Logical | | 
+[[Manual]] | Logical | | _Not yet supported_
 [[Name]] | Character | | Name of class
 [[ODBCChdbc]] | Numeric | | _Not yet supported_
 [[ODBCChstmt]] | Numeric | | _Not yet supported_  
