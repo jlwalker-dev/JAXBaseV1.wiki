@@ -7,6 +7,7 @@ Creates a HTTP or HTTPS connection and provides a means to communicate with a we
 Property | Data Type | Read Only | Description
 -- | -- | -- | -- 
 [[AError]] | Array | Y | Array containing errors captured by the ERROR event
+[[Asynchronous]] | Logical | | _Not yet supported_ Determines if the control runs in Asynchronous mode
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
 [[Class]] | Character | Y | Name of the class control is based upon
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
