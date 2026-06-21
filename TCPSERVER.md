@@ -7,8 +7,9 @@ Used for creating a TCP server<br>
 Property | Data Type | Read Only | Description
 -- | -- | -- | -- 
 [[Active]] | Boolean | Y | Indicates if the connection is active
-[[Available]] | Numeric | Y | Indicates amount of data waiting in the queue
 [[AError]] | Array | Y | Array containing errors captured by the ERROR event
+[[Asynchronous]] | Logical | | _Not yet supported_ Determines if the control runs in Asynchronous mode
+[[Available]] | Numeric | Y | Indicates amount of data waiting in the queue
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
 [[Binary]] | Logical | | If true (.T.) then binary data is sent/received, otherwise text data is sent/received.
 [[BufferedBytes]] | Numeric | Y | Bytes of data waiting in the binary buffer
