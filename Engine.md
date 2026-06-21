@@ -1,7 +1,7 @@
 Specifies what engine to use when making a connection.  Engine entries are as follows:<br>
 
 Value | Engine | Version Support
- -- | --
+ -- | -- | --
 0 | None | 0.6 and higher
 1 | SQL Server | 0.6 and higher
 2 | MySQL | 0.6 and higher
