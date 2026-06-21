@@ -9,3 +9,8 @@ If no cursor name is provided then SQLResult is used.  If you have three result 
 **SQLResult**<br>
 **SQLResult1**<br>
 **SQLResult2**<br>
+
+<br>
+
+### See Also
+[[SQL]]<br>
