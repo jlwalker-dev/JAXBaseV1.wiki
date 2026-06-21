@@ -13,10 +13,10 @@ Property | Data Type | Read Only | Description
 -- | -- | -- | --
 [[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
 [[AppName]] | Character | |
-[[Asynchronous]] | Logical | | _Not yet supported_ - When .T. control will return to the calling program for most method calls
+[[Asynchronous]] | Logical | | _Not yet supported_ - When true (.T.) control will return to the calling program for most method calls
 [[AuthType]] | Numeric | | Type of authentication to use<br>0 - OS Authentication<br>1 - User/PW authentication
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
-[[BatchMode]] | Logical | | 
+[[BatchMode]] | Logical | | _Not yet supported_ - When false (.F.), returns one result set at a time when processing multiple individual SELECT statements.<br>Default is true (.T.) and all results are returned before returning control back to the program.
 [[Class]] | Character | Y |  Name of the class control is based upon
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
