@@ -7,7 +7,15 @@ Returns a cursor containing information on the objects that match the requested 
 
 ### Parameters
 **cType**<br>
-Character expression holding "D", "I", "T", or "V" signifying the type of object to return.<br>
+Character expression holding a character signifying the type of object to return.<br>
+
+Character | Object
+ -- | --
+D | Database
+I | Index 
+S | Stored Procedure
+T | Table
+V | View
 
 **cName**
 Name of the object to return.  Wildcards * and ? are permitted.<br>
@@ -45,6 +53,12 @@ Expression | Memo | | Expression used to create the index
 Filter | Memo | | Filter expression used to create the index
 
 <br>
+
+**Stored Procedures**
+Field Name | Type | Length | Description
+ -- | -- | -- | --
+Name | Character | 128 | Name of table
+SQL | Memo | | The stored procedure
 
 **Tables**
 Field Name | Type | Length | Description
