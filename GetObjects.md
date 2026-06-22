@@ -17,10 +17,10 @@ S | Stored Procedure
 T | Table
 V | View
 
-**cName**
+**cName**<br>
 Name of the object to return.  Wildcards * and ? are permitted.<br>
 
-**cCursorName**
+**cCursorName**<br>
 Name to use for the cursor.  SQLResult is used if not supplied.<br>
 
 <br>
