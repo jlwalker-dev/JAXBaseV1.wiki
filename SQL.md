@@ -61,6 +61,7 @@ Method | Description
 [[Connect]] | Initiates a connection with the specified SQL backend server
 [[CreateDatabase]] | Create a new database
 [[CreateIndex]] | Create a new index
+[[CreateSP]] | Create a stored procedure
 [[CreateTable]] | Create a new table
 [[CreateView]] | Create a View
 [[Disconnect]] | Disconnect from the SQL backend server
