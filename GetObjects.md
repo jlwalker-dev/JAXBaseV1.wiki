@@ -65,7 +65,7 @@ Field Name | Type | Length | Description
  -- | -- | -- | --
 Name | Character | 128 | Name of table
 RecCount | Numeric | 10 | Number of records in table
-Fields | Memo | | JSON string of field info that can be converted to an array using JSONTOARRAY() or a cursor using JSONTOCURSOR()
+Fields | Memo | | JSON string of field info that can be converted to a cursor using [[JSONTOCURSOR()]]
 
 <br>
 
@@ -73,7 +73,7 @@ Fields | Memo | | JSON string of field info that can be converted to an array us
 Field Name | Type | Length | Description
  -- | -- | -- | --
 Name | Character | 128 | Name of table
-Fields | Memo | | JSON string of field info that can be converted to a cursor using [[JSONTOCURSOR()]]
+Fields | Memo | | JSON string of field info that can be converted to a cursor using JSONTOCURSOR()
 Filter | Memo | | Filter expression used in creating the view
 SQL | Memo | | SQL Statement used to create the view
 
