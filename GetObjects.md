@@ -83,8 +83,6 @@ GETOBJECTS("V", cViewName [, cCursorName])<br>
 Field Name | Type | Length | Description
  -- | -- | -- | --
 Name | Character | 128 | Name of table
-Fields | Memo | | JSON string of field info that can be converted to a cursor using JSONTOCURSOR()
-Filter | Memo | | Filter expression used in creating the view
 SQL | Memo | | SQL Statement used to create the view
 
 <br>
