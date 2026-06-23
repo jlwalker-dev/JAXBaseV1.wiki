@@ -31,9 +31,11 @@ Numeric - 0 if success, -1 if failure<br>
 <br>
 
 ### Notes
-The following depicts the cursor structure returned for each type:
+The following depicts the call and cursor structure returned for each type:
 
 **Database**<br>
+GETOBJECTS("D", cDbName [, cCursorName])<br>
+
 Field Name | Type | Length | Description
  -- | -- | -- | --
 Name   | Character | 128 | Name of database
@@ -44,23 +46,30 @@ Size   | Numeric | 10 | Disk space consumed by the database in K bytes
 <br>
 
 **Indexes**<br>
+You cannot select a specific index.  You can only retrieve all indexes for one or more tables.<br>
+GETOBJECTS("I", cTableName [, cCursorName])<br>
+
 Field Name | Type | Length | Description
  -- | -- | -- | --
 Name   | Character | 128 | Name of index
 Table  | Character | 128 | Name of table to which index is attached
-Type | Character | 1 | Type of index:<br>P - Primary<br>I - Index<br>U - Unique
+Type | Character | 1 | Type of index:<br>P - Primary Key<br>I - Regular Index<br>U - Unique Index
 Expression | Memo | | Expression used to create the index
 Filter | Memo | | Filter expression used to create the index
 
 <br>
 
-**Stored Procedures**
+**Stored Procedures**<br>
+GETOBJECTS("P", cProcName [, cCursorName])<br>
 Field Name | Type | Length | Description
  -- | -- | -- | --
 Name | Character | 128 | Name of table
 SQL | Memo | | The stored procedure
 
-**Tables**
+<br>
+
+**Tables**<br>
+GETOBJECTS("T", cTableName [, cCursorName])<br>
 Field Name | Type | Length | Description
  -- | -- | -- | --
 Name | Character | 128 | Name of table
@@ -69,7 +78,8 @@ Fields | Memo | | JSON string of field info that can be converted to a cursor us
 
 <br>
 
-**Views**
+**Views**<br>
+GETOBJECTS("V", cViewName [, cCursorName])<br>
 Field Name | Type | Length | Description
  -- | -- | -- | --
 Name | Character | 128 | Name of table
