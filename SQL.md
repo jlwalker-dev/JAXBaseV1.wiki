@@ -66,7 +66,7 @@ Method | Description
 [[CreateTable]] | Create a new table
 [[CreateView]] | Create a View
 [[Disconnect]] | Disconnect from the SQL backend server
-[[Drop]] | Used to drop a database, index, procedure, table or view
+[[Drop]] | Used to delete a database, index, procedure, table, or view
 [[Exec]] | Execute a SQL query or stored procedure
 [[GetObjects]] | Returns a list of databases, indexes, tables, or views
 [[Truncate]] | Remove all records from a table
