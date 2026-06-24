@@ -37,11 +37,11 @@ If the index name already exists, the old one is dropped and the new one takes i
 
 You can only use column names in an index.  Unlike XBase, SQL typically does not allow expressions (e.g. LEFT(FIRST,3) or UPPER(TEST)) as an expression.  To obtain that type of granular capabilities, you can use a filter or use JAXBase code to narrow down the scope of what you are looking for once the data is brought into a cursor.<br>
 
-To create a descending index, place (DESC) after the column name.  For instance:<br>
+Indexes are assumed to be in ascending order. To create a descending index, place (DESC) after each column that is to be in descending order.<br>
 
-When naming an index, convention is to add "PK_" to the beginning of a primary key index, "UK_" for unique indexes, and "IX_" to the beginning if other indexes.<br>
+When naming an index, convention is to add "PK_" to the beginning of a primary key index, "UK_" to a unique index, and "IX_" to the beginning if other indexes.  While following this convention makes it easy for a SQL Developers to see what an index is for, JAXBase can provide information on each index using GETINDEX() negating the absolute need for following convention.<br>
 
-The full convention used by many (though not required) for indexes in SQL is to use the type (PK_, UK_ or IX_) followed by table and then columns.<br>
+The full convention used for indexes in SQL is to use the type (PK_, UK_ or IX_) followed by table and then column information.<br>
 
 	
 	CREATEINDEX("IX_CUSTOMERS_LAST_FIRST","CUSTOMERS","LAST,FIRST","","") -> CREATE INDEX IX_CUSTOMERS_LAST_FIRST ON CUSTOMERS(LAST,FIRST)
