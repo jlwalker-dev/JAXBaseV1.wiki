@@ -21,7 +21,7 @@ V | View
 Name of the object to return.  Wildcards * and ? are permitted.<br>
 
 **cCursorName**<br>
-Name to use for the cursor.  SQLResult is used if not supplied.<br>
+Name to use for the cursor.  **SQLResult** is used if not supplied.<br>
 
 <br>
 
