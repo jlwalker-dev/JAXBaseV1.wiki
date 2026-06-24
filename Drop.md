@@ -34,6 +34,6 @@ If the security of the connection will not allow you to perform the action, an e
 [[CREATEINDEX]]<br>
 [[CREATETABLE]]<br>
 [[CREATEVIEW]]<br>
-[[TRUNCATE]]<br>
+[[GETOBJECTS]]<br>
 <br>
 [[SQL]] Class<br>
