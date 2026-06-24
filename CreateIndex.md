@@ -43,7 +43,7 @@ Examples Using (DESC)
 Expression | Description
  -- | --
 LAST (DESC), FIRST | Descending by last, but ascending by first
-ENTRYDATE, EXITDATE (DESC) | Creates an index that lists by entrydate + exitdate descending.  If you have 4 people who have the same entry date, they will be ordered by the exit date.
+ENTRYDATE, EXITDATE (DESC) | Creates an index that lists by entrydate + exitdate descending.  If you have 4 people who have the same entry date, they will be ordered by the exit date in descending order (most recent first).
 
 When naming an index, convention is to add "PK_" to the beginning of a primary key index, "UK_" to a unique index, and "IX_" to the beginning if other indexes.  While following this convention makes it easy for a SQL Developers to see what an index is for, JAXBase can provide information on each index using GETINDEX() negating the absolute need for following convention.<br>
 
