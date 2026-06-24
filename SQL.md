@@ -40,7 +40,7 @@ Property | Data Type | Read Only | Description
 [[Password]] | Character | | Password used to make connection
 [[Port]] | Numeric | | Optional value indicating the port in use
 [[QueryTimeOut]] | Numeric | | _Not yet supported_
-[[Schema]] | Character | | The schema used for CREATETABLE(), CREATEVIEW(), GETOBJECTS() and LIST methods.<br>Schema is not used by MySQL.
+[[Schema]] | Character | | The schema used for GETOBJECTS() and CREATE/LIST methods.<br>Schema is not used by MySQL.
 [[Security]] | Numeric | | Sets type of security
 [[Server]] | Character | | Name of the connected server
 [[Shared]] | Logical | | _Not yet supported_
