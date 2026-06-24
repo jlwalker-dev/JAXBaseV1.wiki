@@ -39,6 +39,12 @@ You can only use column names in an index.  Unlike XBase, SQL typically does not
 
 Indexes are assumed to be in ascending order. To create a descending index, place (DESC) after each column that is to be in descending order.<br>
 
+Examples Using (DESC)
+Expression | Description
+ -- | --
+LAST (DESC), FIRST | Descending by last, but ascending by first
+ENTRYDATE, EXITDATE (DESC) | Creates an index that lists by entrydate + exitdate descending.  If you have 4 people who have the same entry date, they will be ordered by the exit date.
+
 When naming an index, convention is to add "PK_" to the beginning of a primary key index, "UK_" to a unique index, and "IX_" to the beginning if other indexes.  While following this convention makes it easy for a SQL Developers to see what an index is for, JAXBase can provide information on each index using GETINDEX() negating the absolute need for following convention.<br>
 
 The full convention used for indexes in SQL is to use the type (PK_, UK_ or IX_) followed by table and then column information.<br>
@@ -57,12 +63,6 @@ The filter expression is basically adding WHERE <expression> to the index.  The 
 **Note:** As of June 2026, MySQL does not support a filter expression in indexes.<br>
 
 The only attributes currently supported is "U" for Unique indexes and "P" for Primary indexes.<br>
-
-
-Expression | Description
- -- | --
-LAST (DESC), FIRST | Descending by last, but ascending by first
-ENTRYDATE, EXITDATE (DESC) | Creates an index that lists by entrydate + exitdate descending.  If you have 4 people who have the same entry date, they will be ordered by the exit date.
 
 <br>
 CreateIndex does not handle FullText or other special index types.<br>
