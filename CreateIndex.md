@@ -50,9 +50,9 @@ The full convention used for indexes in SQL is to use the type (PK_, UK_ or IX_)
 
 
 <br>
-Primary keys are different in that there can only be one primary key per table, and that the primary key most often means that the table records are ordered by that primary key.  However, some SQL engines need to have the primary key refreshed to reorder the table while others do it automatically.<br><br>
+Primary keys are special in that there can only be one primary key per table, and that the primary key most often means that the table records are ordered by that primary key.  However, some SQL engines need to have the primary key refreshed to reorder the table while others do it automatically.<br><br>
 
-The filter expression is basically adding WHERE <expression> to the index.  The filter expression has severe limitations and the syntax is not exactly the same in all engines, but most will support certain expressions like LEFT(), RIGHT, LENGTH(), SUBSTR(), UPPER(), LOWER() and a few other common expressions in the where clause.  Check the documentation for the SQL engine you are targeting for more information.<br>
+The filter expression is basically adding WHERE <expression> to the index.  The filter expression has limitations and the syntax is not exactly the same in all engines, but most will support certain expressions like LEFT(), RIGHT, LENGTH(), SUBSTR(), UPPER(), LOWER() and a few other common expressions in the where clause.  Check the documentation for the SQL engine you are targeting for more information.<br>
 
 **Note:** As of June 2026, MySQL does not support a filter expression in indexes.<br>
 
