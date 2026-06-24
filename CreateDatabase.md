@@ -27,6 +27,7 @@ If the connection does not have authorization to perform the action, or the data
 [[CONNECT]]<br>
 [[DISCONNECT]]<br>
 [[CREATEINDEX]]<br>
+[[CREATEPROCEDURE]]<br>
 [[CREATETABLE]]<br>
 [[CREATEVIEW]]<br>
 <br>
