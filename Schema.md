@@ -11,10 +11,7 @@ If the _schema_ property is empty and a schema is not specified in the parameter
 [[CREATEPROCEDURE]]<br>
 [[CREATETABLE]]<br>
 [[CREATEVIEW]]<br>
+[[DROP]]<br>
 [[GETOBJECTS]]<br>
-[[LISTINDEXES]]<br>
-[[LISTPROCEDURES]]<br>
-[[LISTTABLES]]<br>
-[[LISTVIEWS]]<br>
 <br>
 [[SQL]] class<br>
