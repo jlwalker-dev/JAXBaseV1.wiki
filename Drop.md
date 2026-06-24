@@ -1,4 +1,4 @@
-DROP(cType, cName)<br>
+DROP(cType, cName [, cTable])<br>
 
 <br>
 
@@ -7,10 +7,13 @@ Deletes a database, index, table, or view.<br>
 
 ### Parameters
 **cType**<br>
-Character describing the type of object to delete (D-Database, I-Index, T-Table, V-View)<br>
+Character describing the type of object to delete (D-Database, I-Index, P-Procedure, T-Table, V-View)<br>
 
 **cName**<br>
 Character expression holding the name of the object to delete.<br>
+
+**cTable**<br>
+Character expression holding the name of the table when deleting an index.<br>
 
 <br>
 
