@@ -1,4 +1,5 @@
-DROP(cType, cName [, cTable])<br>
+DROP(cType, cName)<br>
+DROP(cType, cName, cTable)<br>
 
 <br>
 
