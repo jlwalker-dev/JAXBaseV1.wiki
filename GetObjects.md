@@ -13,7 +13,7 @@ Character | Object
  -- | --
 D | Database
 I | Index 
-S | Stored Procedure
+P | Stored Procedure
 T | Table
 V | View
 
