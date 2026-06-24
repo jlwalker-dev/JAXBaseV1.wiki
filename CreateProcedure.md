@@ -1,0 +1,34 @@
+CREATEPROCEDURE(cProcName, cProcCode)<br>
+
+<br>
+
+### Remarks
+Creates or overwrites a procedure in the database.<br>
+
+<br>
+
+### Parameters
+**cProcName**<br>
+Character expression holding the name of the procedure to create or overwrite.<br>
+
+**cProcCode**<br>
+Character expression holding the code to be used in the procedure.<br>
+
+<br>
+
+### Notes
+The _Schema_ property is attached to the _cProcName_ in order to segregate objects into specific areas.<br>
+
+There is no universal procedure language and each engine will need to have its own syntax supported.<br>
+
+_Schema_ is ignored in MySQL.  While it's possible to have multiple stored procedures in SQL Server and PostgreSQL with the same name but different schemas, MySQL cannot support that.<br>
+
+<br>
+
+### See Also
+[[CREATEDATABASE]]<br>
+[[CREATEINDEX]]<br>
+[[CREATETABLE]]<br>
+[[CREATEVIEW]]<br>
+<br>
+[[SQL]] Class<br>
