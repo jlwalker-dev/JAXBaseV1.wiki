@@ -112,11 +112,7 @@ Event | Description
 <br>
 
 ### Notes
-When an action completes, the _ResultInfo_ object is updated before the **Fail** or **Success** events fire.<br>
-
-The **AfterQuery** event is called by the **Fail** and **Success** events.  If you add code to those events, you must use DODEFAULT in order to allow **AfterQuery** to execute.<br>
-
-When _Wait_ = .F., the cursor indicated in _ResultSet_ will be built while the program executes.  Care must be taken to not cause a deadlock condition.<br>
+When _Wait_ = .F., the result cursor will be built while the program executes.  You can use FLOCK() or RLOCK() to prevent a deadlock condition.  Using FLOCK() will cause the SQL execution will pause building the cursor until you release the file lock.<br>
 
 <br>
 
