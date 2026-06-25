@@ -49,8 +49,8 @@ If nLevel exceeds the value in either direction, an empty string is returned.<br
 [[BUILD APPLICATION]]<br>
 [[BUILD EXECUTABLE]]<br>
 <br>
-Functions [[A through E]]
-Functions [[F through L]]
-Functions [[M through Y]]
+Functions [[A through E]]<br>
+Functions [[F through L]]<br>
+Functions [[M through Y]]<br>
 
 
