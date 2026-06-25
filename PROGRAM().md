@@ -16,7 +16,6 @@ Optional numeric expression specifying the level.
 	* Demonstrate PROGRAM()
 	CLEAR ALL
 	CLOSE ALL
-	SET EXCLUSIVE ON
 	CLEAR
 	? PROGRAM()
 	DO TEST1
