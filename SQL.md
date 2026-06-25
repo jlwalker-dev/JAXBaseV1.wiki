@@ -12,7 +12,7 @@ Used to create a connection to a backend database, such as SQL Server, MySQL, or
 Property | Data Type | Read Only | Description
 -- | -- | -- | --
 [[AError]] | Array | Y | Array of _ERROR class for errors captured by the ERROR event, if active.
-[[AppName]] | Character | |
+[[AppName]] | Character | | Name of base program (similar to PROGRAM(0))
 [[Asynchronous]] | Logical | | _Not yet supported_ - When true (.T.) control will return to the calling program for most method calls
 [[AuthType]] | Numeric | | Type of authentication to use<br>0 - OS Authentication<br>1 - OS or User/PW authentication
 [[BaseClass]] | Character | Y | JAXBase class this control inherits from
