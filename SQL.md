@@ -112,7 +112,7 @@ Event | Description
 <br>
 
 ### Notes
-When _Wait_ = .F., the result cursor will be built while the program executes.  You can use FLOCK() or RLOCK() to prevent a deadlock condition.  Using FLOCK() will cause the SQL execution will pause building the cursor until you release the file lock.<br>
+When _Wait_ = .F., the result cursor will be built while the program executes.  You can use FLOCK() or RLOCK() to prevent a deadlock condition.  RLOCK() has less impact since FLOCK() will cause pause populating the cursor until you release the file lock.<br>
 
 <br>
 
