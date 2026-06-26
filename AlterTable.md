@@ -1,4 +1,4 @@
-ALTER(cCode, cTable, ...)<br>
+ALTERTABLE(cCode, cTable, ...)<br>
 
 <br>
 
