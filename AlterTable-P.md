@@ -22,7 +22,7 @@ _4_ | | _Decimal places_ | _Numeric_
 9 | FDefault | Field default value | Character
 10 | TValid | Table validation expression | Character
 11 | TValidText | Table validation text | Character
-12 | TableName | Long table name | Character
+12 | TableName |  | Character
 13 | Insert | Insert trigger expression | Character
 14 | Update | Update trigger expression | Character
 15 | Delete | Delete trigger expression | Character
