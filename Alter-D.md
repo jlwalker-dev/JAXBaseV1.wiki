@@ -2,10 +2,10 @@
 
 ### See Also
 [[AlterTable]]<br>
-[[Alter F]]<br>
-[[Alter P]]<br>
-[[Alter S]]<br>
-[[Alter I]]<br>
-[[Alter R]]<br>
+[[AlterTable F]]<br>
+[[AlterTable P]]<br>
+[[AlterTable S]]<br>
+[[AlterTable I]]<br>
+[[AlterTable R]]<br>
 <br>
 [[SQL]] class<br>
