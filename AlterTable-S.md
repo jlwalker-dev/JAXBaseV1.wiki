@@ -1,3 +1,18 @@
+ALTER("S", cTable, aStructure)<br>
+
+<br>
+
+### Remarks
+
+<br>
+
+### Parameters
+
+<br>
+
+### Notes
+
+<br>
 
 
 ### See Also
