@@ -33,6 +33,7 @@ UpdateTrigger | Update trigger expression | Character | N
 <br>
 
 ### Notes
+**WARNING**: If conversion causes data to be lost or truncated, but the conversion is valid and does not raise an error, data may be lost.  Always back up your table before altering the Type, Length, or Decimal precision.<br>
 
 When altering the field length, character fields will truncated without raising an error.  Numeric values that are out of range of the field will raise an error, causing the ALTERTABLE command to fail.<br>
 
