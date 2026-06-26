@@ -9,7 +9,7 @@ ALTER("F", cTable, cField, cType, nLen, nDec)<br>
 ALTER("P", cTable, cField, cProperty, eExpression)<br>
 
 **[[AlterTable I]] - Alter or Add Index**<br>
-ALTER("I", cTable, cIndexName, cExpression)<br>
+ALTER("I", cTable, cIndexName, cFields, cAttributes)<br>
 
 **[[AlterTable D]] - Delete Field**<br>
 ALTER("D",cTable,cField)<br>
