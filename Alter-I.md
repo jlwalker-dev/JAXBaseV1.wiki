@@ -1,7 +1,7 @@
 
 
 ### See Also
-[[Alter]]<br>
+[[AlterTable]]<br>
 [[Alter F]]<br>
 [[Alter P]]<br>
 [[Alter S]]<br>
