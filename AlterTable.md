@@ -19,7 +19,7 @@ ALTER("R",cTable,cIndex)<br>
 <br>
 
 ### Remarks
-The ALTER method allows you to perform the same action across all SQL engines without concern to syntax.<br>
+The ALTERTABKE method allows you to make the same standard changes to tables across all SQL engines without concern for SQL syntax.<br>
 
 <br>
 
