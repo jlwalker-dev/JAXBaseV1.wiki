@@ -36,7 +36,7 @@ _4_ | | _Decimal places_ | _Numeric_
 ### Notes
 Fields 1 - 4 are not extended properties.<br>
 
-Fields 7 - 11 and 13 - 15 are ignored in Version 1.<br>
+Fields 7 - 15 are ignored in Version 1.<br>
 
 <br>
 
