@@ -9,7 +9,8 @@ ALTER("P", cTable, cField, cProperty, eExpression)<br>
 ### Parameters
 
 
-Column number  Field info  Data type  
+Column number | Field info | Data type  
+ -- | -- | --
 _1_ | _Field name_ | _Character_
 _2_ | _Field type_ | _Character_
 _3_ | _Field width_ | _Numeric_
