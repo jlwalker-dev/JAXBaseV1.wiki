@@ -34,7 +34,7 @@ UpdateTrigger | Update trigger expression | Character | N
 
 ### Notes
 
-When altering the fields length, character fields will truncated without raising an error.  Numeric values that are out of range of the field will raise an error, causing the ALTERTABLE command to fail.<br>
+When altering the field length, character fields will truncated without raising an error.  Numeric values that are out of range of the field will raise an error, causing the ALTERTABLE command to fail.<br>
 
 When altering a field's type, JAXBase will attempt to convert the value to the new type.  The following table reflects the supported supported conversions.  Unsupported conversions will cause the ALTERTABLE command to fail.<br>
 
