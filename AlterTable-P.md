@@ -27,8 +27,8 @@ _4_ | | _Decimal places_ | _Numeric_
 14 | Update | Update trigger expression | Character
 15 | Delete | Delete trigger expression | Character
 16 | Comment | Table comment | Character
-17 | NextVal | NextValue for autoincrementing | Numeric
-18 | Step | Step for autoincrementing | Numeric
+17 | NextVal | NextValue for autoincrement | Numeric
+18 | Step | Step for autoincrement | Numeric
  
 
 <br>
