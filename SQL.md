@@ -83,11 +83,11 @@ Event | Description
 ### Example
 
 	
-	mySQL=createobject("SQL")
+	SQLEngine=createobject("SQL")
 	
 	* Set up a SQL Server connection to the Merlin 
-	* server using the jaxtest user
-	with mySQL
+	* server using the jaxtest database
+	with SQLEngine
 	    .engine=1
 	    .server="myServer"
 	    .database="jaxtests"
@@ -97,8 +97,8 @@ Event | Description
 	    .connect()
 	endwith
 	
-	if mySQL.IsConnected
-	    result=mySQL.Exec("select * from phonebook")
+	if SQLEngine.IsConnected
+	    result=SQLEngine.Exec("select * from phonebook")
 	    ? result,"records returned"
 	endif
 	
