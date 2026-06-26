@@ -40,9 +40,9 @@ S | Update entire table structure using an array of field descriptions
 
 ### Examples
 	
-	ALTER("T","addresses","address","V",50,0)<br>
-	ALTER("P","addresses","name","nullok",false)<br>
-	ALTER("I","addresses","name","upper(name)")<br>
+	ALTER("T","addresses","address","V",50,0)
+	ALTER("P","addresses","name","nullok",false)
+	ALTER("I","addresses","name","upper(name)")
 
 ### Notes
 
