@@ -1,4 +1,4 @@
-**Add or Update Field**<br>
+**[[Alter F]] Add or Update Field**<br>
 ALTER("F", cTable, cField, cType, nLen, nDec)<br>
 
 **Alter Field Extended Property**<br>
