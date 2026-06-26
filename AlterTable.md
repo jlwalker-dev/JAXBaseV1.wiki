@@ -44,7 +44,12 @@ S | Update entire table structure using an array of field descriptions
 	ALTER("P","addresses","name","nullok",false)
 	ALTER("I","addresses","name","upper(name)")
 
+<br>
+
 ### Notes
+See the related pages for more information on each command type.<br>
+
+<br>
 
 ### See Also
 [[SQL]] class<br>
