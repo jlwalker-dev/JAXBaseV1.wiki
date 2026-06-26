@@ -1,3 +1,18 @@
+ALTER("I", cTable, cIndexName, cExpression)<br>
+
+<br>
+
+### Remarks
+
+<br>
+
+### Parameters
+
+<br>
+
+### Notes
+
+<br>
 
 
 ### See Also
