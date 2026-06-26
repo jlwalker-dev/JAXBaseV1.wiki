@@ -10,8 +10,11 @@ ALTER("I", cTable, cIndexName, cExpression)<br>
 **Alter Structure**<br>
 ALTER("S", cTable, aStructure)<br>
 
-**Remove field or Index**<br>
-ALTER(cCode,cTable,cName)<br>
+**Drop Field**<br>
+ALTER("D",cTable,cField)<br>
+
+**Remove Index**<br>
+ALTER("R",cTable,cIndex)<br>
 
 <br>
 
