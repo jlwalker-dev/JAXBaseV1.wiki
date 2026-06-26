@@ -122,7 +122,7 @@ SQL Server | Version 2016
 MySQL | Version 5.0.2
 PostgreSQL | Version 6.2
 Oracle (future support) | Version 7
-MongoDB (future support) | Not supported
+MongoDB (future support) | Version 8
 
 <br>
 
