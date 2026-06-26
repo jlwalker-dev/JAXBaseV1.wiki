@@ -11,9 +11,6 @@ ALTER("P", cTable, cField, cProperty, eExpression)<br>
 **[[AlterTable I]] - Alter or Add Index**<br>
 ALTER("I", cTable, cIndexName, cExpression)<br>
 
-**[[AlterTable S]] - Alter Structure**<br>
-ALTER("S", cTable, aStructure)<br>
-
 **[[AlterTable D]] - Delete Field**<br>
 ALTER("D",cTable,cField)<br>
 
