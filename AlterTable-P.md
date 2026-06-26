@@ -10,7 +10,7 @@ ALTER("P", cTable, cField, cProperty, eExpression)<br>
 
 
 Property Name | Description | Data type  | Supported in Version 1
- -- | -- | --
+ -- | -- | -- | --
 Null | Null values allowed | Logical | Y
 CodePg | Code page translation not allowed | Logical | N
 FValid | Field validation expression | Character | N
