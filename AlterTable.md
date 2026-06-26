@@ -1,19 +1,19 @@
-**[[Alter F]] - Add or Update Field**<br>
+**[[AlterTable F]] - Add or Update Field**<br>
 ALTER("F", cTable, cField, cType, nLen, nDec)<br>
 
-**[[Alter P]] - Alter Field Extended Property**<br>
+**[[AlterTable P]] - Alter Field Extended Property**<br>
 ALTER("P", cTable, cField, cProperty, eExpression)<br>
 
-**[[Alter I]] - Alter or Add Index**<br>
+**[[AlterTable I]] - Alter or Add Index**<br>
 ALTER("I", cTable, cIndexName, cExpression)<br>
 
-**[[Alter S]] - Alter Structure**<br>
+**[[AlterTable S]] - Alter Structure**<br>
 ALTER("S", cTable, aStructure)<br>
 
-**[[Alter D]] - Drop Field**<br>
+**[[AlterTable D]] - Drop Field**<br>
 ALTER("D",cTable,cField)<br>
 
-**[[Alter R]] - Remove Index**<br>
+**[[AlterTable R]] - Remove Index**<br>
 ALTER("R",cTable,cIndex)<br>
 
 <br>
