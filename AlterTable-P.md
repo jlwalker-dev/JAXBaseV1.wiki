@@ -19,7 +19,7 @@ _4_ | | _Decimal places_ | _Numeric_
 6 | CodePg | Code page translation not allowed | Logical
 7 | FValid | Field validation expression | Character
 8 | FValidText | Field validation text | Character
-9 | FDefault | Field default value | Character
+9 | FDefault | Field default value | eExpression
 10 | TValid | Table validation expression | Character
 11 | TValidText | Table validation text | Character
 12 | TableName |  | Character
