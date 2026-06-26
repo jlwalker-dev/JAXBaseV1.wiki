@@ -2,20 +2,20 @@ ALTERTABLE(cCode, cTable, ...)<br>
 
 <br>
 
-**[[AlterTable F]] - Add or Update Field**<br>
-ALTER("F", cTable, cField, cType, nLen, nDec)<br>
+**[[AlterTable F]] - Add Field**<br>
+ALTERTABLE("F", cTable, cField, cType, nLen, nDec)<br>
 
 **[[AlterTable P]] - Alter Field Extended Property**<br>
-ALTER("P", cTable, cField, cProperty, eExpression)<br>
+ALTERTABLE("P", cTable, cField, cProperty, eExpression)<br>
 
 **[[AlterTable I]] - Alter or Add Index**<br>
-ALTER("I", cTable, cIndexName, cFields, cAttributes)<br>
+ALTERTABLE("I", cTable, cIndexName, cFields, cAttributes)<br>
 
 **[[AlterTable D]] - Delete Field**<br>
-ALTER("D",cTable,cField)<br>
+ALTERTABLE("D",cTable,cField)<br>
 
 **[[AlterTable R]] - Remove Index**<br>
-ALTER("R",cTable,cIndex)<br>
+ALTERTABLE("R",cTable,cIndex)<br>
 
 <br>
 
