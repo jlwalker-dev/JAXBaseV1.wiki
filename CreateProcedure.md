@@ -21,7 +21,7 @@ The _Schema_ property is attached to the _cProcName_ in order to segregate objec
 
 There is no universal procedure language and each engine will need to have its own syntax supported.<br>
 
-_Schema_ is ignored in MySQL.  While it's possible to have multiple stored procedures in SQL Server and PostgreSQL with the same name but different schemas, MySQL cannot support that.<br>
+_Schema_ is ignored in MySQL.  While it's possible to have multiple stored procedures in SQL Server and PostgreSQL with the same name but different schemas, MySQL cannot support that because the only schema in MySQL is the database.<br>
 
 <br>
 
