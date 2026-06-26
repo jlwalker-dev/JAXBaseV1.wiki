@@ -23,7 +23,7 @@ ALTER("R",cTable,cIndex)<br>
 <br>
 
 ### Remarks
-The ALTERTABLE method allows you to make the same standard changes to tables across all SQL engines without concern for SQL syntax.<br>
+The ALTERTABLE method allows you to make the same standard changes to tables across all SQL engines without concern for the underlying SQL syntax.<br>
 
 <br>
 
