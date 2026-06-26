@@ -114,6 +114,15 @@ Event | Description
 ### Notes
 When _Wait_ = .F., the result cursor will be built while the program executes.  You can use FLOCK() or RLOCK() to prevent a deadlock condition.  RLOCK() has less impact since FLOCK() will cause pause populating the cursor until you release the file lock.<br>
 
+The SQL class expects each engine to be a version equal to or greater than as listed here:
+
+Engine | Minimum Required Version
+-- | --
+SQL Server | Version 2016
+MySQL | Version 5.0.2
+PostgreSQL | Version 6.2
+
+
 <br>
 
 ### See Also
