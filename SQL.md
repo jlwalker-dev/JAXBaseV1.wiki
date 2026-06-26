@@ -1,8 +1,3 @@
-### Status
-Most properties, methods, and events are working and can connect to a Microsoft SQL Server.
-
-<br>
-
 ### Remarks
 Used to create a connection to a backend database, such as SQL Server, MySQL, or PostgreSQL
 
