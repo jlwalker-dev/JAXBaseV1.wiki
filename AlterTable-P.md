@@ -9,26 +9,22 @@ ALTER("P", cTable, cField, cProperty, eExpression)<br>
 ### Parameters
 
 
-Column | Property Name | Description | Data type  
- -- | -- | -- | --
-_1_ | | _Field name_ | _Character_
-_2_ | | _Field type_ | _Character_
-_3_ | | _Field width_ | _Numeric_
-_4_ | | _Decimal places_ | _Numeric_
-5 | Null | Null values allowed | Logical
-6 | CodePg | Code page translation not allowed | Logical
-7 | FValid | Field validation expression | Character
-8 | FValidText | Field validation text | Character
-9 | FDefault | Field default value | eExpression
-10 | TValid | Table validation expression | Character
-11 | TValidText | Table validation text | Character
-12 | TableName |  | Character
-13 | Insert | Insert trigger expression | Character
-14 | Update | Update trigger expression | Character
-15 | Delete | Delete trigger expression | Character
-16 | Comment | Table comment | Character
-17 | NextVal | NextValue for autoincrement | Numeric
-18 | Step | Step for autoincrement | Numeric
+Property Name | Description | Data type  | Supported in Version 1
+ -- | -- | --
+Null | Null values allowed | Logical | Y
+CodePg | Code page translation not allowed | Logical | N
+FValid | Field validation expression | Character | N
+FValidText | Field validation text | Character | N
+FDefault | Field default value | eExpression | N
+TValid | Table validation expression | Character | N
+TValidText | Table validation text | Character | N
+FieldName | Used to rename a field  | Character | Y
+Insert | Insert trigger expression | Character | N
+Update | Update trigger expression | Character | N
+Delete | Delete trigger expression | Character | N
+Comment | Table comment | Character | Y
+NextVal | NextValue for autoincrement | Numeric | Y
+Step | Step for autoincrement | Numeric | Y
  
 
 <br>
