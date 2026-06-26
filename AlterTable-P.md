@@ -58,7 +58,7 @@ T | D | The DateTime will be truncated to a Date only value
 T | C,V,Q,M,W | The DateTime will be converted to the SQL format YYYY-MM-DDTHH:MM:SS using the 24-hour format
 | |
 L | C,V,Q,M,W | The .T. and .F. values will be converted to ".T." and ".F."
-L | N, B,Y,F,I | The .T. and .F. values will be converted to 1 and 0
+L | N,B,Y,F,I | The .T. and .F. values will be converted to 1 and 0
 
 <br>
 
