@@ -18,7 +18,6 @@ ALTER("R",cTable,cIndex)<br>
 [[AlterTable]]<br>
 [[AlterTable F]]<br>
 [[AlterTable P]]<br>
-[[AlterTable S]]<br>
 [[AlterTable I]]<br>
 [[AlterTable D]]<br>
 <br>
