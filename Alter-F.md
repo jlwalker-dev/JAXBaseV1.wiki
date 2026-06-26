@@ -55,10 +55,10 @@ This command will only allow you to add a field that does not exist or change th
 
 ### See Also
 [[Alter]]<br>
-[[Alter - P]]<br>
-[[Alter - S]]<br>
-[[Alter - I]]<br>
-[[Alter - D]]<br>
-[[Alter - R]]<br>
+[[Alter  P]]<br>
+[[Alter  S]]<br>
+[[Alter  I]]<br>
+[[Alter  D]]<br>
+[[Alter  R]]<br>
 <br>
 [[SQL]] class<br>
