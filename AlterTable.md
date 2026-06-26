@@ -40,17 +40,6 @@ D | Drop field
 R | Remove index
 S | Update entire table structure using an array of field descriptions
 
-<br>
-
-### Examples
-	
-	ALTER("T","addresses","address","V",50,0)
-	ALTER("P","addresses","name","null",false)
-	ALTER("I","addresses","name","upper(name)")
-
-<br>
-
-### Notes
 See the related pages for more information on each command type.<br>
 
 <br>
