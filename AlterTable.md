@@ -35,7 +35,6 @@ P | Alter extended property for field
 F | Add or alter Field 
 D | Drop field
 R | Remove index
-S | Update entire table structure using an array of field descriptions
 
 See the related pages for more information on each command type.<br>
 
