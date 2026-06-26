@@ -1,4 +1,18 @@
+ALTER("R",cTable,cIndex)<br>
 
+<br>
+
+### Remarks
+
+<br>
+
+### Parameters
+
+<br>
+
+### Notes
+
+<br>
 
 ### See Also
 [[AlterTable]]<br>
