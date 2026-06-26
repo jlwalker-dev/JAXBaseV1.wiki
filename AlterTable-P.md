@@ -66,7 +66,6 @@ L | N,B,Y,F,I | The .T. and .F. values will be converted to 1 and 0
 ### See Also
 [[AlterTable]]<br>
 [[AlterTable F]]<br>
-[[AlterTable S]]<br>
 [[AlterTable I]]<br>
 [[AlterTable D]]<br>
 [[AlterTable R]]<br>
