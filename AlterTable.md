@@ -10,7 +10,7 @@ ALTER("I", cTable, cIndexName, cExpression)<br>
 **[[AlterTable S]] - Alter Structure**<br>
 ALTER("S", cTable, aStructure)<br>
 
-**[[AlterTable D]] - Drop Field**<br>
+**[[AlterTable D]] - Delete Field**<br>
 ALTER("D",cTable,cField)<br>
 
 **[[AlterTable R]] - Remove Index**<br>
