@@ -46,11 +46,11 @@ C, V, Q | M, W | The character data will be placed into the memofield or blob
 N,B,Y,F,I | C, V, Q | The numeric value will be converted to a string
 N,B,Y,F,I | N,B,Y,F,I | A standard numeric conversion will occur.  If the value is out of bounds for the target data type and the field supports null, then null is used as the value.  Otherwise, 0 will be used. 
 | |
-D | T | The Date will be converted to a DateTime value with midnight (00:00:00) added as the time part
+D | T | The Date will be converted to a DateTime value with midnight (00:00:00) added as the time
 D | C | The Date will be converted to a string in the SQL format YYYY-MM-DD
 | |
 T | D | The DateTime will be truncated to a Date only value
-T | C | The DateTime will be converted to the SQL format YYYY-MM-DDTHH:MM:SS using the 24 hour format
+T | C | The DateTime will be converted to the SQL format YYYY-MM-DDTHH:MM:SS using the 24-hour format
 | |
 L | C, V, Q | The .T. and .F. values will be converted to ".T." and ".F."
 L | N, B,Y,F,I | The .T. and .F. values will be converted to 1 and 0
