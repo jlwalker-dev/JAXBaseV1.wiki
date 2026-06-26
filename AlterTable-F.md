@@ -56,7 +56,6 @@ This command will only allow you to add a field that does not exist or change th
 ### See Also
 [[AlterTable]]<br>
 [[AlterTable P]]<br>
-[[AlterTable S]]<br>
 [[AlterTable I]]<br>
 [[AlterTable D]]<br>
 [[AlterTable R]]<br>
