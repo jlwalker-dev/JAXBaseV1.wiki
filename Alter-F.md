@@ -54,7 +54,7 @@ This command will only allow you to add a field that does not exist or change th
 <br>
 
 ### See Also
-[[Alter]]<br>
+[[AlterTable]]<br>
 [[Alter P]]<br>
 [[Alter S]]<br>
 [[Alter I]]<br>
