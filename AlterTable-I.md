@@ -19,7 +19,6 @@ ALTER("I", cTable, cIndexName, cExpression)<br>
 [[AlterTable]]<br>
 [[AlterTable F]]<br>
 [[AlterTable P]]<br>
-[[AlterTable S]]<br>
 [[AlterTable D]]<br>
 [[AlterTable R]]<br>
 <br>
