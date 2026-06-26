@@ -1,3 +1,7 @@
+ALTER(cCode, cTable, ...)<br>
+
+<br>
+
 **[[AlterTable F]] - Add or Update Field**<br>
 ALTER("F", cTable, cField, cType, nLen, nDec)<br>
 
