@@ -112,16 +112,17 @@ Event | Description
 <br>
 
 ### Notes
-When _Wait_ = .F., the result cursor will be built while the program executes.  You can use FLOCK() to prevent a deadlock condition, however, FLOCK() will cause pause populating the cursor until you release the file lock or the idle timeout is reached.<br>
+When _Wait_ = .F., the result cursor will be built while the program executes.  You can read and write to the cursor while the SQL class is populating it, but appending to the cursor during th build is not recommended.  If you must append, use FLOCK() to pause the build.  Note: If you leave the lock on the table and the idle timeout value is reached, the SQL class will post an error.<br>
 
-The SQL class expects each engine to be a version equal to or greater than as listed here:
+The SQL class expects each engine to be a version equal to or greater than listed below:
 
 Engine | Minimum Required Version
 -- | --
 SQL Server | Version 2016
 MySQL | Version 5.0.2
 PostgreSQL | Version 6.2
-
+Oracle (future support) | Version 7
+MongoDB (future support) | Not supported
 
 <br>
 
