@@ -45,19 +45,19 @@ Original Type(s) | New Type(s) | Conversion
 C, V, Q | L | "Y", ".T.", or "T" are converted to true (.T.) while all other values are converted to false (.F.)
 C, V, Q | D | An attempt will be made to convert the Character data to a Date value.  Failing that, if the field supports nulls, then a null is inserted.  Otherwise, the minimum SQL date is used.
 C, V, Q | T | An attempt will be made to convert the Character data to a DateTime value.  Failing that, if the field supports nulls, then a null is inserted.  Otherwise, the minimum SQL DateTime is used.
-C, V, Q | N, B,Y,F,I | A straight VAL() conversion will either produce the correct numeric value or 0.
-C, V, Q | M, W | The character data will be placed into the memofield or blob
+C, V, Q | N,B,Y,F,I | A straight VAL() conversion will either produce the correct numeric value or 0.
+C, V, Q | M,W | The character data will be placed into the memofield or blob
 | | 
-N,B,Y,F,I | C, V, Q, M, W | The numeric value will be converted to a string
+N,B,Y,F,I | C,V,Q,M,W | The numeric value will be converted to a string
 N,B,Y,F,I | N,B,Y,F,I | A standard numeric conversion will occur.  If the value is out of bounds for the target data type and the field supports null, then null is used as the value.  Otherwise, 0 will be used. 
 | |
 D | T | The Date will be converted to a DateTime value with midnight (00:00:00) added as the time
-D | C, M, W | The Date will be converted to a string in the SQL format YYYY-MM-DD
+D | C,V,Q,M,W | The Date will be converted to a string in the SQL format YYYY-MM-DD
 | |
 T | D | The DateTime will be truncated to a Date only value
-T | C, M, W | The DateTime will be converted to the SQL format YYYY-MM-DDTHH:MM:SS using the 24-hour format
+T | C,V,Q,M,W | The DateTime will be converted to the SQL format YYYY-MM-DDTHH:MM:SS using the 24-hour format
 | |
-L | C, V, Q, M, W | The .T. and .F. values will be converted to ".T." and ".F."
+L | C,V,Q,M,W | The .T. and .F. values will be converted to ".T." and ".F."
 L | N, B,Y,F,I | The .T. and .F. values will be converted to 1 and 0
 
 <br>
