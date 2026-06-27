@@ -19,7 +19,7 @@ FieldDefault | Field default value | eExpression | N
 FieldDecimal | Used to change the number of decimals in a numeric field | Y 
 FieldWidth | Used to change the field length | Numeric | Y
 FieldName | Used to rename a field  | Character | Y
-FieldType | Used to change a field's data type | Character | Y
+FieldType | Used to change a field's data type | Character | N
 FieldValid | Field validation expression | Character | N
 FieldValidText | Field validation text | Character | N
 InsertTrigger | Insert trigger expression | Character | N
