@@ -4,8 +4,8 @@ Types of security supported.<br>
 
 Value | Type | Description
  -- | -- | -- 
-0 | None | Used on a high trust network (typically reserved for an air gapped and physically secure network, or an open test environment).
-1 | OS | Windows or Linux OS authentication
+0 | None | Used on a high trust network (typically reserved for an air-gapped and physically secure network, or an open test environment).
+1 | OS | Windows or Linux OS authentication<br>Linux/MySQL uses PAM authentication and requires server side changes in order to use it.
 2 | Password | User & password authentication via connection properties
 
 <br>
