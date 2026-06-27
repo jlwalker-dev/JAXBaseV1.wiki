@@ -41,6 +41,7 @@ Property | Data Type | Read Only | Description
 [[State]] | Numeric | Y | Indicates the state of the connection
 [[Status]] | Numeric | | Indicates the state of an executing command or query
 [[Tag]] | Character | | User defined information, similar to _Comment_
+[[Thumbprint]] | Character | | Client side certificate association
 [[Transactions]] | Numeric | | _Not yet supported_
 [[Trust]] | Numeric | | Indicates whether self-signed server certificates are allowed
 [[UserID]] | Character | | User ID used to make the connection
