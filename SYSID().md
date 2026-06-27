@@ -27,7 +27,7 @@ SYSID() is composed of the upper case letters A – Z and the numbers 0 – 9.<b
 
 SYSID() is intended as a method for stamping something that happensd relative to other similarly stamped events.<br>
 
-SYSID() is guaranteed to be unique for the run-time session, no matter how many threads may be opened by the application.<br><br>
+SYSID() is guaranteed to be unique for the application, no matter how many threads may be opened by the application. It is possible that multiple applications running at the same time can use the same SYSID() value.<br><br>
 
 
 ### See Also
