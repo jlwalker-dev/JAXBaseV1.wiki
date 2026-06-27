@@ -17,7 +17,7 @@ Comment | Field comment | Character | Y
 DeleteTrigger | Delete trigger expression | Character | N
 FieldDefault | Field default value | eExpression | N
 FieldDecimal | Used to change the number of decimals in a numeric field | Y 
-FieldLength | Used to change the field length | Numeric | Y
+FieldWidth | Used to change the field length | Numeric | Y
 FieldName | Used to rename a field  | Character | Y
 FieldType | Used to change a field's data type | Character | Y
 FieldValid | Field validation expression | Character | N
