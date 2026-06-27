@@ -30,7 +30,7 @@ TableValid | Table validation expression | Character | N
 TableValidText | Table validation text | Character | N
 UpdateTrigger | Update trigger expression | Character | N
  
-* Support for several properties will be added after Version 1.0 is released.
+_* Support for several properties will be added after Version 1.0 is released._
 <br>
 
 ### Notes
