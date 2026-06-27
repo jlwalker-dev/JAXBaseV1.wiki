@@ -27,8 +27,6 @@ Property | Data Type | Read Only | Description
 [[IsConnected]] | Logical | Y | Indicates if there is an active connection
 [[Manual]] | Logical | | _Not yet supported_
 [[Name]] | Character | | Name of class
-[[ODBCChdbc]] | Numeric | | _Not yet supported_
-[[ODBCChstmt]] | Numeric | | _Not yet supported_  
 [[PacketSize]] | Numeric | | Specifies how many bytes are in each packet
 [[Parent]] | Object | Y | Object reference to parent to which this class is attached
 [[ParentClass]] | Character | Y | Class of parent
