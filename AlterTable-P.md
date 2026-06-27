@@ -10,7 +10,7 @@ Allows you to alter certain field properties.<br>
 ### Parameters
 
 
-Property Name | Description | Data type  | Supported in Version 1.0*
+Property Name | Description | Data type  | Supported in Ver 1.0*
  -- | -- | -- | --
 Null | Null values allowed | Logical | Y
 CodePg | Code page translation not allowed | Logical | N
