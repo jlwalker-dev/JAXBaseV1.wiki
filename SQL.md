@@ -18,6 +18,9 @@ Property | Data Type | Read Only | Description
 [[Comment]] | Character | | User-defined comment for the control
 [[ConnectString]] | Character | | Holds the string used to connect to the backend database server
 [[ConnectTimeOut]] | N | | Number of seconds to wait for a connection to form
+[[CursorName]] | Character | | Default name used when creating a cursor
+[[CursorResult]] | Character | | Name of cursor created by most recent query
+[[CursorCount]] | Character | | Number of records returned in cursor
 [[Database]] | Character | | Name of the database in use
 [[Driver]] | Character | | Name of the driver used to make the connection
 [[Encryption]] | Numeric | | Specifies if encryption is to be used<br>0 - No encryption<br>1 - Encrypt if available<br>2 - Require encryption
