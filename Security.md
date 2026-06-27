@@ -1,0 +1,15 @@
+Indicates the type of security to use when connecting to a SQL engine (default is 1).<br>
+
+Types of security supported.<br>
+
+Value | Type | Description
+ -- | -- | -- 
+0 | None | Used on a high trust network (typically reserved for an air gapped and physically secure network, or an open test environment).
+1 | OS | Windows or Linux OS authentication
+2 | Password | User & password authentication via connection properties
+
+<br>
+
+### See Also
+[[SQL]] class<br>
+
