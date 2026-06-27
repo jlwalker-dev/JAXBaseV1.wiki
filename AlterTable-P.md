@@ -13,7 +13,7 @@ Property Name | Description | Data type  | Supported in Version 1
  -- | -- | -- | --
 Null | Null values allowed | Logical | Y
 CodePg | Code page translation not allowed | Logical | N
-Comment | Table comment | Character | Y
+Comment | Field comment | Character | Y
 DeleteTrigger | Delete trigger expression | Character | N
 FieldDefault | Field default value | eExpression | N
 FieldDecimal | Used to change the number of decimals in a numeric field | Y 
