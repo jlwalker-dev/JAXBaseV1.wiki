@@ -12,7 +12,7 @@ Allows you to alter certain field properties.<br>
 
 Property Name | Description | Data type  | Supported in Ver 1.0*
  -- | -- | -- | --
-Null | Null values allowed | Logical | Y
+Null | Null values allowed | Logical | N
 CodePg | Code page translation not allowed | Logical | N
 Comment | Field comment | Character | Y
 DeleteTrigger | Delete trigger expression | Character | N
