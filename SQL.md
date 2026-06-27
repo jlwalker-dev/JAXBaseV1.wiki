@@ -34,7 +34,7 @@ Property | Data Type | Read Only | Description
 [[ParentClass]] | Character | Y | Class of parent
 [[Password]] | Character | | Password used to make connection
 [[Port]] | Numeric | | Optional value indicating the port in use
-[[QueryTimeOut]] | Numeric | | _Not yet supported_
+[[QueryTimeOut]] | Numeric | | Waits the indicated number of seconds (default is 30) for a reply on a query before raising a class level error.
 [[Schema]] | Character | | The schema used for GETOBJECTS() and CREATE/LIST methods.<br>Schema is not used by MySQL.
 [[Security]] | Numeric | | Sets type of security
 [[Server]] | Character | | Name of the connected server
