@@ -36,7 +36,7 @@ Property | Data Type | Read Only | Description
 [[Port]] | Numeric | | Optional value indicating the port in use
 [[QueryTimeOut]] | Numeric | | Number of seconds to wait for a query response
 [[Schema]] | Character | | The schema used for GETOBJECTS() and CREATE/LIST methods.<br>Schema is not used by MySQL.
-[[Security]] | Logical| | Sets type of security
+[[Security]] | Numeric| | Sets type of security
 [[Server]] | Character | | Name of the connected server
 [[Shared]] | Logical | | _Not yet supported_
 [[State]] | Numeric | Y | Indicates the state of the connection
