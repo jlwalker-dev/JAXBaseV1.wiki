@@ -1,11 +1,15 @@
-Sets the type of authentication to be used.  Currently the types are:<br>
+Indicates the type of authentication to use when connecting to a SQL engine (default is 1).<br>
+
+Types of security supported.<br>
 
 Value | Type | Description
- -- | -- | --
-0 | OS Authentication | The connection is only authenticated using available operating system options (e.g. Trusted_Connection=YES)
-1 | User/PW authentication | The connection can use the OS authentication or User/PW authentication (default)
+ -- | -- | -- 
+0 | None | Used on a high trust network (typically reserved for an air gapped and physically secure network, or an open test environment).
+1 | OS | Windows or Linux OS authentication
+2 | Password | User & password authentication via connection properties
 
 <br>
 
 ### See Also
-[[SQL]]<br>
+[[SQL]] class<br>
+
