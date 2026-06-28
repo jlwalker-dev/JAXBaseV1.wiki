@@ -41,6 +41,7 @@ If the null (.NULL.) value is one of the entries, the expression returns the nul
 [[BETWEEN()]] Function<br>
 [[AT()]] Function<br>
 [[ATLINE()]] Function<br>
+[[INLISTC()]] Function<br>
 [[OCCURS()]] Function<br>
 [[RAT()]] Function<br>
 [[RATLINE()]] Function<br>
