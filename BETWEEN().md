@@ -40,6 +40,9 @@ All values must be of the same data type.<br>
 
 Dates and DateTimes can be intermingled as a DATE is actually stored as a DATETIME with the time portion set to 00:00:00.<br><br>
 
+Only base types can be tested (numeric, logical, date, character, etc).  You cannot test objects.
+
+
 ### See Also
 [[INLIST()]] Function<br>
 [[MAX()]] Function<br>
