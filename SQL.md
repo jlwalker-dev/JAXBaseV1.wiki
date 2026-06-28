@@ -28,7 +28,7 @@ Property | Data Type | Read Only | Description
 [[IsConnected]] | Logical | Y | Indicates if there is an active connection
 [[Manual]] | Logical | | _Not yet supported_
 [[Name]] | Character | | Name of class
-[[PacketSize]] | Numeric | ** | Specifies how many bytes are in each packet
+[[PacketSize]] | Numeric | * | Specifies how many bytes are in each packet
 [[Parent]] | Object | Y | Object reference to parent to which this class is attached
 [[ParentClass]] | Character | Y | Class of parent
 [[Password]] | Character | * | Password used to make connection
