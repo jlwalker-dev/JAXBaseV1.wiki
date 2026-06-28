@@ -17,7 +17,7 @@ Property | Data Type | Read Only | Description
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
 [[Comment]] | Character | | User-defined comment for the control
 [[ConnectString]] | Character | | Holds the string used to connect to the backend database server
-[[ConnectTimeOut]] | N | | Number of seconds to wait for a connection to form
+[[ConnectTimeOut]] | Numeric | | Number of seconds to wait for a connection to form
 [[CursorName]] | Character | | Default name used when creating a cursor
 [[CursorResult]] | Character | | Name of cursor created by most recent query
 [[Database]] | Character | | Name of the database in use
