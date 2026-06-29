@@ -1,3 +1,7 @@
+# Status
+Currently, a small class named JAXROBrowser is being developed which will be a read-only browser with little or no control beyond size and positioning.  This class will be used as a proof-of-concept for further development of the final browser class.
+
+<br><br>
 
 ### Remarks
 The browser window has been made into a JAXBase compound class based on the form class.  A compound class is a class (such as form) which has other class objects added to it.  Those additional class objects may have some form of protection from change or removal.
