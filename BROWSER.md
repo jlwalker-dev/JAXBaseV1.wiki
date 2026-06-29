@@ -1,5 +1,5 @@
 # Status
-**June 28, 2026** - A small class named JAXROBrowser is being developed which will be a read-only browser with little or no control beyond size and positioning.  This class will be used as a proof-of-concept for further development of the final browser class.
+**June 28, 2026** - A small class named _JAXROBrowser_ is being developed which will be a read-only browser with little or no control beyond size and positioning.  This class will be used as a proof-of-concept for further development of the final browser class.
 
 <br><br>
 
