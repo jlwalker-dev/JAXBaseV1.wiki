@@ -81,25 +81,28 @@ R – Read Only<br>
 
 Method | Description
 -- | --
-AddProperty | Adds a property    to an object
-AddMethod | Adds a user    defined method to an object
-AddObject | Adds an object    to an object
-MEUpdate | Allows you to    insert new code into any method or event before initialization and any user    defined method and event after initialization.
-Refresh | Repaints the    control and updates any values
+[[AddProperty]] | Adds a property to an object
+[[AddMethod]] | Adds a user defined method to an object
+[[AddObject]] | Adds an object to an object
+[[RemoveObject]] | Allows removing of added objects
+[[WriteMethod]] | Allows you to insert new code into any method or event before initialization and any user    defined method and event after initialization.
+[[Refresh]] | Repaints the control and updates any values
 
 ### Events
 
 Event | Description
 -- | --
-Click | Executed when    the user clicks on the control
-Destroy | Executed before    a control is released from memory
-Error | Executed if an    unhandled error occurs
-GotFocus | Executed when a    control receives focus
-Init | Executed when an    control is created
-LostFocus | Executed when a    control loses focus
-MouseEnter | Executed when    the user moves the mouse into the control
-MouseLeave | Executed when    the user moves the mouse out of the control
-Valid | Executed before    the control loses focus
+[[Click]] | Executed when the user clicks on the control
+[[Destroy]] | Executed before a control is released from memory
+[[DblClick]] | Executed when the left mouse key is clicked twice in rapid succession
+[[Error]] | Executed if an unhandled error occurs
+[[GotFocus]] | Executed when a control receives focus
+[[Init]] | Executed when a control is created
+[[LostFocus]] | Executed when a control loses focus
+[[MouseEnter]] | Executed when the user moves the mouse into the control
+[[MouseLeave]] | Executed when the user moves the mouse out of the control
+[[RightClick]] | Executed when the right mouse button is clicked
+[[Valid]] | Executed before the control loses focus
 
 
 ### Notes
