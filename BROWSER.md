@@ -1,5 +1,5 @@
 # Status
-**June 28, 2026** - A small class named _ROBrowser_ is being developed which will be a read-only browser with little or no control beyond size and positioning.  This class will be used as a proof-of-concept for further development of the final browser class.
+**June 28, 2026** - A small class named _ROBrowser_ is being developed which will be a read-only browser with little or no control beyond size and positioning.  This class will be used as a proof-of-concept for further development of the final browser class.  It is not certain if this class will remain once the _Browser_ class is developed.
 
 <br><br>
 
