@@ -82,7 +82,6 @@ R – Read Only<br>
 Method | Description
 -- | --
 [[AddProperty]] | Adds a property to an object
-[[AddMethod]] | Adds a user defined method to an object
 [[AddObject]] | Adds an object to an object
 [[RemoveObject]] | Allows removing of added objects
 [[WriteMethod]] | Allows you to insert new code into any method or event before initialization and any user    defined method and event after initialization.
