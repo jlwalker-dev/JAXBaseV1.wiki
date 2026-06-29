@@ -3,7 +3,7 @@ These are the classes that are expected to be in Version 1 of JAXBase.<br>
 
 [[AI]]<br>
 [[BARCODE]]<br>
-BROWSER<br>
+[[BROWSER]]<br>
 [[CHECKBOX]]<br>
 [[CODEBOX]]<br>
 [[COLLECTION]]<br>
