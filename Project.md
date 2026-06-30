@@ -1,7 +1,9 @@
 ## Current Status - June 29, 2026
 Once I had the SQL class cleaned up enough for serious debugging, I realized that without a browser, debugging was going to crawl along.  I dropped everything and spend a couple of days working on a read only browser compound class.  It's helped clear up several of the problems I had with the grid, though I'm still not happy with the idea of having to load the entire table before displaying the grid.  If I was going to make Version 1 anything other than a proof of concept and preproduction development product, I'd worry about it more.<br>
 
-Once the SQL Class has SQL Server and MySQL debugged and working at 70% or better, I'll start working on debugging the rest of the classes to get them at 70% or better.  Once that's done, hopefully by Labor Day, I'll try to get more of the documentation finished up and any must-have commands or functions needed for a table and screen editor finished so I can move onto Version 0.7 which will be an attempt to remove the need for remote views/cursor adapters.<br>
+Once the SQL Class has SQL Server and MySQL debugged and working at 70% or better, I'll start working on debugging the rest of the classes to get them at 70% or better.  Once that's done, hopefully by Labor Day, I'll try to get more of the documentation finished up.  I'll also be working on any must-have commands or functions needed for a table and screen editors.<br>
+
+Then it's onto Version 0.7 which will be an were the attempt to remove the need for remote views/cursor adapters is investigated.<br>
 
 <br>
 
