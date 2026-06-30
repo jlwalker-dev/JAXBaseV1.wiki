@@ -1,4 +1,11 @@
-## Current Status - June 19, 2026
+## Current Status - June 29, 2026
+Once I had the SQL class cleaned up enough for serious debugging, I realized that without a browser, debugging was going to crawl along.  I dropped everything and spend a couple of days working on a read only browser compound class.  It's helped clear up several of the problems I had with the grid, though I'm still not happy with the idea of having to load the entire table before displaying the grid.  If I was going to make Version 1 anything other than a proof of concept and preproduction development product, I'd worry about it more.<br>
+
+Once the SQL Class has SQL Server and MySQL debugged and working at 70% or better, I'll start working on debugging the rest of the classes to get them at 70% or better.  Once that's done, hopefully by Labor Day, I'll try to get more of the documentation finished up and any must-have commands or functions needed for a table and screen editor finished so I can move onto Version 0.7 which will be an attempt to remove the need for remote views/cursor adapters.<br>
+
+<br>
+
+### June 19, 2026
 The SQL class and engines are being reworked to fit in with new flow logic.  I've also been investigating on a way to implement local DBF table buffering which may help me in my quest to tie SQL tables into DBF table commands like SKIP, LOCATE, etc.  I know that Remote Views are how VFP does it and I've considered doing that, but I feel it would be cleaner and easier for developers if I made the whole remote view system as transparent as possible.  If I do support the VFP Remote View, it will be on top of what I create and as an extra layer to make it easier to convert a VFP project.<br>
 
 Documentation and additional propery/method support is being included in many classes, though some will remain at basic functionality until Version 1.0 is released.<br>
