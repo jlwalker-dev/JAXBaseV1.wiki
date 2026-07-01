@@ -8,7 +8,7 @@ Most JAXBase table commands will be able to interact with a SQL database and its
 <br>
 JAXBase is designed to be a true cross platform language.  Windows will be the first targeted operating system with Linux support coming in Version 1.  Operating system specific features are not part of the language, but there will be ways to communicate with the operating system using external add-on libraries.<br>
 <br>
-When the XBase language was introduced, micro-computers had one floppy disk capable of holding under three hundred Kbytes which meant that every byte was precious and thus abbreviated commands were allowed.  Today, clarity is much more important and JAXBase is fairly limited in what it will allow for abbreviations.   If the command can be abbreviated, there will be a section header called Abbreviation which details accepted abbreviations for the command.<br>
+When the XBase language was introduced, micro-computers had one floppy disk capable of holding under three hundred Kbytes which meant that every byte was precious and thus abbreviated commands were allowed.  Today, clarity is much more important and JAXBase is fairly limited in what it will allow for abbreviations.   If the command can be abbreviated, there will be a section header called Abbreviation which details accepted abbreviations for the command.<br><br>
 
 * Proper spacing with commands is required.  An example of required spacing (where ^ = space)<br>
   INSERT^INTO^Table^(field1,field2)^VALUES^(expr1,expr2)<br>
@@ -18,7 +18,7 @@ There is no local database container support or compound indexes (CDX) in Versio
 Reports and labels are rendered using open-source office suites.<br><br>
 JAXBase tables are not backward compatible due to the registered index feature, but JAXBase can read dBase and VFP tables.<br>
 <br>
-Other differences<br>
+Other differences<br><br>
 
 * Many VFP SYS() commands are supported via SYS.prg<br>
 * SQLConnect(), SQLStringConnect(), and other commands are supported using the SQLCommands.prg procedure file.<br>
