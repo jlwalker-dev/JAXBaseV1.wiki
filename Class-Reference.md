@@ -12,6 +12,7 @@ COLUMN<br>
 [[COMMANDBUTTON]]<br>
 [[COMMANDGROUP]]<br>
 [[CONTAINER]]<br>
+CURSOR<br>
 [[CUSTOM]]<br>
 [[EDITBOX]]<br>
 [[EMPTY]]<br>
