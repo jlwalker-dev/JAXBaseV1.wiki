@@ -14,7 +14,7 @@ HEADER<br>
 [[OS]]<br>
 [[PAGE]]<br>
 [[PAGEFRAME]]<br>
-[[PGP]]<br>
+PGP<br>
 [[POPUPMENU]]<br>
 [[PRINTER]]<br>
 <br><br>
