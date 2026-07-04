@@ -1,4 +1,17 @@
-## Current Status - June 29, 2026
+## Current Status - July 4, 2026
+For those who celebrate it, HAPPY FOURTH!<br>
+
+I decided to see how much effort it would take to make the system multi-linqual and I used GROK to create a Spanish language pack.  It was my  decision to remove accented characters, but I'll be happy to let someone add them back when they check the grammar and spelling.  Technically, it would take very little to create a utility that would change user code from one language to another, but I'm not going to worry about that right now.<br>
+
+True multi-linqual will have to wait for Version 2.0, which will also introduce all character information supporting double-byte character sets.
+
+The English language pack will be part of the core system and used as a back if a command, error, or other part is missing from a language.  Further, before Version 0.6 is released, the Spanish and French language packs will be external add-on DLL (for Windows) files.  Version 0.6 will have a Windows installer and by Version 0.8, the Linux installer along with external libraries will become a priority.<br>
+
+Further, by Version 0.8, some of the non-core classes are going to be moved to add-on files, including some of the web classes, report, printer, barcode, and AI classes. This will go a long way to keeping the JAXBase core EXE streamlined.<br>
+
+Enjoy the weekend.<br><br>
+
+### June 29, 2026
 Once the SQL class was cleaned up enough for serious debugging, it was obvious that, without a browser, debugging was going to crawl along.  After a long weekend of working on a read only browser compound class, the ROBrowser class was born.  It's helped clear up several of the problems the grid class, though the idea of having to load the entire table before displaying the grid is still a problem.  If Version 1 was ever going to be anything other than a proof of concept and preproduction development product, it would have become a priority.<br>
 
 Once the SQL Class has SQL Server and MySQL debugged and working at 70% or better, work on debugging the rest of the classes to get them at 70% or better will be the next task.  Once that's done, hopefully by Labor Day, more of the documentation will be finished up and any must-have commands or functions needed for a table and screen editors will be the final concern for this version.<br>
