@@ -1,11 +1,11 @@
 [[SCREEN]]<br>
 [[SEPARATOR]]<br>
 [[SHAPE]]<br>
-[[SMS]]<br>
+SMS<br>
+SMTP<br>
 [[SOUND]]<br>
 [[SPINNER]]<br>
 [[SQL]]<br>
-[[SQLRESULT]]<br>
 [[TCPCLIENT]]<br>
 [[TCPSERVER]]<br>
 [[TEXTBOX]]<br>
@@ -15,6 +15,7 @@ THREAD<br>
 [[TOOLBUTTON]]<br>
 [[TREE]]<br>
 [[TREEITEM]]<br>
+UDP<br>
 [[VIDEO]]<br>
 <br><br>
 [[Class Reference]]<br>
