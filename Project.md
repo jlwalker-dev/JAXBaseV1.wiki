@@ -1,4 +1,13 @@
-## Current Status - July 4, 2026
+## Current Status - July 5, 2026
+I have the initial English and Spanish language packs in the code.  Eventually the Spanish language pack will be an external package, but for now it's internal to streamline testing.<br>
+
+Right now, if you load the Spanish language pack, you'll get the IDE and command box and be able to do anything that has an equivalent English translation, like DIR.  Beyond that, it's not wired in yet and will fail if you use Spanish commands.  I'm going to write a few small programs and have GROK translate them to Spanish so I can hopefully get everything wired up correctly.<br>
+
+The language pack actually just smooths things over at the UI level, so the source code is translated to English and the messages are actually pulled from dictionaries and displayed on the screen.  This is going to take a couple of weeks, minimum, to get things right.<br>
+
+<br>
+
+### July 4, 2026
 For those who celebrate it, HAPPY FOURTH!<br>
 
 I decided to see how much effort it would take to make the system multi-lingual and I used GROK to create a Spanish language pack.  It was my  decision to remove accented characters, but I'll be happy to let someone add them back when they check the grammar and spelling.  Technically, it would take very little to create a utility that would change user code from one language to another, but I'm not going to worry about that right now.<br>
