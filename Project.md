@@ -3,6 +3,8 @@ I have the initial English and Spanish language packs in the code.  Eventually t
 
 Right now, if you load the Spanish language pack, you'll get the IDE and command box and be able to do anything that has an equivalent English translation, like DIR.  Beyond that, it's not wired in yet and will fail if you use Spanish commands.  I'm going to write a few small programs and have GROK translate them to Spanish so I can hopefully get everything wired up correctly.<br>
 
+I still haven't decided to keep or toss accent marks, so for now I've tossed them for the commands and left them for messages.  I'll let others decide what's best.<br>
+
 The language pack actually just smooths things over at the UI level, so the source code is translated to English and the messages are actually pulled from dictionaries and displayed on the screen.  This is going to take a couple of weeks, minimum, to get things right.<br>
 
 <br>
