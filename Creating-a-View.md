@@ -1,4 +1,4 @@
-CREATEVIEW(cViewname, cSQLCommand)
+CREATE("V", cViewname, cSQLCommand)
 
 <br>
 
@@ -8,6 +8,8 @@ A view is essentially a built-in SELECT statement for "viewing" data in a table 
 <br>
 
 ### Parameters
+**"V"** or **"VIEW"** - flag indicating the creation of a view<br>
+
 **cViewName**<br>
 Name of view to create.<br>
 
