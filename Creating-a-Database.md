@@ -26,11 +26,9 @@ If the connection does not have authorization to perform the action, or the data
 <br>
 
 ### See Also
-[[CONNECT]]<br>
-[[DISCONNECT]]<br>
-[[CREATEINDEX]]<br>
-[[CREATEPROCEDURE]]<br>
-[[CREATETABLE]]<br>
-[[CREATEVIEW]]<br>
+[[Creating an Index]]<br>
+[[Creating a Stored Procedure]]<br>
+[[Creating a Table]]<br>
+[[Creating a View]]<br>
 <br>
 [[SQL]] Class<br>
