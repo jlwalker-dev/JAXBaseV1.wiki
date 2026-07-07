@@ -16,8 +16,8 @@ Property | Data Type | Read Only | Description
 [[ClassID]] | Character | Y | JAXBase object ID assigned at initialization
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library
 [[Comment]] | Character | | User-defined comment for the control
-[[ConnectString]] | Character | * | Holds the string used to connect to the backend database server
-[[ConnectTimeOut]] | Numeric | * | Number of seconds to wait for a connection to form
+[[ConnectionString]] | Character | * | Holds the string used to connect to the backend database server
+[[ConnectionTimeOut]] | Numeric | * | Number of seconds to wait for a connection to form
 [[CursorName]] | Character |  | Default name used when creating a cursor
 [[CursorResult]] | Character | | Name of cursor created by most recent query
 [[Database]] | Character | * | Name of the database in use
@@ -33,7 +33,6 @@ Property | Data Type | Read Only | Description
 [[ParentClass]] | Character | Y | Class of parent
 [[Password]] | Character | * | Password used to make connection
 [[Port]] | Numeric | * | Optional value indicating the port in use
-[[QueryTimeOut]] | Numeric | * | Number of seconds to wait for a query response
 [[Schema]] | Character | | The schema used for GETOBJECTS() and CREATE/LIST methods.<br>Schema is not used by MySQL.
 [[Server]] | Character | * | Name of the connected server
 [[Shared]] | Logical | * | _Not yet supported_
@@ -41,6 +40,7 @@ Property | Data Type | Read Only | Description
 [[Status]] | Numeric | Y | Indicates the state of an executing command or query
 [[Tag]] | Character | | User defined information, similar to _Comment_
 [[Thumbprint]] | Character | * | Client side certificate association
+[[TimeOut]] | Numeric | * | Number of seconds to wait for a query response
 [[Transactions]] | Numeric | | _Not yet supported_
 [[Trust]] | Numeric | * | Indicates whether self-signed server certificates are allowed
 [[UserID]] | Character | * | User ID used to make the connection
