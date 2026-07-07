@@ -8,6 +8,8 @@ Creates a table in the current database.<br>
 <br>
 
 ### Parameters
+**"T"** or **"Table"** - flag used to indicate the creation of a table<br>
+
 **cTableName**<br>
 Character expression of table name to create.<br>
 
