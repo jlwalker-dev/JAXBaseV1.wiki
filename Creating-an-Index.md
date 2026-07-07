@@ -76,10 +76,9 @@ CreateIndex does not handle FullText or other special index types.<br>
 
 
 ### See Also
-[[CONNECT]]<br>
-[[DISCONNECT]]<br>
-[[CREATEDATABASE]]<br>
-[[CREATETABLE]]<br>
-[[CREATEVIEW]]<br>
+[[Creating a Database]]<br>
+[[Creating a Stored Procedure]]<br>
+[[Creating a Table]]<br>
+[[Creating a View]]<br>
 <br>
 [[SQL]] Class<br>
