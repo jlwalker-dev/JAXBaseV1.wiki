@@ -55,11 +55,7 @@ Method | Description
 [[AddProperty]] | Adds a property to the control.
 [[AlterTable]] | Alter a table
 [[Connect]] | Initiates a connection with the specified SQL backend server
-[[CreateDatabase]] | Create a new database
-[[CreateIndex]] | Create a new index
-[[CreateProcedure]] | Create a stored procedure
-[[CreateTable]] | Create a new table
-[[CreateView]] | Create a View
+[[Create]] | Create a new database, index, stored procedure, table, or view
 [[Disconnect]] | Disconnect from the SQL backend server
 [[Drop]] | Used to delete a database, index, procedure, table, or view
 [[Exec]] | Execute a SQL query or stored procedure
