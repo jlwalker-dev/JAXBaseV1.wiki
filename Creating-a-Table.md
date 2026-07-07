@@ -31,11 +31,9 @@ There are legal field types in all SQL engines that will not translate over to J
 <br>
 
 ### See Also
-[[CONNECT]]<br>
-[[DISCONNECT]]<br>
-[[CREATEDATABASE]]<br>
-[[CREATEINDEX]]<br>
-[[CREATEPROCEDURE]]<br>
-[[CREATEVIEW]]<br>
+[[Creating a Database]]<br>
+[[Creating an Index]]<br>
+[[Creating a Stored Procedure]]<br>
+[[Creating a View]]<br>
 <br>
 [[SQL]] Class<br>
