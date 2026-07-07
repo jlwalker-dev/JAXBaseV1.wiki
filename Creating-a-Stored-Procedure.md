@@ -28,9 +28,9 @@ _Schema_ is ignored in MySQL.  While it's possible to have multiple stored proce
 <br>
 
 ### See Also
-[[CREATEDATABASE]]<br>
-[[CREATEINDEX]]<br>
-[[CREATETABLE]]<br>
-[[CREATEVIEW]]<br>
+[[Creating a Database]]<br>
+[[Creating an Index]]<br>
+[[Creating a Table]]<br>
+[[Creating a View]]<br>
 <br>
 [[SQL]] Class<br>
