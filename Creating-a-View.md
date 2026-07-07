@@ -24,10 +24,9 @@ SQL Server and MySQL allow you to create views that reference tables in other da
 <br>
 
 ### See Also
-[[CONNECT]]<br>
-[[DISCONNECT]]<br>
-[[CREATEDATABASE]]<br>
-[[CREATEINDEX]]<br>
-[[CREATETABLE]]<br>
+[[Creating a Database]]<br>
+[[Creating an Index]]<br>
+[[Creating a Stored Procedure]]<br>
+[[Creating a Table]]<br>
 <br>
 [[SQL]] Class<br>
