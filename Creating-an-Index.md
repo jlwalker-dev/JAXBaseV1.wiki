@@ -8,6 +8,8 @@ Creates a new index for a table in the current database.<br>
 <br>
 
 ### Parameters
+**"I"**, **"IDX"** or **"INDEX"** - indicates the creation of an index<br>
+
 **cIndexName**<br>
 Expression containing the name of the index to create.<br>
 
