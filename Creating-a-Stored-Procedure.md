@@ -1,4 +1,4 @@
-CREATEPROCEDURE(cProcName, cProcCode)<br>
+CREATEP("P", cProcName, cProcCode)<br>
 
 <br>
 
