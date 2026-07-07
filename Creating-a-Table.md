@@ -1,4 +1,4 @@
-CREATETABLE(cTableName, aFieldInfo)
+CREATE("T", cTableName, aFieldInfo)
 
 <br>
 
