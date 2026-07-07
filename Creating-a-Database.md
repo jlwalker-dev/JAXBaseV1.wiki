@@ -1,4 +1,4 @@
-CREATEDATABASE(cDatabaseName)<br>
+CREATE("D",cDatabaseName)<br>
 
 <br>
 
@@ -8,6 +8,8 @@ Creates a new database in the connected SQL back end.<br>
 <br>
 
 ### Parameters
+**"D"**, **"DB"**, or **"DATABASE"** - flag used to indicate the creation of a database
+
 **cDatabaseName**<br>
 Expression containing the name of the database to create.<br>
 
