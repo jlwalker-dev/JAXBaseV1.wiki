@@ -8,6 +8,8 @@ Creates or overwrites a procedure in the database.<br>
 <br>
 
 ### Parameters
+**"P"** or **"PROC"** or **"PROCEDURE"** - flag indicating the creation of a stored procedure<br>
+
 **cProcName**<br>
 Character expression holding the name of the procedure to create or overwrite.<br>
 
