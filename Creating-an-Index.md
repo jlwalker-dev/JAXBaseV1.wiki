@@ -1,4 +1,4 @@
-CREATEINDEX(cIndexName, cTableName, cExpression, cFilter, cAttributes)<br>
+CREATE("I", cIndexName, cTableName, cExpression, cFilter, cAttributes)<br>
 
 <br>
 
