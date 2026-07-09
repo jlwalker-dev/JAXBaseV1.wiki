@@ -24,6 +24,15 @@ GRID<br>
 
 <br><br>
 
+**Note**: Except for any class that is a subclass of the EMPTY class, all other native JAXBase classes have the following properties:
+
+Property | Type | Description
+ -- | -- | --
+[[AERROR]] | Array | 
+[[CLASSID]] | Character | 
+[[LANGUAGE]] | Character | Two-letter code indicating the language under which the class was created.
+
+<br><br>
 [[Class Reference]]<br>
 [[Class Reference ‐ Page 2]]<br>
 [[Class Reference ‐ Page 3]]<br>
