@@ -22,6 +22,7 @@ Height | Numeric | | Height of control
 History | Array | | List of request/response objects
 HistoryMax | Numeric | | Maximum number of history objects to keep (default is 10)
 Left | Numeric |   | Leftmost position of control in the parent
+[[LANGUAGE]] | Character | | Two-letter code indicating the language under which the class was created.
 Name | Character |  | Name of object
 Parent | Object |  Y  | Object to which the form is attached
 ParentClass | Character | Y | Class of parent object
