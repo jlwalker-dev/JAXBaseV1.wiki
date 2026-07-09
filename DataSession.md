@@ -9,6 +9,8 @@ Data sessions are siloed containers for tables and databases.  Each data session
 The FORM class contains the _Datasession_ property and is read-only at runtime. Its value can be <br>
 &nbsp;&nbsp;&nbsp;1 - Use the public data session<br>&nbsp;&nbsp;&nbsp;2 - Use the next lowest open data session as the private data session for this form.<br>
 
+The _DataSession_ property is read/write at design time and read-only at runtime.  During runtime, the value in _DataSession_ is the actual data session ID.<br>
+
 <br>
 
 ### See Also
