@@ -75,8 +75,6 @@ Property | Data Type | Read Only | Description
 
 
 
-1 – The data session is read/write before initialization, read only once initialized.  Once initialized, the value in DataSession is the actual data session ID.<br>
-2 – Scale factors (Under Consideration)<br><br>
 
 ### Methods
 
