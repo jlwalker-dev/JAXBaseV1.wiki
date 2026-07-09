@@ -29,8 +29,14 @@ GRID<br>
 Property | Type | Description
  -- | -- | --
 [[AERROR]] | Array | Array containing any errors encountered during execution of class events or methods
+[[BASECLASS]] | Character | Name of the base class to which this class is derived
+[[CLASS]] | Character | Name of this class
+[[CLASSLIBRARY]] | Character | Name of the class library of which this class is part of
 [[CLASSID]] | Character | Unique ID given to a class during instantiation
 [[LANGUAGE]] | Character | Two-letter code indicating the language under which the class was created.
+[[NAME]] | Character | Name given to the class during instantiation
+[[PARENT]] | Character | Name of the class to which this class is attached
+[[PARENTCLASS]] | Character | Name of the class on which the parent is based
 
 <br><br>
 [[Class Reference]]<br>
