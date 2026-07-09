@@ -17,5 +17,5 @@ The _DataSession_ property is read/write at design time and read-only at runtime
 
 ### See Also
 [[FORM]] class<br>
-[[SET COMMANDS]]<br>
+[[SET Commands]]<br>
 [[CLass Reference]]
