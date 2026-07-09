@@ -9,69 +9,70 @@ The browser window has been made into a JAXBase compound class based on the form
 
 ### Properties
 
-Property | Data Type | Attributes | Default Value | Description
--- | -- | -- | -- | --
-[[Activecontrol]] | Object | R |   | Direct reference   to the current active control
-[[ActiveForm]] | Numeric | | 0 | 
-[[AError]] | Array | R |   | Array of _ERROR   class for errors captured by the ERROR event, if active.
-[[AlwaysOnTop]] | Logical |   | .F. | Indicates if the   form is always on top
-[[AutoCenter]] | Logical |   | .F. | Is form centered   on the viewing area when initialized
-[[BackColor]] | Numeric |   | 240,240,240 | Integer   representing the RBG color of the background
-[[BaseClass]] |   |   | FORM | JAXBase Class   this control inherits from
-[[BindControls]] | Logical | | .T. | 
-[[BorderStyle]] | Numeric |   | 3 | Border style: 0 –   None, 1 – Fixed Single,    2 – Fixed Dialog,   3 – Sizable (Default)
-[[Caption]] | Character |   | FORMx | Form's caption
-[[Class]] | Character | R | FORM | Name of the class   control is based upon
-[[ClassID]] | Character | R |   | JAXBase object ID   assigned at initialization
-[[ClassLibrary]] | Character | R |   | Indicates if the   class is part of a class library
-[[Closable]] | Logical |   | .T. | If .T. then the   close icon is visible and active
-[[Comment]] | Character | | |
-[[ControlBox]] | Logical | | .T. |
-[[ControlCount]] | Numeric |  | 0 | Number of objects   on the form.
-[[DataSession]] | Numeric | D | 1 | Data session ID:   1 – Default, 2 – Private data session
-[[DataSessionID]] | Numeric | R | 1 | Data session to which this form is attached
-[[Enabled]] | Logical |   | .T. | Indicates if the   form can respond to user events
-[[FontBold]] | Logical |   | .F. | .T. sets the   controls font as bold
-[[FontItalic]] | Logical |   | .F. | .T. sets the   controls font as italics
-[[FontName]] | Character |   | Ariel | Name of font to   use
-[[FontSize]] | Numeric |   | 10 | Size of font
-[[FontStrikeThrough]] | Logical |   | .F. | .T. sets the   controls font as strikethrough
-[[FontUnderline]] | Logical |   | .F. | .T. sets the   controls font as underline
-[[ForeColor]] | Numeric |   | 0,0,0 | Color of font
-[[Height]] | Numeric |   | 150 | Height, in pixels
-[[Hwnd]] | Numeric | R | 0 | OS Handle of the   form
-[[Icon]] | Character |   |   | File name of icon   placed in upper left corner
-[[KeyPreview]] | Logical |   | .F. | Indicates if   keystrokes are sent to the KeyPress event
-[[Left]] | Numeric |   | 0 | Leftmost position   of form in the display area
-[[LockScreen]] | Logical |   | .F. | .T. changes to   the form are hidden until set back to .F.
-[[MaxButton]] | Logical |   | .T. | .T. means the   maximize button is visible and enabled
-[[MaxHeight]] | Numeric |   | -1 | Maximum allowed   height of form
-[[MaxWdith]] | Numeric |   | -1 | Maximum allowed   width of form
-[[MinButton]] | Logical |   | .T. | .T. means the   minimize button is visible and enabled
-[[MinHeight]] | Numeric |   | -1 | Minimum allowed   height of form
-[[MinWidth]] | Numeric |   | -1 | Minimum allowed   width of form
-[[Moveable]] | Logical | | .T. | 
-[[Name]] | Character | D | FORMx | Name of form
-[[Objects]] | Object[] | R |   | Array of child   objects attached to form
-[[Parent]] | Object | R |   | Object to which   the form is attached
-[[ParentClass]] | Character | R |   | Class of parent   object
-[[Picture]] | Character | | | Name of picture file used as the background image
-[[RecordSource]] | Character | | | Pass-through property to grid record source: blank, a source name, or SQL statement
-[[RecordSourceType]] | Numeric | | | Pass-through property to grid record source type: -1 - None (blanks grid)<br>0 - Table<br>1 - Alias<br>2 - Prompt<br>3 - QPR file name<br>4 - SQL Statement<br>5 - Array Name
-[[ScaleFactor]] | Numeric | D | 0 | Scale Factor   between Text and Graphic user interfaces
-[[ScrollBars]] | Numeric |   | 0 | Type of scroll   bars displayed on the form   0 – None   (default), 1 – Horizontal, 2 – Vertical, 3 – Both
-[[ShowInTaskBar]] | Logical | | .T. | 
-[[ShowWindow]] | Numeric |   | 0 | 0 - In Screen<br>1 - In Top Level Form<br>2 - As Top Level Form
-[[TabIndex]] | Numeric | | 1 | Position this control is in the Tab List
-[[TabStop]] | Logical | | .F. | Indicates if this control can be selected using the tab key
-[[Top]] | Numeric |   | 0 | Topmost position   of form in display area
-[[Visible]] | Logical |   | .T. | Indicates if   control is visible
-[[Width]] | Numeric |   | 150 | Wdith of form
-[[WindowState]] | Numeric | | 0 | 0 - Normal<br>1 - Minimized<br>2 - Maximized
-[[WindowType]] | Numeric | | 0 | 0 - Modeless<br>1 - Modal
+Property | Data Type | Read Only | Description
+-- | -- | -- | -- 
+[[Activecontrol]] | Object | Y | Direct reference   to the current active control
+[[ActiveForm]] | Numeric | | 
+[[AError]] | Array | Y | Array of _ERROR   class for errors captured by the ERROR event, if active.
+[[AlwaysOnTop]] | Logical |   | Indicates if the   form is always on top
+[[AutoCenter]] | Logical |   | Is form centered   on the viewing area when initialized
+[[BackColor]] | Numeric |   | Integer   representing the RBG color of the background
+[[BaseClass]] |   |   | JAXBase Class   this control inherits from
+[[BindControls]] | Logical | | 
+[[BorderStyle]] | Numeric |   | Border style: 0 –   None, 1 – Fixed Single,    2 – Fixed Dialog,   3 – Sizable (Default)
+[[Caption]] | Character |   | Form's caption
+[[Class]] | Character | Y | Name of the class   control is based upon
+[[ClassID]] | Character | Y | JAXBase object ID   assigned at initialization
+[[ClassLibrary]] | Character | Y | Indicates if the   class is part of a class library
+[[Closable]] | Logical |   | If .T. then the   close icon is visible and active
+[[Comment]] | Character | | 
+[[ControlBox]] | Logical | |
+[[ControlCount]] | Numeric |  | Number of objects   on the form.
+[[DataSession]] | Numeric | * | Data session ID:   1 – Default, 2 – Private data session
+[[DataSessionID]] | Numeric | Y | Data session to which this form is attached
+[[Enabled]] | Logical |   | Indicates if the   form can respond to user events
+[[FontBold]] | Logical |   | .T. sets the   controls font as bold
+[[FontItalic]] | Logical |   | .T. sets the   controls font as italics
+[[FontName]] | Character |   | Name of font to   use
+[[FontSize]] | Numeric |   | Size of font
+[[FontStrikeThrough]] | Logical |   | .T. sets the   controls font as strikethrough
+[[FontUnderline]] | Logical |   | .T. sets the   controls font as underline
+[[ForeColor]] | Numeric |   | Color of font
+[[Height]] | Numeric |   | Height, in pixels
+[[Hwnd]] | Numeric | Y | OS Handle of the   form
+[[Icon]] | Character |   | File name of icon   placed in upper left corner
+[[KeyPreview]] | Logical |   | Indicates if   keystrokes are sent to the KeyPress event
+[[Language]] | Character | | Two-letter code indicating the language under which the class was created.
+[[Left]] | Numeric |   | Leftmost position   of form in the display area
+[[LockScreen]] | Logical |   | .T. changes to   the form are hidden until set back to .F.
+[[MaxButton]] | Logical |   | .T. means the   maximize button is visible and enabled
+[[MaxHeight]] | Numeric |   | Maximum allowed   height of form
+[[MaxWdith]] | Numeric |   | Maximum allowed   width of form
+[[MinButton]] | Logical |   | .T. means the   minimize button is visible and enabled
+[[MinHeight]] | Numeric |   | Minimum allowed   height of form
+[[MinWidth]] | Numeric |   | Minimum allowed   width of form
+[[Moveable]] | Logical | |  
+[[Name]] | Character |  | Name of form
+[[Objects]] | Object[] | Y |Array of child   objects attached to form
+[[Parent]] | Object | Y | Object to which   the form is attached
+[[ParentClass]] | Character | Y | Class of parent   object
+[[Picture]] | Character | | Name of picture file used as the background image
+[[RecordSource]] | Character | | Pass-through property to grid record source: blank, a source name, or SQL statement
+[[RecordSourceType]] | Numeric | | Pass-through property to grid record source type: -1 - None (blanks grid)<br>0 - Table<br>1 - Alias<br>2 - Prompt<br>3 - QPR file name<br>4 - SQL Statement<br>5 - Array Name
+[[ScaleFactor]] | Numeric | * | Scale Factor   between Text and Graphic user interfaces
+[[ScrollBars]] | Numeric |   | Type of scroll   bars displayed on the form   0 – None   (default), 1 – Horizontal, 2 – Vertical, 3 – Both
+[[ShowInTaskBar]] | Logical | | 
+[[ShowWindow]] | Numeric |   | 0 - In Screen<br>1 - In Top Level Form<br>2 - As Top Level Form
+[[TabIndex]] | Numeric | | Position this control is in the Tab List
+[[TabStop]] | Logical | | Indicates if this control can be selected using the tab key
+[[Top]] | Numeric |   | Topmost position   of form in display area
+[[Visible]] | Logical |   | Indicates if   control is visible
+[[Width]] | Numeric |   | Width of form
+[[WindowState]] | Numeric | | 0 - Normal<br>1 - Minimized<br>2 - Maximized
+[[WindowType]] | Numeric | | 0 - Modeless<br>1 - Modal
 
-D – Read/Write at design time, read only at runtime<br>
-R – Read Only<br>
+* – Read/Write at design time, read only at runtime<br>
+
 
 
 1 – The data session is read/write before initialization, read only once initialized.  Once initialized, the value in DataSession is the actual data session ID.<br>
