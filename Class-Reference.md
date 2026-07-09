@@ -24,12 +24,12 @@ GRID<br>
 
 <br><br>
 
-**Note**: All native classes or classes based on native classes, except for the EMPTY class, have the following properties:
+**Note**: All native classes or classes based on native JAXBase classes, except for the EMPTY class, have the following properties:
 
 Property | Type | Description
  -- | -- | --
-[[AERROR]] | Array | 
-[[CLASSID]] | Character | 
+[[AERROR]] | Array | Array containing any errors encountered during execution of class events or methods
+[[CLASSID]] | Character | Unique ID given to a class during instantiation
 [[LANGUAGE]] | Character | Two-letter code indicating the language under which the class was created.
 
 <br><br>
