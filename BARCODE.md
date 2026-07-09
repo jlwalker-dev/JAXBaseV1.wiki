@@ -25,6 +25,7 @@ Property | Data Type | Read Only| Description
 [[Forecolor]] | Color |  | Color used to draw the barcode.  Default is black 0,0,0
 [[Height]] | Numeric |   | Height, in [[vpixels]]
 [[ImageWidth]] | Numeric | | The number of pixels wide the image will be rendered when saved to a file.  Image height is determined by type of barcode.  A 2D barcode has a height identical to the width, while a 1D barcode is 1/4 the height.  A 600 pixel wide 1D barcode therefore has a 150 pixel height.
+[[Language]] | Character | | Two-letter code indicating the language under which the class was created.
 [[Left]] | Numeric |   | Leftmost position of control in the parent.
 [[Name]] | Character | | Name of the control
 [[Parent]] | Object | Y | Object reference of the class to which the control is attached.  Null if not attached.
