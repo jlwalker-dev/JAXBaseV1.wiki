@@ -24,7 +24,7 @@ GRID<br>
 
 <br><br>
 
-**Note**: Except for any class that is a subclass of the EMPTY class, all other native JAXBase classes have the following properties:
+**Note**: All native classes or classes based on native classes, except for the EMPTY class, have the following properties:
 
 Property | Type | Description
  -- | -- | --
