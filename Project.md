@@ -36,8 +36,6 @@ The language pack logic has passed its proof of concept.  There will be a lot ye
 	
 	listar estructura
 	
-	br = crearobjeto("robrowser")
-	br.mostrar
 
 Sorry if the translation of certain words are weird or just plain wrong.  _No hablo español!_  <br>
 
