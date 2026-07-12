@@ -1,4 +1,57 @@
-## Current Status - July 5, 2026
+## Current Status - July 12, 2026
+The language pack logic has passed its proof of concept.  There will be a lot yet to do to make JAXBase capable of being multi-lingual, but what's left is just cut, paste and some clean up.  The program that was run using the Spanish language pack was:
+	
+	* Prueba SQL
+	LIMPIAR TODOS
+	CERRAR TODOS
+	
+	establecer hablar DEACTIVADO
+	establecer confirmar ACTIVADO
+	establecer campana DEACTIVADO
+	
+	limpiar
+	
+	conexion = crearobjeto("sql")
+	
+	con conexion
+	.motor = 1
+	.servidor = "merlin"
+	.tipautenticacion = 2
+	.controlador = "SQL Server"
+	.basedatos = "JAXtests"
+	.idusuario = "sa"
+	.contrasena = "W@lker1996"
+	.conectar()
+	
+	si .aerror[1] == 0
+		? "Conectado"
+		rc = .ejecutar("select * from phonebook")
+		? rc, "registros en phonebook"
+	sino
+		? "No se pudo conectar"
+	finsi
+	fincon
+	
+	conexion = nulo
+	
+	listar estructura
+	
+	br = crearobjeto("robrowser")
+	br.mostrar
+
+Sorry if the translation of certain words are weird or just plain wrong.  _No hablo español!_  <br>
+
+There's a lot I don't know about what's expected for multi-lingual support, so I'm erroring on the side of caution and leaving quite a few things in english-only.  Such as field types: _CREATE TABLA AGENDA (Nombre C(50), Telefono C(20), NOTAS M)_<br>
+
+Further language pack development will occur as the system progresses.  After Version 1.0 will be when language support for SQL engines starts to show up.<br>
+
+
+
+
+
+<br><br>
+
+### July 5, 2026
 I have the initial English and Spanish language packs in the code.  Eventually the Spanish language pack will be an external package, but for now it's internal to streamline testing.<br>
 
 Right now, if you load the Spanish language pack, you'll get the IDE and command box and be able to do anything that has an equivalent English translation, like DIR.  Beyond that, it's not wired in yet and will fail if you use Spanish commands.  I'm going to write a few small programs and have GROK translate them to Spanish so I can hopefully get everything wired up correctly.<br>
