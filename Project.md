@@ -2,12 +2,12 @@
 The language pack logic has passed its proof of concept.  There will be a lot yet to do to make JAXBase capable of being multi-lingual, but what's left is just cut, paste and some clean up.  The program that was run using the Spanish language pack was:
 	
 	* Prueba SQL
-	LIMPIAR TODOS
-	CERRAR TODOS
+	limpiar todos
+	cerrar todos
 	
-	establecer hablar DEACTIVADO
-	establecer confirmar ACTIVADO
-	establecer campana DEACTIVADO
+	establecer hablar deactivado
+	establecer confirmar activado
+	establecer campana deactivado
 	
 	limpiar
 	
@@ -20,7 +20,7 @@ The language pack logic has passed its proof of concept.  There will be a lot ye
 	.controlador = "SQL Server"
 	.basedatos = "JAXtests"
 	.idusuario = "sa"
-	.contrasena = "W@lker1996"
+	.contrasena = "abc123"
 	.conectar()
 	
 	si .aerror[1] == 0
