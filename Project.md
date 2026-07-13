@@ -91,7 +91,7 @@ I've had my eye on Raspberry Pi/PICO projects for a few years and I've decided t
 
 The SMS class and a few other classes and features are going to be removed from the core system and made into add-on JBL (JAXBase Library) files designed to provide a way to extend the JAXBase language.  JBL files will also be how JAXBase becomes multi-lingual capable.  English language prompts and messages are going to be moved to a **jaxlang-en.jbl** file.<br>
 
-I've got my SQL Server up and running full-time so that I can start testing and refining SQL capabilities.  I'll be ordering a 16GB Raspberry Pi 5 to load Ubuntu and MySQL so that I can get basic support set up for that engine.  I don't thing I'll get to PostgreSQL until next year.<br>
+I've got my SQL Server up and running full-time so that I can start testing and refining SQL capabilities.  I'll be ordering a 16GB Raspberry Pi 5 to load Ubuntu and MySQL so that I can get basic support set up for that engine.  I don't think I'll get to PostgreSQL until next year.<br>
 
 I'm going to take another stab at grids, soon, to see if I can't get a browser window working in order to make JAXBase look like a serious project.<br>
 
