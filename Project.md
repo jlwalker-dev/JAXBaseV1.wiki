@@ -1,4 +1,11 @@
-## Current Status - July 12, 2026
+## Current Status - July 19, 2026
+The first attempt at rewriting the grid class ended in a successful display of data.  However, this success simply means there is now a lot of work left to be done.  Currently, you can't change the cell contents, and even if you could, there is no tie-in with the underlying array, cursor, or DBF.  Next steps are to correct those deficiencies and get the grid class to 70% or better by the end of July.<br>
+
+The grid was the big blocker to moving forward, so expect news on Version 0.7 around the beginning of September.<br>
+
+<br><br>
+
+### July 12, 2026
 The language pack logic has passed its proof of concept.  There will be a lot yet to do to make JAXBase capable of being multi-lingual, but what's left is just cut, paste and some clean up.  The program that was run using the Spanish language pack was:
 	
 	* Prueba SQL
