@@ -21,22 +21,22 @@ The language pack logic has passed its proof of concept.  There will be a lot ye
 	conexion = crearobjeto("sql")
 	
 	con conexion
-	.motor = 1
-	.servidor = "merlin"
-	.tipautenticacion = 2
-	.controlador = "SQL Server"
-	.basedatos = "JAXtests"
-	.idusuario = "sa"
-	.contrasena = "abc123"
-	.conectar()
+		.motor = 1
+		.servidor = "merlin"
+		.tipautenticacion = 2
+		.controlador = "SQL Server"
+		.basedatos = "JAXtests"
+		.idusuario = "sa"
+		.contrasena = "abc123"
+		.conectar()
 	
-	si .aerror[1] == 0
-		? "Conectado"
-		rc = .ejecutar("select * from phonebook")
-		? rc, "registros en phonebook"
-	sino
-		? "No se pudo conectar"
-	finsi
+		si .aerror[1] == 0
+			? "Conectado"
+			rc = .ejecutar("select * from phonebook")
+			? rc, "registros en phonebook"
+		sino
+			? "No se pudo conectar"
+		finsi
 	fincon
 	
 	conexion = nulo
