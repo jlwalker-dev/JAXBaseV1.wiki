@@ -7,7 +7,7 @@ Someone who's worked with C# and Avalonia grids will likely look at my code and 
 
 The simple truth is that everything that's been done was the only way I could, with my limited knowledge, get the grid working in a manner similar to the way VFP works.
 
-Cell editing is next on the agenda, making sure the new value gets back to the underlying writable array or cursor.  Additionally, the ability to add a record or mark one for deletion will get the grid pretty close to the 70% mark.
+Cell editing is next on the agenda, making sure the new value gets back to the underlying writable array or cursor.  Additionally, the ability to add a record or mark one for deletion will get the grid class pretty close to the 70% mark.
 
 
 ### July 19, 2026
