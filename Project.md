@@ -1,4 +1,16 @@
-## Current Status - July 19, 2026
+## Current Status - July 29, 2026
+I have begun to wonder if AI has scared everyone.  Personally, I think it's pretty cool for dev work, and I'm beginning to use it more at work.  However, I've got something here that is starting to turn into a real XBase language, and I've gotten exactly one remark in the months that I've worked on it.  I had expected a couple of people to take enough interest, by now, to contact me about JAXBase.  Regardless, I continue to move forward.
+
+The grid class is starting to shape up, though there is quite a ways to go.  My biggest concern is making it easier to use than the VFP version.  Along that line, one of the ideas I'm implementing is that the data binding does not actually get set up until the RecordSourceType value is set.  This means you can change the grid properties at will before setting that value with no harm/no foul.  Once the RecordSourceType value is set, everything changes, and you should mostly be done with updating properties.
+
+Someone who's worked with C# and Avalonia grids will likely look at my code and say, "Wait... What?  Why do you do that?" 
+
+The simple truth is that everything that's been done was the only way I could, with my limited knowledge, get the grid working the way VFP works.
+
+Cell editing is next on the agenda, making sure the new value gets back to the underlying writable array or cursor.  Additionally, the ability to add a record or mark one for deletion will get the grid pretty close to the 70% mark.
+
+
+### July 19, 2026
 The first attempt at rewriting the grid class ended in a successful display of data.  However, this success simply means there is now a lot of work left to be done.  Currently, you can't change the cell contents, and even if you could, there is no tie-in with the underlying array, cursor, or DBF.  Next steps are to correct those deficiencies and get the grid class to 70% or better by the end of July.<br>
 
 The grid was the big blocker to moving forward, so expect news on Version 0.7 around the beginning of September.<br>
