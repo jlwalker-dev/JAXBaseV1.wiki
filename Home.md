@@ -14,7 +14,7 @@
 - [[Roadmap]]
 - [[Licensing and Copyright]]
 - [[FAQ]]
-- [[Updates]]
+- [[Project]] Updates
 - [[Language Reference]]
 - [[Technical Documentation]]
 
