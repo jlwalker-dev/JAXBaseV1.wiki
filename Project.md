@@ -1,4 +1,13 @@
-## Current Status - July 29, 2026
+## Current Status - August 1, 2026
+Grok has benefitted greatly from the purchase of Cursor.  I can see a similar "thinking" process between the two systems.  
+
+The grid, column, and header classes are nearing completion.  There is a big difference between VFP and JAXBase right now in that the input object (typically TextBox) is not directly addressable because the column has a ColumnType property that defines what type of column it is.  I like that a lot better, but I'm sure Version 2 will need to be able to address the underlying input control.  If it happens in the C# version, it will only be because someone took interest and decided to help out.  However, ColumnType is here to stay, as I never intended to make a VFP clone, rather a worthy successor.
+
+One important note is that I intend to make a **Windows installer** for JAXBase when Version 0.6 is complete.  I will attempt to make a **Linux installer** for Version 0.7 but can't promise anything, as there are a few more wrinkles to contend with than the online documentation suggests.
+
+<br><br>
+
+### July 29, 2026
 I have begun to wonder if AI has scared everyone.  Personally, I think it's pretty cool for dev work, and I'm beginning to use it more at work.  However, I've got something here that is starting to turn into a real XBase language, and I've gotten exactly one remark in the months that I've worked on it.  I had expected a couple of people to take enough interest, by now, to contact me about JAXBase.  Regardless, I continue to move forward.
 
 The grid class is starting to shape up, though there is quite a ways to go.  My biggest concern is making it easier to use than the VFP version.  Along that line, one of the ideas I'm implementing is that the data binding does not actually get set up until the RecordSourceType value is set.  This means you can change the grid properties at will before setting that value with no harm/no foul.  Once the RecordSourceType value is set, everything changes, and you should mostly be done with updating properties.
