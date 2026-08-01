@@ -9,6 +9,7 @@ The simple truth is that everything that's been done was the only way I could, w
 
 Cell editing is next on the agenda, making sure the new value gets back to the underlying writable array or cursor.  Additionally, the ability to add a record or mark one for deletion will get the grid class pretty close to the 70% mark.
 
+<br><br>
 
 ### July 19, 2026
 The first attempt at rewriting the grid class ended in a successful display of data.  However, this success simply means there is now a lot of work left to be done.  Currently, you can't change the cell contents, and even if you could, there is no tie-in with the underlying array, cursor, or DBF.  Next steps are to correct those deficiencies and get the grid class to 70% or better by the end of July.<br>
