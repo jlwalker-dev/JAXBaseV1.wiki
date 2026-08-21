@@ -7,7 +7,7 @@ These are the classes that are expected to be in Version 1 of JAXBase.<br>
 [[CHECKBOX]]<br>
 [[CODEBOX]]<br>
 [[COLLECTION]]<br>
-COLUMN<br>
+[[COLUMN]]<br>
 [[COMBOBOX]]<br>
 [[COMMANDBUTTON]]<br>
 [[COMMANDGROUP]]<br>
@@ -20,7 +20,7 @@ CURSOR<br>
 [[FORM]]<br>
 [[FORMSET]]<br>
 [[FTP]]<br>
-GRID<br>
+[[GRID]]<br>
 
 <br><br>
 
