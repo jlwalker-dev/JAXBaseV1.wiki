@@ -1,4 +1,5 @@
-## Current Status - I've got a used Linux machine that I'll be using for interim development.  My goal is to get JAXBase to run reasonably well on a Pi 5 with 8GB RAM.
+## Current Status - September 19, 2026
+I've got a used Linux machine that I'll be using for interim development.  My goal is to get JAXBase to run reasonably well on a Pi 5 with 8GB RAM.
 
 <br><br>
 
