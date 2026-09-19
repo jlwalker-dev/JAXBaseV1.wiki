@@ -1,4 +1,11 @@
-## Current Status - August 1, 2026
+## Current Status - September 19, 2026
+With the hot weather still hammering the East Coast, I decided to take a few weeks off from coding.  During this time I took the opportunity to learn more about Linux by building a MySQL Cluster and an API/Microservice cluster under Ubuntu 26.04.  I'm waiting on a few more parts to finish a PostgreSQL server and a test machine for JAXBase Linux builds.  I've got two machines running older Ubuntu distros (fully patched) to confirm that you can use something older.  All of this will help me finish the MySQL and PostgreSQL engines and help realize my goal of a v0.7 Linux version.<br><br>
+
+BTW, I am really getting into Ubuntu and am thinking of making Linux the main development OS for Version 2.
+
+<br><br>
+
+### August 1, 2026
 Grok has benefitted greatly from the purchase of Cursor.  I can see a similar "thinking" process between the two systems.  
 
 The grid, column, and header classes are nearing completion.  There is a big difference between VFP and JAXBase right now in that the input object (typically TextBox) is not directly addressable because the column has a ColumnType property that defines what type of column it is.  I like that a lot better, but I'm sure Version 2 will need to be able to address the underlying input control.  If it happens in the C# version, it will only be because someone took interest and decided to help out.  However, ColumnType is here to stay, as I never intended to make a VFP clone, rather a worthy successor.
