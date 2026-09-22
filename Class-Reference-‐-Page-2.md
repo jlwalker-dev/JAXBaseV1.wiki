@@ -9,7 +9,7 @@ _[[HTTPCLIENT]]_<br>
 [[LISTBOX]]<br>
 [[MENU]]<br>
 [[MENUITEM]]<br>
-_[[MQTTClient]]_<br>
+_[[MQTTCLIENT]]_<br>
 [[MONITOR]]<br>
 _[[NOSTRCLIENT]]_<br>
 [[OPTIONBUTTON]]<br>
@@ -20,7 +20,6 @@ _[[NOSTRCLIENT]]_<br>
 _PGP_<br>
 [[POPMENU]]<br>
 _PRINTER_<br>
-[[ROBROWSER]]<br>
 <br><br>
 [[Class Reference]]<br>
 [[Class Reference ‐ Page 3]]<br>
