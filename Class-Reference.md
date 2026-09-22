@@ -1,5 +1,5 @@
 ### Remarks
-These are the classes that are expected to be in Version 1 of JAXBase.<br>
+These are the classes that are expected to be in Version 1 of JAXBase.  Italicized classes are external libraries but included with the base system.<br>
 
 _[[AI]]_<br>
 _[[BARCODE]]_<br>
