@@ -19,6 +19,7 @@ _[[NOSTRCLIENT]]_<br>
 [[PAGEFRAME]]<br>
 _PGP_<br>
 [[POPMENU]]<br>
+[[POPITEM]]<br>
 _PRINTER_<br>
 <br><br>
 [[Class Reference]]<br>
