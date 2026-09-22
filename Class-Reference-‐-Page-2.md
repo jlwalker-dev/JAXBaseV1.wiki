@@ -21,6 +21,7 @@ _PGP_<br>
 [[POPMENU]]<br>
 [[POPITEM]]<br>
 _PRINTER_<br>
+_REPORT_<br>
 <br><br>
 [[Class Reference]]<br>
 [[Class Reference ‐ Page 3]]<br>
