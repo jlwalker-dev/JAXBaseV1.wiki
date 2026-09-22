@@ -1,9 +1,9 @@
 ### Remarks
 These are the classes that are expected to be in Version 1 of JAXBase.<br>
 
-[[_AI_]]<br>
-[[_BARCODE_]]<br>
-[[_BROWSER_]]<br>
+_[[AI]]_<br>
+_[[BARCODE]]_<br>
+_[[BROWSER]]_<br>
 [[CHECKBOX]]<br>
 [[CODEBOX]]<br>
 [[COLLECTION]]<br>
@@ -19,7 +19,7 @@ CURSOR<br>
 [[FILE]]<br>
 [[FORM]]<br>
 [[FORMSET]]<br>
-[[_FTP_]]<br>
+_[[FTP]]_<br>
 [[GRID]]<br>
 
 <br><br>
