@@ -1,4 +1,9 @@
-## Current Status - September 19, 2026
+## Current Status - October 10, 2026
+I have done some MySQL work now that I've got a working MySQL Server, but when I try to push, the code is not appearing in the main.  I don't know what's wrong but I am working on it.
+
+<br><br>
+
+### September 19, 2026
 With the hot weather still hammering the East Coast, I decided to take a few weeks off from coding.  During this time I took the opportunity to learn more about Linux by building a MySQL Cluster and an API/Microservice cluster under Ubuntu 26.04.  I'm waiting on a few more parts to finish a PostgreSQL server and a test machine for JAXBase Linux builds.  I've got two machines running older Ubuntu distros (fully patched) to confirm that you can use something older.  All of this will help me finish the MySQL and PostgreSQL engines and help realize my goal of a v0.7 Linux version.<br><br>
 
 BTW, I am really getting into Ubuntu and am thinking of making Linux the main development OS for Version 2.
