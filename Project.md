@@ -1,4 +1,12 @@
-## Current Status - October 10, 2026
+## Current Status - October 14, 2026
+Found some time to read up on how to fix the mess I made with the settings and got everything working again.  There's a lot I don't yet know about Git and need to learn in order to get everything to be cross platform compatible.  Version 0.6 will be Windows only, but I'll try to figure out how to get it to work with Linux by the time I release Version 0.7.
+
+I'll be testing the MySQL/SQL Server basics and once I'm satisfied the basics are done, I'll add PostgreSQL to the mix and we'll have a functioning cross-platform SQL backend.
+
+
+<br><br>
+
+### October 10, 2026
 I have done some MySQL work now that I've got a working MySQL Server, but when I try to push, the code is not appearing in the main.  I don't know what's wrong but I am working on it.
 
 <br><br>
