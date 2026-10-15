@@ -1,4 +1,4 @@
-REMOVE INDEX cIndex | Primary<br>
+REMOVE INDEX cIndex | PRIMARY<br>
 
 <br><br>
 
@@ -8,7 +8,7 @@ Removes an index from the auto-open register of a JAXBase table.<br>
 <br><br>
 
 ### Parameters
-**cIndex | Primary** The name of the index or PRIMARY which will automatically indicate remove the primary index of the table.
+**cIndex | Primary** The name of the index or PRIMARY (case insensitive) which will automatically locatge and remove the primary index of the table.
 
 <br><br>
 
