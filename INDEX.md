@@ -1,6 +1,6 @@
 INDEX ON eExpression TO cFile <br>
 &nbsp;&nbsp;&nbsp;&nbsp;[COLLATE cCollateSequence] [FOR lExpression]<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[ASCENDING | DESCENDING] [UNIQUE | CANDIDATE] [NOCASE] [REGISTER]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[ASCENDING | DESCENDING] [UNIQUE | PRIMARY | CANDIDATE] [NOCASE] [REGISTER]<br>
 
 ### Remarks
 Creates an index file (IDX)<br><br>
@@ -20,8 +20,8 @@ Character literal expression indicating <br>
 **ASCENDING | DESCENDING**<br>
 Indicates whether the index is in Ascending (default) or Descending order.<br>
 
-**UNIQUE | CANDIDATE** (Version 0.8)<br>
-The UNIQUE keyword will create an index that only inserts the first record that matches the key, while the CANDIDATE keyword prevents duplicate keys from being inserted into the table.  If a IDX index is used, it must be open whenever a record is added or a key field is altered, otherwise the index will not correctly deal with new or changed keys.<br>
+**UNIQUE | PRIMARY | CANDIDATE** (Version 0.8)<br>
+The UNIQUE keyword will create an index that only inserts the first record that matches the key, while the CANDIDATE keyword prevents duplicate keys from being inserted into the table.  If a IDX index is used, it must be open whenever a record is added or a key field is altered, otherwise the index will not correctly deal with new or changed keys.  A PRIMARY key is a UNIQUE index record that does not accept NULL values.<br>
 
 When a PACK statement is run against a table, all open indexes are automatically reindexed.  If a record is marked for deletion, a SEARCH will always locate it if matched, but a LOCATE statement will not.<br>
 
