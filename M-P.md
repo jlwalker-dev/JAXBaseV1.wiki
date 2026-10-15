@@ -12,7 +12,7 @@
 &nbsp;&nbsp;&nbsp;[[MODIFY REPORT]]<br>
 &nbsp;&nbsp;&nbsp;[[MODIFY STRUCTURE]]<br>
 [[MOUSE]]<br>
-[[MOVE]]<br>
+
 
 # N
 [[NODEFAULT]]<br>
