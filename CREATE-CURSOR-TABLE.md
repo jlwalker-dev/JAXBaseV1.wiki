@@ -49,6 +49,7 @@ Indicates that the field should not allow Code Page translation.  (Version 2.0)
 
 **AUTOINC [NEXTVALUE nNext [STEP nStep]]** (Version 2.0)<br>
 The field is autoincrementing and by default has a nNext value of 1 and nStep value of 1 if nNext or nStep are omitted.  AUTOINC values are integer only and can range from -2,147,483,647 to 2,147,483,647.<br>
+**Note:** MySQL automatically sets autoinc steo vakye to the default global value (typically 1) and can only be changed via a direct SQL command to the MySQL database.<br>
 
 **CODEPAGE nCodePage** (Version 2.0)<br>
 Specifies the code page to use for this table.  See [[Code Page Support]]<br>
@@ -81,7 +82,7 @@ If a path is not specified in cFile then the table is placed in the default path
 
 The new table will be opened in the lowest available work area.<br>
 
-nStep cannot be a value under one.<br>
+nStep cannot be a value under one.  **Note: ** The nStep value is ignored by the MySQL database engine.<br>
 
 A table can hold up to 254 fields.<br>
 
