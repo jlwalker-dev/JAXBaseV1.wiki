@@ -1,12 +1,8 @@
-PRIMARY([1])<br>
+PRIMARY()<br>
 
 
 ### Remarks
-Returns the name of the primary registered index in a JAXBase table.<br><br>
-
-### Parameters
-**1**<br>
-Returns the fully qualified name of the index registered to a JAXBase table.  <br><br>
+Returns the name of the primary index of a SQL or JAXBase table.<br><br>
 
 
 ### Example
@@ -27,7 +23,9 @@ Returns the fully qualified name of the index registered to a JAXBase table.  <b
 Character<br><br>
 
 ### Note
-If the 1 parameter is omitted, the index name part of the file is returned.<br><br>
+A JAXBase Primary index is the first registered index if it is set as UNIQUE and NOT NULL.  If it does not meet those requirements then it is simply considered the first registered index of the table.<br>
+
+You cannot move an JAXBase index into the first registered position if there is already a UNIQUE / NOT NULL index as the first index.
 
 
 ### See Also
