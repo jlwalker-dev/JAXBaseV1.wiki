@@ -34,7 +34,8 @@ Literal numeric value indicating of decimal points.<br>
 **NULL | NOT NULL** (Slated for Version 2, ignored for now)<br>
 
 
-**AUTOINC, NEXTVALUE, STEP** (Slated for Version 2, ignored for now)<br>
+AUTOINC, NEXTVALUE, STEP<br>
+Used to alter an auto-increment field.  Step is ignored by the MySQL database engine and can only be altered with a direct call to the database as the step value is a global.
 
 
 
