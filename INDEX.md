@@ -81,5 +81,6 @@ A registered index can be referenced either by the full file name or just the na
 [[MDX()]] Function<br>
 [[NDX()]] Function<br>
 [[ORDER()]] Function<br>
+[[PRIMARY()]] Function<br>
 [[SET INDEX]] Command<br>
 [[SORT]] Command<br>
