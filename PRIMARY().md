@@ -14,10 +14,8 @@ Returns the name of the primary index of a SQL or JAXBase table.<br><br>
 	ACTIVATE CONSOLE
 	CLEAR
 	
-	* open a table and set the index
-	
+	* open a table and get the primary key index name
 	? primary()
-	? primary(1)
 
 ### Return Value
 Character<br><br>
