@@ -21,9 +21,11 @@ Character literal expression indicating <br>
 Indicates whether the index is in Ascending (default) or Descending order.<br>
 
 **UNIQUE | PRIMARY | CANDIDATE** (Version 0.8)<br>
-The UNIQUE keyword will create an index that only inserts the first record that matches the key, while the CANDIDATE keyword prevents duplicate keys from being inserted into the table.  If a IDX index is used, it must be open whenever a record is added or a key field is altered, otherwise the index will not correctly deal with new or changed keys.  A PRIMARY key is a UNIQUE index record that does not accept NULL values.<br>
+The UNIQUE keyword will create an index that only inserts the first record that matches the key, while the CANDIDATE keyword prevents duplicate keys from being inserted into the table.  If a IDX index is used, it must be open whenever a record is added or a key field is altered, otherwise the index will not correctly deal with new or changed keys.<br>
 
-When a PACK statement is run against a table, all open indexes are automatically reindexed.  If a record is marked for deletion, a SEARCH will always locate it if matched, but a LOCATE statement will not.<br>
+A PRIMARY key is a UNIQUE index record that does not accept NULL values, similar to how JAXBase handles MySQL primary indexes.<br>
+
+When a PACK statement is run against a table, all open and registered indexes are automatically reindexed.  If a record is marked for deletion, a SEARCH will always locate it if matched, but a LOCATE statement will not.<br>
 
 **NOCASE** (Version 0.8)<br>
 Traditional XBase languages have typically been incompatible with how a SQL database works in a few respects when dealing with indexes.  One major incompatibility is that a XBase index tends to be case-sensitive while SQL indexes tend to be case-insensitive for character data.  The NOCASE parameter tells JAXBase to build an index that is case-insensitive.  If the eExpression is not character based (CHAR, VARCHAR, VARBINARY, VARCHAR (Binary)) then an error is raised.<br>
