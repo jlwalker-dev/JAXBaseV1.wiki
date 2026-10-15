@@ -32,6 +32,7 @@
 &nbsp;&nbsp;&nbsp;[[COPY STRUCTURE]]<br>
 &nbsp;&nbsp;&nbsp;[[COPY TO]]<br>
 &nbsp;&nbsp;&nbsp;[[COPY TO ARRAY]]<br>
+&nbsp;&nbsp;&nbsp;[[COPY TABLE]]<br>
 [[COUNT]]<br>
 [[CREATE Commands]]<br>
 &nbsp;&nbsp;&nbsp;[[CREATE CLASS]]<br>
