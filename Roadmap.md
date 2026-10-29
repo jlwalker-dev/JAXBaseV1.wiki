@@ -7,16 +7,17 @@ The following are tentative release dates and will be updated as needed.<br><br>
   * All non-visual classes should meet minimum unit testing requirements (Except AI class - saved for V0.8)
   * SQL class should be usable for SQL Server and MySQL
   * Web classes should be able to make basic connections and perform minimal IO
-  * Linux version for GUI
+
 
 <br>
 
 ### Future
-- **Q3 2027** – V0.7 begins<br>
+- **Q1 2027** – V0.7 begins<br>
   _Goals_
   * SQL class can make connection to PostgreSQL
   * SELECT statement can work with DBFs with WHERE, GROUP BY, ORDER BY
   * Most table commands have basic SQL support
+  * Linux version for GUI
 
 <br>
 
@@ -29,7 +30,7 @@ The following are tentative release dates and will be updated as needed.<br><br>
 
 <br>
 
-- **Q4 2028** – V0.8 begins<br>
+- **Q3 2028** – V0.8 begins<br>
   _Goals_
   * Full SQL support in table commands
   * AI class completed with AI guardrails integrated into language
@@ -38,7 +39,7 @@ The following are tentative release dates and will be updated as needed.<br><br>
   
 <br>
 
-- **Q3 2029** - V0.9 begins<br>
+- **Q4 2029** - V0.9 begins<br>
   _Goals_
   * Add High Precision math capabilities
   * Final utilities written in JAXCode
