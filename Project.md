@@ -1,8 +1,16 @@
-## Current Status - October 14, 2026
-Found some time to read up on how to fix the mess I made with the settings and got everything working again.  There's a lot I don't yet know about Git and need to learn in order to get everything to be cross platform compatible.  Version 0.6 will be Windows only, but I'll try to figure out how to get it to work with Linux by the time I release Version 0.7.
+## Current Status - October 29, 2026
+I'm back into the GRID class and have worked with GROK to figure out most of the problems.  The ability to edit a cell's contents appears complete, but the logic to save it tied underlying table or cursor is not yet there.  Once that's done, saving the data back to the SQL engine will be next.<br>
+
+After the GRID and SQL classes are working at 70%, the next step will be to see what it will take to declare Version 0.6 done and how to create an installation package for Windows.  As stated before, the Linux installer will likely be coming in Version 0.7, but may slip to 0.8 if things get too complicated.<br>
+
+At some point the idea of a text-only version for Linux servers capable of running under SSH will be entertained.
+
+<br><br>
+
+### October 14, 2026
+Found some time to read up on how to fix the mess I made with the settings and got everything working again.  There's a lot I don't yet know about Git and need to learn in order to get everything to be cross platform compatible.  Version 0.6 will be Windows only, but I'll try to figure out how to get it to work with Linux by the time I release Version 0.7.<br>
 
 I'll be testing the MySQL/SQL Server basics and once I'm satisfied the basics are done, I'll add PostgreSQL to the mix and we'll have a functioning cross-platform SQL backend.
-
 
 <br><br>
 
