@@ -1,6 +1,6 @@
 # JAXBase
 
-## Bringing XBase into the 21st Century**<br>
+## Bringing XBase into the 21st Century
 
 ![Main screen](https://github.com/jlwalker-dev/JAXBaseV1/blob/main/raw/main/docs/images/piratefox.png)
 <br>Fox-Pirate created by GROK Imaging<br><br>
