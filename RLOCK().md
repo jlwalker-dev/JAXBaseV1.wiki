@@ -67,7 +67,7 @@ A lock can only be released by the user who sets it.<br>
 
 ### See Also
 [[CLEAR]] Commands<br>
-[[CLOSE]] Commands<br>
+[[CLOSE Commands]]<br>
 [[FLOCK()]] Function<br>
 [[ISFLOCKED()]] Function<br>
 [[ISRLOCKED()]] Funtion<br>
