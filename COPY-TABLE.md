@@ -3,7 +3,7 @@ COPY TABLE _cDestName_ TO [_cDatabaseName_.]_cSourceName_ [WITH DATA]<br>
 COPY TABLE FROM [_cDatabaseName_.]_cSourceName_ AS _cDestName_ [WITH DATA]<br><br>
 
 ### Description
-Copies the structure and indexes of a SQL table to a destination folder or database.  Optionally copies all data.<br><br>
+Copies the structure SQL table to a destination folder or a DBF table to a SQL database.  Optionally copies all data.<br><br>
 
 ### Parameters
 **_cDestName_** - SQL database table or JAXBase table with optional path created by the command.<br>
