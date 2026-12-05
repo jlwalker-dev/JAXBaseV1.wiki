@@ -1,5 +1,5 @@
 ## Current Status - December 5, 2026
-The holiday season and work are putting a crimp on my time.  I am intending on creating a distribution package in January so that people can just install JAXBase onto their Windows computers.  A Linux distribution will appear in Version 0.8 late next year.<br>
+The holiday season and work are putting a crimp on my time.  I am intend to create a distribution package in January so that people can install JAXBase onto their Windows 10/11 computers.  A Linux distribution will appear in Version 0.8 late next year.<br>
 
 The distribution will include the JAX folder which contains test programs, programming tools, and support files.
 
