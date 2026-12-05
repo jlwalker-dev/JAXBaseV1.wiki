@@ -1,4 +1,11 @@
-## Current Status - October 29, 2026
+## Current Status - December 5, 2026
+The holiday season and work are putting a crimp on my time.  I am intending on creating a distribution package in January so that people can just install JAXBase onto their Windows computers.  A Linux distribution will appear in Version 0.8 late next year.<br>
+
+The distribution will include the JAX folder which contains test programs, programming tools, and support files.
+
+<br><br>
+
+### October 29, 2026
 I'm back into the GRID class and have worked with GROK to figure out most of the problems.  The ability to edit a cell's contents appears complete, but the logic to save it to the underlying table or cursor is not yet completed.  Once that's done, saving the data back to the SQL engine will be next.<br>
 
 After the GRID and SQL classes are working at 70%, the next step will be to see what it will take to declare Version 0.6 done and how to create an installation package for Windows.  As stated before, the Linux installer will likely be coming in Version 0.7, but may slip to 0.8 if things get too complicated.<br>
