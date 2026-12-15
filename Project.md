@@ -13,6 +13,7 @@ I'd really like to have a clean SCX converter and DO FORM support before this re
 
 My real complaint is that about every tenth thing I fix breaks something.  It's never something big, but it typically highlights something that I forgot to consider and need to work into the system.
 
+<br><br>
 
 ### December 5, 2026
 The holiday season and work are putting a crimp on my time.  I am intend to create a distribution package in January so that people can install JAXBase onto their Windows 10/11 computers.  A Linux distribution will appear in Version 0.8 late next year.<br>
