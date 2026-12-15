@@ -1,17 +1,31 @@
 ## Current Status - December 15, 2026
-I'm taking what time I can during the holiday season to work on getting V0.6 ready.  This version is really starting to feel like an XBase development system but the editor has a long ways to go.  It needs syntax color coding and a good testing of the control logic.  It also has a few minor problems with file handling.  It doesn't loose your code, it just acts a bit odd from time to time.  Especially with naming a new program.
+I'm taking what time I can during the holiday season to work on getting V0.6 ready.  This version is really starting to feel like an XBase development system but the editor has a long ways to go.  It needs syntax color coding and a good testing of the control logic.  It also has a few minor problems with file handling.  It doesn't loose your code, it just acts a bit odd from time to time.  Especially with naming a new program.<br>
 
-I found a check box in the project setup that allowed WinForms to be included in the project and turned that off.  In turn, that caused me to have to rewrite several code blocks that contained WinForm references.  Can't have that stuff in a cross-platform system, after all.
+I have the inital ERR file now being created during a compile which creates a FILE.EXT.ERR file.  The reason for that is there are a lot of new extensions and the only way to tell the difference between a PRG and a form (PRS) error file is if the original extension is part of the name.  The source file extensions will finalized before V0.6 is released and the current partial list is as follows:<br><br>
 
-My current task is to make a table editor with JAXBase source.  Doing that is allowing me to find and fix a seveal logical errors in the code; the SCAN/ENDSCAN code made me wonder what time of the early AM I wrote that code.  Regardless, everything is coming together quite nicely, but now I'm working out the best way to deal with the DO FORM command.  I'm also working on a SCX converter that creates a singe file with all of the SCX classes and code found in an SCX, bundling them into a single source code file.  However, I'm lacking an elegant way to make the DO FORM work with such a file.
+Source Extension | Compiled Extension | Type
+ -- | -- | --
+PRG | FRX | Program
+PRS | FSX | Form
+PRM | FMX | Menu (V0.7)
+PRP | FPX | Popup (V0.7)
+PRV | FVX | Class library (V0.7)
+PQR | FQX | Query file (V0.8)
+PRJ | JXA | Project file and JAXBase compiled app (V0.8)
 
-The grid class is going to get some extra attention as the table editor relies on it so heavily.  That's a good thing as XBase can't really function well without a good grid class/browser.
+<br><br>
 
-I've thought of creating an XML or JSON file that describes the form, but I'm not liking that as it really would not allow ease of debugging.  I'm going to let it simmer for a while, but this is the remaining blocker for this verson.  I expect to have something figured out by January and then I can make a commitment as to when the V0.6 Windows installer will come out.  If I still don't have a good way come mid-January, then I'll continue on with the teabl
+I found a check box in the project setup that allowed WinForms to be included in the project and turned that off.  In turn, that caused me to have to rewrite several code blocks that contained WinForm references.  Can't have that stuff in a cross-platform system, after all.<br>
 
-I'd really like to have a clean SCX converter and DO FORM support before this release, so I may bump release back a bit further than currently planned.
+My current task is to make a table editor with JAXBase source.  Doing that is allowing me to find and fix a seveal logical errors in the code; the SCAN/ENDSCAN code made me wonder what time of the early AM I wrote that code.  Regardless, everything is coming together quite nicely, but now I'm working out the best way to deal with the DO FORM command.  I'm also working on a SCX converter that creates a singe file with all of the SCX classes and code found in an SCX, bundling them into a single source code file.  However, I'm lacking an elegant way to make the DO FORM work with such a file.<br>
 
-My real complaint is that about every tenth thing I fix breaks something.  It's never something big, but it typically highlights something that I forgot to consider and need to work into the system.
+The grid class is going to get some extra attention as the table editor relies on it so heavily.  That's a good thing as XBase can't really function well without a good grid class/browser.<br>
+
+I've thought of creating an XML or JSON file that describes the form, but I'm not liking that as it really would not allow ease of debugging.  I'm going to let it simmer for a while, but this is the remaining blocker for this verson.  I expect to have something figured out by January and then I can make a commitment as to when the V0.6 Windows installer will come out.  If I still don't have a good way come mid-January, then I'll continue on with the table.<br>
+
+I'd really like to have a clean SCX converter and DO FORM support before this release, so I may bump release back a bit further than currently planned.<br>
+
+My real complaint is that about every tenth thing I fix breaks something.  It's never something big, but it typically highlights something that I forgot to consider and need to work into the system.<br>
 
 <br><br>
 
