@@ -46,3 +46,4 @@
 &nbsp;&nbsp;&nbsp;[[CREATE PROJECT]]<br>
 &nbsp;&nbsp;&nbsp;[[CREATE QUERY]]<br>
 &nbsp;&nbsp;&nbsp;[[CREATE REPORT]]<br>
+&nbsp;&nbsp;&nbsp;[[CREATE TABLE]]<br>
