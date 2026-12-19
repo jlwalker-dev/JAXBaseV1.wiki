@@ -1,7 +1,7 @@
-_**Copy to a DBF**_<br>
+_**Copy to a DBF or other file type**_<br>
 COPY TO cFile [FIELDS FieldList]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Scope] [FOR lExpression1] [WHERE lExpression2]<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[AS nCodePage]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[TYPE CSV| SDF | [XLS | XLSX | ODS | FOX | VFP] <br>
 
 _**Copy to a Delimited File**_<br>
 COPY TO cFile [FIELDS FieldList]<br>
@@ -9,21 +9,24 @@ COPY TO cFile [FIELDS FieldList]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[DELIMITED [WITH Delimiter | WITH BLANK | WITH TAB | WITH CHARACTER Delimiter]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[AS nCodePage]<br>
 
-_**Copy to a File Type**_<br>
-COPY TO cFile [FIELDS FieldList]<br>
+_**Copy to a File Type**_ (Version 2.0)<br>
+COPY TO [cDatabase!]cFile [FIELDS FieldList]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Scope] [FOR lExpression1] [WHERE lExpression2]<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[TYPE CSV| SDF | [XLS | XLSX | ODS] <br>
+&nbsp;&nbsp;&nbsp;&nbsp;[TYPE CSV| SDF | [XLS | XLSX | ODS | FOX | VFP] <br>
 &nbsp;&nbsp;&nbsp;&nbsp;[AS nCodePage]<br>
 
 ### Status
 Slated for after Version 1.0<br>
 
 ### Remarks
-Creates a new file from the contents of the currently selected file.<br>
+Creates a new table or file from the contents of the currently selected file.<br>
 
 ### Parameters
 **cFile**<br>
-Character literal of source file.<br>
+Character literal of target table or file.<br>
+
+**cTable!cFile** (Version 2.0)
+Character literal of the target database and table name.  Supports creation of a new table in a SQL database.<br>
 
 **FIELDS FieldList**<br>
 Characcomma-delimitedma delimited list of fields to append into.<br>
@@ -62,6 +65,8 @@ Character literal that specifies source file type.  The following types are reco
 <b>XLS | An older Excel spreadsheet file.
 <b>XLSX | A modern Excel spreadsheet file.
 <b>ODS | An Open Document Spreadsheet file.
+<b>FOX | A FoxPro 2.6 compatible table.
+<b>VFP | A Visual FoxPro 9 compatible table.
 
 <br>
 
