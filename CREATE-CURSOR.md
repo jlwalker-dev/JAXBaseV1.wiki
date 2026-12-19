@@ -1,13 +1,12 @@
-CREATE TABLE cFile from ARRAY ArrayName [AS JAX | VFP | FOX26]<br>
+CREATE CURSOR cFile from ARRAY ArrayName<br>
 
-CREATE TABLE cFile <br>
+CREATE CURSOR cFile <br>
 &nbsp;&nbsp;&nbsp;&nbsp;(cField cType [(nWidth [,nPrecision])] <br>
 &nbsp;&nbsp;&nbsp;&nbsp;[, cField cType [(nWidth [,nPrecision])]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[, cField...]) <br>
-&nbsp;&nbsp;&nbsp;&nbsp;[AS JAX | FOX26 | VFP9 | DBASE]<br>
 
 _**Slated for Version 2.0**_
-CREATE TABLE cFile <br>
+CREATE CURSOR cFile <br>
 &nbsp;&nbsp;&nbsp;&nbsp;(cField cType [(nWidth [,nPrecision])] [NULL | NOTNULL] [ENCRYPTED] [NOCPTRANS]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[AUTOINC [NEXTVALUE nNext [STEP nStep]]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[, cField cType [(nWidth [,nPrecision])] [NULL | NOTNULL] [ENCRYPTED] [NOCPTRANS]<br>
@@ -19,14 +18,13 @@ Create a JAXBase DBF table.<br>
 
 ### Abbreviation
 CREA CURS<br>
-CREA TABL<br>
 
 ### Parameters
 **cFile**<br>
-Character literal name of the table to create.<br>
+Character literal name of the cursor to create.<br>
 
 **cField**<br>
-Character literal name of a field in the table.<br>
+Character literal name of a field in the cursor.<br>
 
 **cType**<br>
 Character literal type code.  See [[AFIELDS()]] Function.
@@ -49,10 +47,10 @@ Indicates that the field should not allow Code Page translation.  (Version 2.0)
 
 **AUTOINC [NEXTVALUE nNext [STEP nStep]]** (Version 2.0)<br>
 The field is autoincrementing and by default has a nNext value of 1 and nStep value of 1 if nNext or nStep are omitted.  AUTOINC values are integer only and can range from -2,147,483,647 to 2,147,483,647.<br>
-**Note:** MySQL automatically sets autoinc steo vakye to the default global value (typically 1) and can only be changed via a direct SQL command to the MySQL database.<br>
+**Note:** MySQL automatically sets autoinc step value to the default global value (typically 1) and can only be changed via a direct SQL command affecting the all MySQL databases.<br>
 
 **CODEPAGE nCodePage** (Version 2.0)<br>
-Specifies the code page to use for this table.  See [[Code Page Support]]<br>
+Specifies the code page to use for this cursor.  See [[Code Page Support]]<br>
 
 **COLLATE cCollateSequence** (Version 2.0)<br>
 Specifies the collation sequence other than the default of MACHINE. <br>
@@ -61,37 +59,42 @@ See [[Supporting International Applications]]
 **FROM ARRAY ArrayName**<br>
 Array name holding field information.  See [[AFIELDS()]] Function
 
-**AS JAX | FOX26 | VFP9** – FOX26 and VFP9 Slated for Version 0.8<br>
-By default, all DBF files are created as JAX (JAXBase) tables and cannot be directly opened by other legacy dialects.  AS provides a way to create a table that can be opened by the respective dialects.<br>
-
 
 ### Example
->`* Demonstrate CREATE TABLE`<br>
->`CLEAR ALL`<br>
->`CLOSE ALL`<br>
->`SET CONSOLE ON`<br>
->`ACTIVATE CONSOLE`<br>
->`CLEAR`<br>
->
->`CREATE TABLE TEST1 (Name C(20), Age I)`<br>
->`DISPLAY STRUCTURE`<br>
+
+	* Demonstrate CREATE TABLE
+	CLEAR ALL
+	CLOSE ALL
+	SET CONSOLE ON
+	ACTIVATE CONSOLE
+	CLEAR
+	
+	CREATE TABLE TEST1 (Name C(20), Age I)
+	DISPLAY STRUCTURE
+	
+	* Once the table is closed, it is deleted
+	USE
+	
 
  
 ### Note
-If a path is not specified in cFile then the table is placed in the default path.<br>
+A cursor is a transient table and is removed from the drive when closed or the program terminates normally.<br>
 
-The new table will be opened in the lowest available work area.<br>
+By default, cursors are created in the Work Folder (typically C:\ProgramData\JAX\Work).  Cursors are always created and opened exclusively.<br>
 
-nStep cannot be a value under one.  **Note: ** The nStep value is ignored by the MySQL database engine.<br>
+You cannot open a cursor with the USE command.<br>
 
-A table can hold up to 254 fields.<br>
+The new cursor will be opened in the lowest available work area.<br>
 
-Visual FoxPro 9 introduced several new features that can make a DBF file unusable by earlier versions.  Use FOX26 if you are trying to create a table for an earlier version of FoxPro or VFP.<br>
+nStep cannot be a value under one.<br>
 
-JAXBase does not convert legacy DBF files, rather it reads and writes to the best of its ability.  Please back up legacy tables before using them in JAXBase or open them with NOUPDATE.<br>
+A cursor can hold up to 254 fields in Version 1 and 1023 fields in Version 2.<br>
+
+You can create a copy of a cursor to a table or file using the COPY command.  Copying to a DBF will transfer all structural elements to the target DBF.
 
 ### See Also
 [[AFIELDS()]] Function<br>
+[[CREATE TABLE]] Command<br>
 [[DISPLAY STRUCTURE]] Command<br>
 [[USE]]<br>
 [[TABLEHEADER]]<br>
