@@ -1,4 +1,13 @@
-## Current Status - December 15, 2026
+## Current Status - December 21, 2026
+Code cleanup continues.  I'm using GROK to help out with some of the logic review.  I have a table editor PRG in the works and it will be part of the V0.6 release.  I also have a VFP to JAXBase form conversion PRG, but I won't release that until I have class definitions working.<br>
+
+I've got visitors coming for the holiday, so I doubt I'll get much done until mid January.<br>
+
+I hope everyone has a very wonderful holiday season and wish you all the best.<br>
+
+<br><br>
+
+### December 15, 2026
 I'm taking what time I can during the holiday season to work on getting V0.6 ready.  This version is really starting to feel like an XBase development system but the editor has a long ways to go.  It needs syntax color coding and a good testing of the control logic.  It also has a few minor problems with file handling.  It doesn't loose your code, it just acts a bit odd from time to time.  Especially with naming a new program.<br>
 
 I have the inital ERR file now being created during a compile which creates a FILE.EXT.ERR file.  The reason for that is there are a lot of new extensions and the only way to tell the difference between a PRG and a form (PRS) error file is if the original extension is part of the name.  The source file extensions will finalized before V0.6 is released and the current partial list is as follows:<br><br>
