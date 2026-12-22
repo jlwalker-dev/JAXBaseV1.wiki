@@ -20,6 +20,7 @@ Property | Data Type | Read Only |Description
 [[ClassLibrary]] | Character | Y | Indicates if the class is part of a class library.
 [[Comment]] | Character |   | User-defined comment for the control.
 [[ControlSource]] | Character |   | Binds the control to a data source
+[[DragMode]] | Numeric | | 0 = drop allowed (default), 1 = drop not allowed
 [[Enabled]] | Logical |   | Indicates if the control can respond to user events.
 [[FontBold]] | Logical |   | .T. sets the control's font as bold.
 [[FontItalic]] | Logical |   | .T. sets the control's font as italics.
