@@ -27,6 +27,7 @@ Property | Data Type | Read Only | Description
 [[ColumnCount]] | Numeric | | Indicates number of columns.  If altered higher or lower, adds or removes columns
 [[Comment]] | Character |   | User-defined comment for the control
 [[DeleteMark]] | Logical | | Specifies if the deletion mark is shown
+[[DragMode]] | Numeric | | 0 = drop allowed (default), 1 = drop not allowed
 [[Enabled]] | Logical |   | Indicates if the control can respond to user events
 [[FontBold]] | Logical |   | .T. sets the control's font as bold
 [[FontItalic]] | Logical |   | .T. sets the control's font as italics
