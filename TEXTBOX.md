@@ -27,6 +27,7 @@ Property | Data Type | Read Only | Description
 [[ControlSource]] | Character |   | Binds the control to a data source
 [[DisabledBackColor]] | Numeric<br>or Character | Y | Background color when disabled.
 [[DisabledForeColor]] | Numeric<br>or Character | Y | Foreground color when disabled.
+[[DragMode]] | Numeric | | 0=Manual, 1=drop not allowed <default>
 [[Enabled]] | Logical |   | Indicates if the form can respond to user events
 [[FontBold]] | Logical |   | .T. sets the control's font as bold
 [[FontItalic]] | Logical |   | .T. sets the control's font as italics
