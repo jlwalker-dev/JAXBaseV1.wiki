@@ -77,6 +77,7 @@ Property | Data Type | Read Only | Description
 ### Methods
 Method | Description
 -- | --
+[[AddColumn]] | Add a new column to the grid.
 [[AddProperty]] | Adds a property to the control.
 [[CreateColumns]] | Quickly create the columns of a grid
 [[Move]] | Moves the control to a new position.
